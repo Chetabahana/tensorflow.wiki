@@ -10,7 +10,7 @@ __TOC__
 * [[Install TensorFlow 2|https://www.tensorflow.org/install]]
 * [[pip install tf-nightly-cpu|https://pypi.org/project/tf-nightly-cpu/]]
 
-[[<img src=https://user-images.githubusercontent.com/36441664/121172313-c10b1f00-c881-11eb-800d-af1a5486d628.png>|https://github.com/chetabahana/tensorflow]]
+[[<img src=https://user-images.githubusercontent.com/36441664/121172845-53132780-c882-11eb-9590-57f7ef7e25f1.png>|https://github.com/chetabahana/tensorflow]]
 
 ```dos
 Microsoft Windows [Version 10.0.19043.1023]

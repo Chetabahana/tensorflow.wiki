@@ -107,6 +107,10 @@ print(sess.run(hello))
 
 [[https://user-images.githubusercontent.com/36441664/121175404-33c9c980-c885-11eb-91ca-19bdfadd50be.png]]
 
+====Profile====
+
+* [[Tensorflow 2.0 - AttributeError: module 'tensorflow' has no attribute 'Session'|https://stackoverflow.com/a/63393414/4058484]]
+
 ```py
 import tensorflow as tf
 tf.compat.v1.disable_eager_execution()
@@ -115,11 +119,9 @@ sess = tf.compat.v1.Session()
 print(sess.run(hello))
 ```
 
-====Profile====
-
-* [[Tensorflow 2.0 - AttributeError: module 'tensorflow' has no attribute 'Session'|https://stackoverflow.com/a/63393414/4058484]]
-
 [[<img src=https://user-images.githubusercontent.com/36441664/121177337-78eefb00-c887-11eb-8efd-1164ec725623.png?|https://stackoverflow.com/a/63393414/4058484]]
+
+[[https://user-images.githubusercontent.com/36441664/121217317-edd42c00-c8ab-11eb-9cb3-7fd2f85dcb31.png]]
 
 ===Node===
 ====Theory====

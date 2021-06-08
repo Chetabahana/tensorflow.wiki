@@ -18,7 +18,8 @@ Administrator: Command Prompt
 pip help
 pip install wheel
 pip install --upgrade pip
-pip install tf-nightly-cpu
+pip install --default-timeout=100 tf-nightly-cpu
+pip install --default-timeout=100 tf-nightly
 pip install --default-timeout=100 tensorflow
 ```
 __TOC__

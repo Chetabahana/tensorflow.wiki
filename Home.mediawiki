@@ -84,5 +84,15 @@ print(sess.run(hello))
 
 [[https://user-images.githubusercontent.com/36441664/121175404-33c9c980-c885-11eb-91ca-19bdfadd50be.png]]
 
+```py
+import tensorflow as tf
+tf.compat.v1.disable_eager_execution()
+hello = tf.constant('Hello, TensorFlow!')
+sess = tf.compat.v1.Session()
+print(sess.run(hello))
+```
+
+[[<img src=https://user-images.githubusercontent.com/36441664/121177337-78eefb00-c887-11eb-8efd-1164ec725623.png?|https://stackoverflow.com/a/63393414/4058484]]
+
 ==''Referensi''==
 * [[Why I Didn't Install Python from the Microsoft Store|https://dev.to/naruaika/why-i-didn-t-install-python-from-the-microsoft-store-5cbd]]

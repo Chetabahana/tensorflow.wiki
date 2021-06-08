@@ -131,6 +131,7 @@ print(sess.run(hello))
 [[https://user-images.githubusercontent.com/36441664/121201322-a2675100-c89e-11eb-9cb2-7f26bbba5133.png]]
 
 ===Logics===
+* [[Could not load dynamic library 'cudart64_110.dll|https://github.com/tensorflow/tensorflow/issues/45055]]
 * [[Could not install packages due to an EnvironmentError: WinError 5 Access is denied|https://stackoverflow.com/questions/51912999/could-not-install-packages-due-to-an-environmenterror-winerror-5-access-is-de]]
 
 [[https://user-images.githubusercontent.com/36441664/121191043-cd997280-c895-11eb-8ffe-0bbd6dd3a13c.png]]
@@ -157,6 +158,6 @@ Supported NVIDIA GPUs: NVIDIA A10, A40, A100, T4, RTX 8000, RTX 6000, V100S, V10
 
 
 
-
 ==''Referensi''==
+* [[Installing tf-nightly-gpu on Google Colab|https://stackoverflow.com/questions/54223282/installing-tf-nightly-gpu-2-0-preview-on-google-colab]]
 * [[Why I Didn't Install Python from the Microsoft Store|https://dev.to/naruaika/why-i-didn-t-install-python-from-the-microsoft-store-5cbd]]

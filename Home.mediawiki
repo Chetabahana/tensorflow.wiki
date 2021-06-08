@@ -101,6 +101,8 @@ print(sess.run(hello))
 
 ===Form===
 
+* [[GPU Software requirements|https://www.tensorflow.org/install/gpu#software_requirements]]
+
 [[https://user-images.githubusercontent.com/36441664/121191043-cd997280-c895-11eb-8ffe-0bbd6dd3a13c.png]]
 
 [[https://user-images.githubusercontent.com/36441664/121191057-cffbcc80-c895-11eb-8d91-3b85539443e2.png]]

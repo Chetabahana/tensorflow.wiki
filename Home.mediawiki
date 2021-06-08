@@ -1,14 +1,14 @@
 Welcome to the tensorflow wiki!
 
+__TOC__
+
 ==Skema==
 * [[How to Fix Corrupt User Profile In Windows 10|https://www.techbout.com/fix-corrupt-user-profile-windows-10-9139/]]
 
 
 ===Pola===
 * [[Install TensorFlow 2|https://www.tensorflow.org/install]]
-
-
-[[tf-nightly|https://pypi.org/project/tf-nightly/]]
+* [[tf-nightly-cpu|https://pypi.org/project/tf-nightly-cpu/]]
 
 ```dos
 Microsoft Windows [Version 10.0.19043.1023]
@@ -18,11 +18,18 @@ Administrator: Command Prompt
 pip help
 pip install wheel
 pip install --upgrade pip
+pip install tf-nightly-cpu
+```
+
+Opsi
+* [[tf-nightly|https://pypi.org/project/tf-nightly/]]
+* [[tensorflow|https://pypi.org/project/tensorflow/]]
+
+```dos
 pip install --default-timeout=100 tf-nightly-cpu
 pip install --default-timeout=100 tf-nightly
 pip install --default-timeout=100 tensorflow
 ```
-__TOC__
 
 ==''Referensi''==
 * [[Why I Didn't Install Python from the Microsoft Store|https://dev.to/naruaika/why-i-didn-t-install-python-from-the-microsoft-store-5cbd]]

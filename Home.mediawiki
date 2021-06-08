@@ -1,0 +1,8 @@
+Welcome to the tensorflow wiki!
+
+==Skema==
+* [[Code Answer’s“: update tensorflow pip”|https://www.codegrepper.com/code-examples/python/update+tensorflow+pip]]
+__TOC__
+
+==''Referensi''==
+* [[Why I Didn't Install Python from the Microsoft Store|https://dev.to/naruaika/why-i-didn-t-install-python-from-the-microsoft-store-5cbd]]

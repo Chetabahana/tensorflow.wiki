@@ -163,6 +163,8 @@ Supported NVIDIA GPUs: NVIDIA A10, A40, A100, T4, RTX 8000, RTX 6000, V100S, V10
 
 ==Realisasi==
 
+[[https://user-images.githubusercontent.com/36441664/121213218-3e498a80-c8a8-11eb-88cf-f46bd349adfd.png]]
+
 [[https://user-images.githubusercontent.com/36441664/121212823-e579f200-c8a7-11eb-9147-701b242356ff.png]]
 
 ===Korelasi===

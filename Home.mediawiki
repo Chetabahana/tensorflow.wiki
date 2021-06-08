@@ -4,7 +4,7 @@ __TOC__
 
 ==Skema==
 * [[How to Fix Corrupt User Profile In Windows 10|https://www.techbout.com/fix-corrupt-user-profile-windows-10-9139/]]
-
+* [[Python installer for Windows: enable path length limit|https://stackoverflow.com/questions/51019926/python-installer-for-windows-disable-path-length-limit-option-not-available]]
 
 ===Pola===
 * [[Install TensorFlow 2|https://www.tensorflow.org/install]]

@@ -7,6 +7,9 @@ Welcome to the tensorflow wiki!
 ===Pola===
 * [[Install TensorFlow 2|https://www.tensorflow.org/install]]
 
+
+[[tf-nightly|https://pypi.org/project/tf-nightly/]]
+
 ```dos
 Microsoft Windows [Version 10.0.19043.1023]
 

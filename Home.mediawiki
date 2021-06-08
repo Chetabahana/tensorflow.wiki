@@ -8,7 +8,7 @@ __TOC__
 
 ===Pola===
 * [[Install TensorFlow 2|https://www.tensorflow.org/install]]
-* [[tf-nightly-cpu|https://pypi.org/project/tf-nightly-cpu/]]
+* [[pip install tf-nightly-cpu|https://pypi.org/project/tf-nightly-cpu/]]
 
 ```dos
 Microsoft Windows [Version 10.0.19043.1023]
@@ -21,12 +21,17 @@ pip install --upgrade pip
 pip install tf-nightly-cpu
 ```
 
+Solve RunTmeOut:
+
+```dos
+pip install --default-timeout=100 tf-nightly-cpu
+```
+
 Opsi
 * [[tf-nightly|https://pypi.org/project/tf-nightly/]]
 * [[tensorflow|https://pypi.org/project/tensorflow/]]
 
 ```dos
-pip install --default-timeout=100 tf-nightly-cpu
 pip install --default-timeout=100 tf-nightly
 pip install --default-timeout=100 tensorflow
 ```

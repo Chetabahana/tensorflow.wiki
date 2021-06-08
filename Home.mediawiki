@@ -110,6 +110,8 @@ print(sess.run(hello))
 
 [[<img src=https://user-images.githubusercontent.com/36441664/121192128-d179c480-c896-11eb-851b-21bd117d4be0.png>|https://www.tensorflow.org/install/gpu#software_requirements]]
 
+[[<https://user-images.githubusercontent.com/36441664/121194085-9aa4ae00-c898-11eb-9c6d-97be52cbb3bc.png>|https://www.nvidia.com/en-us/data-center/graphics-cards-for-virtualization/]]
+
 ====Profile====
 ===Node===
 ====Theory====

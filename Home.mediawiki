@@ -13,6 +13,8 @@ __TOC__
 * [[Install TensorFlow 2|https://www.tensorflow.org/install]]
 * [[pip install tf-nightly-cpu|https://pypi.org/project/tf-nightly-cpu/]]
 
+[[https://user-images.githubusercontent.com/36441664/121197170-48b15780-c89b-11eb-8acc-38f9a56748ef.png]]
+
 [[<img src=https://user-images.githubusercontent.com/36441664/121172845-53132780-c882-11eb-9590-57f7ef7e25f1.png>|https://github.com/chetabahana/tensorflow]]
 
 ```dos

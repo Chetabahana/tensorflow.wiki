@@ -4,6 +4,17 @@ Welcome to the tensorflow wiki!
 * [[Code Answer’s“: update tensorflow pip”|https://www.codegrepper.com/code-examples/python/update+tensorflow+pip]]
 * [[How to Fix Corrupt User Profile In Windows 10|https://www.techbout.com/fix-corrupt-user-profile-windows-10-9139/]]
 
+```dos
+Microsoft Windows [Version 10.0.19043.1023]
+
+Administrator: Command Prompt 
+
+pip help
+pip install wheel
+pip install --upgrade pip
+pip install tf-nightly-cpu
+pip install --default-timeout=100 tensorflow
+```
 __TOC__
 
 ==''Referensi''==

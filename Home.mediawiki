@@ -15,7 +15,7 @@ Microsoft Windows [Version 10.0.19043.1023]
 
 Administrator: Command Prompt 
 
-pip help
+pip --version
 pip install wheel
 pip install --upgrade pip
 pip install tf-nightly-cpu

@@ -19,6 +19,10 @@ pip help
 pip install wheel
 pip install --upgrade pip
 pip install tf-nightly-cpu
+
+Collecting tf-nightly-cpu
+  Downloading tf_nightly_cpu-2.6.0.dev20210607-cp39-cp39-win_amd64.whl (147.9 MB)
+     |████████████▌                   | 57.5 MB 819 kB/s eta 0:01:51
 ```
 
 Solve RunTmeOut:
@@ -28,8 +32,8 @@ pip install --default-timeout=100 tf-nightly-cpu
 ```
 
 Opsi
-* [[tf-nightly|https://pypi.org/project/tf-nightly/]]
-* [[tensorflow|https://pypi.org/project/tensorflow/]]
+* [[tf-nightly|https://pypi.org/project/tf-nightly/]] (336.5 MB)
+* [[tensorflow|https://pypi.org/project/tensorflow/]] (422.6 MB)
 
 ```dos
 pip install --default-timeout=100 tf-nightly

@@ -2,6 +2,8 @@ Welcome to the tensorflow wiki!
 
 ==Skema==
 * [[Code Answer’s“: update tensorflow pip”|https://www.codegrepper.com/code-examples/python/update+tensorflow+pip]]
+* [[How to Fix Corrupt User Profile In Windows 10|https://www.techbout.com/fix-corrupt-user-profile-windows-10-9139/]]
+
 __TOC__
 
 ==''Referensi''==

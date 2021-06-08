@@ -3,12 +3,14 @@ Welcome to the tensorflow wiki!
 __TOC__
 
 ==Skema==
+* [[Install TensorFlow 2|https://www.tensorflow.org/install]]
 
+===Pola===
 * [[How to Fix Corrupt User Profile In Windows 10|https://www.techbout.com/fix-corrupt-user-profile-windows-10-9139/]]
-* [[Python installer for Windows: enable path length limit|https://stackoverflow.com/questions/51019926/python-installer-for-windows-disable-path-length-limit-option-not-available]]
 
 [[https://user-images.githubusercontent.com/36441664/121197170-48b15780-c89b-11eb-8acc-38f9a56748ef.png]]
 
+====Basis====
 Python Environment Path:
 * Search dan Run: System Proprties
 * Klik Environment Variables
@@ -20,6 +22,9 @@ C:\Users\<user>\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.9_xxxxx
 
 [[https://user-images.githubusercontent.com/36441664/121198973-bca02f80-c89c-11eb-9d5d-5c4066f1de9b.png]]
 
+====Frame====
+* [[Python installer for Windows: enable path length limit|https://stackoverflow.com/questions/51019926/python-installer-for-windows-disable-path-length-limit-option-not-available]]
+
 Registry Editor (Regedit):
 * Masuk ke Computer\HKEY_LOCAL_MACHINE\SYSTEM\CurrentControlSet\Control\FileSystem LongPathsEnabled
 * Doble klik kemudian ubah 0 ke 1
@@ -27,8 +32,7 @@ Registry Editor (Regedit):
 
 [[<img src=https://user-images.githubusercontent.com/36441664/121153797-9369aa00-c870-11eb-981d-a1ac423623bf.png>|https://stackoverflow.com/questions/51019926/python-installer-for-windows-disable-path-length-limit-option-not-available]]
 
-===Pola===
-* [[Install TensorFlow 2|https://www.tensorflow.org/install]]
+===Form===
 * [[pip install tf-nightly-cpu|https://pypi.org/project/tf-nightly-cpu/]]
 
 [[<img src=https://user-images.githubusercontent.com/36441664/121172845-53132780-c882-11eb-9590-57f7ef7e25f1.png>|https://github.com/chetabahana/tensorflow]]
@@ -69,7 +73,7 @@ pip install --default-timeout=100 tensorflow
 
 [[https://user-images.githubusercontent.com/36441664/121173831-725e8480-c883-11eb-9e93-9b86b142ae86.png]]
 
-====Basis====
+====Shape====
 
 ```py
 '''
@@ -111,19 +115,20 @@ sess = tf.compat.v1.Session()
 print(sess.run(hello))
 ```
 
-====Frame====
+====Profile====
 
 * [[Tensorflow 2.0 - AttributeError: module 'tensorflow' has no attribute 'Session'|https://stackoverflow.com/a/63393414/4058484]]
 
 [[<img src=https://user-images.githubusercontent.com/36441664/121177337-78eefb00-c887-11eb-8efd-1164ec725623.png?|https://stackoverflow.com/a/63393414/4058484]]
 
-===Form===
+===Node===
+====Theory====
 
 [[https://user-images.githubusercontent.com/36441664/121191043-cd997280-c895-11eb-8ffe-0bbd6dd3a13c.png]]
 
 [[https://user-images.githubusercontent.com/36441664/121191057-cffbcc80-c895-11eb-8d91-3b85539443e2.png]]
 
-====Shape====
+====Outline====
 * [[GPU Software requirements|https://www.tensorflow.org/install/gpu#software_requirements]]
 
 [[<img src=https://user-images.githubusercontent.com/36441664/121192128-d179c480-c896-11eb-851b-21bd117d4be0.png>|https://www.tensorflow.org/install/gpu#software_requirements]]
@@ -132,10 +137,6 @@ Supported NVIDIA GPUs: NVIDIA A10, A40, A100, T4, RTX 8000, RTX 6000, V100S, V10
 
 [[<img src=https://user-images.githubusercontent.com/36441664/121194085-9aa4ae00-c898-11eb-9c6d-97be52cbb3bc.png>|https://www.nvidia.com/en-us/data-center/graphics-cards-for-virtualization/]]
 
-====Profile====
-===Node===
-====Theory====
-====Outline====
 
 
 

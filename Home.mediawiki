@@ -66,7 +66,7 @@ Opsi
 
 ```dos
 pip install --default-timeout=100 tf-nightly
-pip install --default-timeout=100 tensorflow
+pip install --default-timeout=100 tensorflow --user
 ```
 
 [[https://user-images.githubusercontent.com/36441664/121174039-b2be0280-c883-11eb-8601-8958c5b9f7c1.png]]

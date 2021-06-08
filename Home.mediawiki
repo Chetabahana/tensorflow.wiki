@@ -172,8 +172,6 @@ Supported NVIDIA GPUs: NVIDIA A10, A40, A100, T4, RTX 8000, RTX 6000, V100S, V10
 
 ===Korelasi===
 
-[[https://user-images.githubusercontent.com/36441664/121218697-2a545780-c8ad-11eb-9649-5b8cd3fa1d67.png]]
-
 ====Grounds====
 ====Diagram====
 ===Template===

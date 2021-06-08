@@ -35,6 +35,7 @@ Solve RunTmeOut:
 
 ```dos
 pip install --default-timeout=100 tf-nightly-cpu
+pip install --default-timeout=100 tf-nightly-gpu
 ```
 
 Opsi

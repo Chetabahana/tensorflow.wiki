@@ -99,5 +99,19 @@ print(sess.run(hello))
 
 [[<img src=https://user-images.githubusercontent.com/36441664/121177337-78eefb00-c887-11eb-8efd-1164ec725623.png?|https://stackoverflow.com/a/63393414/4058484]]
 
+===Form===
+
+[[https://user-images.githubusercontent.com/36441664/121191043-cd997280-c895-11eb-8ffe-0bbd6dd3a13c.png]]
+
+[[https://user-images.githubusercontent.com/36441664/121191057-cffbcc80-c895-11eb-8d91-3b85539443e2.png]]
+
+====Shape====
+====Profile====
+===Node===
+====Theory====
+====Outline====
+
+
+
 ==''Referensi''==
 * [[Why I Didn't Install Python from the Microsoft Store|https://dev.to/naruaika/why-i-didn-t-install-python-from-the-microsoft-store-5cbd]]

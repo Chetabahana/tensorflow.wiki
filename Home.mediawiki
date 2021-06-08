@@ -140,6 +140,11 @@ print(sess.run(hello))
 [[https://user-images.githubusercontent.com/36441664/121191057-cffbcc80-c895-11eb-8d91-3b85539443e2.png]]
 
 ====Khusus====
+[[https://user-images.githubusercontent.com/36441664/121210547-f7f32c00-c8a5-11eb-87ec-c2215c460699.png]]
+
+[[https://user-images.githubusercontent.com/36441664/121210583-fcb7e000-c8a5-11eb-8829-d60508d28830.png]]
+
+===System===
 * [[GPU Software requirements|https://www.tensorflow.org/install/gpu#software_requirements]]
 
 
@@ -149,7 +154,6 @@ Supported NVIDIA GPUs: NVIDIA A10, A40, A100, T4, RTX 8000, RTX 6000, V100S, V10
 
 [[<img src=https://user-images.githubusercontent.com/36441664/121194085-9aa4ae00-c898-11eb-9c6d-97be52cbb3bc.png>|https://www.nvidia.com/en-us/data-center/graphics-cards-for-virtualization/]]
 
-===System===
 ====Filosofi====
 ====Analogi====
 ===Pattern===

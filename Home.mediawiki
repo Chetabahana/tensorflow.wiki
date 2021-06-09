@@ -202,7 +202,10 @@ Supported NVIDIA GPUs: NVIDIA A10, A40, A100, T4, RTX 8000, RTX 6000, V100S, V10
 [[<img src=https://user-images.githubusercontent.com/36441664/121279320-93b08680-c8fe-11eb-9b3f-388b6dab793c.png>|]]
 
 ====Updating====
-[[<img src=https://user-images.githubusercontent.com/36441664/121279313-91e6c300-c8fe-11eb-8cc7-be9caab3fdfc.png>|]]
+* [[Could not load dynamic library 'cudart64_101.dll'|https://developer.nvidia.com/cuda-toolkit]]
+* [[CUDA Toolkit - Develop, Optimize and Deploy GPU-Accelerated Apps|https://developer.nvidia.com/cuda-toolkit]]
+
+[[<img src=https://user-images.githubusercontent.com/36441664/121279313-91e6c300-c8fe-11eb-8cc7-be9caab3fdfc.png>|https://developer.nvidia.com/cuda-downloads?target_os=Windows&target_arch=x86_64&target_version=10&target_type=exe_local]]
 [[<img src=https://user-images.githubusercontent.com/36441664/121282491-cf9a1a80-c903-11eb-873e-cc30c727193a.png>|]]
 
 ===Delivery===

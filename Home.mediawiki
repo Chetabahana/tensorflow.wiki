@@ -225,8 +225,8 @@ Best-in-class tools for any developer|https://visualstudio.microsoft.com/]]
 [[<img src=https://user-images.githubusercontent.com/36441664/121284575-47b60f80-c907-11eb-87f1-c20a3a569add.png>|https://visualstudio.microsoft.com/vs/support/]]
 
 ====Manuscript====
-[[<img src=>|]]
-[[<img src=>|]]
+[[<img src=https://user-images.githubusercontent.com/36441664/121287564-fc523000-c90b-11eb-9f49-6e68548cbfc8.png>|]]
+[[<img src=https://user-images.githubusercontent.com/36441664/121287636-2146a300-c90c-11eb-8d46-4d6dbce9988a.png>|https://github.com/chetabahana]]
 
 
 ==''Referensi''==

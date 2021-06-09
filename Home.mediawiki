@@ -181,15 +181,15 @@ Supported NVIDIA GPUs: NVIDIA A10, A40, A100, T4, RTX 8000, RTX 6000, V100S, V10
 
 [[https://user-images.githubusercontent.com/36441664/121218697-2a545780-c8ad-11eb-9649-5b8cd3fa1d67.png]]
 
-[[<img src=https://user-images.githubusercontent.com/36441664/121279505-d83c2200-c8fe-11eb-980e-7822b76089fb.png>|]]
-[[<img src=https://user-images.githubusercontent.com/36441664/121279500-d70af500-c8fe-11eb-8882-a8e99c03a809.png>|]]
-[[<img src=https://user-images.githubusercontent.com/36441664/121279487-d2464100-c8fe-11eb-8449-adaf56ab25d7.png>|]]
+[[https://user-images.githubusercontent.com/36441664/121279505-d83c2200-c8fe-11eb-980e-7822b76089fb.png]]
+[[https://user-images.githubusercontent.com/36441664/121279500-d70af500-c8fe-11eb-8882-a8e99c03a809.png]]
+[[https://user-images.githubusercontent.com/36441664/121279487-d2464100-c8fe-11eb-8449-adaf56ab25d7.png]]
 
 ====Grounds====
 * [[Choosing default python version to run|https://ericzhng.github.io/eric-blogs/2018/10/17/tensorflow-pycharm/#Choosing-default-python-version-to-run]]
 
-[[<img src=https://user-images.githubusercontent.com/36441664/121279452-c8bcd900-c8fe-11eb-8f95-aedb8bdb0597.png>|]]
-[[<img src=https://user-images.githubusercontent.com/36441664/121279438-c0fd3480-c8fe-11eb-8b65-97688ac822e3.png>|]]
+[[https://user-images.githubusercontent.com/36441664/121279452-c8bcd900-c8fe-11eb-8f95-aedb8bdb0597.png]]
+[[https://user-images.githubusercontent.com/36441664/121279438-c0fd3480-c8fe-11eb-8b65-97688ac822e3.png]]
 
 ====Diagram====
 [[https://user-images.githubusercontent.com/36441664/121279480-cf4b5080-c8fe-11eb-8957-9a5458c92be5.png]]
@@ -200,10 +200,13 @@ Supported NVIDIA GPUs: NVIDIA A10, A40, A100, T4, RTX 8000, RTX 6000, V100S, V10
 
 [[https://user-images.githubusercontent.com/36441664/121279427-be024400-c8fe-11eb-8edf-22dcd2686d03.png]]
 [[https://user-images.githubusercontent.com/36441664/121279362-a5922980-c8fe-11eb-8593-965c78ddb70b.png]]
+
+====Package====
+
 [[https://user-images.githubusercontent.com/36441664/121279353-9f9c4880-c8fe-11eb-8111-54a8bdbc8328.png]]
 [[https://user-images.githubusercontent.com/36441664/121349736-10ba1b00-c954-11eb-8957-7d96eee34b0a.png]]
 
-====Package====
+====Updating====
 * [[Could not load dynamic library 'cudart64_101.dll'|https://developer.nvidia.com/cuda-toolkit]]
 * [[Visual Studio Best-in-class tools for any developer|https://visualstudio.microsoft.com/]]
 
@@ -211,7 +214,6 @@ Supported NVIDIA GPUs: NVIDIA A10, A40, A100, T4, RTX 8000, RTX 6000, V100S, V10
 [[<img src=https://user-images.githubusercontent.com/36441664/121284077-7089d500-c906-11eb-8467-4d1eca7106b6.png>|https://visualstudio.microsoft.com/]]
 [[<img src=https://user-images.githubusercontent.com/36441664/121284575-47b60f80-c907-11eb-87f1-c20a3a569add.png>|https://visualstudio.microsoft.com/vs/support/]]
 
-====Updating====
 [[<img src=https://user-images.githubusercontent.com/36441664/121287564-fc523000-c90b-11eb-9f49-6e68548cbfc8.png>|]]
 [[<img src=https://user-images.githubusercontent.com/36441664/121287846-8dc1a200-c90c-11eb-8bfb-f0214bc3e090.png>|https://github.com/chetabahana]]
 

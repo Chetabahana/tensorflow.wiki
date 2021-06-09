@@ -217,7 +217,7 @@ Supported NVIDIA GPUs: NVIDIA A10, A40, A100, T4, RTX 8000, RTX 6000, V100S, V10
 [[<img src=https://user-images.githubusercontent.com/36441664/121284575-47b60f80-c907-11eb-87f1-c20a3a569add.png>|https://visualstudio.microsoft.com/vs/support/]]
 
 [[https://user-images.githubusercontent.com/36441664/121287564-fc523000-c90b-11eb-9f49-6e68548cbfc8.png]]
-[[https://user-images.githubusercontent.com/36441664/121287846-8dc1a200-c90c-11eb-8bfb-f0214bc3e090.png]
+[[https://user-images.githubusercontent.com/36441664/121287846-8dc1a200-c90c-11eb-8bfb-f0214bc3e090.png]]
 
 ===Delivery===
 * [[CUDA Toolkit - Develop, Optimize and Deploy GPU-Accelerated Apps|https://developer.nvidia.com/cuda-toolkit]]
@@ -225,10 +225,10 @@ Supported NVIDIA GPUs: NVIDIA A10, A40, A100, T4, RTX 8000, RTX 6000, V100S, V10
 [[<img src=https://user-images.githubusercontent.com/36441664/121279313-91e6c300-c8fe-11eb-8cc7-be9caab3fdfc.png>|https://developer.nvidia.com/cuda-downloads?target_os=Windows&target_arch=x86_64&target_version=10&target_type=exe_local]]
 [[<img src=https://user-images.githubusercontent.com/36441664/121282491-cf9a1a80-c903-11eb-873e-cc30c727193a.png>|https://docs.nvidia.com/deeplearning/cudnn/install-guide/index.html]]
 
-[[<img src=https://user-images.githubusercontent.com/36441664/121284081-71bb0200-c906-11eb-9797-32965548738c.png>|]]
-[[<img src=https://user-images.githubusercontent.com/36441664/121284088-741d5c00-c906-11eb-8fc2-4c45a4c28cb6.png>|]]
+[[https://user-images.githubusercontent.com/36441664/121284081-71bb0200-c906-11eb-9797-32965548738c.png]]
+[[https://user-images.githubusercontent.com/36441664/121284088-741d5c00-c906-11eb-8fc2-4c45a4c28cb6.png]]
 
-[[<img src=https://user-images.githubusercontent.com/36441664/121289049-90bd9200-c90e-11eb-82ad-c30877a1e033.png>|]]
+[[https://user-images.githubusercontent.com/36441664/121289049-90bd9200-c90e-11eb-82ad-c30877a1e033.png]]
 
 ====Branching====
 * [[cuDNN on Linux and Microsoft Windows systems|https://docs.nvidia.com/deeplearning/cudnn/install-guide/index.html]]

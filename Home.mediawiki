@@ -177,14 +177,44 @@ Supported NVIDIA GPUs: NVIDIA A10, A40, A100, T4, RTX 8000, RTX 6000, V100S, V10
 
 [[https://user-images.githubusercontent.com/36441664/121218697-2a545780-c8ad-11eb-9649-5b8cd3fa1d67.png]]
 
+[[<img src=https://user-images.githubusercontent.com/36441664/121279505-d83c2200-c8fe-11eb-980e-7822b76089fb.png>|]]
+[[<img src=https://user-images.githubusercontent.com/36441664/121279500-d70af500-c8fe-11eb-8882-a8e99c03a809.png>|]]
+[[<img src=https://user-images.githubusercontent.com/36441664/121279487-d2464100-c8fe-11eb-8449-adaf56ab25d7.png>|]]
+
+
 ====Grounds====
+
+[[<img src=>|]]
+[[<img src=>|]]
+
 ====Diagram====
+[[<img src=>|]]
+[[<img src=>|]]
+
 ===Template===
+[[<img src=>|]]
+[[<img src=>|]]
+
 ====Package====
+[[<img src=>|]]
+[[<img src=>|]]
+
 ====Updating====
+[[<img src=>|]]
+[[<img src=>|]]
+
 ===Delivery===
+[[<img src=>|]]
+[[<img src=>|]]
+
 ====Branching====
+[[<img src=>|]]
+[[<img src=>|]]
+
 ====Manuscript====
+[[<img src=>|]]
+[[<img src=>|]]
+
 
 ==''Referensi''==
 * [[Installing tf-nightly-gpu on Google Colab|https://stackoverflow.com/questions/54223282/installing-tf-nightly-gpu-2-0-preview-on-google-colab]]

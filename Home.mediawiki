@@ -6,6 +6,9 @@ __TOC__
 * [[Install TensorFlow 2|https://www.tensorflow.org/install]]
 * [[TensorFlow 2 quickstart for beginners|https://www.tensorflow.org/tutorials/quickstart/beginner]]
 
+[[<img src=https://user-images.githubusercontent.com/36441664/121285607-e0995a80-c908-11eb-9d3b-a04942067eee.png>|https://support.microsoft.com/en-us/windows/activate-windows-10-c39005d4-95ee-b91e-b399-2820fda32227]]
+[[<img src=https://user-images.githubusercontent.com/36441664/121285600-dd9e6a00-c908-11eb-990b-16e154ac9ac0.png>|https://support.microsoft.com/help/4558767]]
+
 ===Pola===
 * [[How to Fix Corrupt User Profile In Windows 10|https://www.techbout.com/fix-corrupt-user-profile-windows-10-9139/]]
 

@@ -219,7 +219,7 @@ Supported NVIDIA GPUs: NVIDIA A10, A40, A100, T4, RTX 8000, RTX 6000, V100S, V10
 Best-in-class tools for any developer|https://visualstudio.microsoft.com/]]
 
 [[<img src=https://user-images.githubusercontent.com/36441664/121284077-7089d500-c906-11eb-8467-4d1eca7106b6.png>|https://visualstudio.microsoft.com/]]
-[[<img src=>|]]
+[[<img src=https://user-images.githubusercontent.com/36441664/121284575-47b60f80-c907-11eb-87f1-c20a3a569add.png>|https://visualstudio.microsoft.com/vs/support/]]
 
 ====Manuscript====
 [[<img src=>|]]

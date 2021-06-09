@@ -231,13 +231,14 @@ Best-in-class tools for any developer|https://visualstudio.microsoft.com/]]
 [[<img src=https://user-images.githubusercontent.com/36441664/121287564-fc523000-c90b-11eb-9f49-6e68548cbfc8.png>|]]
 [[<img src=https://user-images.githubusercontent.com/36441664/121287846-8dc1a200-c90c-11eb-8bfb-f0214bc3e090.png>|https://github.com/chetabahana]]
 
-====Manuscript====
-* [[The minimum required Cuda capability is 3.5|https://stackoverflow.com/questions/33651810/the-minimum-required-cuda-capability-is-3-5]]
-
 [[<img src=https://user-images.githubusercontent.com/36441664/121289049-90bd9200-c90e-11eb-82ad-c30877a1e033.png>|]]
 [[<img src=https://user-images.githubusercontent.com/36441664/121295399-2fe78700-c919-11eb-8a1e-9ec54fcddc0d.png>|https://docs.nvidia.com/deeplearning/cudnn/install-guide/index.html#install-windows]]
 
 [[<img src=https://user-images.githubusercontent.com/36441664/121289344-f90c7380-c90e-11eb-87d4-23d50009cfc6.png>|]]
+
+====Manuscript====
+* [[The minimum required Cuda capability is 3.5|https://stackoverflow.com/questions/33651810/the-minimum-required-cuda-capability-is-3-5]]
+
 [[<img src=https://user-images.githubusercontent.com/36441664/121301381-4ba35b00-c922-11eb-9923-9e691c0ca698.png>|]]
 [[<img src=https://user-images.githubusercontent.com/36441664/121301398-51993c00-c922-11eb-8bdf-7ff0af98922e.png>|https://stackoverflow.com/questions/33651810/the-minimum-required-cuda-capability-is-3-5]]
 [[<img src=https://user-images.githubusercontent.com/36441664/121301406-55c55980-c922-11eb-93f5-e723b02c3afc.png>|https://www.tokopedia.com/find/nvidia-gtx-660?ob=3]]

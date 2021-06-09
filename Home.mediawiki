@@ -217,6 +217,7 @@ Supported NVIDIA GPUs: NVIDIA A10, A40, A100, T4, RTX 8000, RTX 6000, V100S, V10
 [[https://user-images.githubusercontent.com/36441664/121294467-a5525800-c917-11eb-8e73-a4afd31847c3.png]]
 [[<img src=https://user-images.githubusercontent.com/36441664/121293621-214ba080-c916-11eb-927e-893eca674ce1.png>|https://docs.nvidia.com/deeplearning/cudnn/install-guide/index.html#install-windows]]
 [[<img src=https://user-images.githubusercontent.com/36441664/121293645-2b6d9f00-c916-11eb-9b6e-2694c536f519.png>|https://developer.nvidia.com/rdp/cudnn-download]]
+[[<img src=https://user-images.githubusercontent.com/36441664/121295399-2fe78700-c919-11eb-8a1e-9ec54fcddc0d.png>|https://docs.nvidia.com/deeplearning/cudnn/install-guide/index.html#install-windows]]
 
 ===Delivery===
 * [[Visual Studio

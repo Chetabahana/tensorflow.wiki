@@ -3,12 +3,16 @@ Welcome to the tensorflow wiki!
 __TOC__
 
 ==Skema==
+
 * [[Install TensorFlow 2|https://www.tensorflow.org/install]]
 * [[TensorFlow 2 quickstart for beginners|https://www.tensorflow.org/tutorials/quickstart/beginner]]
+
 [[<img src=https://user-images.githubusercontent.com/36441664/121515054-eb421580-ca16-11eb-9bdb-a988af5b921e.png>|https://www.tensorflow.org/]]
 [[<img src=https://user-images.githubusercontent.com/36441664/121458115-fd9a6000-c9d2-11eb-8069-a0a6669e3958.png>|https://www.tensorflow.org/install/gpu#software_requirements]]
 
 ===Pola===
+
+* [[Stay protected with Windows Security|https://support.microsoft.com/en-us/windows/stay-protected-with-windows-security-2ae0363d-0ada-c064-8b56-6a39afb6a963]]
 
 [[https://user-images.githubusercontent.com/36441664/121610232-bf0eaf00-ca7f-11eb-9557-43a016d9033c.png]]
 [[https://user-images.githubusercontent.com/36441664/121609862-f92b8100-ca7e-11eb-9288-e3878fdaba77.png]]
@@ -31,7 +35,6 @@ __TOC__
 
 ===Form===
 
-* [[Stay protected with Windows Security|https://support.microsoft.com/en-us/windows/stay-protected-with-windows-security-2ae0363d-0ada-c064-8b56-6a39afb6a963]]
 * [[Memory Integrity Core Isolation in Windows 10|https://www.tecklyfe.com/fix-to-enable-memory-integrity-in-windows-10-on-surface-laptop-3/]]
 
 [[<img src=https://user-images.githubusercontent.com/36441664/121496027-47e80500-ca04-11eb-9a4c-590aa2af9414.png>|https://www.tecklyfe.com/fix-to-enable-memory-integrity-in-windows-10-on-surface-laptop-3/]]

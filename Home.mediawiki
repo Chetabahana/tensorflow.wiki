@@ -163,11 +163,10 @@ Supported NVIDIA GPUs: NVIDIA A10, A40, A100, T4, RTX 8000, RTX 6000, V100S, V10
 ====Outlook====
 ====Scheme====
 
-[[<img src=https://user-images.githubusercontent.com/36441664/121192128-d179c480-c896-11eb-851b-21bd117d4be0.png>|https://www.tensorflow.org/install/gpu#software_requirements]]
-
-
+[[<img src=https://user-images.githubusercontent.com/36441664/121458115-fd9a6000-c9d2-11eb-8069-a0a6669e3958.png>|https://www.tensorflow.org/install/gpu#software_requirements]]
 
 ==Realisasi==
+
 * [[How to Install TensorFlow in Pycharm |https://ericzhng.github.io/eric-blogs/2018/10/17/tensorflow-pycharm/]]
 * [[Install Tensorflow (CPU) in PyCharm in Windows|https://ericzhng.github.io/eric-blogs/2018/10/17/tensorflow-pycharm/]]
 
@@ -176,6 +175,7 @@ Supported NVIDIA GPUs: NVIDIA A10, A40, A100, T4, RTX 8000, RTX 6000, V100S, V10
 [[https://user-images.githubusercontent.com/36441664/121212823-e579f200-c8a7-11eb-9147-701b242356ff.png]]
 
 ===Korelasi===
+
 * [[Anaconda Individual Edition Tutorial|https://www.anaconda.com/products/individual/installation-success?source=win_installer]]
 * [[Getting Started with Anaconda Individual Edition|https://anaconda.cloud/tutorials/getting-started-with-anaconda-individual-edition?source=win_installer]]
 
@@ -186,6 +186,7 @@ Supported NVIDIA GPUs: NVIDIA A10, A40, A100, T4, RTX 8000, RTX 6000, V100S, V10
 [[https://user-images.githubusercontent.com/36441664/121279487-d2464100-c8fe-11eb-8449-adaf56ab25d7.png]]
 
 ====Grounds====
+
 * [[Choosing default python version to run|https://ericzhng.github.io/eric-blogs/2018/10/17/tensorflow-pycharm/#Choosing-default-python-version-to-run]]
 
 [[https://user-images.githubusercontent.com/36441664/121279452-c8bcd900-c8fe-11eb-8f95-aedb8bdb0597.png]]

@@ -205,9 +205,6 @@ Supported NVIDIA GPUs: NVIDIA A10, A40, A100, T4, RTX 8000, RTX 6000, V100S, V10
 
 ====Package====
 
-
-====Updating====
-
 * [[Could not load dynamic library 'cudart64_101.dll'|https://developer.nvidia.com/cuda-toolkit]]
 * [[Visual Studio Best-in-class tools for any developer|https://visualstudio.microsoft.com/]]
 
@@ -218,7 +215,9 @@ Supported NVIDIA GPUs: NVIDIA A10, A40, A100, T4, RTX 8000, RTX 6000, V100S, V10
 [[https://user-images.githubusercontent.com/36441664/121287564-fc523000-c90b-11eb-9f49-6e68548cbfc8.png]]
 [[https://user-images.githubusercontent.com/36441664/121287846-8dc1a200-c90c-11eb-8bfb-f0214bc3e090.png]]
 
-===Delivery===
+
+====Updating====
+
 * [[CUDA Toolkit - Develop, Optimize and Deploy GPU-Accelerated Apps|https://developer.nvidia.com/cuda-toolkit]]
 
 [[<img src=https://user-images.githubusercontent.com/36441664/121279313-91e6c300-c8fe-11eb-8cc7-be9caab3fdfc.png>|https://developer.nvidia.com/cuda-downloads?target_os=Windows&target_arch=x86_64&target_version=10&target_type=exe_local]]
@@ -229,7 +228,10 @@ Supported NVIDIA GPUs: NVIDIA A10, A40, A100, T4, RTX 8000, RTX 6000, V100S, V10
 
 [[https://user-images.githubusercontent.com/36441664/121289049-90bd9200-c90e-11eb-82ad-c30877a1e033.png]]
 
-====Branching====
+[[<img src=https://user-images.githubusercontent.com/36441664/121289344-f90c7380-c90e-11eb-87d4-23d50009cfc6.png>|]]
+
+===Delivery===
+
 * [[cuDNN on Linux and Microsoft Windows systems|https://docs.nvidia.com/deeplearning/cudnn/install-guide/index.html]]
 
 [[<img src=https://user-images.githubusercontent.com/36441664/121293615-1f81dd00-c916-11eb-8e8c-8fe157dd7395.png>|https://stackoverflow.com/questions/64662085/fix-not-load-dynamic-library-for-tensorflow-gpu]]
@@ -239,12 +241,16 @@ Supported NVIDIA GPUs: NVIDIA A10, A40, A100, T4, RTX 8000, RTX 6000, V100S, V10
 
 [[<img src=https://user-images.githubusercontent.com/36441664/121295399-2fe78700-c919-11eb-8a1e-9ec54fcddc0d.png>|https://docs.nvidia.com/deeplearning/cudnn/install-guide/index.html#install-windows]]
 
-[[<img src=https://user-images.githubusercontent.com/36441664/121289344-f90c7380-c90e-11eb-87d4-23d50009cfc6.png>|]]
+====Branching====
 
-====Manuscript====
-* [[The minimum required Cuda capability is 3.5|https://stackoverflow.com/questions/33651810/the-minimum-required-cuda-capability-is-3-5]]
+[[https://user-images.githubusercontent.com/36441664/121456847-e8bccd00-c9d0-11eb-8d69-70860eafb2fc.png]]
 
 [[<img src=https://user-images.githubusercontent.com/36441664/121301381-4ba35b00-c922-11eb-9923-9e691c0ca698.png>|]]
+
+====Manuscript====
+
+* [[The minimum required Cuda capability is 3.5|https://stackoverflow.com/questions/33651810/the-minimum-required-cuda-capability-is-3-5]]
+
 [[<img src=https://user-images.githubusercontent.com/36441664/121301398-51993c00-c922-11eb-8bdf-7ff0af98922e.png>|https://stackoverflow.com/questions/33651810/the-minimum-required-cuda-capability-is-3-5]]
 [[<img src=https://user-images.githubusercontent.com/36441664/121301406-55c55980-c922-11eb-93f5-e723b02c3afc.png>|https://www.tokopedia.com/find/nvidia-gtx-660?ob=3]]
 

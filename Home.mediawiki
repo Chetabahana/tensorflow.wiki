@@ -32,9 +32,13 @@ __TOC__
 ===Form===
 * [[How to Fix Corrupt User Profile In Windows 10|https://www.techbout.com/fix-corrupt-user-profile-windows-10-9139/]]
 
-[[https://user-images.githubusercontent.com/36441664/121197170-48b15780-c89b-11eb-8acc-38f9a56748ef.png]]
-
 ====Shape====
+====Profile====
+===Node===
+====Theory====
+====Outline====
+==Konsep==
+
 Python Environment Path:
 * Search dan Run: System Proprties
 * Klik Environment Variables
@@ -44,9 +48,11 @@ Python Environment Path:
 C:\Users\<user>\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.9_xxxxxxxxxx\LocalCache\local-packages\Python39\Scripts
 ```
 
+[[https://user-images.githubusercontent.com/36441664/121197170-48b15780-c89b-11eb-8acc-38f9a56748ef.png]]
+
 [[https://user-images.githubusercontent.com/36441664/121198973-bca02f80-c89c-11eb-9d5d-5c4066f1de9b.png]]
 
-====Profile====
+===Logics===
 * [[Python installer for Windows: enable path length limit|https://stackoverflow.com/questions/51019926/python-installer-for-windows-disable-path-length-limit-option-not-available]]
 
 Registry Editor (Regedit):
@@ -56,7 +62,7 @@ Registry Editor (Regedit):
 
 [[<img src=https://user-images.githubusercontent.com/36441664/121153797-9369aa00-c870-11eb-981d-a1ac423623bf.png>|https://stackoverflow.com/questions/51019926/python-installer-for-windows-disable-path-length-limit-option-not-available]]
 
-===Node===
+====Umum====
 * [[pip install tf-nightly-cpu|https://pypi.org/project/tf-nightly-cpu/]]
 
 [[<img src=https://user-images.githubusercontent.com/36441664/121172845-53132780-c882-11eb-9590-57f7ef7e25f1.png>|https://github.com/chetabahana/tensorflow]]
@@ -97,7 +103,7 @@ pip install --default-timeout=100 tensorflow --user
 
 [[https://user-images.githubusercontent.com/36441664/121173831-725e8480-c883-11eb-9e93-9b86b142ae86.png]]
 
-====Theory====
+====Khusus====
 
 ```py
 '''
@@ -131,7 +137,7 @@ print(sess.run(hello))
 
 [[https://user-images.githubusercontent.com/36441664/121175404-33c9c980-c885-11eb-91ca-19bdfadd50be.png]]
 
-====Outline====
+===System===
 
 
 * [[Tensorflow 2.0 - AttributeError: module 'tensorflow' has no attribute 'Session'|https://stackoverflow.com/a/63393414/4058484]]
@@ -149,36 +155,31 @@ print(sess.run(hello))
 [[https://user-images.githubusercontent.com/36441664/121217317-edd42c00-c8ab-11eb-9cb3-7fd2f85dcb31.png]]
 
 
-==Konsep==
+====Filosofi====
 
 [[https://user-images.githubusercontent.com/36441664/121201322-a2675100-c89e-11eb-9cb2-7f26bbba5133.png]]
 
-===Logics===
+====Analogi====
 * [[Could not load dynamic library 'cudart64_110.dll|https://github.com/tensorflow/tensorflow/issues/45055]]
 
 [[https://user-images.githubusercontent.com/36441664/121191043-cd997280-c895-11eb-8ffe-0bbd6dd3a13c.png]]
 
-====Umum====
-====Khusus====
-===System===
+===Pattern===
 [[https://user-images.githubusercontent.com/36441664/121191057-cffbcc80-c895-11eb-8d91-3b85539443e2.png]]
 
-====Filosofi====
-====Analogi====
+====Outlook====
 * [[Could not install packages due to an EnvironmentError: WinError 5 Access is denied|https://stackoverflow.com/questions/51912999/could-not-install-packages-due-to-an-environmenterror-winerror-5-access-is-de]]
 [[https://user-images.githubusercontent.com/36441664/121210547-f7f32c00-c8a5-11eb-87ec-c2215c460699.png]]
 
 [[https://user-images.githubusercontent.com/36441664/121210583-fcb7e000-c8a5-11eb-8829-d60508d28830.png]]
 
-===Pattern===
-====Outlook====
+====Scheme====
 * [[GPU Software requirements|https://www.tensorflow.org/install/gpu#software_requirements]]
 
 Supported NVIDIA GPUs: NVIDIA A10, A40, A100, T4, RTX 8000, RTX 6000, V100S, V100, P100, P40, P6, P4, M60, M10
 
 [[<img src=https://user-images.githubusercontent.com/36441664/121194085-9aa4ae00-c898-11eb-9c6d-97be52cbb3bc.png>|https://www.nvidia.com/en-us/data-center/graphics-cards-for-virtualization/]]
 
-====Scheme====
 
 ==Realisasi==
 

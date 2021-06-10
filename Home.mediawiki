@@ -10,11 +10,19 @@ __TOC__
 [[<img src=https://user-images.githubusercontent.com/36441664/121285600-dd9e6a00-c908-11eb-990b-16e154ac9ac0.png>|https://support.microsoft.com/help/4558767]]
 
 ===Pola===
+====Basis====
+* [[Memory Integrity Core Isolation in Windows 10|https://www.tecklyfe.com/fix-to-enable-memory-integrity-in-windows-10-on-surface-laptop-3/]]
+
+[[<img src=https://user-images.githubusercontent.com/36441664/121496027-47e80500-ca04-11eb-9a4c-590aa2af9414.png>|https://www.tecklyfe.com/fix-to-enable-memory-integrity-in-windows-10-on-surface-laptop-3/]]
+[[<img src=https://user-images.githubusercontent.com/36441664/121495844-2555ec00-ca04-11eb-9250-36e621a9ba73.png>|https://support.microsoft.com/en-us/windows/core-isolation-e30ed737-17d8-42f3-a2a9-87521df09b78]]
+
+====Frame====
+===Form===
 * [[How to Fix Corrupt User Profile In Windows 10|https://www.techbout.com/fix-corrupt-user-profile-windows-10-9139/]]
 
 [[https://user-images.githubusercontent.com/36441664/121197170-48b15780-c89b-11eb-8acc-38f9a56748ef.png]]
 
-====Basis====
+====Shape====
 Python Environment Path:
 * Search dan Run: System Proprties
 * Klik Environment Variables
@@ -26,7 +34,7 @@ C:\Users\<user>\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.9_xxxxx
 
 [[https://user-images.githubusercontent.com/36441664/121198973-bca02f80-c89c-11eb-9d5d-5c4066f1de9b.png]]
 
-====Frame====
+====Profile====
 * [[Python installer for Windows: enable path length limit|https://stackoverflow.com/questions/51019926/python-installer-for-windows-disable-path-length-limit-option-not-available]]
 
 Registry Editor (Regedit):
@@ -36,7 +44,7 @@ Registry Editor (Regedit):
 
 [[<img src=https://user-images.githubusercontent.com/36441664/121153797-9369aa00-c870-11eb-981d-a1ac423623bf.png>|https://stackoverflow.com/questions/51019926/python-installer-for-windows-disable-path-length-limit-option-not-available]]
 
-===Form===
+===Node===
 * [[pip install tf-nightly-cpu|https://pypi.org/project/tf-nightly-cpu/]]
 
 [[<img src=https://user-images.githubusercontent.com/36441664/121172845-53132780-c882-11eb-9590-57f7ef7e25f1.png>|https://github.com/chetabahana/tensorflow]]
@@ -77,7 +85,7 @@ pip install --default-timeout=100 tensorflow --user
 
 [[https://user-images.githubusercontent.com/36441664/121173831-725e8480-c883-11eb-9e93-9b86b142ae86.png]]
 
-====Shape====
+====Theory====
 
 ```py
 '''
@@ -111,7 +119,8 @@ print(sess.run(hello))
 
 [[https://user-images.githubusercontent.com/36441664/121175404-33c9c980-c885-11eb-91ca-19bdfadd50be.png]]
 
-====Profile====
+====Outline====
+
 
 * [[Tensorflow 2.0 - AttributeError: module 'tensorflow' has no attribute 'Session'|https://stackoverflow.com/a/63393414/4058484]]
 
@@ -126,10 +135,6 @@ print(sess.run(hello))
 [[<img src=https://user-images.githubusercontent.com/36441664/121177337-78eefb00-c887-11eb-8efd-1164ec725623.png?|https://stackoverflow.com/a/63393414/4058484]]
 
 [[https://user-images.githubusercontent.com/36441664/121217317-edd42c00-c8ab-11eb-9cb3-7fd2f85dcb31.png]]
-
-===Node===
-====Theory====
-====Outline====
 
 
 ==Konsep==

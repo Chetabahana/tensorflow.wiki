@@ -5,7 +5,7 @@ __TOC__
 ==Skema==
 * [[Install TensorFlow 2|https://www.tensorflow.org/install]]
 * [[TensorFlow 2 quickstart for beginners|https://www.tensorflow.org/tutorials/quickstart/beginner]]
-
+[[<img src=https://user-images.githubusercontent.com/36441664/121515054-eb421580-ca16-11eb-9bdb-a988af5b921e.png>|https://www.tensorflow.org/]]
 [[<img src=https://user-images.githubusercontent.com/36441664/121458115-fd9a6000-c9d2-11eb-8069-a0a6669e3958.png>|https://www.tensorflow.org/install/gpu#software_requirements]]
 
 ===Pola===

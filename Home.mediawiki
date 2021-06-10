@@ -10,6 +10,8 @@ __TOC__
 [[<img src=https://user-images.githubusercontent.com/36441664/121285600-dd9e6a00-c908-11eb-990b-16e154ac9ac0.png>|https://support.microsoft.com/help/4558767]]
 
 ===Pola===
+[[Create a local user or administrator account in Windows 10|https://www.bing.com/search?q=how%20to%20create%20users%20in%20windows%2010%20site:microsoft.com&form=B00032&ocid=SettingsHAQ-BingIA&mkt=en-US]]
+
 ====Basis====
 * [[Stay protected with Windows Security|https://support.microsoft.com/en-us/windows/stay-protected-with-windows-security-2ae0363d-0ada-c064-8b56-6a39afb6a963]]
 * [[Memory Integrity Core Isolation in Windows 10|https://www.tecklyfe.com/fix-to-enable-memory-integrity-in-windows-10-on-surface-laptop-3/]]

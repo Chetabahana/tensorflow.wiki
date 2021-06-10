@@ -238,9 +238,9 @@ Supported NVIDIA GPUs: NVIDIA A10, A40, A100, T4, RTX 8000, RTX 6000, V100S, V10
 
 * [[cuDNN on Linux and Microsoft Windows systems|https://docs.nvidia.com/deeplearning/cudnn/install-guide/index.html]]
 
-[[https://user-images.githubusercontent.com/36441664/121459837-2a03ab80-c9d6-11eb-8951-1120c83b1d4a.png]]
+[[<img src=https://user-images.githubusercontent.com/36441664/121459837-2a03ab80-c9d6-11eb-8951-1120c83b1d4a.png>|https://docs.nvidia.com/deeplearning/cudnn/install-guide/index.html#install-windows]]
 [[https://user-images.githubusercontent.com/36441664/121459294-2de2fe00-c9d5-11eb-9642-3bfe8a783f87.png]]
-[[<img src=https://user-images.githubusercontent.com/36441664/121293621-214ba080-c916-11eb-927e-893eca674ce1.png>|https://docs.nvidia.com/deeplearning/cudnn/install-guide/index.html#install-windows]]
+[[<img src=https://user-images.githubusercontent.com/36441664/121293621-214ba080-c916-11eb-927e-893eca674ce1.png>|https://developer.nvidia.com/cudnn]]
 [[<img src=https://user-images.githubusercontent.com/36441664/121293645-2b6d9f00-c916-11eb-9b6e-2694c536f519.png>|https://developer.nvidia.com/rdp/cudnn-download]]
 
 [[<img src=https://user-images.githubusercontent.com/36441664/121295399-2fe78700-c919-11eb-8a1e-9ec54fcddc0d.png>|https://docs.nvidia.com/deeplearning/cudnn/install-guide/index.html#install-windows]]

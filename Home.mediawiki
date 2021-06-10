@@ -12,6 +12,7 @@ __TOC__
 ===Pola===
 ====Basis====
 * [[Memory Integrity Core Isolation in Windows 10|https://www.tecklyfe.com/fix-to-enable-memory-integrity-in-windows-10-on-surface-laptop-3/]]
+* [[Stay protected with Windows Security|https://support.microsoft.com/en-us/windows/stay-protected-with-windows-security-2ae0363d-0ada-c064-8b56-6a39afb6a963]]
 
 [[<img src=https://user-images.githubusercontent.com/36441664/121496027-47e80500-ca04-11eb-9a4c-590aa2af9414.png>|https://www.tecklyfe.com/fix-to-enable-memory-integrity-in-windows-10-on-surface-laptop-3/]]
 [[<img src=https://user-images.githubusercontent.com/36441664/121495844-2555ec00-ca04-11eb-9250-36e621a9ba73.png>|https://support.microsoft.com/en-us/windows/core-isolation-e30ed737-17d8-42f3-a2a9-87521df09b78]]

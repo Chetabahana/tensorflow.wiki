@@ -12,6 +12,7 @@ __TOC__
 
 ===Pola===
 * [[GPU Software requirements|https://www.tensorflow.org/install/gpu#software_requirements]]
+* [[NVIDIA profiling tools for CUDA applications|https://docs.nvidia.com/cuda/profiler-users-guide/index.html#visual]]
 
 Supported NVIDIA GPUs: NVIDIA A10, A40, A100, T4, RTX 8000, RTX 6000, V100S, V100, P100, P40, P6, P4, M60, M10
 

@@ -11,6 +11,13 @@ __TOC__
 [[<img src=https://user-images.githubusercontent.com/36441664/121458115-fd9a6000-c9d2-11eb-8069-a0a6669e3958.png>|https://www.tensorflow.org/install/gpu#software_requirements]]
 
 ===Pola===
+* [[GPU Software requirements|https://www.tensorflow.org/install/gpu#software_requirements]]
+
+Supported NVIDIA GPUs: NVIDIA A10, A40, A100, T4, RTX 8000, RTX 6000, V100S, V100, P100, P40, P6, P4, M60, M10
+
+[[<img src=https://user-images.githubusercontent.com/36441664/121194085-9aa4ae00-c898-11eb-9c6d-97be52cbb3bc.png>|https://www.nvidia.com/en-us/data-center/graphics-cards-for-virtualization/]]
+
+====Basis====
 
 * [[Stay protected with Windows Security|https://support.microsoft.com/en-us/windows/stay-protected-with-windows-security-2ae0363d-0ada-c064-8b56-6a39afb6a963]]
 
@@ -18,7 +25,7 @@ __TOC__
 [[https://user-images.githubusercontent.com/36441664/121609862-f92b8100-ca7e-11eb-9288-e3878fdaba77.png]]
 [[https://user-images.githubusercontent.com/36441664/121611117-bc14be00-ca81-11eb-9410-21d03b5e05d1.png]]
 
-====Basis====
+====Frame====
 
 * [[How to Fix Corrupt User Profile In Windows 10|https://www.techbout.com/fix-corrupt-user-profile-windows-10-9139/]]
 * [[Create a local user or administrator account in Windows 10|https://www.bing.com/search?q=how%20to%20create%20users%20in%20windows%2010%20site:microsoft.com&form=B00032&ocid=SettingsHAQ-BingIA&mkt=en-US]]
@@ -26,29 +33,25 @@ __TOC__
 [[<img src=https://user-images.githubusercontent.com/36441664/121285607-e0995a80-c908-11eb-9d3b-a04942067eee.png>|https://support.microsoft.com/en-us/windows/activate-windows-10-c39005d4-95ee-b91e-b399-2820fda32227]]
 [[<img src=https://user-images.githubusercontent.com/36441664/121285600-dd9e6a00-c908-11eb-990b-16e154ac9ac0.png>|https://support.microsoft.com/help/4558767]]
 
-====Frame====
+===Form===
 
 [[https://user-images.githubusercontent.com/36441664/121608229-b4eab180-ca7b-11eb-978e-87c533570fc4.png]]
 [[https://user-images.githubusercontent.com/36441664/121608835-dc8e4980-ca7c-11eb-925f-00afeabb6b01.png]]
 [[https://user-images.githubusercontent.com/36441664/121611523-a5229b80-ca82-11eb-8003-3934abc8f0e2.png]]
 
-===Form===
+====Shape====
 
 * [[Memory Integrity Core Isolation in Windows 10|https://www.tecklyfe.com/fix-to-enable-memory-integrity-in-windows-10-on-surface-laptop-3/]]
 
 [[<img src=https://user-images.githubusercontent.com/36441664/121496027-47e80500-ca04-11eb-9a4c-590aa2af9414.png>|https://www.tecklyfe.com/fix-to-enable-memory-integrity-in-windows-10-on-surface-laptop-3/]]
 [[<img src=https://user-images.githubusercontent.com/36441664/121495844-2555ec00-ca04-11eb-9250-36e621a9ba73.png>|https://support.microsoft.com/en-us/windows/core-isolation-e30ed737-17d8-42f3-a2a9-87521df09b78]]
 
-====Shape====
+====Profile====
 
 [[https://user-images.githubusercontent.com/36441664/121519062-732a1e80-ca1b-11eb-9d0a-2a8bfddc2d36.png]]
 [[https://user-images.githubusercontent.com/36441664/121519116-8341fe00-ca1b-11eb-9ecb-8c4a9905c13e.png]]
 [[https://user-images.githubusercontent.com/36441664/121607764-d1d2b500-ca7a-11eb-91af-a93e41be485a.png]]
 
-====Profile====
-
-[[]]
-[[]]
 
 ===Node===
 
@@ -208,12 +211,6 @@ print(sess.run(hello))
 [[https://user-images.githubusercontent.com/36441664/121210583-fcb7e000-c8a5-11eb-8829-d60508d28830.png]]
 
 ====Scheme====
-* [[GPU Software requirements|https://www.tensorflow.org/install/gpu#software_requirements]]
-
-Supported NVIDIA GPUs: NVIDIA A10, A40, A100, T4, RTX 8000, RTX 6000, V100S, V100, P100, P40, P6, P4, M60, M10
-
-[[<img src=https://user-images.githubusercontent.com/36441664/121194085-9aa4ae00-c898-11eb-9c6d-97be52cbb3bc.png>|https://www.nvidia.com/en-us/data-center/graphics-cards-for-virtualization/]]
-
 
 ==Realisasi==
 

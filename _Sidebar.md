@@ -27,6 +27,7 @@ You are on the **[[wiki|Home]]** of our **[[maps|https://chetabahana.github.io/f
     * [[Docker Builds]]
   * [[Modul Interface]]
     * [[Trend Analysis]]
+    * [[Social Network]]
     * [[Graphics Media]]
     * [[Machine Learning]]
-  * [[Artificial Inteligence]]
+  * [[Artificial Intelligence]]

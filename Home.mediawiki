@@ -25,7 +25,6 @@ __TOC__
 
 [[<img src=https://user-images.githubusercontent.com/36441664/121285607-e0995a80-c908-11eb-9d3b-a04942067eee.png>|https://support.microsoft.com/en-us/windows/activate-windows-10-c39005d4-95ee-b91e-b399-2820fda32227]]
 [[<img src=https://user-images.githubusercontent.com/36441664/121285600-dd9e6a00-c908-11eb-990b-16e154ac9ac0.png>|https://support.microsoft.com/help/4558767]]
-[[https://user-images.githubusercontent.com/36441664/121607947-28d88a00-ca7b-11eb-85f3-2e141e101335.png]]
 
 ====Frame====
 
@@ -39,7 +38,6 @@ __TOC__
 
 [[<img src=https://user-images.githubusercontent.com/36441664/121496027-47e80500-ca04-11eb-9a4c-590aa2af9414.png>|https://www.tecklyfe.com/fix-to-enable-memory-integrity-in-windows-10-on-surface-laptop-3/]]
 [[<img src=https://user-images.githubusercontent.com/36441664/121495844-2555ec00-ca04-11eb-9250-36e621a9ba73.png>|https://support.microsoft.com/en-us/windows/core-isolation-e30ed737-17d8-42f3-a2a9-87521df09b78]]
-[[https://user-images.githubusercontent.com/36441664/121505948-79b19980-ca0d-11eb-84fd-12a7db21a384.png]]
 
 ====Shape====
 
@@ -270,7 +268,6 @@ Supported NVIDIA GPUs: NVIDIA A10, A40, A100, T4, RTX 8000, RTX 6000, V100S, V10
 [[https://user-images.githubusercontent.com/36441664/121287564-fc523000-c90b-11eb-9f49-6e68548cbfc8.png]]
 [[https://user-images.githubusercontent.com/36441664/121287846-8dc1a200-c90c-11eb-8bfb-f0214bc3e090.png]]
 
-
 ====Updating====
 
 * [[CUDA Toolkit - Develop, Optimize and Deploy GPU-Accelerated Apps|https://developer.nvidia.com/cuda-toolkit]]
@@ -301,20 +298,23 @@ Supported NVIDIA GPUs: NVIDIA A10, A40, A100, T4, RTX 8000, RTX 6000, V100S, V10
 
 ====Branching====
 
+* [[The minimum required Cuda capability is 3.5|https://stackoverflow.com/questions/33651810/the-minimum-required-cuda-capability-is-3-5]]
+
 [[https://user-images.githubusercontent.com/36441664/121456847-e8bccd00-c9d0-11eb-8d69-70860eafb2fc.png]]
 
 [[<img src=https://user-images.githubusercontent.com/36441664/121301381-4ba35b00-c922-11eb-9923-9e691c0ca698.png>|]]
-
-====Manuscript====
-
-* [[The minimum required Cuda capability is 3.5|https://stackoverflow.com/questions/33651810/the-minimum-required-cuda-capability-is-3-5]]
 
 [[https://user-images.githubusercontent.com/36441664/121458454-94671c80-c9d3-11eb-9bdc-842426ee7ffc.png]]
 
 [[<img src=https://user-images.githubusercontent.com/36441664/121301398-51993c00-c922-11eb-8bdf-7ff0af98922e.png>|https://stackoverflow.com/questions/33651810/the-minimum-required-cuda-capability-is-3-5]]
 [[<img src=https://user-images.githubusercontent.com/36441664/121511365-bdf36880-ca12-11eb-8399-08862f10f27f.png>|https://www.tokopedia.com/find/geforce-gt-1030?ob=5]]
 [[https://user-images.githubusercontent.com/36441664/121511956-69042200-ca13-11eb-833d-e1057723cbae.png]]
+
+====Manuscript====
+
+[[https://user-images.githubusercontent.com/36441664/121505948-79b19980-ca0d-11eb-84fd-12a7db21a384.png]]
 [[https://user-images.githubusercontent.com/36441664/121502305-3c97d800-ca0a-11eb-940c-87888bfe1c63.png]]
+[[https://user-images.githubusercontent.com/36441664/121607947-28d88a00-ca7b-11eb-85f3-2e141e101335.png]]
 
 Tak lupa saya haturkan terimakasih atas waktunya.
 

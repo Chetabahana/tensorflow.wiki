@@ -12,6 +12,7 @@ Setting up Java Runtime Environment
 [[<img src=https://user-images.githubusercontent.com/36441664/121458115-fd9a6000-c9d2-11eb-8069-a0a6669e3958.png>|https://www.tensorflow.org/install/gpu#software_requirements]]
 
 ===Pola===
+
 * [[NVIDIA profiling tools for CUDA|https://docs.nvidia.com/cuda/profiler-users-guide/index.html#visual]]
 * [[Setting up Java Runtime Environment|https://docs.oracle.com/goldengate/1212/gg-winux/GDRAD/java.htm]]
 
@@ -25,7 +26,6 @@ Supported NVIDIA GPUs: NVIDIA A10, A40, A100, T4, RTX 8000, RTX 6000, V100S, V10
 
 [[https://user-images.githubusercontent.com/36441664/121610232-bf0eaf00-ca7f-11eb-9557-43a016d9033c.png]]
 [[https://user-images.githubusercontent.com/36441664/121609862-f92b8100-ca7e-11eb-9288-e3878fdaba77.png]]
-[[https://user-images.githubusercontent.com/36441664/121611117-bc14be00-ca81-11eb-9410-21d03b5e05d1.png]]
 
 ====Frame====
 
@@ -54,24 +54,22 @@ Supported NVIDIA GPUs: NVIDIA A10, A40, A100, T4, RTX 8000, RTX 6000, V100S, V10
 [[https://user-images.githubusercontent.com/36441664/121519116-8341fe00-ca1b-11eb-9ecb-8c4a9905c13e.png]]
 [[https://user-images.githubusercontent.com/36441664/121607764-d1d2b500-ca7a-11eb-91af-a93e41be485a.png]]
 
-
 ===Node===
 
-[[]]
+[[https://user-images.githubusercontent.com/36441664/121611117-bc14be00-ca81-11eb-9410-21d03b5e05d1.png]]
 [[]]
 [[]]
 [[]]
 
 ====Theory====
 
-[[]]
+[[https://user-images.githubusercontent.com/36441664/121504779-78cc3800-ca0c-11eb-8389-bf5f85642352.png]]
 [[]]
 [[]]
 [[]]
 
 ====Outline====
 
-[[https://user-images.githubusercontent.com/36441664/121504779-78cc3800-ca0c-11eb-8389-bf5f85642352.png]]
 [[https://user-images.githubusercontent.com/36441664/121501573-8e8c2e00-ca09-11eb-9f0a-ecbd2b80eb54.png]]
 [[]]
 [[]]
@@ -93,6 +91,7 @@ C:\Users\<user>\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.9_xxxxx
 [[https://user-images.githubusercontent.com/36441664/121198973-bca02f80-c89c-11eb-9d5d-5c4066f1de9b.png]]
 
 ===Logics===
+
 * [[Python installer for Windows: enable path length limit|https://stackoverflow.com/questions/51019926/python-installer-for-windows-disable-path-length-limit-option-not-available]]
 
 Registry Editor (Regedit):
@@ -103,6 +102,7 @@ Registry Editor (Regedit):
 [[<img src=https://user-images.githubusercontent.com/36441664/121153797-9369aa00-c870-11eb-981d-a1ac423623bf.png>|https://stackoverflow.com/questions/51019926/python-installer-for-windows-disable-path-length-limit-option-not-available]]
 
 ====Umum====
+
 * [[pip install tf-nightly-cpu|https://pypi.org/project/tf-nightly-cpu/]]
 
 [[<img src=https://user-images.githubusercontent.com/36441664/121172845-53132780-c882-11eb-9590-57f7ef7e25f1.png>|https://github.com/chetabahana/tensorflow]]
@@ -179,7 +179,6 @@ print(sess.run(hello))
 
 ===System===
 
-
 * [[Tensorflow 2.0 - AttributeError: module 'tensorflow' has no attribute 'Session'|https://stackoverflow.com/a/63393414/4058484]]
 
 ```py
@@ -194,23 +193,25 @@ print(sess.run(hello))
 
 [[https://user-images.githubusercontent.com/36441664/121217317-edd42c00-c8ab-11eb-9cb3-7fd2f85dcb31.png]]
 
-
 ====Filosofi====
 
 [[https://user-images.githubusercontent.com/36441664/121201322-a2675100-c89e-11eb-9cb2-7f26bbba5133.png]]
 
 ====Analogi====
+
 * [[Could not load dynamic library 'cudart64_110.dll|https://github.com/tensorflow/tensorflow/issues/45055]]
 
 [[https://user-images.githubusercontent.com/36441664/121191043-cd997280-c895-11eb-8ffe-0bbd6dd3a13c.png]]
 
 ===Pattern===
+
 [[https://user-images.githubusercontent.com/36441664/121191057-cffbcc80-c895-11eb-8d91-3b85539443e2.png]]
 
 ====Outlook====
-* [[Could not install packages due to an EnvironmentError: WinError 5 Access is denied|https://stackoverflow.com/questions/51912999/could-not-install-packages-due-to-an-environmenterror-winerror-5-access-is-de]]
-[[https://user-images.githubusercontent.com/36441664/121210547-f7f32c00-c8a5-11eb-87ec-c2215c460699.png]]
 
+* [[Could not install packages due to an EnvironmentError: WinError 5 Access is denied|https://stackoverflow.com/questions/51912999/could-not-install-packages-due-to-an-environmenterror-winerror-5-access-is-de]]
+
+[[https://user-images.githubusercontent.com/36441664/121210547-f7f32c00-c8a5-11eb-87ec-c2215c460699.png]]
 [[https://user-images.githubusercontent.com/36441664/121210583-fcb7e000-c8a5-11eb-8829-d60508d28830.png]]
 
 ====Scheme====
@@ -221,7 +222,6 @@ print(sess.run(hello))
 * [[Install Tensorflow (CPU) in PyCharm in Windows|https://ericzhng.github.io/eric-blogs/2018/10/17/tensorflow-pycharm/]]
 
 [[https://user-images.githubusercontent.com/36441664/121213218-3e498a80-c8a8-11eb-88cf-f46bd349adfd.png]]
-
 [[https://user-images.githubusercontent.com/36441664/121212823-e579f200-c8a7-11eb-9147-701b242356ff.png]]
 
 ===Korelasi===

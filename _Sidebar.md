@@ -30,4 +30,4 @@ You are on the **[[wiki|Home]]** of our **[[maps|https://chetabahana.github.io/f
     * [[Social Network]]
     * [[Graphics Media]]
     * [[Machine Learning]]
-  * [[Artificial Intelligence]]
+* [[Artificial Intelligence]]

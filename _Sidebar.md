@@ -29,4 +29,4 @@ You are on the **[[wiki|Home]]** of our **[[maps|https://chetabahana.github.io/f
     * [[Trend Analysis]]
     * [[Graphics Media]]
     * [[Machine Learning]]
-    * [[Artificial Inteligence]]
+  * [[Artificial Inteligence]]

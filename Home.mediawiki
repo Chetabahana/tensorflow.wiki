@@ -63,12 +63,12 @@ Supported NVIDIA GPUs: NVIDIA A10, A40, A100, T4, RTX 8000, RTX 6000, V100S, V10
 
 [[]]
 [[https://user-images.githubusercontent.com/36441664/121664400-a3cc8f80-cad1-11eb-9e3d-27a7de782fe4.jpg]]
-[[https://user-images.githubusercontent.com/36441664/121611117-bc14be00-ca81-11eb-9410-21d03b5e05d1.png]]
+[[https://user-images.githubusercontent.com/36441664/121665421-9237b780-cad2-11eb-82f9-0e3790cfb0cb.png]]
 
 ====Outline====
 
 [[https://user-images.githubusercontent.com/36441664/121504779-78cc3800-ca0c-11eb-8389-bf5f85642352.png]]
-[[https://user-images.githubusercontent.com/36441664/121665421-9237b780-cad2-11eb-82f9-0e3790cfb0cb.png]]
+[[https://user-images.githubusercontent.com/36441664/121501573-8e8c2e00-ca09-11eb-9f0a-ecbd2b80eb54.png]]
 
 ==Konsep==
 
@@ -303,15 +303,14 @@ print(sess.run(hello))
 [[<img src=https://user-images.githubusercontent.com/36441664/121301398-51993c00-c922-11eb-8bdf-7ff0af98922e.png>|https://stackoverflow.com/questions/33651810/the-minimum-required-cuda-capability-is-3-5]]
 [[<img src=https://user-images.githubusercontent.com/36441664/121511365-bdf36880-ca12-11eb-8399-08862f10f27f.png>|https://www.tokopedia.com/find/geforce-gt-1030?ob=5]]
 [[https://user-images.githubusercontent.com/36441664/121511956-69042200-ca13-11eb-833d-e1057723cbae.png]]
-[[https://user-images.githubusercontent.com/36441664/121658441-8ac0e000-cacb-11eb-8cf8-1892f2fcf6a1.png]]
 
 ====Manuscript====
 
 * [[Restore Windows to a new Hard Drive with a Larger Space|https://www.ubackup.com/windows-10/restore-windows-10-image-to-new-hard-drive-4348.amp.html]]
 
+[[https://user-images.githubusercontent.com/36441664/121658441-8ac0e000-cacb-11eb-8cf8-1892f2fcf6a1.png]]
 [[https://user-images.githubusercontent.com/36441664/121505948-79b19980-ca0d-11eb-84fd-12a7db21a384.png]]
 [[https://user-images.githubusercontent.com/36441664/121502305-3c97d800-ca0a-11eb-940c-87888bfe1c63.png]]
-[[https://user-images.githubusercontent.com/36441664/121607947-28d88a00-ca7b-11eb-85f3-2e141e101335.png]]
 
 Tak lupa saya haturkan terimakasih atas waktunya.
 

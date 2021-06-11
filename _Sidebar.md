@@ -25,3 +25,8 @@ You are on the **[[wiki|Home]]** of our **[[maps|https://chetabahana.github.io/f
     * [[Java SDK]]
     * [[Visual Studio]]
     * [[Docker Builds]]
+  * [[Modul Interface]]
+    * [[Trend Analysis]]
+    * [[Graphics Media]]
+    * [[Machine Learning]]
+    * [[Artificial Inteligence]]

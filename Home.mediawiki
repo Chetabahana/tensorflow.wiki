@@ -66,8 +66,6 @@ __TOC__
 
 ====Outline====
 
-* [[Backup and Restore Windows|https://www.ubackup.com/windows-10/restore-windows-10-image-to-new-hard-drive-4348.amp.html]]
-
 [[https://user-images.githubusercontent.com/36441664/121504779-78cc3800-ca0c-11eb-8389-bf5f85642352.png]]
 [[https://user-images.githubusercontent.com/36441664/121501573-8e8c2e00-ca09-11eb-9f0a-ecbd2b80eb54.png]]
 [[]]
@@ -311,6 +309,8 @@ Supported NVIDIA GPUs: NVIDIA A10, A40, A100, T4, RTX 8000, RTX 6000, V100S, V10
 [[https://user-images.githubusercontent.com/36441664/121511956-69042200-ca13-11eb-833d-e1057723cbae.png]]
 
 ====Manuscript====
+
+* [[Restore Windows to a new Hard Drive with a Larger Space|https://www.ubackup.com/windows-10/restore-windows-10-image-to-new-hard-drive-4348.amp.html]]
 
 [[https://user-images.githubusercontent.com/36441664/121505948-79b19980-ca0d-11eb-84fd-12a7db21a384.png]]
 [[https://user-images.githubusercontent.com/36441664/121502305-3c97d800-ca0a-11eb-940c-87888bfe1c63.png]]

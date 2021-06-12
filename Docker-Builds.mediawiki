@@ -56,7 +56,6 @@ __TOC__
 ===Node===
 [[https://user-images.githubusercontent.com/36441664/121763175-2e5dcf00-cb64-11eb-990c-f9e72aa1d8b8.png]]
 [[https://user-images.githubusercontent.com/36441664/121765755-7c300280-cb77-11eb-87c4-dcaabec2ec5c.png]]
-[[https://user-images.githubusercontent.com/36441664/121765891-653de000-cb78-11eb-9299-03bddc0c2efb.png]]
 
 ====Theory====
 
@@ -64,8 +63,6 @@ __TOC__
 [[https://user-images.githubusercontent.com/36441664/121765702-062b9b80-cb77-11eb-904c-3172555d1eda.png]]
 [[https://user-images.githubusercontent.com/36441664/121765694-fdd36080-cb76-11eb-8cc2-8add46c2b31a.png]]
 [[https://user-images.githubusercontent.com/36441664/121764899-80592180-cb71-11eb-88cb-990678045beb.png]]
-[[https://user-images.githubusercontent.com/36441664/121764897-7e8f5e00-cb71-11eb-8fe4-32097e78ffdd.png]]
-[[https://user-images.githubusercontent.com/36441664/121764896-7cc59a80-cb71-11eb-91b8-4ba998407f2e.png]]
 
 ====Outline====
 
@@ -75,11 +72,13 @@ __TOC__
 [[https://user-images.githubusercontent.com/36441664/121764875-661f4380-cb71-11eb-9f72-c965bfa6a9f6.png]]
 [[https://user-images.githubusercontent.com/36441664/121764893-7c2d0400-cb71-11eb-9e34-0e7ce0f5ca7f.png]]
 [[https://user-images.githubusercontent.com/36441664/121764898-7f27f480-cb71-11eb-8dfc-5783e3de8e71.png]]
-
+[[https://user-images.githubusercontent.com/36441664/121767505-a2a76b00-cb82-11eb-96e3-74bcf629950d.png]]
+[[https://user-images.githubusercontent.com/36441664/121764897-7e8f5e00-cb71-11eb-8fe4-32097e78ffdd.png]]
+[[https://user-images.githubusercontent.com/36441664/121764896-7cc59a80-cb71-11eb-91b8-4ba998407f2e.png]]
 
 ==Konsep==
 
-[[https://user-images.githubusercontent.com/36441664/121767505-a2a76b00-cb82-11eb-96e3-74bcf629950d.png]]
+[[https://user-images.githubusercontent.com/36441664/121765891-653de000-cb78-11eb-9299-03bddc0c2efb.png]]
 [[https://user-images.githubusercontent.com/36441664/121767504-9fac7a80-cb82-11eb-8154-7efdaaead706.png]]
 [[https://user-images.githubusercontent.com/36441664/121767500-9d4a2080-cb82-11eb-917c-442de22bbadd.png]]
 [[https://user-images.githubusercontent.com/36441664/121767499-9cb18a00-cb82-11eb-8a5a-99850545b4ca.png]]

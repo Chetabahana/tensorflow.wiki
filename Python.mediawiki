@@ -1,0 +1,6 @@
+__TOC__
+
+==Skema==
+
+* [[Choosing default python version to run|https://ericzhng.github.io/eric-blogs/2018/10/17/tensorflow-pycharm/#Choosing-default-python-version-to-run]]
+

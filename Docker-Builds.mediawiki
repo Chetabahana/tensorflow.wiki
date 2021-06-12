@@ -23,23 +23,29 @@ __TOC__
 
 ==Skema==
 
+[[https://user-images.githubusercontent.com/36441664/121763202-3ddd1800-cb64-11eb-90fc-503988bb99a3.png]]
+
 ===Pola===
 
+[[https://user-images.githubusercontent.com/36441664/121763200-3cabeb00-cb64-11eb-8672-5b0c7a0db627.png]]
+[[https://user-images.githubusercontent.com/36441664/121763199-3c135480-cb64-11eb-90c4-f3a7a3c54b3b.png]]
+
 ====Basis====
+[[https://user-images.githubusercontent.com/36441664/121763198-3ae22780-cb64-11eb-898a-5351c1ffe4ba.png]]
+[[https://user-images.githubusercontent.com/36441664/121763195-3a499100-cb64-11eb-9e03-cd5579fd9edc.png]]
+
 ====Frame====
+
 ===Form===
+
+[[https://user-images.githubusercontent.com/36441664/121763194-39186400-cb64-11eb-8058-a3ea6be9ae36.png]]
+
 ====Shape====
 ====Profile====
 ===Node===
 ====Theory====
 ====Outline====
 
-[[https://user-images.githubusercontent.com/36441664/121763202-3ddd1800-cb64-11eb-90fc-503988bb99a3.png]]
-[[https://user-images.githubusercontent.com/36441664/121763200-3cabeb00-cb64-11eb-8672-5b0c7a0db627.png]]
-[[https://user-images.githubusercontent.com/36441664/121763199-3c135480-cb64-11eb-90c4-f3a7a3c54b3b.png]]
-[[https://user-images.githubusercontent.com/36441664/121763198-3ae22780-cb64-11eb-898a-5351c1ffe4ba.png]]
-[[https://user-images.githubusercontent.com/36441664/121763195-3a499100-cb64-11eb-9e03-cd5579fd9edc.png]]
-[[https://user-images.githubusercontent.com/36441664/121763194-39186400-cb64-11eb-8058-a3ea6be9ae36.png]]
 [[https://user-images.githubusercontent.com/36441664/121763193-37e73700-cb64-11eb-8de9-ffa6947ec62f.png]]
 [[https://user-images.githubusercontent.com/36441664/121763192-36b60a00-cb64-11eb-921b-e947dd48239a.png]]
 [[https://user-images.githubusercontent.com/36441664/121763191-361d7380-cb64-11eb-88a8-70f31bc0fc57.png]]

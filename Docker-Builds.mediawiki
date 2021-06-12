@@ -122,6 +122,7 @@ __TOC__
 [[https://user-images.githubusercontent.com/36441664/121767451-7986da80-cb82-11eb-90f8-39f565b5c11f.png]]
 [[https://user-images.githubusercontent.com/36441664/121767448-78ee4400-cb82-11eb-8401-6fe6d823d4e6.png]]
 [[https://user-images.githubusercontent.com/36441664/121767447-768bea00-cb82-11eb-8fdf-2b1d5d9187c4.png]]
+[[<img src=https://user-images.githubusercontent.com/36441664/56132350-f1ade180-5fb3-11e9-9842-5325fd4a8cc6.png>|https://github.com/MarketLeader/Toko-Chetabahana/releases]]
 ====Scheme====
 
 [[https://user-images.githubusercontent.com/36441664/121767679-f4042a00-cb83-11eb-972c-33492cd66b86.png]]

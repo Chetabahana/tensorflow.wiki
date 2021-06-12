@@ -231,8 +231,6 @@ print(sess.run(hello))
 
 ====Grounds====
 
-* [[Choosing default python version to run|https://ericzhng.github.io/eric-blogs/2018/10/17/tensorflow-pycharm/#Choosing-default-python-version-to-run]]
-
 [[https://user-images.githubusercontent.com/36441664/121279452-c8bcd900-c8fe-11eb-8f95-aedb8bdb0597.png]]
 [[https://user-images.githubusercontent.com/36441664/121279438-c0fd3480-c8fe-11eb-8b65-97688ac822e3.png]]
 

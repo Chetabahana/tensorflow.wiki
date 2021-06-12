@@ -71,12 +71,12 @@ __TOC__
 [[https://user-images.githubusercontent.com/36441664/121767505-a2a76b00-cb82-11eb-96e3-74bcf629950d.png]]
 [[https://user-images.githubusercontent.com/36441664/121764897-7e8f5e00-cb71-11eb-8fe4-32097e78ffdd.png]]
 [[https://user-images.githubusercontent.com/36441664/121764896-7cc59a80-cb71-11eb-91b8-4ba998407f2e.png]]
-[[https://user-images.githubusercontent.com/36441664/121763175-2e5dcf00-cb64-11eb-990c-f9e72aa1d8b8.png]]
 
 ====Outline====
 
 [[https://user-images.githubusercontent.com/36441664/121763198-3ae22780-cb64-11eb-898a-5351c1ffe4ba.png]]
 [[https://user-images.githubusercontent.com/36441664/121763195-3a499100-cb64-11eb-9e03-cd5579fd9edc.png]]
+[[https://user-images.githubusercontent.com/36441664/121763175-2e5dcf00-cb64-11eb-990c-f9e72aa1d8b8.png]]
 
 ==Konsep==
 

@@ -54,6 +54,8 @@ print(session.run(fetches=[loss, W, b], feed_dict={x: x_train, y_input: y_train}
 print(session.run(fetches=y_output, feed_dict={x: [5.0, 10.0, 15.0]}))
 ```
 
+[[https://user-images.githubusercontent.com/36441664/121793378-a392d800-cc28-11eb-9f8c-c390783b0fa6.png]]
+
 ===Pola===
 [[https://user-images.githubusercontent.com/36441664/121793261-90cbd380-cc27-11eb-9020-5da0522e38d3.png]]
 [[https://user-images.githubusercontent.com/36441664/121793268-af31cf00-cc27-11eb-9103-bd0f298da888.png]]

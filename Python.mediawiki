@@ -55,8 +55,8 @@ print(session.run(fetches=y_output, feed_dict={x: [5.0, 10.0, 15.0]}))
 ```
 
 ===Pola===
-[[https://user-images.githubusercontent.com/36441664/121793053-a213e080-cc25-11eb-89cf-b71923feeae5.png]]
-[[https://user-images.githubusercontent.com/36441664/121792703-9115a000-cc22-11eb-80e3-cfa412aed6d6.png]]
+[[https://user-images.githubusercontent.com/36441664/121793261-90cbd380-cc27-11eb-9020-5da0522e38d3.png]]
+[[https://user-images.githubusercontent.com/36441664/121793268-af31cf00-cc27-11eb-9103-bd0f298da888.png]]
 
 ====Basis====
 [[https://user-images.githubusercontent.com/36441664/121793174-a12f7e80-cc26-11eb-912c-061ece544718.png]]

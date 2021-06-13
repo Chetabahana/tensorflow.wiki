@@ -53,15 +53,15 @@ print(session.run(fetches=[loss, W, b], feed_dict={x: x_train, y_input: y_train}
 # Test the model with some new values
 print(session.run(fetches=y_output, feed_dict={x: [5.0, 10.0, 15.0]}))
 ```
-[[https://user-images.githubusercontent.com/36441664/121792703-9115a000-cc22-11eb-80e3-cfa412aed6d6.png]]
 
 ===Pola===
-[[https://user-images.githubusercontent.com/36441664/121792698-8b1fbf00-cc22-11eb-8a30-4998ac64939e.png]]
-[[https://user-images.githubusercontent.com/36441664/121792706-9377fa00-cc22-11eb-8e98-626acbfd9121.png]]
+[[https://user-images.githubusercontent.com/36441664/121793053-a213e080-cc25-11eb-89cf-b71923feeae5.png]]
+[[[[https://user-images.githubusercontent.com/36441664/121792703-9115a000-cc22-11eb-80e3-cfa412aed6d6.png]]
+]]
 
 ====Basis====
-[[]]
-[[]]
+[[https://user-images.githubusercontent.com/36441664/121792698-8b1fbf00-cc22-11eb-8a30-4998ac64939e.png]]
+[[https://user-images.githubusercontent.com/36441664/121792706-9377fa00-cc22-11eb-8e98-626acbfd9121.png]]
 
 ====Frame====
 [[]]

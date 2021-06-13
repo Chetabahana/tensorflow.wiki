@@ -59,12 +59,12 @@ print(session.run(fetches=y_output, feed_dict={x: [5.0, 10.0, 15.0]}))
 [[https://user-images.githubusercontent.com/36441664/121792703-9115a000-cc22-11eb-80e3-cfa412aed6d6.png]]
 
 ====Basis====
+[[https://user-images.githubusercontent.com/36441664/121793174-a12f7e80-cc26-11eb-912c-061ece544718.png]]
 [[https://user-images.githubusercontent.com/36441664/121792698-8b1fbf00-cc22-11eb-8a30-4998ac64939e.png]]
-[[https://user-images.githubusercontent.com/36441664/121792706-9377fa00-cc22-11eb-8e98-626acbfd9121.png]]
 
 ====Frame====
-[[]]
-[[]]
+[[https://user-images.githubusercontent.com/36441664/121792727-a985ba80-cc22-11eb-8c72-9b60f1b58544.png]]
+[[https://user-images.githubusercontent.com/36441664/121792706-9377fa00-cc22-11eb-8e98-626acbfd9121.png]]
 
 ===Form===
 [[]]

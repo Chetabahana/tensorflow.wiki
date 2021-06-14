@@ -33,8 +33,6 @@ print("Tensorflow version: ", tf.__version__)
 # TensorFlow 2.0
 #outputs = f(input)
 
-import tensorflow.compat.v1 as tf
-tf.disable_v2_behavior()
 # Training data, given x_train as inputs, we expect y_train as outputs
 x_train = [1.0, 2.0, 3.0, 4.0]
 y_train = [-1.0, -2.0, -3.0, -4.0]

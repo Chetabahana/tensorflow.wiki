@@ -102,12 +102,6 @@ print("System path: ", os.environ.get('PATH'))
 
 
 ====Frame====
-[[https://user-images.githubusercontent.com/36441664/121792727-a985ba80-cc22-11eb-8c72-9b60f1b58544.png]]
-[[https://user-images.githubusercontent.com/36441664/121792706-9377fa00-cc22-11eb-8e98-626acbfd9121.png]]
-[[https://user-images.githubusercontent.com/36441664/121835695-13be5e00-ccfc-11eb-8373-249e1f5278a9.png]]
-
-===Form===
-
 * [[Migrate your TensorFlow 1 code to TensorFlow 2|https://www.tensorflow.org/guide/migrate]]
 
 ```PY
@@ -121,6 +115,12 @@ import tensorflow_datasets as tfds
 print("\nNum GPUs Available: ", len(tf.config.experimental.list_physical_devices('GPU')))
 print("Tensorflow version: ", tf.__version__)
 ```
+
+[[https://user-images.githubusercontent.com/36441664/121792727-a985ba80-cc22-11eb-8c72-9b60f1b58544.png]]
+[[https://user-images.githubusercontent.com/36441664/121792706-9377fa00-cc22-11eb-8e98-626acbfd9121.png]]
+[[https://user-images.githubusercontent.com/36441664/121835695-13be5e00-ccfc-11eb-8373-249e1f5278a9.png]]
+
+===Form===
 
 [[]]
 [[]]

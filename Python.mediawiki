@@ -165,6 +165,11 @@ train_step = optimizer.minimize(loss=loss)
 session = tf.Session()
 session.run(tf.global_variables_initializer())
 
+```
+
+====Outline====
+
+```py
 # Total loss before training
 print("\nTotal kerugian sebelum training:", session.run(fetches=loss, feed_dict={x: x_train, y_input: y_train}))
 
@@ -178,9 +183,6 @@ print("Total kerugian setelah training:", session.run(fetches=[loss, W, b], feed
 # Test the model with some new values
 print("Test kerugian dengan model baru:", session.run(fetches=y_output, feed_dict={x: [5.0, 10.0, 15.0]}))
 ```
-
-====Outline====
-
 ==Konsep==
 ===Logics===
 ====Umum====

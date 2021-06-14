@@ -123,6 +123,14 @@ print("Tensorflow version: ", tf.__version__)
 x_train = [1.0, 2.0, 3.0, 4.0]
 y_train = [-1.0, -2.0, -3.0, -4.0]
 
+```
+
+[[]]
+[[]]
+
+====Profile====
+
+```py
 # Graph construction
 # W and b are variables that our model will change
 W = tf.Variable(initial_value=[1.0], dtype=tf.float32)
@@ -135,11 +143,24 @@ y_input = v1.placeholder(dtype=tf.float32)
 # y_output is the formula we are trying to follow to produce an output given input from x
 y_output = W * x + b
 
+```
+
+[[]]
+[[]]
+
+===Node===
+
+```py
 # Loss function and optimizer aim to minimize the difference between actual and expected outputs (total sums)
 loss = tf.reduce_sum(input_tensor=tf.square(x=y_output - y_input))
 optimizer = tf.train.GradientDescentOptimizer(learning_rate=0.01)
 train_step = optimizer.minimize(loss=loss)
 
+```
+
+====Theory====
+
+```py
 # Sessions are used to evaluate the tensor value of a node or nodes
 session = tf.Session()
 session.run(tf.global_variables_initializer())
@@ -157,18 +178,6 @@ print("Total kerugian setelah training:", session.run(fetches=[loss, W, b], feed
 # Test the model with some new values
 print("Test kerugian dengan model baru:", session.run(fetches=y_output, feed_dict={x: [5.0, 10.0, 15.0]}))
 ```
-
-[[]]
-[[]]
-
-====Profile====
-
-[[]]
-[[]]
-
-===Node===
-
-====Theory====
 
 ====Outline====
 

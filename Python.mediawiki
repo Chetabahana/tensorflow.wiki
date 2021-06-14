@@ -98,6 +98,15 @@ print("System path: ", os.environ.get('PATH'))
 [[https://user-images.githubusercontent.com/36441664/121838931-28522480-cd03-11eb-8d0e-d51912ef6362.png]]
 
 ====Basis====
+```PY
+#Migrate your TensorFlow 1 code to TensorFlow 2
+#https://www.tensorflow.org/guide/migrate
+
+import tensorflow as tf
+import tensorflow.compat.v1 as v1
+import tensorflow_datasets as tfds
+```
+
 [[https://user-images.githubusercontent.com/36441664/121793174-a12f7e80-cc26-11eb-912c-061ece544718.png]]
 [[https://user-images.githubusercontent.com/36441664/121792698-8b1fbf00-cc22-11eb-8a30-4998ac64939e.png]]
 [[https://user-images.githubusercontent.com/36441664/121839834-1ffae900-cd05-11eb-9a41-a9a1e650af11.png]]
@@ -106,13 +115,6 @@ print("System path: ", os.environ.get('PATH'))
 * [[Migrate your TensorFlow 1 code to TensorFlow 2|https://www.tensorflow.org/guide/migrate]]
 
 ```PY
-#Migrate your TensorFlow 1 code to TensorFlow 2
-#https://www.tensorflow.org/guide/migrate
-
-import tensorflow as tf
-import tensorflow.compat.v1 as v1
-import tensorflow_datasets as tfds
-
 print("\nNum GPUs Available: ", len(tf.config.experimental.list_physical_devices('GPU')))
 print("Tensorflow version: ", tf.__version__)
 ```

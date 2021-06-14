@@ -2,6 +2,7 @@ __TOC__
 
 ==Skema==
 
+* [[Hub examples - colab|https://github.com/tensorflow/hub/blob/master/examples/colab/tf2_text_classification.ipynb]]
 * [[Choosing default python version to run|https://ericzhng.github.io/eric-blogs/2018/10/17/tensorflow-pycharm/#Choosing-default-python-version-to-run]]
 
 ```py
@@ -13,9 +14,11 @@ __TOC__
 import tensorflow.compat.v1 as tf
 tf.disable_v2_behavior()
 
-# y = Wx + b
+
 
 # Training data, given x_train as inputs, e expect y_train as outputs
+# y = Wx + b
+
 x_train = [1.0, 2.0, 3.0, 4.0]
 y_train = [-1.0, -2.0, -3.0, -4.0]
 

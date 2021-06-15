@@ -123,6 +123,10 @@ print("Tensorflow version: ", tf.__version__)
 
 ===Form===
 
+* [[Migrate your TensorFlow 1 code to TensorFlow 2|https://www.tensorflow.org/guide/migrate]]
+
+[[<img src=https://user-images.githubusercontent.com/36441664/122067581-e36ee080-ce1d-11eb-9818-1f33194e08ab.png>|https://www.tensorflow.org/guide/migrate]l]]
+
 
 ```py
 # Formula
@@ -168,10 +172,6 @@ print("Test kerugian dengan model baru:", session.run(fetches=y_output, feed_dic
 ```
 
 ====Shape====
-
-* [[Migrate your TensorFlow 1 code to TensorFlow 2|https://www.tensorflow.org/guide/migrate]]
-
-[[<img src=https://user-images.githubusercontent.com/36441664/122067581-e36ee080-ce1d-11eb-9818-1f33194e08ab.png>|https://www.tensorflow.org/guide/migrate]l]]
 
 ====Profile====
 

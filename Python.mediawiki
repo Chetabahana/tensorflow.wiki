@@ -128,7 +128,7 @@ print("Tensorflow version: ", tf.__version__)
 * [[TensorFlow Tutorials for beginners|https://www.tensorflow.org/tutorials?hl=el]]
 * [[What is the most efficient way to learn TensorFlow?|https://www.quora.com/What-is-the-most-efficient-way-to-learn-TensorFlow]]
 
-[[<img src=https://user-images.githubusercontent.com/36441664/121993478-be528180-cdcd-11eb-9c19-50302ebbe109.png>|https://www.quora.com/What-is-the-most-efficient-way-to-learn-TensorFlow]]
+[[<img src=https://user-images.githubusercontent.com/36441664/121994675-e9d66b80-cdcf-11eb-8214-39e78f506c97.png>|https://www.quora.com/What-is-the-most-efficient-way-to-learn-TensorFlow]]
 
 ```py
 

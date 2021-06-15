@@ -175,6 +175,11 @@ print("Test kerugian dengan model baru:", session.run(fetches=y_output, feed_dic
 
 ====Shape====
 
+[[https://user-images.githubusercontent.com/36441664/122079909-0dc59b80-ce28-11eb-9306-de2b33e917c0.png]]
+[[https://user-images.githubusercontent.com/36441664/122079905-0c946e80-ce28-11eb-8c40-bdabbf50589a.png]]
+[[https://user-images.githubusercontent.com/36441664/122079903-0b634180-ce28-11eb-87ae-a122b0a65a1a.png]]
+[[https://user-images.githubusercontent.com/36441664/122079901-0a321480-ce28-11eb-9798-ef7540660a73.png]]
+[[https://user-images.githubusercontent.com/36441664/122079891-08685100-ce28-11eb-8db5-b9199e39f6dc.png]]
 ====Profile====
 
 

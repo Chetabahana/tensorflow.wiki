@@ -3,9 +3,6 @@ __TOC__
 ==Skema==
 
 * [[Choosing default python version to run|https://ericzhng.github.io/eric-blogs/2018/10/17/tensorflow-pycharm/#Choosing-default-python-version-to-run]]
-* [[What is the most efficient way to learn TensorFlow?|https://www.quora.com/What-is-the-most-efficient-way-to-learn-TensorFlow]]
-
-[[<img src=https://user-images.githubusercontent.com/36441664/121994897-4afe3f00-cdd0-11eb-9f40-a198529e2fce.png>|https://www.quora.com/What-is-the-most-efficient-way-to-learn-TensorFlow]]
 
 ```py
 # This is a sample of Python script.
@@ -105,7 +102,7 @@ print("System path: ", os.environ.get('PATH'))
 
 import tensorflow as tf
 import tensorflow.compat.v1 as v1
-import tensorflow_datasets as tfds
+v1.disable_v2_behavior()
 ```
 
 [[https://user-images.githubusercontent.com/36441664/121793174-a12f7e80-cc26-11eb-912c-061ece544718.png]]
@@ -129,12 +126,8 @@ print("Tensorflow version: ", tf.__version__)
 
 ===Form===
 * [[TensorFlow Tutorials for beginners|https://www.tensorflow.org/tutorials?hl=el]]
-* [[What is the most efficient way to learn TensorFlow?|https://www.quora.com/What-is-the-most-efficient-way-to-learn-TensorFlow]]
-
-[[<img src=https://user-images.githubusercontent.com/36441664/121994675-e9d66b80-cdcf-11eb-8214-39e78f506c97.png>|https://www.quora.com/What-is-the-most-efficient-way-to-learn-TensorFlow]]
 
 ```py
-
 # Formula
 # y = Wx + b
 # TensorFlow 1.X
@@ -142,8 +135,6 @@ print("Tensorflow version: ", tf.__version__)
 # TensorFlow 2.0
 #outputs = f(input)
 
-import tensorflow.compat.v1 as tf
-tf.disable_v2_behavior()
 # Training data, given x_train as inputs, we expect y_train as outputs
 x_train = [1.0, 2.0, 3.0, 4.0]
 y_train = [-1.0, -2.0, -3.0, -4.0]
@@ -161,13 +152,13 @@ y_input = v1.placeholder(dtype=tf.float32)
 y_output = W * x + b
 
 # Loss function and optimizer aim to minimize the difference between actual and expected outputs (total sums)
-loss = tf.reduce_sum(input_tensor=tf.square(x=y_output - y_input))
-optimizer = tf.train.GradientDescentOptimizer(learning_rate=0.01)
+loss = v1.reduce_sum(input_tensor=v1.square(x=y_output - y_input))
+optimizer = v1.train.GradientDescentOptimizer(learning_rate=0.01)
 train_step = optimizer.minimize(loss=loss)
 
 # Sessions are used to evaluate the tensor value of a node or nodes
-session = tf.Session()
-session.run(tf.global_variables_initializer())
+session = v1.Session()
+session.run(v1.global_variables_initializer())
 
 # Total loss before training
 print("\nTotal kerugian sebelum training:", session.run(fetches=loss, feed_dict={x: x_train, y_input: y_train}))
@@ -228,19 +219,17 @@ y_output = W * x + b
 
 ```py
 # Loss function and optimizer aim to minimize the difference between actual and expected outputs (total sums)
-loss = tf.reduce_sum(input_tensor=tf.square(x=y_output - y_input))
-optimizer = tf.train.GradientDescentOptimizer(learning_rate=0.01)
+loss = v1.reduce_sum(input_tensor=v1.square(x=y_output - y_input))
+optimizer = v1.train.GradientDescentOptimizer(learning_rate=0.01)
 train_step = optimizer.minimize(loss=loss)
-
 ```
 
 ====Theory====
 
 ```py
 # Sessions are used to evaluate the tensor value of a node or nodes
-session = tf.Session()
-session.run(tf.global_variables_initializer())
-
+session = v1.Session()
+session.run(v1.global_variables_initializer())
 ```
 
 ====Outline====
@@ -259,6 +248,7 @@ print("Total kerugian setelah training:", session.run(fetches=[loss, W, b], feed
 # Test the model with some new values
 print("Test kerugian dengan model baru:", session.run(fetches=y_output, feed_dict={x: [5.0, 10.0, 15.0]}))
 ```
+
 ==Konsep==
 ===Logics===
 ====Umum====

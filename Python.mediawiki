@@ -31,10 +31,6 @@ print("Tensorflow version: ", tf.__version__)
 
 # Formula
 # y = Wx + b
-# TensorFlow 1.X
-#outputs = session.run(f(placeholder), feed_dict={placeholder: input})
-# TensorFlow 2.0
-#outputs = f(input)
 
 # Training data, given x_train as inputs, we expect y_train as outputs
 x_train = [1.0, 2.0, 3.0, 4.0]
@@ -44,6 +40,11 @@ y_train = [-1.0, -2.0, -3.0, -4.0]
 # W and b are variables that our model will change
 W = tf.Variable(initial_value=[1.0], dtype=tf.float32)
 b = tf.Variable(initial_value=[1.0], dtype=tf.float32)
+
+# TensorFlow 1.X
+#outputs = session.run(f(placeholder), feed_dict={placeholder: input})
+# TensorFlow 2.0
+#outputs = f(input)
 
 # x is an input placeholder and y is a placeholder used to tell model what correct answers are
 x = v1.placeholder(dtype=tf.float32)
@@ -134,10 +135,6 @@ print("Tensorflow version: ", tf.__version__)
 ```py
 # Formula
 # y = Wx + b
-# TensorFlow 1.X
-#outputs = session.run(f(placeholder), feed_dict={placeholder: input})
-# TensorFlow 2.0
-#outputs = f(input)
 
 # Training data, given x_train as inputs, we expect y_train as outputs
 x_train = [1.0, 2.0, 3.0, 4.0]
@@ -147,6 +144,11 @@ y_train = [-1.0, -2.0, -3.0, -4.0]
 # W and b are variables that our model will change
 W = tf.Variable(initial_value=[1.0], dtype=tf.float32)
 b = tf.Variable(initial_value=[1.0], dtype=tf.float32)
+
+# TensorFlow 1.X
+#outputs = session.run(f(placeholder), feed_dict={placeholder: input})
+# TensorFlow 2.0
+#outputs = f(input)
 
 # x is an input placeholder and y is a placeholder used to tell model what correct answers are
 x = v1.placeholder(dtype=tf.float32)
@@ -187,10 +189,6 @@ print("Test kerugian dengan model baru:", session.run(fetches=y_output, feed_dic
 ```py
 # Formula
 # y = Wx + b
-# TensorFlow 1.X
-#outputs = session.run(f(placeholder), feed_dict={placeholder: input})
-# TensorFlow 2.0
-#outputs = f(input)
 
 # Training data, given x_train as inputs, we expect y_train as outputs
 x_train = [1.0, 2.0, 3.0, 4.0]
@@ -208,6 +206,11 @@ b = tf.Variable(initial_value=[1.0], dtype=tf.float32)
 * [[Migrate your TensorFlow 1 code to TensorFlow 2|https://www.tensorflow.org/guide/migrate]]
 
 ```py
+# TensorFlow 1.X
+#outputs = session.run(f(placeholder), feed_dict={placeholder: input})
+# TensorFlow 2.0
+#outputs = f(input)
+
 # x is an input placeholder and y is a placeholder used to tell model what correct answers are
 x = v1.placeholder(dtype=tf.float32)
 y_input = v1.placeholder(dtype=tf.float32)

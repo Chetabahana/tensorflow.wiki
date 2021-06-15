@@ -132,11 +132,10 @@ print("Tensorflow version: ", tf.__version__)
 [[https://user-images.githubusercontent.com/36441664/122079905-0c946e80-ce28-11eb-8c40-bdabbf50589a.png]]
 
 ====Shape====
-
 [[https://user-images.githubusercontent.com/36441664/122079903-0b634180-ce28-11eb-87ae-a122b0a65a1a.png]]
 [[https://user-images.githubusercontent.com/36441664/122079901-0a321480-ce28-11eb-9798-ef7540660a73.png]]
 [[https://user-images.githubusercontent.com/36441664/122079891-08685100-ce28-11eb-8db5-b9199e39f6dc.png]]
-[[https://user-images.githubusercontent.com/36441664/122085464-f0470080-ce2c-11eb-84c6-612665db21a1.png]]
+[[https://user-images.githubusercontent.com/36441664/122081061-f935d300-ce28-11eb-9279-310afdab0fa0.png]]
 
 ====Profile====
 
@@ -188,7 +187,7 @@ print("Test kerugian dengan model baru:", session.run(fetches=y_output, feed_dic
 [[https://user-images.githubusercontent.com/36441664/122083184-d4425f80-ce2a-11eb-9a7c-6aa16f7dbd28.png]]
 [[https://user-images.githubusercontent.com/36441664/122083177-d3113280-ce2a-11eb-933c-6e97b8fe080a.png]]
 [[https://user-images.githubusercontent.com/36441664/122083169-d1476f00-ce2a-11eb-8718-89d5e31d1912.png]]
-[[https://user-images.githubusercontent.com/36441664/122083150-ce4c7e80-ce2a-11eb-92a6-034d35b91b01.png]]
+[[https://user-images.githubusercontent.com/36441664/122085464-f0470080-ce2c-11eb-84c6-612665db21a1.png]]
 
 ===Node===
 

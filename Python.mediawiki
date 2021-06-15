@@ -3,6 +3,9 @@ __TOC__
 ==Skema==
 
 * [[Choosing default python version to run|https://ericzhng.github.io/eric-blogs/2018/10/17/tensorflow-pycharm/#Choosing-default-python-version-to-run]]
+* [[What is the most efficient way to learn TensorFlow?|https://www.quora.com/What-is-the-most-efficient-way-to-learn-TensorFlow]]
+
+[[<img src=https://user-images.githubusercontent.com/36441664/121994897-4afe3f00-cdd0-11eb-9f40-a198529e2fce.png>|https://www.quora.com/What-is-the-most-efficient-way-to-learn-TensorFlow]]
 
 ```py
 # This is a sample of Python script.
@@ -72,9 +75,9 @@ print("Total kerugian setelah training:", session.run(fetches=[loss, W, b], feed
 print("Test kerugian dengan model baru:", session.run(fetches=y_output, feed_dict={x: [5.0, 10.0, 15.0]}))
 ```
 
-[[https://user-images.githubusercontent.com/36441664/121835222-e4f3b800-ccfa-11eb-82b4-bdbe90ddc888.png]]
-
 ===Pola===
+
+[[https://user-images.githubusercontent.com/36441664/121835222-e4f3b800-ccfa-11eb-82b4-bdbe90ddc888.png]]
 
 ```py
 # This is a sample of Python script.
@@ -110,6 +113,7 @@ v1.disable_v2_behavior()
 [[https://user-images.githubusercontent.com/36441664/121839834-1ffae900-cd05-11eb-9a41-a9a1e650af11.png]]
 
 ====Frame====
+
 * [[Migrate your TensorFlow 1 code to TensorFlow 2|https://www.tensorflow.org/guide/migrate]]
 
 ```PY
@@ -126,6 +130,8 @@ print("Tensorflow version: ", tf.__version__)
 
 ===Form===
 * [[TensorFlow Tutorials for beginners|https://www.tensorflow.org/tutorials?hl=el]]
+
+[[<img src=https://user-images.githubusercontent.com/36441664/121994675-e9d66b80-cdcf-11eb-8214-39e78f506c97.png>|https://www.quora.com/What-is-the-most-efficient-way-to-learn-TensorFlow]]
 
 ```py
 # Formula

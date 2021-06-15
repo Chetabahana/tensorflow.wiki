@@ -99,7 +99,7 @@ print("System path: ", os.environ.get('PATH'))
 [[https://user-images.githubusercontent.com/36441664/121838931-28522480-cd03-11eb-8d0e-d51912ef6362.png]]
 
 ====Basis====
-```PY
+```py
 #Migrate your TensorFlow 1 code to TensorFlow 2
 #https://www.tensorflow.org/guide/migrate
 
@@ -116,7 +116,7 @@ v1.disable_v2_behavior()
 
 * [[Migrate your TensorFlow 1 code to TensorFlow 2|https://www.tensorflow.org/guide/migrate]]
 
-```PY
+```py
 print("\nNum GPUs Available: ", len(tf.config.experimental.list_physical_devices('GPU')))
 print("Tensorflow version: ", tf.__version__)
 ```

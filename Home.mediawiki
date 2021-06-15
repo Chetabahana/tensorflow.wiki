@@ -300,10 +300,9 @@ print(sess.run(hello))
 
 [[https://user-images.githubusercontent.com/36441664/121456847-e8bccd00-c9d0-11eb-8d69-70860eafb2fc.png]]
 [[https://user-images.githubusercontent.com/36441664/121772795-e65d9d00-cba1-11eb-88b8-177dfd4f6f85.png]]
-[[https://user-images.githubusercontent.com/36441664/121772792-e362ac80-cba1-11eb-9a84-23fe15b951ca.png]]
-[[https://user-images.githubusercontent.com/36441664/121772678-17899d80-cba1-11eb-8dc0-f3be85785376.png]]
-[[<img src=https://user-images.githubusercontent.com/36441664/121301381-4ba35b00-c922-11eb-9923-9e691c0ca698.png>|]]
-
+[[https://user-images.githubusercontent.com/36441664/121976256-a79c3280-cdad-11eb-935a-1c9f88f161c7.png]]
+[[https://user-images.githubusercontent.com/36441664/121976838-d36be800-cdae-11eb-8980-a10e9ff62b07.png]]
+[[https://user-images.githubusercontent.com/36441664/121301381-4ba35b00-c922-11eb-9923-9e691c0ca698.png]]
 [[https://user-images.githubusercontent.com/36441664/121458454-94671c80-c9d3-11eb-9bdc-842426ee7ffc.png]]
 
 [[<img src=https://user-images.githubusercontent.com/36441664/121301398-51993c00-c922-11eb-8bdf-7ff0af98922e.png>|https://stackoverflow.com/questions/33651810/the-minimum-required-cuda-capability-is-3-5]]

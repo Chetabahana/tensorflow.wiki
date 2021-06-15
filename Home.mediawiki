@@ -309,10 +309,10 @@ print(sess.run(hello))
 [[<img src=https://user-images.githubusercontent.com/36441664/121301398-51993c00-c922-11eb-8bdf-7ff0af98922e.png>|https://stackoverflow.com/questions/33651810/the-minimum-required-cuda-capability-is-3-5]]
 [[<img src=https://user-images.githubusercontent.com/36441664/121511365-bdf36880-ca12-11eb-8399-08862f10f27f.png>|https://www.tokopedia.com/find/geforce-gt-1030?ob=5]]
 [[https://user-images.githubusercontent.com/36441664/121511956-69042200-ca13-11eb-833d-e1057723cbae.png]]
-[[https://user-images.githubusercontent.com/36441664/121772690-25d7b980-cba1-11eb-81b2-8964c612adf2.png]]
 
 ====Manuscript====
 
+[[https://user-images.githubusercontent.com/36441664/121772690-25d7b980-cba1-11eb-81b2-8964c612adf2.png]]
 [[https://user-images.githubusercontent.com/36441664/121772689-240df600-cba1-11eb-8ef3-b38543899181.png]]
 [[https://user-images.githubusercontent.com/36441664/121658441-8ac0e000-cacb-11eb-8cf8-1892f2fcf6a1.png]]
 [[https://user-images.githubusercontent.com/36441664/121505948-79b19980-ca0d-11eb-84fd-12a7db21a384.png]]

@@ -3,6 +3,9 @@ __TOC__
 ==Skema==
 
 * [[Choosing default python version to run|https://ericzhng.github.io/eric-blogs/2018/10/17/tensorflow-pycharm/#Choosing-default-python-version-to-run]]
+* [[What is the most efficient way to learn TensorFlow?|https://www.quora.com/What-is-the-most-efficient-way-to-learn-TensorFlow]]
+
+[[<img src=https://user-images.githubusercontent.com/36441664/121994897-4afe3f00-cdd0-11eb-9f40-a198529e2fce.png>|https://www.quora.com/What-is-the-most-efficient-way-to-learn-TensorFlow]]
 
 ```py
 # This is a sample of Python script.

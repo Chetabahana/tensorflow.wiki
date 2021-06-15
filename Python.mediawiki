@@ -125,7 +125,7 @@ print("Tensorflow version: ", tf.__version__)
 
 * [[Migrate your TensorFlow 1 code to TensorFlow 2|https://www.tensorflow.org/guide/migrate]]
 
-[[<img src=https://user-images.githubusercontent.com/36441664/122067581-e36ee080-ce1d-11eb-9818-1f33194e08ab.png>|https://www.tensorflow.org/guide/migrate]]
+[[<img src=https://user-images.githubusercontent.com/36441664/122073472-a48f5980-ce22-11eb-9731-dfadef4765cf.png>|https://www.tensorflow.org/guide/migrate]]
 
 
 ```py

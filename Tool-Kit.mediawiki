@@ -1,1 +1,1 @@
-[[<img src=https://user-images.githubusercontent.com/36441664/121993478-be528180-cdcd-11eb-9c19-50302ebbe109.png>|https://www.quora.com/What-is-the-most-efficient-way-to-learn-TensorFlow]]
+[[<img src=https://user-images.githubusercontent.com/36441664/121994292-38373a80-cdcf-11eb-97d8-c991abe34af3.png>|https://www.quora.com/What-is-the-most-efficient-way-to-learn-TensorFlow]]

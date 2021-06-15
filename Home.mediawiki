@@ -241,20 +241,17 @@ print(sess.run(hello))
 
 [[https://user-images.githubusercontent.com/36441664/121279452-c8bcd900-c8fe-11eb-8f95-aedb8bdb0597.png]]
 [[https://user-images.githubusercontent.com/36441664/121279438-c0fd3480-c8fe-11eb-8b65-97688ac822e3.png]]
-
-====Diagram====
-
 [[https://user-images.githubusercontent.com/36441664/121279480-cf4b5080-c8fe-11eb-8957-9a5458c92be5.png]]
 [[https://user-images.githubusercontent.com/36441664/121279464-cce8f680-c8fe-11eb-9a1e-687fe3a3a72c.png]]
 [[https://user-images.githubusercontent.com/36441664/121279458-ca869c80-c8fe-11eb-8584-8812c7ada54e.png]]
 
-===Template===
+====Diagram====
 
 [[https://user-images.githubusercontent.com/36441664/121279427-be024400-c8fe-11eb-8edf-22dcd2686d03.png]]
 [[https://user-images.githubusercontent.com/36441664/121279362-a5922980-c8fe-11eb-8593-965c78ddb70b.png]]
 [[https://user-images.githubusercontent.com/36441664/121349736-10ba1b00-c954-11eb-8957-7d96eee34b0a.png]]
 
-====Package====
+===Template===
 
 * [[Could not load dynamic library 'cudart64_101.dll'|https://developer.nvidia.com/cuda-toolkit]]
 * [[Visual Studio Best-in-class tools for any developer|https://visualstudio.microsoft.com/]]
@@ -266,7 +263,7 @@ print(sess.run(hello))
 [[https://user-images.githubusercontent.com/36441664/121287564-fc523000-c90b-11eb-9f49-6e68548cbfc8.png]]
 [[https://user-images.githubusercontent.com/36441664/121287846-8dc1a200-c90c-11eb-8bfb-f0214bc3e090.png]]
 
-====Updating====
+====Package====
 
 * [[CUDA Toolkit - Develop, Optimize and Deploy GPU-Accelerated Apps|https://developer.nvidia.com/cuda-toolkit]]
 
@@ -283,7 +280,7 @@ print(sess.run(hello))
 [[<img src=https://user-images.githubusercontent.com/36441664/121293615-1f81dd00-c916-11eb-8e8c-8fe157dd7395.png>|https://stackoverflow.com/questions/64662085/fix-not-load-dynamic-library-for-tensorflow-gpu]]
 [[https://user-images.githubusercontent.com/36441664/121294467-a5525800-c917-11eb-8e73-a4afd31847c3.png]]
 
-===Delivery===
+====Updating====
 
 * [[cuDNN on Linux and Microsoft Windows systems|https://docs.nvidia.com/deeplearning/cudnn/install-guide/index.html]]
 
@@ -294,14 +291,17 @@ print(sess.run(hello))
 
 [[<img src=https://user-images.githubusercontent.com/36441664/121295399-2fe78700-c919-11eb-8a1e-9ec54fcddc0d.png>|https://docs.nvidia.com/deeplearning/cudnn/install-guide/index.html#install-windows]]
 
-====Branching====
-
-* [[The minimum required Cuda capability is 3.5|https://stackoverflow.com/questions/33651810/the-minimum-required-cuda-capability-is-3-5]]
+===Delivery===
 
 [[https://user-images.githubusercontent.com/36441664/121456847-e8bccd00-c9d0-11eb-8d69-70860eafb2fc.png]]
 [[https://user-images.githubusercontent.com/36441664/121772795-e65d9d00-cba1-11eb-88b8-177dfd4f6f85.png]]
 [[https://user-images.githubusercontent.com/36441664/121976256-a79c3280-cdad-11eb-935a-1c9f88f161c7.png]]
 [[https://user-images.githubusercontent.com/36441664/121980675-8f7ce100-cdb6-11eb-8beb-e41ecb377632.png]]
+
+====Branching====
+
+* [[The minimum required Cuda capability is 3.5|https://stackoverflow.com/questions/33651810/the-minimum-required-cuda-capability-is-3-5]]
+
 [[https://user-images.githubusercontent.com/36441664/121301381-4ba35b00-c922-11eb-9923-9e691c0ca698.png]]
 [[https://user-images.githubusercontent.com/36441664/121458454-94671c80-c9d3-11eb-9bdc-842426ee7ffc.png]]
 

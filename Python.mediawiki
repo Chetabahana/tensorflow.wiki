@@ -114,8 +114,6 @@ v1.disable_v2_behavior()
 
 ====Frame====
 
-* [[Migrate your TensorFlow 1 code to TensorFlow 2|https://www.tensorflow.org/guide/migrate]]
-
 ```py
 print("\nNum GPUs Available: ", len(tf.config.experimental.list_physical_devices('GPU')))
 print("Tensorflow version: ", tf.__version__)
@@ -202,6 +200,8 @@ y_train = [-1.0, -2.0, -3.0, -4.0]
 [[]]
 
 ====Profile====
+
+* [[Migrate your TensorFlow 1 code to TensorFlow 2|https://www.tensorflow.org/guide/migrate]]
 
 ```py
 # Graph construction

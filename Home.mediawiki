@@ -57,6 +57,7 @@ Supported NVIDIA GPUs: NVIDIA A10, A40, A100, T4, RTX 8000, RTX 6000, V100S, V10
 
 [[https://user-images.githubusercontent.com/36441664/121519116-8341fe00-ca1b-11eb-9ecb-8c4a9905c13e.png]]
 [[https://user-images.githubusercontent.com/36441664/121607764-d1d2b500-ca7a-11eb-91af-a93e41be485a.png]]
+[[https://user-images.githubusercontent.com/36441664/121976249-a4a14200-cdad-11eb-9eea-c261e7478c2c.png]]
 
 ====Theory====
 

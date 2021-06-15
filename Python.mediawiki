@@ -196,21 +196,18 @@ print("Test kerugian dengan model baru:", session.run(fetches=y_output, feed_dic
 x_train = [1.0, 2.0, 3.0, 4.0]
 y_train = [-1.0, -2.0, -3.0, -4.0]
 
+# Graph construction
+# W and b are variables that our model will change
+W = tf.Variable(initial_value=[1.0], dtype=tf.float32)
+b = tf.Variable(initial_value=[1.0], dtype=tf.float32)
 ```
 
-[[]]
-[[]]
 
 ====Profile====
 
 * [[Migrate your TensorFlow 1 code to TensorFlow 2|https://www.tensorflow.org/guide/migrate]]
 
 ```py
-# Graph construction
-# W and b are variables that our model will change
-W = tf.Variable(initial_value=[1.0], dtype=tf.float32)
-b = tf.Variable(initial_value=[1.0], dtype=tf.float32)
-
 # x is an input placeholder and y is a placeholder used to tell model what correct answers are
 x = v1.placeholder(dtype=tf.float32)
 y_input = v1.placeholder(dtype=tf.float32)

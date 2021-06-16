@@ -297,7 +297,7 @@ print(sess.run(hello))
 [[https://user-images.githubusercontent.com/36441664/121456847-e8bccd00-c9d0-11eb-8d69-70860eafb2fc.png]]
 [[https://user-images.githubusercontent.com/36441664/121976256-a79c3280-cdad-11eb-935a-1c9f88f161c7.png]]
 [[https://user-images.githubusercontent.com/36441664/121772795-e65d9d00-cba1-11eb-88b8-177dfd4f6f85.png]]
-[[<img src=https://user-images.githubusercontent.com/36441664/122140784-40968080-ce76-11eb-8e3f-76cafe38738d.png>|https://www.groovypost.com/howto/make-windows-10-start-menu-launch-full-screen/]]
+[[<img src=https://user-images.githubusercontent.com/36441664/122155387-17cfb480-ce91-11eb-9c34-341a818030d3.png>|https://www.groovypost.com/howto/make-windows-10-start-menu-launch-full-screen/]]
 [[<img src=https://user-images.githubusercontent.com/36441664/122140777-3eccbd00-ce76-11eb-8cef-417a92f23bcd.png>|https://cygwin.com/]]
 [[https://user-images.githubusercontent.com/36441664/121980675-8f7ce100-cdb6-11eb-8beb-e41ecb377632.png]]
 [[https://user-images.githubusercontent.com/36441664/121301381-4ba35b00-c922-11eb-9923-9e691c0ca698.png]]

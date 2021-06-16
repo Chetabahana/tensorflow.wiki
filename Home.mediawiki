@@ -212,6 +212,8 @@ print(sess.run(hello))
 
 
 ===Pattern===
+[[https://user-images.githubusercontent.com/36441664/122170081-5e7cd900-cea8-11eb-83f1-ffa3ba998467.png]]
+[[https://user-images.githubusercontent.com/36441664/122170070-5c1a7f00-cea8-11eb-9d38-5c76c81ea0c4.png]]
 
 ====Outlook====
 

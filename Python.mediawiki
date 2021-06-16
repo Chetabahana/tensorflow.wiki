@@ -200,6 +200,7 @@ print("Test kerugian dengan model baru:", session.run(fetches=y_output, feed_dic
 * [[I can't run tf_upgrade_v2 to migrate to tensorflow 2|https://stackoverflow.com/a/67038443/4058484]]
 
 ```py
+$ conda info --envs
 $ conda activate tf250
 (tf250)$python tf_upgrade_v2_main.py -h
 (tf250)$python tf_upgrade_v2_main.py --infile main_v1.py --outfile main_v2.py

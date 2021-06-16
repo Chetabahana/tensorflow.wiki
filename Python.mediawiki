@@ -94,6 +94,10 @@ print("System path: ", os.environ.get('PATH'))
 [[https://user-images.githubusercontent.com/36441664/121838931-28522480-cd03-11eb-8d0e-d51912ef6362.png]]
 
 ====Basis====
+* [[Migrate your TensorFlow 1 code to TensorFlow 2|https://www.tensorflow.org/guide/migrate]]
+
+[[<img src=https://user-images.githubusercontent.com/36441664/122073472-a48f5980-ce22-11eb-9731-dfadef4765cf.png>|https://www.tensorflow.org/guide/migrate]]
+
 ```py
 #Migrate your TensorFlow 1 code to TensorFlow 2
 #https://www.tensorflow.org/guide/migrate
@@ -122,10 +126,6 @@ print("Tensorflow version: ", tf.__version__)
 [[https://user-images.githubusercontent.com/36441664/121988329-4af84200-cdc4-11eb-93dc-b89fba294aed.png]]
 
 ===Form===
-
-* [[Migrate your TensorFlow 1 code to TensorFlow 2|https://www.tensorflow.org/guide/migrate]]
-
-[[<img src=https://user-images.githubusercontent.com/36441664/122073472-a48f5980-ce22-11eb-9731-dfadef4765cf.png>|https://www.tensorflow.org/guide/migrate]]
 
 [[https://user-images.githubusercontent.com/36441664/122080716-b247dd80-ce28-11eb-9243-3f36a91668b9.png]]
 [[https://user-images.githubusercontent.com/36441664/122079909-0dc59b80-ce28-11eb-9306-de2b33e917c0.png]]

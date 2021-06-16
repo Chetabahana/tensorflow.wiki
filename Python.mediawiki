@@ -197,6 +197,7 @@ print("Test kerugian dengan model baru:", session.run(fetches=y_output, feed_dic
 [[https://user-images.githubusercontent.com/36441664/122197486-6fd2df00-cec2-11eb-9c1a-3e71cbd8d7f0.png]]
 
 ====Theory====
+* [[I can't run tf_upgrade_v2 to migrate to tensorflow 2|https://stackoverflow.com/a/67038443/4058484]]
 
 ```py
 $ conda activate tf250

@@ -7,8 +7,6 @@ __TOC__
 
 [[<img src=https://user-images.githubusercontent.com/36441664/121994897-4afe3f00-cdd0-11eb-9f40-a198529e2fce.png>|https://www.quora.com/What-is-the-most-efficient-way-to-learn-TensorFlow]]
 
-[[https://user-images.githubusercontent.com/36441664/122140769-3aa09f80-ce76-11eb-98fa-7eb09fa9c216.png]]
-
 ```py
 # This is a sample of Python script.
 
@@ -71,6 +69,8 @@ print("Total kerugian setelah training:", session.run(fetches=[loss, W, b], feed
 # Test the model with some new values
 print("Test kerugian dengan model baru:", session.run(fetches=y_output, feed_dict={x: [5.0, 10.0, 15.0]}))
 ```
+
+[[https://user-images.githubusercontent.com/36441664/122140769-3aa09f80-ce76-11eb-98fa-7eb09fa9c216.png]]
 
 ===Pola===
 

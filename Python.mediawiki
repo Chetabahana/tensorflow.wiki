@@ -205,8 +205,11 @@ $ conda activate tf250
 (tf250)$cat main_v2.py
 (tf250)$conda deactivate
 ```
-====Outline====
+[[https://user-images.githubusercontent.com/36441664/122201802-9bf05f00-cec6-11eb-981b-922798f865b4.png]]
+[[https://user-images.githubusercontent.com/36441664/122201957-c3dfc280-cec6-11eb-8781-9136f9728939.png]]
+[[https://user-images.githubusercontent.com/36441664/122201797-9a269b80-cec6-11eb-947e-dbbaa2b53485.png]]
 
+====Outline====
 ==Konsep==
 * [[TensorFlow Tutorials for beginners|https://www.tensorflow.org/tutorials?hl=el]]
 

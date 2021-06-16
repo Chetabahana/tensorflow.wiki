@@ -212,7 +212,6 @@ print(sess.run(hello))
 
 
 ===Pattern===
-[[https://user-images.githubusercontent.com/36441664/122172702-380c6d00-ceab-11eb-8abe-f03a5d49026d.png]]
 [[<img src=https://user-images.githubusercontent.com/36441664/122155387-17cfb480-ce91-11eb-9c34-341a818030d3.png>|https://www.groovypost.com/howto/make-windows-10-start-menu-launch-full-screen/]]
 [[<img src=https://user-images.githubusercontent.com/36441664/122140777-3eccbd00-ce76-11eb-8cef-417a92f23bcd.png>|https://dev.to/vuong/let-s-add-cygwin-into-windows-terminal-and-customize-it-for-development-looks-1hp8]]
 
@@ -221,6 +220,7 @@ print(sess.run(hello))
 [[https://user-images.githubusercontent.com/36441664/122170070-5c1a7f00-cea8-11eb-9d38-5c76c81ea0c4.png]]
 
 ====Scheme====
+[[https://user-images.githubusercontent.com/36441664/122172702-380c6d00-ceab-11eb-8abe-f03a5d49026d.png]]
 [[https://user-images.githubusercontent.com/36441664/122171345-cda6fd00-cea9-11eb-847c-324a9fe4a220.png]]
 
 ==Realisasi==

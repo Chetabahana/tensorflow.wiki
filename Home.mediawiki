@@ -221,6 +221,7 @@ print(sess.run(hello))
 
 ====Scheme====
 [[https://user-images.githubusercontent.com/36441664/122172702-380c6d00-ceab-11eb-8abe-f03a5d49026d.png]]
+[[https://user-images.githubusercontent.com/36441664/122217517-b121b980-ced7-11eb-98ba-3aa903ba53ec.png]]
 [[https://user-images.githubusercontent.com/36441664/122171345-cda6fd00-cea9-11eb-847c-324a9fe4a220.png]]
 
 ==Realisasi==

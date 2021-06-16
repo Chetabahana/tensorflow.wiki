@@ -203,19 +203,17 @@ print(sess.run(hello))
 ====Analogi====
 
 * [[Could not load dynamic library 'cudart64_110.dll|https://github.com/tensorflow/tensorflow/issues/45055]]
+* [[Could not install packages due to an EnvironmentError: WinError 5 Access is denied|https://stackoverflow.com/questions/51912999/could-not-install-packages-due-to-an-environmenterror-winerror-5-access-is-de]]
 
 [[https://user-images.githubusercontent.com/36441664/121191043-cd997280-c895-11eb-8ffe-0bbd6dd3a13c.png]]
+[[https://user-images.githubusercontent.com/36441664/121191057-cffbcc80-c895-11eb-8d91-3b85539443e2.png]]
+[[https://user-images.githubusercontent.com/36441664/121210547-f7f32c00-c8a5-11eb-87ec-c2215c460699.png]]
+[[https://user-images.githubusercontent.com/36441664/121210583-fcb7e000-c8a5-11eb-8829-d60508d28830.png]]
+
 
 ===Pattern===
 
-[[https://user-images.githubusercontent.com/36441664/121191057-cffbcc80-c895-11eb-8d91-3b85539443e2.png]]
-
 ====Outlook====
-
-* [[Could not install packages due to an EnvironmentError: WinError 5 Access is denied|https://stackoverflow.com/questions/51912999/could-not-install-packages-due-to-an-environmenterror-winerror-5-access-is-de]]
-
-[[https://user-images.githubusercontent.com/36441664/121210547-f7f32c00-c8a5-11eb-87ec-c2215c460699.png]]
-[[https://user-images.githubusercontent.com/36441664/121210583-fcb7e000-c8a5-11eb-8829-d60508d28830.png]]
 
 ====Scheme====
 

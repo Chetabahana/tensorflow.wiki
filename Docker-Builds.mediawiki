@@ -27,6 +27,7 @@ __TOC__
 * [[Tensorflow Notes. to run latest version in a docker|https://medium.com/@j.zijlmans/tensorflow-notes-2d5192a4c7cd]]
 
 [[https://user-images.githubusercontent.com/36441664/121989231-f6ee5d00-cdc5-11eb-9591-f486e7f96337.png]]
+
 ===Pola===
 
 [[https://user-images.githubusercontent.com/36441664/121763202-3ddd1800-cb64-11eb-90fc-503988bb99a3.png]]
@@ -125,11 +126,15 @@ __TOC__
 [[https://user-images.githubusercontent.com/36441664/121767453-7b509e00-cb82-11eb-8b2b-eb2503b01829.png]]
 [[https://user-images.githubusercontent.com/36441664/121767452-7a1f7100-cb82-11eb-9a1b-de087e80b7e8.png]]
 [[https://user-images.githubusercontent.com/36441664/121767451-7986da80-cb82-11eb-90f8-39f565b5c11f.png]]
+
+[[https://user-images.githubusercontent.com/36441664/122176304-a56dcd00-ceae-11eb-9b10-9337102bc9f6.png]]
+[[https://user-images.githubusercontent.com/36441664/122176296-a30b7300-ceae-11eb-956a-1aa54e128d5e.png]]
+[[https://user-images.githubusercontent.com/36441664/122176307-a69efa00-ceae-11eb-82d7-53f62c796ab1.png]]
+====Scheme====
+
 [[https://user-images.githubusercontent.com/36441664/121767448-78ee4400-cb82-11eb-8401-6fe6d823d4e6.png]]
 [[https://user-images.githubusercontent.com/36441664/121767447-768bea00-cb82-11eb-8fdf-2b1d5d9187c4.png]]
 [[<img src=https://user-images.githubusercontent.com/36441664/56132350-f1ade180-5fb3-11e9-9842-5325fd4a8cc6.png>|https://github.com/MarketLeader/Toko-Chetabahana/releases]]
-====Scheme====
-
 [[https://user-images.githubusercontent.com/36441664/121767679-f4042a00-cb83-11eb-972c-33492cd66b86.png]]
 [[https://user-images.githubusercontent.com/36441664/121767682-f9617480-cb83-11eb-81cb-5eb058f2fb7d.png]]
 

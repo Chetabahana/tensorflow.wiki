@@ -274,6 +274,8 @@ print("Total kerugian setelah training:", session.run(fetches=[loss, W, b], feed
 print("Test kerugian dengan model baru:", session.run(fetches=y_output, feed_dict={x: [5.0, 10.0, 15.0]}))
 ```
 
+[[https://user-images.githubusercontent.com/36441664/122204250-1d48f100-cec9-11eb-9c62-85340c8db730.png]]
+[[https://user-images.githubusercontent.com/36441664/122204243-1ae69700-cec9-11eb-952c-f352cee2d100.png]]
 
 ==Konsep==
 * [[TensorFlow Tutorials for beginners|https://www.tensorflow.org/tutorials?hl=el]]

@@ -194,6 +194,7 @@ print("Test kerugian dengan model baru:", session.run(fetches=y_output, feed_dic
 
 [[<img src=https://user-images.githubusercontent.com/36441664/122178738-0dbdae00-ceb1-11eb-90e6-ad254d572802.png>|https://www.tensorflow.org/guide/upgrade]]
 [[<img src=https://user-images.githubusercontent.com/36441664/122196395-685f0600-cec1-11eb-958f-abf6606c438b.png>|https://github.com/chetabahana/tensorflow/tree/Chetabahana/tensorflow/tools/compatibility]]
+[[https://user-images.githubusercontent.com/36441664/122197486-6fd2df00-cec2-11eb-9c1a-3e71cbd8d7f0.png]]
 
 ====Theory====
 

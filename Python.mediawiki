@@ -198,6 +198,12 @@ print("Test kerugian dengan model baru:", session.run(fetches=y_output, feed_dic
 
 ====Theory====
 
+```py
+$ conda activate tf250
+(tf250)$python tf_upgrade_v2_main.py -h
+(tf250)$python tf_upgrade_v2_main.py --infile main_v1.py --outfile main_v2.py
+(tf250)$cat main_v2.py
+```
 ====Outline====
 
 ==Konsep==

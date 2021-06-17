@@ -209,8 +209,6 @@ print(sess.run(hello))
 [[https://user-images.githubusercontent.com/36441664/121191057-cffbcc80-c895-11eb-8d91-3b85539443e2.png]]
 [[https://user-images.githubusercontent.com/36441664/121210547-f7f32c00-c8a5-11eb-87ec-c2215c460699.png]]
 [[https://user-images.githubusercontent.com/36441664/121210583-fcb7e000-c8a5-11eb-8829-d60508d28830.png]]
-[[https://user-images.githubusercontent.com/36441664/122170081-5e7cd900-cea8-11eb-83f1-ffa3ba998467.png]]
-[[https://user-images.githubusercontent.com/36441664/122170070-5c1a7f00-cea8-11eb-9d38-5c76c81ea0c4.png]]
 
 
 ===Pattern===
@@ -219,6 +217,8 @@ print(sess.run(hello))
 
 [[<img src=https://user-images.githubusercontent.com/36441664/122155387-17cfb480-ce91-11eb-9c34-341a818030d3.png>|https://www.groovypost.com/howto/make-windows-10-start-menu-launch-full-screen/]]
 [[<img src=https://user-images.githubusercontent.com/36441664/122140777-3eccbd00-ce76-11eb-8cef-417a92f23bcd.png>|https://dev.to/vuong/let-s-add-cygwin-into-windows-terminal-and-customize-it-for-development-looks-1hp8]]
+[[https://user-images.githubusercontent.com/36441664/122170081-5e7cd900-cea8-11eb-83f1-ffa3ba998467.png]]
+[[https://user-images.githubusercontent.com/36441664/122170070-5c1a7f00-cea8-11eb-9d38-5c76c81ea0c4.png]]
 
 ====Outlook====
 

@@ -1,9 +1,82 @@
 ==Skema==
-[[<img src=https://user-images.githubusercontent.com/36441664/121994292-38373a80-cdcf-11eb-97d8-c991abe34af3.png>|https://www.quora.com/What-is-the-most-efficient-way-to-learn-TensorFlow]]
 
+[[<img src=https://user-images.githubusercontent.com/36441664/121994292-38373a80-cdcf-11eb-97d8-c991abe34af3.png>|https://www.quora.com/What-is-the-most-efficient-way-to-learn-TensorFlow]]
 
 ===Pola===
 
+```git
+# Default
+Music/
+Links/
+source/
+Videos/
+AppData/
+Contacts/
+OneDrive/
+Searches/
+Pictures/
+Libraries/
+Documents/
+Downloads/
+Favorites/
+AccountPictures/
+MicrosoftEdgeBackups/
+
+# Dependency
+build/
+node_modules/
+jspm_packages/
+nvvp_workspace/
+getting-started/
+
+# Logs
+logs
+*.log
+ntuser.*
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Runtime
+pids
+*.ini
+*.lnk
+*.dat
+*.tgz
+*.pid
+*.seed
+*.pid.lock
+
+# Optional
+.npm
+.next
+.eslintcache
+.bash_history
+.python_history
+.node_repl_history
+
+# Dotenvs
+.env
+.aws/
+.ssh/
+.azure/
+.gnupg/
+.keras/
+.conda/
+.condarc
+.docker/
+.eclipse/
+.astropy/
+.minttyrc
+.gitconfig
+.matplotlib/
+.virtualenvs/
+.continuum/
+.ipython/
+.jupyter/
+.spyder-py3/
+
+```
 [[https://user-images.githubusercontent.com/36441664/122392753-5e5f0500-cf9e-11eb-9f97-828e7b3b63c8.png]]
 [[https://user-images.githubusercontent.com/36441664/122398822-746fc400-cfa4-11eb-853d-5a1a66f1d92e.png]]
 

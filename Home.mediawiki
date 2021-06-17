@@ -233,6 +233,7 @@ print(sess.run(hello))
 [[https://user-images.githubusercontent.com/36441664/122171345-cda6fd00-cea9-11eb-847c-324a9fe4a220.png]]
 [[https://user-images.githubusercontent.com/36441664/122337383-7ae04a80-cf68-11eb-8311-12cd06994234.png]]
 [[https://user-images.githubusercontent.com/36441664/122340624-b2e98c80-cf6c-11eb-8b3e-e10086b64f20.png]]
+[[https://user-images.githubusercontent.com/36441664/122341521-bf221980-cf6d-11eb-800e-49db8c3958a1.png]]
 
 ==Realisasi==
 

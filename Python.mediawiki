@@ -306,6 +306,8 @@ y_output = W * x + b
 [[https://user-images.githubusercontent.com/36441664/121987379-927dce80-cdc2-11eb-9161-479a7be04628.png]]
 
 ===Logics===
+* [[Training & evaluation with the built-in methods|https://keras.io/guides/training_with_built_in_methods/]]
+
 ====Umum====
 ====Khusus====
 ===System===

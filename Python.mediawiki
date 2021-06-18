@@ -288,7 +288,8 @@ print("Test kerugian dengan model baru:", session.run(fetches=y_output, feed_dic
 
 
 * '''Training Dataset''' adalah data yang kita siapkan sebagai model.
-* '''Test Dataset''' adalah data baru di mana nilai outputnya kita simpan dulu.
+* '''Test Dataset''' adalah data baru di mana nilai outputnya kita tahu itu sesuai.
+
 Kita kumpulkan prediksi dari Training Datase pada input dari kumpulan data uji dan membandingkannya dengan nilai keluaran yang kita simpan dari Test Dataset.
 
 

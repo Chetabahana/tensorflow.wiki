@@ -286,6 +286,12 @@ print("Test kerugian dengan model baru:", session.run(fetches=y_output, feed_dic
 
 ''<blockquote>[[The training dataset|https://machinelearningmastery.com/train-final-machine-learning-model/]] is used to prepare a model, to train it. We pretend the test dataset is new data where the output values are withheld from the algorithm. We gather predictions from the trained model on the inputs from the test dataset and compare them to the withheld output values of the test set. </blockquote>''
 
+
+* '''Training Dataset''' digunakan untuk menyiapkan model.
+* Kita asumsikan dataset uji adalah data baru di mana nilai output ditahan dari algoritma.
+* Kita kumpulkan prediksi dari Training Model terlatih pada input dari kumpulan data uji dan membandingkannya dengan nilai keluaran yang ditahan dari kumpulan uji.
+
+
 ```py
 # Formula
 # y = Wx + b

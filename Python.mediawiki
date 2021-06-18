@@ -280,6 +280,7 @@ print("Test kerugian dengan model baru:", session.run(fetches=y_output, feed_dic
 [[https://user-images.githubusercontent.com/36441664/122204243-1ae69700-cec9-11eb-952c-f352cee2d100.png]]
 
 ==Konsep==
+* [[How to test the dataset|https://www.researchgate.net/post/How_to_test_the_dataset_if_model_was_created_on_training_dataset]]
 * [[TensorFlow Tutorials for beginners|https://www.tensorflow.org/tutorials?hl=el]]
 
 ```py

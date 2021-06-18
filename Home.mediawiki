@@ -61,7 +61,7 @@ Supported NVIDIA GPUs: NVIDIA A10, A40, A100, T4, RTX 8000, RTX 6000, V100S, V10
 [[https://user-images.githubusercontent.com/36441664/121976249-a4a14200-cdad-11eb-9eea-c261e7478c2c.png]]
 
 ====Theory====
-
+* [[Repairing Storage Spaces After a Drive Failure|https://blog.ligos.net/2017-12-11/Repairing-Storage-Spaces-After-Drive-Failure.html]]
 * [[Restore Windows to a new Hard Drive with a Larger Space|https://www.ubackup.com/windows-10/restore-windows-10-image-to-new-hard-drive-4348.amp.html]]
 
 [[https://user-images.githubusercontent.com/36441664/121664400-a3cc8f80-cad1-11eb-9e3d-27a7de782fe4.jpg]]

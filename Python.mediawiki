@@ -284,6 +284,8 @@ print("Test kerugian dengan model baru:", session.run(fetches=y_output, feed_dic
 
 [[<img src=https://user-images.githubusercontent.com/36441664/122620699-ceb07800-d0bd-11eb-9388-fe26f0d2f831.png>|https://data-flair.training/blogs/train-test-set-in-python-ml/]]
 
+''<blockquote>[[The training dataset|https://machinelearningmastery.com/train-final-machine-learning-model/]] is used to prepare a model, to train it. We pretend the test dataset is new data where the output values are withheld from the algorithm. We gather predictions from the trained model on the inputs from the test dataset and compare them to the withheld output values of the test set. </blockquote>''
+
 ```py
 # Formula
 # y = Wx + b

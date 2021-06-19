@@ -249,7 +249,7 @@ print(sess.run(hello))
 * [[How to Install TensorFlow in Pycharm |https://ericzhng.github.io/eric-blogs/2018/10/17/tensorflow-pycharm/]]
 * [[Install Tensorflow (CPU) in PyCharm in Windows|https://ericzhng.github.io/eric-blogs/2018/10/17/tensorflow-pycharm/]]
 
-Sekarang kita akan masuk ke instalasi Tensorflow menggunajan sistem python dari Anaconda.
+Sekarang kita akan masuk ke instalasi Tensorflow menggunakan sistem python yang diatur oleh Anaconda.
 
 <br>[[https://user-images.githubusercontent.com/36441664/121218697-2a545780-c8ad-11eb-9649-5b8cd3fa1d67.png]]
 

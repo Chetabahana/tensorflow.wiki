@@ -1,4 +1,7 @@
 ==Skema==
+
+* [[How to Use Google Colab for Deep Learning – Complete Tutorial|https://neptune.ai/blog/how-to-use-google-colab-for-deep-learning-complete-tutorial]]
+
 [[<img src=https://user-images.githubusercontent.com/36441664/121994675-e9d66b80-cdcf-11eb-8214-39e78f506c97.png>|https://www.quora.com/What-is-the-most-efficient-way-to-learn-TensorFlow]]
 
 [[https://user-images.githubusercontent.com/36441664/121990359-d921f780-cdc7-11eb-9983-3070194b6be5.png]]

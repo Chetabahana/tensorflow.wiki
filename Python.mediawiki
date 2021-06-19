@@ -329,10 +329,10 @@ y_output = W * x + b
 ====Outlook====
 ====Scheme====
 
+==Realisasi==
 * [[Training & evaluation with the built-in methods|https://keras.io/guides/training_with_built_in_methods/]]
 * [[How to test the dataset if model was created on training dataset?|https://www.researchgate.net/post/How_to_test_the_dataset_if_model_was_created_on_training_dataset]]
 
-==Realisasi==
 ===Korelasi===
 ====Grounds====
 ====Diagram====

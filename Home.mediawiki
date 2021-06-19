@@ -249,20 +249,22 @@ print(sess.run(hello))
 * [[How to Install TensorFlow in Pycharm |https://ericzhng.github.io/eric-blogs/2018/10/17/tensorflow-pycharm/]]
 * [[Install Tensorflow (CPU) in PyCharm in Windows|https://ericzhng.github.io/eric-blogs/2018/10/17/tensorflow-pycharm/]]
 
-Sekarang kita akan masuk ke instalasi Tensorflow menggunajan sistem python dari Anaconda. Untuk itu saya sebaiknya Anda lakukan ulang status komputer Anda dengan ''[[Theory|System Image]]''.
+Sekarang kita akan masuk ke instalasi Tensorflow menggunajan sistem python dari Anaconda.
 
-Hal ini penting dilakukan Agar menyamakan status ke awal sebelum kita melakukan semua hal yang saya uraikan di atas guna menghindari konflik dengan software lainnya yang akan kita pasang.
+<br>[[https://user-images.githubusercontent.com/36441664/121218697-2a545780-c8ad-11eb-9649-5b8cd3fa1d67.png]]
+
+Untuk itu saya sebaiknya Anda lakukan ulang status komputer Anda dengan ''[[Home#Theory|System Image]]''.
+
+Hal ini penting dilakukan Agar menyamakan status ke awal sebelum kita melakukan semua hal yang saya uraikan di atas guna menghindari konflik dengan PyCharm yang akan kita pasang.
 
 [[https://user-images.githubusercontent.com/36441664/121213218-3e498a80-c8a8-11eb-88cf-f46bd349adfd.png]]
-[[https://user-images.githubusercontent.com/36441664/121212823-e579f200-c8a7-11eb-9147-701b242356ff.png]]
 
 ===Korelasi===
 
 * [[Anaconda Individual Edition Tutorial|https://www.anaconda.com/products/individual/installation-success?source=win_installer]]
 * [[Getting Started with Anaconda Individual Edition|https://anaconda.cloud/tutorials/getting-started-with-anaconda-individual-edition?source=win_installer]]
 
-[[https://user-images.githubusercontent.com/36441664/121218697-2a545780-c8ad-11eb-9649-5b8cd3fa1d67.png]]
-
+[[https://user-images.githubusercontent.com/36441664/121212823-e579f200-c8a7-11eb-9147-701b242356ff.png]]
 [[https://user-images.githubusercontent.com/36441664/121279505-d83c2200-c8fe-11eb-980e-7822b76089fb.png]]
 [[https://user-images.githubusercontent.com/36441664/121279500-d70af500-c8fe-11eb-8882-a8e99c03a809.png]]
 [[https://user-images.githubusercontent.com/36441664/121279487-d2464100-c8fe-11eb-8449-adaf56ab25d7.png]]

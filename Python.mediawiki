@@ -346,6 +346,20 @@ tf.Tensor([2. 3. 4.], shape=(3,), dtype=float32)
 
 [[https://user-images.githubusercontent.com/36441664/122629637-bdc92c00-d0e8-11eb-81e2-32245fe3e4da.png]]
 
+```py
+# If you want to be specific, you can set the dtype (see below) at creation time
+rank_2_tensor = tf.constant([[1, 2],
+                             [3, 4],
+                             [5, 6]], dtype=tf.float16)
+print(rank_2_tensor)
+
+# Output:
+tf.Tensor(
+[[1. 2.]
+ [3. 4.]
+ [5. 6.]], shape=(3, 2), dtype=float16)
+```
+
 ====Khusus====
 
 [[https://user-images.githubusercontent.com/36441664/122629639-c6216700-d0e8-11eb-999c-4b91a7d13fea.png]]

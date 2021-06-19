@@ -1,7 +1,10 @@
 ==Skema==
+
 [[https://user-images.githubusercontent.com/36441664/121793948-308c6000-cc2e-11eb-807a-9c92521ad907.png]]
 
 ===Pola===
+
+* [[Build your First Image Classification Model in just 10 Minutes!|https://www.analyticsvidhya.com/blog/2019/01/build-image-classification-model-10-minutes/]]
 
 ====Basis====
 ====Frame====

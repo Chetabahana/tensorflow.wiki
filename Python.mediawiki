@@ -427,6 +427,28 @@ tf.Tensor(
 ```
 
 ===System===
+```py
+import tensorflow as tf
+#tf.compat.v1.disable_v2_behavior()
+
+print("\nNum GPUs Available: ", len(tf.config.experimental.list_physical_devices('GPU')))
+print("Tensorflow version: ", tf.__version__)
+
+# Formula
+# y = Wx + b
+
+# Training data, given x_train as inputs, we expect y_train as outputs
+#x_train = [1.0, 2.0, 3.0, 4.0]
+#y_train = [-1.0, -2.0, -3.0, -4.0]
+
+x_train = tf.constant([1.0, 2.0, 3.0, 4.0])
+y_train = tf.constant([-1.0, -2.0, -3.0, -4.0])
+
+print(x_train, "\n")
+print(y_train, "\n")
+```
+
+[[https://user-images.githubusercontent.com/36441664/122657988-8020dd80-d192-11eb-85c1-9ef176cc555c.png]]
 
 ====Filosofi====
 ====Analogi====

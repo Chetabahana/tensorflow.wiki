@@ -78,6 +78,21 @@ Berikut saya jelaskan caranya.
 * [[EaseUS Partition Master|https://www.easeus.com/partition-manager/epm-free.htmll]]
 * [[AOMEI Partition Assistant Standard|https://www.aomeitech.com/pa/standard.html]]
 
+[[]]
+[[https://user-images.githubusercontent.com/36441664/122639388-bbd08e80-d123-11eb-9e17-fac966533355.png]]
+[[https://user-images.githubusercontent.com/36441664/122639387-ba9f6180-d123-11eb-8eb1-c0c2bbf41e4a.png]]
+[[https://user-images.githubusercontent.com/36441664/122639385-ba06cb00-d123-11eb-9283-ed2145f3e36b.png]]
+
+[[https://user-images.githubusercontent.com/36441664/122639384-b96e3480-d123-11eb-8df2-462f59e1cffe.png]]
+[[https://user-images.githubusercontent.com/36441664/122639383-b8d59e00-d123-11eb-997d-e4d4a6912fb8.png]]
+[[https://user-images.githubusercontent.com/36441664/122639382-b7a47100-d123-11eb-94ed-53cae60d6046.png]]
+[[https://user-images.githubusercontent.com/36441664/122639381-b70bda80-d123-11eb-8ebd-407e3de6024d.png]]
+
+[[https://user-images.githubusercontent.com/36441664/122639379-b6734400-d123-11eb-9cf9-55279e969bb0.png]]
+[[https://user-images.githubusercontent.com/36441664/122639378-b5daad80-d123-11eb-93c9-7290133be88d.png]]
+[[https://user-images.githubusercontent.com/36441664/122639377-b5421700-d123-11eb-8737-3a87c404c23e.png]]
+[[https://user-images.githubusercontent.com/36441664/122639376-b410ea00-d123-11eb-9370-20ea5a4cee51.png]]
+
 ====Outline====
 * [[Repairing Storage Spaces After a Drive Failure|https://blog.ligos.net/2017-12-11/Repairing-Storage-Spaces-After-Drive-Failure.html]]
 

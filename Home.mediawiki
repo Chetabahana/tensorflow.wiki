@@ -345,6 +345,9 @@ Hal ini penting dilakukan Agar menyamakan status ke awal sebelum kita melakukan 
 [[https://user-images.githubusercontent.com/36441664/121301381-4ba35b00-c922-11eb-9923-9e691c0ca698.png]]
 [[https://user-images.githubusercontent.com/36441664/121983334-5f840c80-cdbb-11eb-9bbe-8c70c2c45d35.png]]
 [[<img src=https://user-images.githubusercontent.com/36441664/121980675-8f7ce100-cdb6-11eb-8beb-e41ecb377632.png>|https://leo3418.github.io/2020/05/24/cygwin-git-bash-in-wt.html]]
+[[https://user-images.githubusercontent.com/36441664/122647150-f00c7500-d14c-11eb-8e7f-d10a3af3d68a.png]]
+[[https://user-images.githubusercontent.com/36441664/122647125-d9feb480-d14c-11eb-99d6-c7240f60bf98.png]]
+[[https://user-images.githubusercontent.com/36441664/122647118-d10de300-d14c-11eb-9174-33bc80f4245c.png]]
 
 ====Branching====
 

@@ -61,14 +61,22 @@ Supported NVIDIA GPUs: NVIDIA A10, A40, A100, T4, RTX 8000, RTX 6000, V100S, V10
 
 [[https://user-images.githubusercontent.com/36441664/121664400-a3cc8f80-cad1-11eb-9e3d-27a7de782fe4.jpg]]
 [[https://user-images.githubusercontent.com/36441664/121665421-9237b780-cad2-11eb-82f9-0e3790cfb0cb.png]]
+[[https://user-images.githubusercontent.com/36441664/121505948-79b19980-ca0d-11eb-84fd-12a7db21a384.png]]
+
+Pengembalian system restore beresiko ada kemungkinan konflik dengan registry. Utamanya bila Anda ingin mengulang kembali setelah instal software atau driver.
+
+Cara pengulangan dengan System Image akan lebih mumpuni. Hardisk akan diformat ulang secara otomatis dan diisi dengan system persis sama sebelumnya. 
+
+Jika menggunakan SSD waktunya singkat hanya sekitar 10 menit.<br>
+Berikut saya jelaskan caranya.
 
 ====Theory====
+
 * [[Restore Windows to a new Hard Drive with a Larger Space|https://www.ubackup.com/windows-10/restore-windows-10-image-to-new-hard-drive-4348.amp.html]]
 
 [[https://user-images.githubusercontent.com/36441664/122631611-fec83d00-d0f6-11eb-84b6-47ac591ab340.png]]
 [[https://user-images.githubusercontent.com/36441664/121504779-78cc3800-ca0c-11eb-8389-bf5f85642352.png]]
 [[https://user-images.githubusercontent.com/36441664/121501573-8e8c2e00-ca09-11eb-9f0a-ecbd2b80eb54.png]]
-[[https://user-images.githubusercontent.com/36441664/121505948-79b19980-ca0d-11eb-84fd-12a7db21a384.png]]
 
 ====Outline====
 

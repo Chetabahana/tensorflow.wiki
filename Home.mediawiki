@@ -319,7 +319,8 @@ print(sess.run(hello))
 
 ====Branching====
 
-* [[The minimum required Cuda capability is 3.5|https://stackoverflow.com/questions/33651810/the-minimum-required-cuda-capability-is-3-5]]
+* [[The minimum required CUDA compute capability is 3.5|https://stackoverflow.com/questions/33651810/the-minimum-required-cuda-capability-is-3-5]]
+* [[CUDA-Enabled GeForce and TITAN Products - Dekstop & Notebook|https://www.nvidia.com/object/geforce_family.html]]
 
 [[<img src=https://user-images.githubusercontent.com/36441664/121301398-51993c00-c922-11eb-8bdf-7ff0af98922e.png>|https://stackoverflow.com/questions/33651810/the-minimum-required-cuda-capability-is-3-5]]
 

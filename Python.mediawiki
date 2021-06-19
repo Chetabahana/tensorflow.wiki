@@ -317,6 +317,7 @@ y_output = W * x + b
 [[<img src=https://user-images.githubusercontent.com/36441664/121987379-927dce80-cdc2-11eb-9161-479a7be04628.png>|https://www.tensorflow.org/tutorials?hl=el]]
 
 [[<img src=https://user-images.githubusercontent.com/36441664/122657102-94f97300-d18a-11eb-8033-5ae2b4384ca1.png>|https://www.tensorflow.org/guide/tensor]]
+[[https://user-images.githubusercontent.com/36441664/122657453-dc353300-d18d-11eb-9b75-a57677281763.png]]
 
 ===Logics===
 * [[Introduction to Tensors|https://www.tensorflow.org/guide/tensor]]
@@ -351,6 +352,7 @@ tf.Tensor(
 ```
 
 [[https://user-images.githubusercontent.com/36441664/122657100-92971900-d18a-11eb-8282-1435c98744cc.png]]
+[[https://user-images.githubusercontent.com/36441664/122657363-194cf580-d18d-11eb-9de5-4f31c78e1410.png]]
 
 ====Umum====
 [[https://user-images.githubusercontent.com/36441664/122629743-77c09800-d0e9-11eb-8422-09657d175a6e.png]]

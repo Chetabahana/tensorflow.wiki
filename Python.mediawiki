@@ -393,8 +393,6 @@ tf.Tensor(
  [5. 6.]], shape=(3, 2), dtype=float16)
 ```
 
-====Khusus====
-
 [[https://user-images.githubusercontent.com/36441664/122629646-d20d2900-d0e8-11eb-95fe-71246185443d.png]]
 
 [[https://user-images.githubusercontent.com/36441664/122629644-ccafde80-d0e8-11eb-8442-cbc55f987dd3.png]]
@@ -426,7 +424,8 @@ tf.Tensor(
   [25 26 27 28 29]]], shape=(3, 2, 5), dtype=int32)
 ```
 
-===System===
+====Khusus====
+
 ```py
 import tensorflow as tf
 #tf.compat.v1.disable_v2_behavior()
@@ -449,6 +448,11 @@ print(y_train, "\n")
 ```
 
 [[https://user-images.githubusercontent.com/36441664/122657988-8020dd80-d192-11eb-85c1-9ef176cc555c.png]]
+
+===System===
+* [[Introduction to Variables|https://www.tensorflow.org/guide/variable]]
+
+[[<img src=https://user-images.githubusercontent.com/36441664/122658188-82843700-d194-11eb-82f2-3abdd9bffcf8.png>|https://www.tensorflow.org/guide/variable]]
 
 ====Filosofi====
 ====Analogi====

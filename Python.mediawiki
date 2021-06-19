@@ -317,8 +317,8 @@ y_output = W * x + b
 [[<img src=https://user-images.githubusercontent.com/36441664/121987379-927dce80-cdc2-11eb-9161-479a7be04628.png>|https://www.tensorflow.org/tutorials?hl=el]]
 
 ===Logics===
-* [[Training & evaluation with the built-in methods|https://keras.io/guides/training_with_built_in_methods/]]
-* [[How to test the dataset if model was created on training dataset?|https://www.researchgate.net/post/How_to_test_the_dataset_if_model_was_created_on_training_dataset]]
+* [[Build TensorFlow input pipelines - float32|https://www.tensorflow.org/guide/data]]
+
 
 ====Umum====
 ====Khusus====
@@ -328,6 +328,9 @@ y_output = W * x + b
 ===Pattern===
 ====Outlook====
 ====Scheme====
+
+* [[Training & evaluation with the built-in methods|https://keras.io/guides/training_with_built_in_methods/]]
+* [[How to test the dataset if model was created on training dataset?|https://www.researchgate.net/post/How_to_test_the_dataset_if_model_was_created_on_training_dataset]]
 
 ==Realisasi==
 ===Korelasi===

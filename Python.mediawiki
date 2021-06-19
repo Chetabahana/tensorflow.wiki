@@ -320,6 +320,31 @@ y_output = W * x + b
 * [[Introduction to Tensors|https://www.tensorflow.org/guide/tensor]]
 * [[Build TensorFlow input pipelines - float32|https://www.tensorflow.org/guide/data]]
 
+```py
+a = tf.constant([[1, 2],
+                 [3, 4]])
+b = tf.constant([[1, 1],
+                 [1, 1]]) # Could have also said `tf.ones([2,2])`
+
+print(a + b, "\n") # element-wise addition
+print(a * b, "\n") # element-wise multiplication
+print(a @ b, "\n") # matrix multiplication
+
+# Output:
+tf.Tensor(
+[[2 3]
+ [4 5]], shape=(2, 2), dtype=int32) 
+
+tf.Tensor(
+[[1 2]
+ [3 4]], shape=(2, 2), dtype=int32) 
+
+tf.Tensor(
+[[3 3]
+ [7 7]], shape=(2, 2), dtype=int32)
+```
+
+
 
 ====Umum====
 [[https://user-images.githubusercontent.com/36441664/122629743-77c09800-d0e9-11eb-8422-09657d175a6e.png]]
@@ -394,31 +419,6 @@ tf.Tensor(
 ```
 
 ===System===
-
-```py
-a = tf.constant([[1, 2],
-                 [3, 4]])
-b = tf.constant([[1, 1],
-                 [1, 1]]) # Could have also said `tf.ones([2,2])`
-
-print(a + b, "\n") # element-wise addition
-print(a * b, "\n") # element-wise multiplication
-print(a @ b, "\n") # matrix multiplication
-
-# Output:
-tf.Tensor(
-[[2 3]
- [4 5]], shape=(2, 2), dtype=int32) 
-
-tf.Tensor(
-[[1 2]
- [3 4]], shape=(2, 2), dtype=int32) 
-
-tf.Tensor(
-[[3 3]
- [7 7]], shape=(2, 2), dtype=int32)
-```
-
 
 ====Filosofi====
 ====Analogi====

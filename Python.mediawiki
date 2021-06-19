@@ -323,7 +323,27 @@ y_output = W * x + b
 
 ====Umum====
 [[https://user-images.githubusercontent.com/36441664/122629743-77c09800-d0e9-11eb-8422-09657d175a6e.png]]
+
+```py
+# This will be an int32 tensor by default; see "dtypes" below.
+rank_0_tensor = tf.constant(4)
+print(rank_0_tensor)
+
+# Output:
+tf.Tensor(4, shape=(), dtype=int32)
+```
+
 [[https://user-images.githubusercontent.com/36441664/122629558-09c7a100-d0e8-11eb-992d-f844431d6bb0.png]]
+
+```py
+# Let's make this a float tensor.
+rank_1_tensor = tf.constant([2.0, 3.0, 4.0])
+print(rank_1_tensor)
+
+# Output:
+tf.Tensor([2. 3. 4.], shape=(3,), dtype=float32)
+```
+
 [[https://user-images.githubusercontent.com/36441664/122629637-bdc92c00-d0e8-11eb-81e2-32245fe3e4da.png]]
 
 ====Khusus====

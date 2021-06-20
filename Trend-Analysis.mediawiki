@@ -109,6 +109,13 @@ print(f"Prediction: {prediction}")
 ====Basis====
 * [[No module named 'numpy.core'; 'numpy' is not a package|https://stackoverflow.com/a/65155403/4058484]]
 
+'''dos
+$ conda info --envs
+$ conda.bat activate tf250
+(tf250)$ pip unistall numpy
+(tf250)$ conda install numpy=1.19.2
+```
+
 [[https://user-images.githubusercontent.com/36441664/122678407-f19f7100-d210-11eb-8e48-a63cfe3fc0cf.png]]
 [[https://user-images.githubusercontent.com/36441664/122678236-19daa000-d210-11eb-992e-430434684d2c.png]]
 [[https://user-images.githubusercontent.com/36441664/122678266-3ecf1300-d210-11eb-96fa-ea4e5477b8dd.png]]

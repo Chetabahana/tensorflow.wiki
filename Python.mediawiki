@@ -531,8 +531,8 @@ b = tf.Variable(tf.zeros(shape=(2)), name="b")
 def forward(x):
   return W * x + b
 
-out_a = forward([1,0])
-print(out_a)
+out_b = forward([0,1])
+print(out_b)
 ```
 
 ===Korelasi===

@@ -1,6 +1,6 @@
 ==Skema==
 
-[[<img src=https://user-images.githubusercontent.com/36441664/122680770-13055a80-d21b-11eb-8563-00add025d8b7.png>|https://colab.research.google.com/drive/1r40Y8n83st1GhBBfT8QmqdMhEPUF-61D#scrollTo=Tce3stUlHN0L]]
+[[<img src=https://user-images.githubusercontent.com/36441664/122681816-5f06ce00-d220-11eb-97b3-c174ece628d3.png>|https://colab.research.google.com/drive/1r40Y8n83st1GhBBfT8QmqdMhEPUF-61D#scrollTo=Tce3stUlHN0L]]
 
 ===Pola===
 * [[plot is not defined - Stack Overflow|https://stackoverflow.com/questions/9532903/plot-is-not-defined]]
@@ -85,10 +85,9 @@ predicted_prices = model.predict(x_test)
 predicted_prices = scaler.inverse_transform(predicted_prices)
 
 # Plot The Test Predictions
-plot.plot(actual_prices, color="black", label=f"Actual {company} Price")
-plot.plot(predicted_prices, color="green", label=f"Predicted {company} Price")
+plt.plot(actual_prices, color="black", label=f"Actual {company} Price")
+plt.plot(predicted_prices, color="green", label=f"Predicted {company} Price")
 plt.title(f"{company} Share Price")
-plt.plot([1,2,3,4])
 plt.xlabel('Time')
 plt.ylabel(f"{company} Share Price")
 plt.legend()
@@ -103,6 +102,8 @@ prediction = model.predict(real_data)
 prediction = scaler.inverse_transform(prediction)
 print(f"Prediction: {prediction}")
 ```
+
+[[https://user-images.githubusercontent.com/36441664/122680770-13055a80-d21b-11eb-8563-00add025d8b7.png]]
 
 [[https://user-images.githubusercontent.com/36441664/122673310-04f31200-d1fa-11eb-9906-bb40e210f2da.png]]
 

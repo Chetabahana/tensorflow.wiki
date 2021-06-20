@@ -476,10 +476,10 @@ y_output = W * x + b
 
 [[https://user-images.githubusercontent.com/36441664/122658766-40122880-d19b-11eb-9f04-1acb96c9c7b4.png]]
 [[https://user-images.githubusercontent.com/36441664/122658765-3f799200-d19b-11eb-8ec8-8adaf3117b0a.png]]
-[[https://user-images.githubusercontent.com/36441664/122658776-61731480-d19b-11eb-9a8a-f625b1054ed0.png]]
-[[https://user-images.githubusercontent.com/36441664/122658943-cd09b180-d19c-11eb-9b16-ceb307ac2fee.png]]
-
 ====Analogi====
+[[https://user-images.githubusercontent.com/36441664/122658776-61731480-d19b-11eb-9a8a-f625b1054ed0.png]]
+[[https://user-images.githubusercontent.com/36441664/122660838-c3894500-d1ae-11eb-9230-8c5701d50cc5.png]]
+
 ===Pattern===
 * [[Aafter_converting: There's no usage of sessions or placeholders|https://www.tensorflow.org/guide/migrate#after_converting]]
 

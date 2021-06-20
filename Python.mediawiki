@@ -573,6 +573,8 @@ y_output =  Tensor("add:0", dtype=float32)
 maka di tf2 yang kita jadikan rujukan adalah float32_ref yaitu W dan b
 
 ```
+import tensorflow as tf
+
 # Formula
 # y = Wx + b
 

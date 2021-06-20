@@ -452,6 +452,13 @@ print(y_train, "\n")
 ===System===
 * [[Introduction to Variables|https://www.tensorflow.org/guide/variable]]
 
+```py
+# Graph construction
+# W and b are variables that our model will change
+W = tf.Variable(initial_value=[1.0], dtype=tf.float32)
+b = tf.Variable(initial_value=[1.0], dtype=tf.float32)
+```
+
 [[<img src=https://user-images.githubusercontent.com/36441664/122658188-82843700-d194-11eb-82f2-3abdd9bffcf8.png>|https://www.tensorflow.org/guide/variable]]
 
 ====Filosofi====

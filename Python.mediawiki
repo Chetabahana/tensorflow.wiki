@@ -464,6 +464,16 @@ b = tf.Variable(initial_value=[1.0], dtype=tf.float32)
 [[https://user-images.githubusercontent.com/36441664/122658496-3affaa00-d198-11eb-9e9a-64c12b82f99c.png]]
 
 ====Filosofi====
+```py
+
+#x is an input placeholder and y is a placeholder used to tell model what correct answers are
+x = tf.compat.v1.placeholder(dtype=tf.float32)
+y_input = tf.compat.v1.placeholder(dtype=tf.float32)
+
+# y_output is the formula we are trying to follow to produce an output given input from x
+y_output = W * x + b
+```
+
 ====Analogi====
 ===Pattern===
 ====Outlook====

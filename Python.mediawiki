@@ -484,14 +484,6 @@ y_output = W * x + b
 
 [[<img src=https://user-images.githubusercontent.com/36441664/122659841-098ddb00-d1a6-11eb-8f43-051c4a27854c.png>|https://www.tensorflow.org/guide/migrate#after_converting]]
 
-===Pattern===
-====Outlook====
-====Scheme====
-
-==Realisasi==
-* [[Training & evaluation with the built-in methods|https://keras.io/guides/training_with_built_in_methods/]]
-* [[How to test the dataset if model was created on training dataset?|https://www.researchgate.net/post/How_to_test_the_dataset_if_model_was_created_on_training_dataset]]
-
 ```
 import tensorflow.compat.v1 as tf
 tf.disable_v2_behavior()
@@ -534,6 +526,14 @@ def forward(x):
 y_output = forward([0,1])
 print(y_output)
 ```
+
+===Pattern===
+====Outlook====
+====Scheme====
+
+==Realisasi==
+* [[Training & evaluation with the built-in methods|https://keras.io/guides/training_with_built_in_methods/]]
+* [[How to test the dataset if model was created on training dataset?|https://www.researchgate.net/post/How_to_test_the_dataset_if_model_was_created_on_training_dataset]]
 
 ===Korelasi===
 ====Grounds====

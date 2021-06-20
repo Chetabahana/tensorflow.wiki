@@ -616,6 +616,18 @@ print("y_output = ", y_output)
 
 [[https://user-images.githubusercontent.com/36441664/122662778-f25be700-d1bf-11eb-977b-be27818dabfc.png]]
 
+After converting<br>
+In the converted code:
+
+# The variables are local Python objects.
+## x_train
+## y_train
+# The forward function still defines the calculation.
+# The Session.run call is replaced with a call to forward.
+# The optional tf.function decorator can be added for performance.
+# The regularizations are calculated manually, without referring to any global collection.
+# There's no usage of sessions or placeholders.
+
 ====Scheme====
 
 ==Realisasi==

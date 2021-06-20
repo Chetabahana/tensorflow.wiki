@@ -1,7 +1,6 @@
 ==Skema==
 
 ===Pola===
-* [[Python 3 Microsoft Visual C++ 14.0 is required|https://www.scivision.dev/python-windows-visual-c-14-required/]]
 * [[No module named 'numpy.core'; 'numpy' is not a package|https://stackoverflow.com/a/65155403/4058484]]
 
 ```py
@@ -114,9 +113,9 @@ print(f"Prediction: {prediction}")
 [[https://user-images.githubusercontent.com/36441664/122678203-f44d9680-d20f-11eb-8adc-29f431275046.png]]
 
 ====Frame====
-* [[|]]
+* [[Python 3 Microsoft Visual C++ 14.0 is required|https://www.scivision.dev/python-windows-visual-c-14-required/]]
 
-[[]]
+[[https://user-images.githubusercontent.com/36441664/122679189-2234da00-d214-11eb-8757-8522feb550da.png]]
 [[]]
 [[]]
 [[]]

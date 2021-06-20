@@ -638,6 +638,10 @@ In the converted code:
 ## tidak perlu lagi define <code>x =  Tensor("Placeholder:0", dtype=float32)</code>
 ## tidak perlu juga define <code>y_input =  Tensor("Placeholder_1:0", dtype=float32)</code>
 
+
+Silahkan cek Running Code di '''[[Google Lab|https://colab.research.google.com/github/tensorflow/docs/blob/master/site/en/guide/migrate.ipynb]]''':
+[[https://user-images.githubusercontent.com/36441664/122663491-1c63d800-d1c5-11eb-984c-a2a77fd6227f.png]]
+```
 ==Realisasi==
 * [[Training & evaluation with the built-in methods|https://keras.io/guides/training_with_built_in_methods/]]
 * [[How to test the dataset if model was created on training dataset?|https://www.researchgate.net/post/How_to_test_the_dataset_if_model_was_created_on_training_dataset]]

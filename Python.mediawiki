@@ -644,8 +644,8 @@ In the converted code:
 
 Silahkan cek Running Code di '''[[Google Lab|https://colab.research.google.com/drive/1lZd2NOyP__k3CtZqY1feU4stEd6Z1o5S#scrollTo=lXEZoLMP2cWJ&line=1&uniqifier=1]]''':
 
-[[https://user-images.githubusercontent.com/36441664/122663491-1c63d800-d1c5-11eb-984c-a2a77fd6227f.png]]
-```
+[[<img sec=https://user-images.githubusercontent.com/36441664/122663491-1c63d800-d1c5-11eb-984c-a2a77fd6227f.png>|https://colab.research.google.com/drive/1lZd2NOyP__k3CtZqY1feU4stEd6Z1o5S#scrollTo=lXEZoLMP2cWJ&line=1&uniqifier=1]]
+
 ==Realisasi==
 * [[Training & evaluation with the built-in methods|https://keras.io/guides/training_with_built_in_methods/]]
 * [[How to test the dataset if model was created on training dataset?|https://www.researchgate.net/post/How_to_test_the_dataset_if_model_was_created_on_training_dataset]]

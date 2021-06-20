@@ -461,6 +461,8 @@ b = tf.Variable(initial_value=[1.0], dtype=tf.float32)
 
 [[<img src=https://user-images.githubusercontent.com/36441664/122658188-82843700-d194-11eb-82f2-3abdd9bffcf8.png>|https://www.tensorflow.org/guide/variable]]
 
+[[https://user-images.githubusercontent.com/36441664/122658496-3affaa00-d198-11eb-9e9a-64c12b82f99c.png]]
+
 ====Filosofi====
 ====Analogi====
 ===Pattern===
@@ -470,7 +472,6 @@ b = tf.Variable(initial_value=[1.0], dtype=tf.float32)
 ==Realisasi==
 * [[Training & evaluation with the built-in methods|https://keras.io/guides/training_with_built_in_methods/]]
 * [[How to test the dataset if model was created on training dataset?|https://www.researchgate.net/post/How_to_test_the_dataset_if_model_was_created_on_training_dataset]]
-
 ===Korelasi===
 ====Grounds====
 ====Diagram====

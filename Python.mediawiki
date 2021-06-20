@@ -622,9 +622,9 @@ After converting<br>
 In the converted code:
 
 # The variables are local Python objects.
-## x_train = tf.Tensor([1. 2. 3. 4.], shape=(4,), dtype=float32)
-## y_train = tf.Tensor([-1. -2. -3. -4.], shape=(4,), dtype=float32)
-## y_output = tf.Tensor([1. 1. 1. 1.], shape=(4,), dtype=float32)
+## <code>x_train = tf.Tensor([1. 2. 3. 4.], shape=(4,), dtype=float32)</code>
+## <code>y_train = tf.Tensor([-1. -2. -3. -4.], shape=(4,), dtype=float32)</code>
+## <code>y_output = tf.Tensor([1. 1. 1. 1.], shape=(4,), dtype=float32)</code>
 # The forward function still defines the calculation.
 ## menancapkan posisi x siap ditempat 
 ## menggantikan fungsi y_input secara otomatis
@@ -635,8 +635,8 @@ In the converted code:
 # The regularizations are calculated manually, without referring to any global collection.
 ## ditto
 # There's no usage of sessions or placeholders.
-## tidak perlu lagi define x =  Tensor("Placeholder:0", dtype=float32)
-## tidak perlu juga define y_input =  Tensor("Placeholder_1:0", dtype=float32) 
+## tidak perlu lagi define <code>x =  Tensor("Placeholder:0", dtype=float32)</code>
+## tidak perlu juga define <code>y_input =  Tensor("Placeholder_1:0", dtype=float32)</code>
 
 ==Realisasi==
 * [[Training & evaluation with the built-in methods|https://keras.io/guides/training_with_built_in_methods/]]

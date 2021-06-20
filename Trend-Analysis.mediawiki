@@ -104,7 +104,7 @@ prediction = scaler.inverse_transform(prediction)
 print(f"Prediction: {prediction}")
 ```
 
-[[<img src=https://user-images.githubusercontent.com/36441664/122680770-13055a80-d21b-11eb-8563-00add025d8b7.png>|https://colab.research.google.com/drive/1r40Y8n83st1GhBBfT8QmqdMhEPUF-61D#scrollTo=Tce3stUlHN0L]]
+[[<img src=https://user-images.githubusercontent.com/36441664/122686845-98016b80-d23d-11eb-9ef5-e4124b99a2df.png>|https://colab.research.google.com/drive/1r40Y8n83st1GhBBfT8QmqdMhEPUF-61D#scrollTo=Tce3stUlHN0L]]
 
 ====Basis====
 * [[No module named 'numpy.core'; 'numpy' is not a package|https://stackoverflow.com/a/65155403/4058484]]

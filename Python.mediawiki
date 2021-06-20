@@ -642,9 +642,9 @@ In the converted code:
 
 [[https://user-images.githubusercontent.com/36441664/122663751-ed4e6600-d1c6-11eb-9cb4-c79bcc395944.png]]
 
-Silahkan cek Running Code di '''[[Google Lab|https://colab.research.google.com/drive/1lZd2NOyP__k3CtZqY1feU4stEd6Z1o5S#scrollTo=lXEZoLMP2cWJ&line=17&uniqifier=1]]''':
+Silahkan cek Running Code di '''[[Google Lab|https://colab.research.google.com/drive/1lZd2NOyP__k3CtZqY1feU4stEd6Z1o5S#scrollTo=YmE96A_1jZTg&line=1&uniqifier=1]]''':
 
-[[<img src=https://user-images.githubusercontent.com/36441664/122663491-1c63d800-d1c5-11eb-984c-a2a77fd6227f.png>|https://colab.research.google.com/drive/1lZd2NOyP__k3CtZqY1feU4stEd6Z1o5S#scrollTo=lXEZoLMP2cWJ&line=1&uniqifier=1]]
+[[<img src=https://user-images.githubusercontent.com/36441664/122663491-1c63d800-d1c5-11eb-984c-a2a77fd6227f.png>|https://colab.research.google.com/drive/1lZd2NOyP__k3CtZqY1feU4stEd6Z1o5S#scrollTo=YmE96A_1jZTg&line=1&uniqifier=1]]
 
 ==Realisasi==
 * [[Training & evaluation with the built-in methods|https://keras.io/guides/training_with_built_in_methods/]]

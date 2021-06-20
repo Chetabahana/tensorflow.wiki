@@ -616,6 +616,8 @@ print("y_output = ", y_output)
 
 [[https://user-images.githubusercontent.com/36441664/122662778-f25be700-d1bf-11eb-977b-be27818dabfc.png]]
 
+====Scheme====
+
 After converting<br>
 In the converted code:
 
@@ -628,7 +630,6 @@ In the converted code:
 # The regularizations are calculated manually, without referring to any global collection.
 # There's no usage of sessions or placeholders.
 
-====Scheme====
 
 ==Realisasi==
 * [[Training & evaluation with the built-in methods|https://keras.io/guides/training_with_built_in_methods/]]

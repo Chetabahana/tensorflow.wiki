@@ -108,10 +108,43 @@ print(f"Prediction: {prediction}")
 * [[Microsoft C++ Build Tools|https://visualstudio.microsoft.com/visual-cpp-build-tools/]]
 * [[Microsoft Visual C++ 14.0|https://answers.microsoft.com/en-us/windows/forum/windows_other-windows_install/microsoft-visual-c-140/6f0726e2-6c32-4719-9fe5-aa68b5ad8e6d]]
 
+[[]]
+[[]]
+[[]]
+[[]]
+
 ====Frame====
+* [[|]
+
+][[]]
+[[]]
+[[]]
+[[]]
+
 ===Form===
+* [[|]
+
+[[]]
+[[]]
+[[]]
+[[]]
+
 ====Shape====
+* [[|]
+
+[[]]
+[[]]
+[[]]
+[[]]
+
 ====Profile====
+* [[|]
+
+[[]]
+[[]]
+[[]]
+[[]]
+
 ===Node===
 ====Theory====
 ====Outline====

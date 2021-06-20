@@ -493,6 +493,9 @@ y_output = W * x + b
 * [[How to test the dataset if model was created on training dataset?|https://www.researchgate.net/post/How_to_test_the_dataset_if_model_was_created_on_training_dataset]]
 
 ```
+import tensorflow.compat.v1 as tf
+tf.disable_v2_behavior()
+
 # Formula
 # y = Wx + b
 
@@ -516,6 +519,11 @@ y_output = W * x + b
 ubah ke
 
 ```
+import tensorflow as tf
+
+# Formula
+# y = Wx + b
+
 W = tf.Variable(tf.ones(shape=(2,2)), name="W")
 b = tf.Variable(tf.zeros(shape=(2)), name="b")
 

@@ -575,7 +575,7 @@ b = tf.Variable(tf.ones(shape=(1,)), name="b")
 def forward(x):
   return W * x + b
 
-y_output = forward([0,1])
+y_output = forward(y_input)
 print(y_output)
 ```
 

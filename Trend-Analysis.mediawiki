@@ -4,7 +4,6 @@
 
 ===Pola===
 * [[plot is not defined - Stack Overflow|https://stackoverflow.com/questions/9532903/plot-is-not-defined]]
-* [[No module named 'numpy.core'; 'numpy' is not a package|https://stackoverflow.com/a/65155403/4058484]]
 
 ```py
 import numpy as np
@@ -108,9 +107,7 @@ print(f"Prediction: {prediction}")
 [[https://user-images.githubusercontent.com/36441664/122673310-04f31200-d1fa-11eb-9906-bb40e210f2da.png]]
 
 ====Basis====
-
-* [[Microsoft C++ Build Tools|https://visualstudio.microsoft.com/visual-cpp-build-tools/]]
-* [[Microsoft Visual C++ 14.0|https://answers.microsoft.com/en-us/windows/forum/windows_other-windows_install/microsoft-visual-c-140/6f0726e2-6c32-4719-9fe5-aa68b5ad8e6d]]
+* [[No module named 'numpy.core'; 'numpy' is not a package|https://stackoverflow.com/a/65155403/4058484]]
 
 [[https://user-images.githubusercontent.com/36441664/122678407-f19f7100-d210-11eb-8e48-a63cfe3fc0cf.png]]
 [[https://user-images.githubusercontent.com/36441664/122678236-19daa000-d210-11eb-992e-430434684d2c.png]]
@@ -126,7 +123,9 @@ print(f"Prediction: {prediction}")
 [[]]
 
 ===Form===
-* [[|]]
+* [[Microsoft C++ Build Tools|https://visualstudio.microsoft.com/visual-cpp-build-tools/]]
+* [[Microsoft Visual C++ 14.0|https://answers.microsoft.com/en-us/windows/forum/windows_other-windows_install/microsoft-visual-c-140/6f0726e2-6c32-4719-9fe5-aa68b5ad8e6d]]
+
 
 [[]]
 [[]]

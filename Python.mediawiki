@@ -476,8 +476,41 @@ y_output = W * x + b
 
 [[https://user-images.githubusercontent.com/36441664/122658766-40122880-d19b-11eb-9f04-1acb96c9c7b4.png]]
 [[https://user-images.githubusercontent.com/36441664/122658765-3f799200-d19b-11eb-8ec8-8adaf3117b0a.png]]
-====Analogi====
 [[https://user-images.githubusercontent.com/36441664/122658776-61731480-d19b-11eb-9a8a-f625b1054ed0.png]]
+====Analogi====
+```py
+
+# Formula
+# y = Wx + b
+
+# Training data, given x_train as inputs, we expect y_train as outputs
+x_train = [1.0, 2.0, 3.0, 4.0]
+y_train = [-1.0, -2.0, -3.0, -4.0]
+
+#x_train = tf.constant([1.0, 2.0, 3.0, 4.0])
+#y_train = tf.constant([-1.0, -2.0, -3.0, -4.0])
+
+print("x_train = ", x_train)
+print("y_train = ", y_train, "\n")
+
+# Graph construction
+# W and b are variables that our model will change
+W = tf.Variable(initial_value=[1.0], dtype=tf.float32)
+b = tf.Variable(initial_value=[1.0], dtype=tf.float32)
+
+#x is an input placeholder and y is a placeholder used to tell model what correct answers are
+x = tf.placeholder(dtype=tf.float32)
+print("\nx = ", x)
+print("W = ", W)
+print("b = ", b, "\n")
+
+y_input = tf.placeholder(dtype=tf.float32)
+print("y_input = ", y_input)
+
+# y_output is the formula we are trying to follow to produce an output given input from x
+y_output = W * x + b
+print("y_output = ", b)
+```
 [[https://user-images.githubusercontent.com/36441664/122660838-c3894500-d1ae-11eb-9230-8c5701d50cc5.png]]
 
 ===Pattern===

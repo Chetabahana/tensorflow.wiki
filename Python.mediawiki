@@ -523,6 +523,8 @@ print("y_output = ", y_output)
 
 [[<img src=https://user-images.githubusercontent.com/36441664/122659841-098ddb00-d1a6-11eb-8f43-051c4a27854c.png>|https://www.tensorflow.org/guide/migrate#after_converting]]
 
+====Outlook====
+
 ```
 import tensorflow.compat.v1 as tf
 tf.disable_v2_behavior()
@@ -582,7 +584,6 @@ y_output = forward(y_input)
 print(y_output)
 ```
 
-====Outlook====
 ====Scheme====
 
 ==Realisasi==

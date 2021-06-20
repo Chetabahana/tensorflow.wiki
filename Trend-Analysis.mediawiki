@@ -2,7 +2,7 @@
 
 ===Pola===
 * [[Python 3 Microsoft Visual C++ 14.0 is required|https://www.scivision.dev/python-windows-visual-c-14-required/]]
-* [[[[No module named 'numpy.core'; 'numpy' is not a package|https://stackoverflow.com/a/65155403/4058484]]
+* [[No module named 'numpy.core'; 'numpy' is not a package|https://stackoverflow.com/a/65155403/4058484]]
 
 ```py
 import numpy as np

@@ -114,15 +114,15 @@ print(f"Prediction: {prediction}")
 [[]]
 
 ====Frame====
-* [[|]
+* [[|]]
 
-][[]]
+[[]]
 [[]]
 [[]]
 [[]]
 
 ===Form===
-* [[|]
+* [[|]]
 
 [[]]
 [[]]
@@ -130,7 +130,7 @@ print(f"Prediction: {prediction}")
 [[]]
 
 ====Shape====
-* [[|]
+* [[|]]
 
 [[]]
 [[]]
@@ -138,7 +138,7 @@ print(f"Prediction: {prediction}")
 [[]]
 
 ====Profile====
-* [[|]
+* [[|]]
 
 [[]]
 [[]]

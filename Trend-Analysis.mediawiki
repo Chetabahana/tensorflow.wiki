@@ -118,7 +118,7 @@ $ conda.bat activate tf250
 (tf250)$ conda install numpy=1.19.2
 (tf250)$ conda install pandas
 (tf250)$ conda install pandas_datareader
-(tf250)$ conda install install sklearn
+(tf250)$ conda install sklearn
 (tf250)$ conda deactivate
 $ exit
 ```

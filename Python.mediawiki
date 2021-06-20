@@ -624,12 +624,16 @@ In the converted code:
 # The variables are local Python objects.
 ## x_train
 ## y_train
+## y_output
 # The forward function still defines the calculation.
+## menancapkan x secara explisit 
+## menggantikan fungsi y_input 
 # The Session.run call is replaced with a call to forward.
 # The optional tf.function decorator can be added for performance.
 # The regularizations are calculated manually, without referring to any global collection.
 # There's no usage of sessions or placeholders.
-
+## tidak perlu define x =  Tensor("Placeholder:0", dtype=float32)
+## tidak perlu define y_input =  Tensor("Placeholder_1:0", dtype=float32) 
 
 ==Realisasi==
 * [[Training & evaluation with the built-in methods|https://keras.io/guides/training_with_built_in_methods/]]

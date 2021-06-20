@@ -118,7 +118,7 @@ $ conda.bat activate tf250
 (tf250)$ conda install pandas_datareader
 (tf250)$ conda install install sklearn
 (tf250)$ conda deactivate
-$ 
+$ exit
 ```
 
 [[https://user-images.githubusercontent.com/36441664/122685418-6f757380-d235-11eb-90b0-e433749c81af.png]]

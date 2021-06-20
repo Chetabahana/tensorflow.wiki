@@ -1,3 +1,7 @@
+==Skema==
+
+===Pola===
+
 ```py
 import numpy as np
 import matplotlib.pyplot as plt
@@ -94,3 +98,37 @@ prediction = model.predict(real_data)
 prediction = scaler.inverse_transform(prediction)
 print(f"Prediction: {prediction}")
 ```
+
+====Basis====
+====Frame====
+===Form===
+====Shape====
+====Profile====
+===Node===
+====Theory====
+====Outline====
+
+==Konsep==
+===Logics===
+====Umum====
+====Khusus====
+===System===
+====Filosofi====
+====Analogi====
+===Pattern===
+====Outlook====
+====Scheme====
+
+==Realisasi==
+===Korelasi===
+====Grounds====
+====Diagram====
+===Template===
+====Package====
+====Updating====
+===Delivery===
+====Branching====
+
+====Manuscript====
+==''Referensi''==
+

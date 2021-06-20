@@ -560,7 +560,7 @@ W * x =  Tensor("mul_1:0", dtype=float32)
 y_output =  Tensor("add:0", dtype=float32)
 ```
 
-maka di tf2 yang kita jadikan rujukan adalah float32_ref
+maka di tf2 yang kita jadikan rujukan adalah float32_ref yaiyu W dan b
 
 ```
 import tensorflow as tf

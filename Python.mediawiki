@@ -478,7 +478,10 @@ y_output = W * x + b
 [[https://user-images.githubusercontent.com/36441664/122658765-3f799200-d19b-11eb-8ec8-8adaf3117b0a.png]]
 [[https://user-images.githubusercontent.com/36441664/122658776-61731480-d19b-11eb-9a8a-f625b1054ed0.png]]
 ====Analogi====
+
 ```py
+import tensorflow.compat.v1 as tf
+tf.disable_v2_behavior()
 
 # Formula
 # y = Wx + b

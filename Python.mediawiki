@@ -622,12 +622,12 @@ After converting<br>
 In the converted code:
 
 # The variables are local Python objects.
-## x_train
-## y_train
-## y_output
+## x_train = tf.Tensor([1. 2. 3. 4.], shape=(4,), dtype=float32)
+## y_train = tf.Tensor([-1. -2. -3. -4.], shape=(4,), dtype=float32)
+## y_output = tf.Tensor([1. 1. 1. 1.], shape=(4,), dtype=float32)
 # The forward function still defines the calculation.
-## menancapkan x secara explisit 
-## menggantikan fungsi y_input 
+## menancapkan posisi x siap ditempat 
+## menggantikan fungsi y_input secara otomatis
 # The Session.run call is replaced with a call to forward.
 ## akan dibahas di sesi berikut
 # The optional tf.function decorator can be added for performance.

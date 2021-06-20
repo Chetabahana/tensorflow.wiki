@@ -491,6 +491,42 @@ y_output = W * x + b
 ==Realisasi==
 * [[Training & evaluation with the built-in methods|https://keras.io/guides/training_with_built_in_methods/]]
 * [[How to test the dataset if model was created on training dataset?|https://www.researchgate.net/post/How_to_test_the_dataset_if_model_was_created_on_training_dataset]]
+
+```
+# Formula
+# y = Wx + b
+
+# Training data, given x_train as inputs, we expect y_train as outputs
+x_train = [1.0, 2.0, 3.0, 4.0]
+y_train = [-1.0, -2.0, -3.0, -4.0]
+
+# Graph construction
+# W and b are variables that our model will change
+W = tf.Variable(initial_value=[1.0], dtype=tf.float32)
+b = tf.Variable(initial_value=[1.0], dtype=tf.float32)
+
+# x is an input placeholder and y is a placeholder used to tell model what correct answers are
+x = tf.compat.v1.placeholder(dtype=tf.float32)
+y_input = tf.compat.v1.placeholder(dtype=tf.float32)
+
+# y_output is the formula we are trying to follow to produce an output given input from x
+y_output = W * x + b
+```
+
+ubah ke
+
+```
+W = tf.Variable(tf.ones(shape=(2,2)), name="W")
+b = tf.Variable(tf.zeros(shape=(2)), name="b")
+
+@tf.function
+def forward(x):
+  return W * x + b
+
+out_a = forward([1,0])
+print(out_a)
+```
+
 ===Korelasi===
 ====Grounds====
 ====Diagram====

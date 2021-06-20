@@ -3,7 +3,15 @@
 
 ===Pola===
 
-====Basis====
+=* [[Python 3 Microsoft Visual C++ 14.0 is required|https://www.scivision.dev/python-windows-visual-c-14-required/]]
+* [[Microsoft C++ Build Tools|https://visualstudio.microsoft.com/visual-cpp-build-tools/]]
+* [[Microsoft Visual C++ 14.0|https://answers.microsoft.com/en-us/windows/forum/windows_other-windows_install/microsoft-visual-c-140/6f0726e2-6c32-4719-9fe5-aa68b5ad8e6d]]
+
+[[https://user-images.githubusercontent.com/36441664/122679189-2234da00-d214-11eb-8757-8522feb550da.png]]
+[[https://user-images.githubusercontent.com/36441664/122679651-eb5fc380-d215-11eb-974b-e2f6cfdbd888.png]]
+[[https://user-images.githubusercontent.com/36441664/122678203-f44d9680-d20f-11eb-8adc-29f431275046.png]]
+
+===Basis====
 ====Frame====
 ===Form===
 ====Shape====

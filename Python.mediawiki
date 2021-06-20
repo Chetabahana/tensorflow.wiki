@@ -514,7 +514,7 @@ print("y_input = ", y_input)
 y_output = W * x + b
 print("y_output = ", b)
 ```
-[[https://user-images.githubusercontent.com/36441664/122660838-c3894500-d1ae-11eb-9230-8c5701d50cc5.png]]
+[[https://user-images.githubusercontent.com/36441664/122661309-1a911900-d1b3-11eb-9b6f-c86c92674e96.png]]
 
 ===Pattern===
 * [[Aafter_converting: There's no usage of sessions or placeholders|https://www.tensorflow.org/guide/migrate#after_converting]]

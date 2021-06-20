@@ -568,8 +568,8 @@ import tensorflow as tf
 # Formula
 # y = Wx + b
 
-W = tf.Variable(tf.ones(shape=(2,2)), name="W")
-b = tf.Variable(tf.zeros(shape=(2)), name="b")
+W = tf.Variable(tf.zeros(shape=(1,)), name="W")
+b = tf.Variable(tf.ones(shape=(1,)), name="b")
 
 @tf.function
 def forward(x):

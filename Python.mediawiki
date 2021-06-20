@@ -480,6 +480,10 @@ y_output = W * x + b
 [[https://user-images.githubusercontent.com/36441664/122658943-cd09b180-d19c-11eb-9b16-ceb307ac2fee.png]]
 
 ====Analogi====
+* [[Aafter_converting: There's no usage of sessions or placeholders|https://www.tensorflow.org/guide/migrate#after_converting]]
+
+[[<img src=https://user-images.githubusercontent.com/36441664/122659841-098ddb00-d1a6-11eb-8f43-051c4a27854c.png>|https://www.tensorflow.org/guide/migrate#after_converting]]
+
 ===Pattern===
 ====Outlook====
 ====Scheme====

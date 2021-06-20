@@ -99,6 +99,8 @@ prediction = scaler.inverse_transform(prediction)
 print(f"Prediction: {prediction}")
 ```
 
+[[https://user-images.githubusercontent.com/36441664/122673310-04f31200-d1fa-11eb-9906-bb40e210f2da.png]]
+
 ====Basis====
 ====Frame====
 ===Form===

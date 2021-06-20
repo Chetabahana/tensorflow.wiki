@@ -578,18 +578,17 @@ import tensorflow as tf
 # Formula
 # y = Wx + b
 
+# Training data, given x_train as inputs, we expect y_train as outputs
 x_train = tf.constant([1.0, 2.0, 3.0, 4.0])
 y_train = tf.constant([-1.0, -2.0, -3.0, -4.0])
 
+# Graph construction
+# W and b are variables that our model will change
 W = tf.Variable(tf.zeros(shape=(1,)), name="W")
 b = tf.Variable(tf.ones(shape=(1,)), name="b")
 
-@tf.function
-def forward(x):
-  return W * x + b
-
-y_output = forward(y_input)
-print(y_output)
+# y_output is the formula we are trying to follow to produce an output given input from x
+y_output = W * x + b
 ```
 
 ====Scheme====

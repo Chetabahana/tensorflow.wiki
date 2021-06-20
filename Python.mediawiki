@@ -547,7 +547,20 @@ y_input = tf.compat.v1.placeholder(dtype=tf.float32)
 y_output = W * x + b
 ```
 
-ubah ke
+hasil dari tf1
+
+```py
+x =  Tensor("Placeholder:0", dtype=float32)
+y_input =  Tensor("Placeholder_1:0", dtype=float32) 
+
+W =  <tf.Variable 'Variable:0' shape=(1,) dtype=float32_ref>
+b =  <tf.Variable 'Variable_1:0' shape=(1,) dtype=float32_ref> 
+
+W * x =  Tensor("mul_1:0", dtype=float32)
+y_output =  Tensor("add:0", dtype=float32)
+```
+
+maka di tf2 yang kita jadikan rujukan adalah float32_ref
 
 ```
 import tensorflow as tf

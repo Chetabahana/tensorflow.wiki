@@ -48,11 +48,11 @@ Supported NVIDIA GPUs: NVIDIA A10, A40, A100, T4, RTX 8000, RTX 6000, V100S, V10
 
 ====Shape====
 
-Jika Anda belum pasang Kaspersky dan AVG tune up sebaiknya pasang dan aktifkan kode instalnya karena untuk jalankan tensorflow kita perlu download sana sini, resiko nanti komputernya..
+Jika Anda belum pasang Kaspersky dan AVG tune up sebaiknya dipasang dan aktifkan karena untuk jalankan tensorflow kita perlu download sana sini, resiko nanti komputernya..
 
 [[https://user-images.githubusercontent.com/36441664/121519062-732a1e80-ca1b-11eb-9d0a-2a8bfddc2d36.png]]
 
-Untuk kode aktipin nya kita bisa beli di toko online seperti Tokopedia atau Shopee, itu kita bisa dapat harganya miring karena mereka share kodenya yang rame², tapi tidak masalah karena software bisa bekerja dengan baik. 
+Untuk kodenya kita bisa beli di toko online seperti Tokopedia atau Shopee, itu kita bisa dapat harganya miring karena mereka share kodenya yang rame², tapi tidak masalah karena software bisa bekerja dengan baik. 
 
 [[https://user-images.githubusercontent.com/36441664/121658383-7977d380-cacb-11eb-857f-fff342088e31.png]]
 

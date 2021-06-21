@@ -59,6 +59,9 @@ Untuk kode aktipin nya kita bisa beli di toko online seperti Tokopedia atau Shop
 Dibanding anti vitus yang lain, saya temukan Kaspersky bisa bekerja sama dengan Microsoft Defender, mereka bisa kerja bergantian tidak saling ganggu.
 
 [[https://user-images.githubusercontent.com/36441664/121519116-8341fe00-ca1b-11eb-9ecb-8c4a9905c13e.png]]
+
+Kaspersky juga bisa kita setel untuk update software, itu akan lebih aman karena dia akan periksa software nya dan install di komputer kita, kita tinggal duduk manis.
+
 [[https://user-images.githubusercontent.com/36441664/121607764-d1d2b500-ca7a-11eb-91af-a93e41be485a.png]]
 [[https://user-images.githubusercontent.com/36441664/121976249-a4a14200-cdad-11eb-9eea-c261e7478c2c.png]]
 

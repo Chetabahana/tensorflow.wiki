@@ -250,7 +250,6 @@ print(sess.run(hello))
 [[https://user-images.githubusercontent.com/36441664/121210547-f7f32c00-c8a5-11eb-87ec-c2215c460699.png]]
 [[https://user-images.githubusercontent.com/36441664/121210583-fcb7e000-c8a5-11eb-8829-d60508d28830.png]]
 
-
 ===Pattern===
 
 * [[Installing Cygwin and Starting the SSH Daemon|https://docs.oracle.com/cd/E24628_01/install.121/e22624/preinstall_req_cygwin_ssh.htm#EMBSC150]]
@@ -268,6 +267,7 @@ print(sess.run(hello))
 [[https://user-images.githubusercontent.com/36441664/122387048-a9761980-cf98-11eb-8630-1a6702e3e9b9.png]]
 
 ====Scheme====
+
 [[https://user-images.githubusercontent.com/36441664/122172702-380c6d00-ceab-11eb-8abe-f03a5d49026d.png]]
 [[https://user-images.githubusercontent.com/36441664/122337934-2ee1d580-cf69-11eb-89f6-8acd44b6b9b4.png]]
 [[https://user-images.githubusercontent.com/36441664/122171345-cda6fd00-cea9-11eb-847c-324a9fe4a220.png]]
@@ -286,9 +286,9 @@ Sekarang kita akan masuk ke instalasi Tensorflow menggunakan sistem python yang 
 
 Untuk itu saya sebaiknya jika Anda temukan masalah dengan system komputer maka sebaiknya lakukan ulang status komputer Anda dengan ''[[Home#Node|System Image]]''.
 
-Hal ini penting dilakukan Agar menyamakan status ke awal sebelum kita melakukan semua hal yang saya uraikan di atas guna menghindari konflik utamanya dengan dengan ''[[PyCharm|https://www.jetbrains.com/pycharm/]]'' yang akan kita pasang.
-
 [[https://user-images.githubusercontent.com/36441664/121213218-3e498a80-c8a8-11eb-88cf-f46bd349adfd.png]]
+
+Hal ini penting dilakukan Agar menyamakan status ke awal sebelum kita melakukan semua hal yang saya uraikan di atas guna menghindari konflik utamanya dengan dengan ''[[PyCharm|https://www.jetbrains.com/pycharm/]]'' yang akan kita pasang.
 
 ===Korelasi===
 

@@ -104,6 +104,7 @@ print(f"Prediction: {prediction}")
 
 [[<img src=https://user-images.githubusercontent.com/36441664/122681816-5f06ce00-d220-11eb-97b3-c174ece628d3.png>|https://colab.research.google.com/drive/1r40Y8n83st1GhBBfT8QmqdMhEPUF-61D#scrollTo=Tce3stUlHN0L]]
 [[https://user-images.githubusercontent.com/36441664/122708312-18e45580-d286-11eb-9f57-3569c2b8bb96.png]]
+[[https://user-images.githubusercontent.com/36441664/122711023-aa09fb00-d28b-11eb-8a92-5f44f75faa82.jpg]]
 
 ====Basis====
 

@@ -5,21 +5,20 @@
 ===Pola===
 
 * [[Python 3 Microsoft Visual C++ 14.0 is required|https://www.scivision.dev/python-windows-visual-c-14-required/]]
-* [[Microsoft C++ Build Tools|https://visualstudio.microsoft.com/visual-cpp-build-tools/]]
-* [[Microsoft Visual C++ 14.0|https://answers.microsoft.com/en-us/windows/forum/windows_other-windows_install/microsoft-visual-c-140/6f0726e2-6c32-4719-9fe5-aa68b5ad8e6d]]
 
 [[https://user-images.githubusercontent.com/36441664/122679189-2234da00-d214-11eb-8757-8522feb550da.png]]
 
 ====Basis====
 
+* [[Microsoft C++ Build Tools|https://visualstudio.microsoft.com/visual-cpp-build-tools/]]
+* [[Microsoft Visual C++ 14.0|https://answers.microsoft.com/en-us/windows/forum/windows_other-windows_install/microsoft-visual-c-140/6f0726e2-6c32-4719-9fe5-aa68b5ad8e6d]]
+
 [[https://user-images.githubusercontent.com/36441664/122714923-551db300-d292-11eb-851d-3f994745890f.png]]
 [[https://user-images.githubusercontent.com/36441664/122716509-88f9d800-d294-11eb-83cf-79bdecd1a49b.png]]
 [[https://user-images.githubusercontent.com/36441664/122716035-f35e4880-d293-11eb-86f8-d8ba9a5bc71e.png]]
+[[https://user-images.githubusercontent.com/36441664/122714919-53ec8600-d292-11eb-8196-21c2261d52ad.png]]
 
 ====Frame====
-
-[[https://user-images.githubusercontent.com/36441664/122714919-53ec8600-d292-11eb-8196-21c2261d52ad.png]]
-[[https://user-images.githubusercontent.com/36441664/122685428-77351800-d235-11eb-9dad-f04e5c1d1a68.png]]
 
 ===Form===
 ====Shape====

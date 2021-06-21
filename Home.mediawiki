@@ -36,18 +36,24 @@ Supported NVIDIA GPUs: NVIDIA A10, A40, A100, T4, RTX 8000, RTX 6000, V100S, V10
 [[<img src=https://user-images.githubusercontent.com/36441664/121285600-dd9e6a00-c908-11eb-990b-16e154ac9ac0.png>|https://support.microsoft.com/help/4558767]]
 
 ===Form===
+* [[Memory Integrity Core Isolation in Windows 10|https://www.tecklyfe.com/fix-to-enable-memory-integrity-in-windows-10-on-surface-laptop-3/]]
 
 [[https://user-images.githubusercontent.com/36441664/121608229-b4eab180-ca7b-11eb-978e-87c533570fc4.png]]
 [[https://user-images.githubusercontent.com/36441664/121608835-dc8e4980-ca7c-11eb-925f-00afeabb6b01.png]]
 [[https://user-images.githubusercontent.com/36441664/121611523-a5229b80-ca82-11eb-8003-3934abc8f0e2.png]]
 
+[[<img src=https://user-images.githubusercontent.com/36441664/121496027-47e80500-ca04-11eb-9a4c-590aa2af9414.png>|https://www.tecklyfe.com/fix-to-enable-memory-integrity-in-windows-10-on-surface-laptop-3/]]
+
+[[<img src=https://user-images.githubusercontent.com/36441664/121495844-2555ec00-ca04-11eb-9250-36e621a9ba73.png>|https://support.microsoft.com/en-us/windows/core-isolation-e30ed737-17d8-42f3-a2a9-87521df09b78]]
+
 ====Shape====
 
-* [[Memory Integrity Core Isolation in Windows 10|https://www.tecklyfe.com/fix-to-enable-memory-integrity-in-windows-10-on-surface-laptop-3/]]
+Selain itu jika Anda blom pasang Kaspersky dan AVG tune up sebaiknya pasang dan aktifkan kode instalnya karena untuk jalankan tensorflow kita perlu download sana sini, resiko nanti komputernya..
 
-[[<img src=https://user-images.githubusercontent.com/36441664/121496027-47e80500-ca04-11eb-9a4c-590aa2af9414.png>|https://www.tecklyfe.com/fix-to-enable-memory-integrity-in-windows-10-on-surface-laptop-3/]]
-[[<img src=https://user-images.githubusercontent.com/36441664/121495844-2555ec00-ca04-11eb-9250-36e621a9ba73.png>|https://support.microsoft.com/en-us/windows/core-isolation-e30ed737-17d8-42f3-a2a9-87521df09b78]]
 [[https://user-images.githubusercontent.com/36441664/121519062-732a1e80-ca1b-11eb-9d0a-2a8bfddc2d36.png]]
+
+Untuk kode aktipin nya kita bisa beli di toko online seperti Tokopedia atau Shopee, itu kita bisa dapat harganya miring karena mereka share kodenya yang rame², tapi tidak masalah karena software bisa bekerja dengan baik. 
+
 [[https://user-images.githubusercontent.com/36441664/121658383-7977d380-cacb-11eb-857f-fff342088e31.png]]
 [[https://user-images.githubusercontent.com/36441664/121519116-8341fe00-ca1b-11eb-9ecb-8c4a9905c13e.png]]
 [[https://user-images.githubusercontent.com/36441664/121607764-d1d2b500-ca7a-11eb-91af-a93e41be485a.png]]

@@ -48,7 +48,7 @@ Supported NVIDIA GPUs: NVIDIA A10, A40, A100, T4, RTX 8000, RTX 6000, V100S, V10
 
 ====Shape====
 
-Selain itu jika Anda blom pasang Kaspersky dan AVG tune up sebaiknya pasang dan aktifkan kode instalnya karena untuk jalankan tensorflow kita perlu download sana sini, resiko nanti komputernya..
+Jika Anda belum pasang Kaspersky dan AVG tune up sebaiknya pasang dan aktifkan kode instalnya karena untuk jalankan tensorflow kita perlu download sana sini, resiko nanti komputernya..
 
 [[https://user-images.githubusercontent.com/36441664/121519062-732a1e80-ca1b-11eb-9d0a-2a8bfddc2d36.png]]
 
@@ -60,9 +60,10 @@ Dibanding anti vitus yang lain, saya temukan Kaspersky bisa bekerja sama dengan 
 
 [[https://user-images.githubusercontent.com/36441664/121519116-8341fe00-ca1b-11eb-9ecb-8c4a9905c13e.png]]
 
+[[https://user-images.githubusercontent.com/36441664/121607764-d1d2b500-ca7a-11eb-91af-a93e41be485a.png]]
+
 Kaspersky juga bisa kita setel untuk update software, itu akan lebih aman karena dia akan periksa software nya dan install di komputer kita, kita tinggal duduk manis.
 
-[[https://user-images.githubusercontent.com/36441664/121607764-d1d2b500-ca7a-11eb-91af-a93e41be485a.png]]
 [[https://user-images.githubusercontent.com/36441664/121976249-a4a14200-cdad-11eb-9eea-c261e7478c2c.png]]
 
 
@@ -80,6 +81,7 @@ Jika menggunakan SSD waktunya singkat hanya sekitar 10 menit.<br>
 Berikut saya jelaskan caranya.
 
 ===Node===
+
 * [[Restore Windows to a new Hard Drive with a Larger Space|https://www.ubackup.com/windows-10/restore-windows-10-image-to-new-hard-drive-4348.amp.html]]
 
 [[https://user-images.githubusercontent.com/36441664/122631611-fec83d00-d0f6-11eb-84b6-47ac591ab340.png]]

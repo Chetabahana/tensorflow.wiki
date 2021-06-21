@@ -72,6 +72,8 @@ print("Test kerugian dengan model baru:", session.run(fetches=y_output, feed_dic
 
 [[https://user-images.githubusercontent.com/36441664/122140769-3aa09f80-ce76-11eb-98fa-7eb09fa9c216.png]]
 
+Jika dalam proses muncul masalah dengan Microsoft Visual C++ v14.0 seperti dibawah ini silahkan lihat cara download dan instalnya di [[Visual-Studio#pola|Visual-Studio]].
+
 [[<img src=https://user-images.githubusercontent.com/36441664/122679189-2234da00-d214-11eb-8757-8522feb550da.png>|https://www.scivision.dev/python-windows-visual-c-14-required/]]
 
 ===Pola===

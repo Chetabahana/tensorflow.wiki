@@ -77,6 +77,8 @@ Kaspersky juga bisa kita setel untuk update software, itu akan lebih aman karena
 
 Pengembalian system restore beresiko ada kemungkinan konflik dengan registry. Utamanya bila Anda ingin mengulang kembali ke status sebelum instal software atau driver.
 
+[[https://user-images.githubusercontent.com/36441664/122882763-b7e07e80-d366-11eb-82cf-44a796d26b39.jpg]]
+
 Cara pengulangan dengan System Image akan lebih mumpuni. Hardisk akan diformat ulang secara otomatis dan diisi dengan system persis sama sebelumnya. 
 
 Jika menggunakan SSD waktunya singkat hanya sekitar 10 menit.<br>

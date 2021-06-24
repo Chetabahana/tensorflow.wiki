@@ -32,6 +32,7 @@ Dengan segala keterbatasan yang ada di komputer kita masing², kita dapat kemban
 Namun yang sulit itu sebenernya ide nya, segala bahasa atau mesin serumit apapun kita bisa pelajari. Tapi ide jitu dan benar mau dapat darimana?
 
 ===Form===
+* [[Obtain Floppy Image Files|https://paulski.com/zpages.php?id=1712]]
 
 Setelah kita setup perangkat selanjutnya kita akan bahas bagaimana cara memproses data yang kita jalankan.
 

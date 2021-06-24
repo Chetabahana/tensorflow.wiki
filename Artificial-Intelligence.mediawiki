@@ -44,8 +44,8 @@ Disini bisa Anda kumpulkan 1000 lagu yang beneran laku sebagai Dataset dan lagu 
 [[https://user-images.githubusercontent.com/36441664/84532586-b2daff00-ad10-11ea-9880-ff7e97858cd3.gif]]
 
 Data lagu ini kita konversi ke ''[[Format CSV|https://en.wikipedia.org/wiki/Comma-separated_values]]''. Setiap Ploppy ada 1.44MB, jadi itu muat kira 10 rb baris. Jika masih kurang datanya kita kompres pakai [[WinRar|https://www.win-rar.com/start.html?&L=0]].
-Hasilnya bisa masuk 100rb baris per Floppy.<br>
 
+Hasilnya bisa masuk 100rb baris per Floppy.<br>
 Berikut kita bahas detil algoritmanya.
 
 ====Shape====

@@ -32,15 +32,19 @@ Namun yang sulit itu sebenernya ide nya, segala bahasa atau mesin serumit apapun
 
 ===Form===
 
-Setelah kita setup perangkat selanjutnya kita akan bahas bagaimana cara memproses data yang kita jalankan. Berikut kita bahas algoritmanya.
+Setelah kita setup perangkat selanjutnya kita akan bahas bagaimana cara memproses data yang kita jalankan.
+
+[[https://user-images.githubusercontent.com/36441664/123180352-524ed800-d4b5-11eb-861d-c6a2db6b048f.png]]
 
 Misal Anda mencipta banyak lagu. Apakah bisa Anda tetapkan mana yg bakal laku? Salah satu jalan adalah simulasikan ide² yang ada. Jika perlu 1000 ide. Lalu uji semuanya.
 
+[[https://user-images.githubusercontent.com/36441664/123180349-51b64180-d4b5-11eb-85b4-49f46b622ac3.png]]
+
 Disini bisa Anda kumpulkan 1000 lagu yang beneran laku sebagai Dataset dan lagu yang akan Anda rilis sebagai Data train. Yang diinput bukan lagunya tapi data² dari karakteristiknya.
 
-[[https://user-images.githubusercontent.com/36441664/123180352-524ed800-d4b5-11eb-861d-c6a2db6b048f.png]]
-[[https://user-images.githubusercontent.com/36441664/123180349-51b64180-d4b5-11eb-85b4-49f46b622ac3.png]]
 [[https://user-images.githubusercontent.com/36441664/84532586-b2daff00-ad10-11ea-9880-ff7e97858cd3.gif]]
+
+Berikut kita bahas detil algoritmanya.
 
 ====Shape====
 ====Profile====

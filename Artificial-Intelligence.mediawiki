@@ -30,7 +30,7 @@ Dengan segala keterbatasan yang ada di komputer kita masing², kita dapat kemban
 
 Namun yang sulit itu sebenernya ide nya, segala bahasa atau mesin serumit apapun kita bisa pelajari. Tapi ide jitu dan benar mau dapat darimana?
 
-Salah satu jalan adalah kumpulkan ide² yang ada jika perlu 1000 ide lalu uji semuanya. Berikut kita bahas algoritmanya.
+Salah satu jalan adalah kumpulkan ide² yang ada. Jika perlu 1000 ide. Lalu uji semuanya. Berikut kita bahas algoritmanya.
 
 ===Form===
 

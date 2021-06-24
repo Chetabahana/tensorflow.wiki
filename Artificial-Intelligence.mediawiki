@@ -32,7 +32,9 @@ Namun yang sulit itu sebenernya ide nya, segala bahasa atau mesin serumit apapun
 
 Misal Anda mencipta banyak lagu. Apakah bisa Anda tetapkan mana yg bakal laku? Salah satu jalan adalah simylasikan ide² yang ada. Jika perlu 1000 ide. Lalu uji semuanya.
 
-Disini bisa Anda kumpulkan 1000 lagu yang beneran laku srbagai Dataset dan lagu yang akan Anfa rilis sebagai Data train. Berikut kita bahas algoritmanya.
+Disini bisa Anda kumpulkan 1000 lagu yang beneran laku sebagai Dataset dan lagu yang akan Anda rilis sebagai Data train. Yang diinput bukan lagunya tapi data² dari karakteristiknya.
+
+Berikut kita bahas algoritmanya.
 
 ===Form===
 

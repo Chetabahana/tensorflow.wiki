@@ -53,6 +53,7 @@ Berikut kita bahas detil algoritmanya.
 ====Shape====
 
 * [[Boot Disk – Guide for Windows XP, Vista, 7, 8, 8.1, 10|https://neosmart.net/wiki/boot-disk/]]
+* [[Service Pack 2 for Windows XP Professional, x64 Edition - ISO-9660 CD Image File|https://www.microsoft.com/en-in/download/details.aspx?id=18242]]
 
 ====Profile====
 ===Node===

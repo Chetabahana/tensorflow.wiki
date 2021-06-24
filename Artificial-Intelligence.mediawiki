@@ -8,7 +8,6 @@
 
 [[https://user-images.githubusercontent.com/36441664/123180341-4fec7e00-d4b5-11eb-8320-adf3aeb1b093.png]]
 [[https://user-images.githubusercontent.com/36441664/123180342-50851480-d4b5-11eb-803c-680746ebb902.png]]
-
 ====Basis====
 
 [[https://user-images.githubusercontent.com/36441664/123180346-511dab00-d4b5-11eb-8020-96b388b6b357.png]]
@@ -26,7 +25,7 @@
 
 Dengan segala keterbatasan yang ada di komputer kita masing², kita dapat kembangkan ide dengan bahasa dan mesin jenis apapun yang bisa Anda dapat secara online.
 
-[[<img src=https://user-images.githubusercontent.com/36441664/123197167-57bc1a80-d4d5-11eb-9fca-46b19626057c.png>|https://www.ventoy.net/en/doc_livecd.html]]
+[[<img src=https://user-images.githubusercontent.com/36441664/123211031-13d50f80-d4ed-11eb-90e2-524bf5f03bc3.png>|https://github.com/chetabahana/Ventoy/wiki]]
 
 Namun yang sulit itu sebenernya ide nya, segala bahasa atau mesin serumit apapun kita bisa pelajari. Tapi ide jitu dan benar mau dapat darimana?
 

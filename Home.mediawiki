@@ -74,7 +74,7 @@ Kaspersky juga bisa kita setel untuk update software, itu akan lebih aman karena
 [[https://user-images.githubusercontent.com/36441664/121664400-a3cc8f80-cad1-11eb-9e3d-27a7de782fe4.jpg]]
 [[https://user-images.githubusercontent.com/36441664/121665421-9237b780-cad2-11eb-82f9-0e3790cfb0cb.png]]
 
-Suatu hal yang penting dilakukan adalah cara kembali ke awal jika kita mrlalukan kesalahan fatal dalam proses setup. Kadang ini bisa makan waktu berjam² hanya untuk mengembalikan ke kondisi semula. Bahkan tidak jarang kita harus instal ulang.
+Suatu hal yang penting dilakukan adalah cara kembali ke awal jika kita melalukan kesalahan fatal dalam proses setup. Kadang ini bisa makan waktu berjam² hanya untuk mengembalikan ke kondisi semula. Bahkan tidak jarang kita harus instal ulang.
 
 [[https://user-images.githubusercontent.com/36441664/121505948-79b19980-ca0d-11eb-84fd-12a7db21a384.png]]
 
@@ -82,7 +82,7 @@ Pengembalian system restore beresiko ada kemungkinan konflik dengan registry. Ut
 
 [[https://user-images.githubusercontent.com/36441664/122882763-b7e07e80-d366-11eb-82cf-44a796d26b39.jpg]]
 
-Cara pengulangan dengan System Image akan lebih mumpuni. Hardisk akan diformat ulang secara otomatis dan diisi dengan system persis sama sebelumnya. 
+Cara pengulangan dengan System Image akan lebih mumpuni. Hardisk akan diformat ulang secara otomatis dan diisi dengan system yang persis sama dengan sebelumnya. 
 
 Jika menggunakan SSD waktunya singkat hanya sekitar 10 menit.<br>
 Berikut saya jelaskan caranya.

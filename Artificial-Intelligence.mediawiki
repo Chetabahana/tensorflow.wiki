@@ -30,9 +30,9 @@ Dengan segala keterbatasan yang ada di komputer kita masing², kita dapat kemban
 
 Namun yang sulit itu sebenernya ide nya, segala bahasa atau mesin serumit apapun kita bisa pelajari. Tapi ide jitu dan benar mau dapat darimana?
 
-Misal Anda mencipta banyak lagu. Apakah bisa Anda tetapkan mana yg bakal laku? Salah satu jalan adalah kumpulkan ide² yang ada. Jika perlu 1000 ide. Lalu uji semuanya.
+Misal Anda mencipta banyak lagu. Apakah bisa Anda tetapkan mana yg bakal laku? Salah satu jalan adalah simylasikan ide² yang ada. Jika perlu 1000 ide. Lalu uji semuanya.
 
-Berikut kita bahas algoritmanya.
+Disini bisa Anda kumpulkan 1000 lagu yang beneran laku srbagai Dataset dan lagu yang akan Anfa rilis sebagai Data train. Berikut kita bahas algoritmanya.
 
 ===Form===
 

@@ -97,6 +97,10 @@ Berikut kita bahas detil algoritmanya.
 
 * [[How to Allow Bitlocker without Compatible TPM|https://www.passfab.com/bitlocker/allow-bitlocker-without-compatible-tpm.html#:~:text=You%20can%20do%20this%20in%20three%20easy%20steps%3A,Take%20Effect.%203%20Set%20Up%20Bitlocker%20on%20Computer]]
 
+[[https://user-images.githubusercontent.com/36441664/123493300-375f9d80-d646-11eb-969e-517b9db10f44.png]]
+[[https://user-images.githubusercontent.com/36441664/123493544-f1efa000-d646-11eb-825d-26d1d5c96787.png]]
+[[https://user-images.githubusercontent.com/36441664/123493266-23b43700-d646-11eb-85d6-3b81127d489f.png]]
+
 ====Filosofi====
 ====Analogi====
 ===Pattern===

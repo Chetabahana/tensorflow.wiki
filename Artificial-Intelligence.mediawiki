@@ -82,6 +82,8 @@ Berikut kita bahas detil algoritmanya.
 
 ====Khusus====
 
+[[Docker-Builds#korelasi|<img src=https://user-images.githubusercontent.com/36441664/123414234-d7351100-d5dd-11eb-8a85-2708037a5b3c.png>]]
+
 ===System===
 ====Filosofi====
 ====Analogi====

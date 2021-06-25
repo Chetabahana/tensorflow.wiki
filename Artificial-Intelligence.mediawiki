@@ -83,6 +83,7 @@ Berikut kita bahas detil algoritmanya.
 ====Khusus====
 
 [[Docker-Builds#korelasi|<img src=https://user-images.githubusercontent.com/36441664/123414234-d7351100-d5dd-11eb-8a85-2708037a5b3c.png>]]
+[[https://user-images.githubusercontent.com/36441664/123420859-4a428580-d5e6-11eb-827d-4c7363404ffd.png]]
 [[https://user-images.githubusercontent.com/36441664/123420602-f20b8380-d5e5-11eb-8fe2-d320716e9cdb.jpg]]
 
 ===System===

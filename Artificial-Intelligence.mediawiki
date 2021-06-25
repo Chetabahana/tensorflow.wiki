@@ -86,8 +86,9 @@ Berikut kita bahas detil algoritmanya.
 [[https://user-images.githubusercontent.com/36441664/123420859-4a428580-d5e6-11eb-827d-4c7363404ffd.png]]
 [[https://user-images.githubusercontent.com/36441664/123424569-377e7f80-d5eb-11eb-9c85-1f5d72f14eed.png]]
 
-
 ===System===
+* [[Find Windows 11 specs, features and computer requirements|https://www.microsoft.com/en-id/windows/windows-11-specifications]]
+
 ====Filosofi====
 ====Analogi====
 ===Pattern===

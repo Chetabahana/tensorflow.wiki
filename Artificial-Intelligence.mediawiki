@@ -90,7 +90,7 @@ Berikut kita bahas detil algoritmanya.
 ===System===
 
 [[https://user-images.githubusercontent.com/36441664/123491057-fcf30200-d63f-11eb-9438-64f105324cfc.jpg]]
-[[<img src=https://user-images.githubusercontent.com/36441664/123491169-46435180-d640-11eb-8f84-f55b0dfcb50c.png]]>|https://en.wikipedia.org/wiki/Floppy_disk#Use_in_the_early_21st_century]]
+[[<img src=https://user-images.githubusercontent.com/36441664/123491169-46435180-d640-11eb-8f84-f55b0dfcb50c.png>|https://en.wikipedia.org/wiki/Floppy_disk#Use_in_the_early_21st_century]]
 
 
 ====Filosofi====

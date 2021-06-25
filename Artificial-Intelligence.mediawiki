@@ -37,7 +37,7 @@
 
 * [[Boot Disk – Guide for Windows XP, Vista, 7, 8, 8.1, 10|https://neosmart.net/wiki/boot-disk/]]
 * [[Service Pack 2 for Windows XP Professional, x64 Edition - ISO-9660 CD Image File|https://www.microsoft.com/en-in/download/details.aspx?id=18242]]
-[[https://user-images.githubusercontent.com/36441664/123399458-d47eef80-d5ce-11eb-918d-40946c1d9aba.png]]
+[[https://user-images.githubusercontent.com/36441664/123492988-4a25a280-d645-11eb-9660-0bd4a1feefe9.png]]
 [[https://user-images.githubusercontent.com/36441664/123399471-d779e000-d5ce-11eb-9177-179ffd9d73b7.png]]
 
 ====Theory====

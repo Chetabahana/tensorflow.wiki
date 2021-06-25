@@ -35,6 +35,9 @@
 [[https://user-images.githubusercontent.com/36441664/123401631-2c1e5a80-d5d1-11eb-8902-c2b55bd1d40c.png]]
 
 ===Node===
+
+* [[Boot Disk – Guide for Windows XP, Vista, 7, 8, 8.1, 10|https://neosmart.net/wiki/boot-disk/]]
+* [[Service Pack 2 for Windows XP Professional, x64 Edition - ISO-9660 CD Image File|https://www.microsoft.com/en-in/download/details.aspx?id=18242]]
 [[https://user-images.githubusercontent.com/36441664/123399458-d47eef80-d5ce-11eb-918d-40946c1d9aba.png]]
 
 ====Theory====
@@ -78,9 +81,6 @@ Hasilnya bisa masuk 100rb baris per Floppy.<br>
 Berikut kita bahas detil algoritmanya.
 
 ====Khusus====
-
-* [[Boot Disk – Guide for Windows XP, Vista, 7, 8, 8.1, 10|https://neosmart.net/wiki/boot-disk/]]
-* [[Service Pack 2 for Windows XP Professional, x64 Edition - ISO-9660 CD Image File|https://www.microsoft.com/en-in/download/details.aspx?id=18242]]
 
 ===System===
 ====Filosofi====

@@ -96,7 +96,9 @@ Berikut kita bahas detil algoritmanya.
 * [[Find Windows 11 specs, features and computer requirements|https://www.microsoft.com/en-id/windows/windows-11-specifications]]
 
 [[Docker-Builds#korelasi|<img src=https://user-images.githubusercontent.com/36441664/123414234-d7351100-d5dd-11eb-8a85-2708037a5b3c.png>]]
+
 [[https://user-images.githubusercontent.com/36441664/123420859-4a428580-d5e6-11eb-827d-4c7363404ffd.png]]
+[[https://user-images.githubusercontent.com/36441664/123529790-21bda700-d71e-11eb-8d44-73f2f1e94f5c.png]]
 [[https://user-images.githubusercontent.com/36441664/123424569-377e7f80-d5eb-11eb-9c85-1f5d72f14eed.png]]
 
 ===System===

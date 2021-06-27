@@ -33,6 +33,9 @@
 [[https://user-images.githubusercontent.com/36441664/123187010-84ffcd00-d4c3-11eb-8aad-6c40553b752b.png]]
 
 ====Profile====
+
+* [[Make a Bootable USB drive|https://thesystemmaster.com/usb_bootable.php]]
+
 [[https://user-images.githubusercontent.com/36441664/123399523-e6609280-d5ce-11eb-9d2a-a3c361c2a624.png]]
 [[https://user-images.githubusercontent.com/36441664/123529795-25512e00-d71e-11eb-81ce-e558383da9c9.png]]
 
@@ -40,8 +43,9 @@
 
 * [[Boot Disk – Guide for Windows XP, Vista, 7, 8, 8.1, 10|https://neosmart.net/wiki/boot-disk/]]
 * [[Service Pack 2 for Windows XP Professional, x64 Edition - ISO-9660 CD Image File|https://www.microsoft.com/en-in/download/details.aspx?id=18242]]
+
 [[https://user-images.githubusercontent.com/36441664/123492988-4a25a280-d645-11eb-9660-0bd4a1feefe9.png]]
-[[https://user-images.githubusercontent.com/36441664/123529791-22563d80-d71e-11eb-9bb7-72cdf8960fbf.png]
+[[https://user-images.githubusercontent.com/36441664/123529791-22563d80-d71e-11eb-9bb7-72cdf8960fbf.png]]
 
 ====Theory====
 

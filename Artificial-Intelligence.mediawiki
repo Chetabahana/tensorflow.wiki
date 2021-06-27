@@ -35,6 +35,7 @@
 ====Profile====
 
 * [[Make a Bootable USB drive|https://thesystemmaster.com/usb_bootable.php]]
+* [[Add a Boot Menu to a Bootable USB|https://thesystemmaster.com/usb_dos_menu.php]]
 
 [[https://user-images.githubusercontent.com/36441664/123399523-e6609280-d5ce-11eb-9d2a-a3c361c2a624.png]]
 [[https://user-images.githubusercontent.com/36441664/123529795-25512e00-d71e-11eb-81ce-e558383da9c9.png]]

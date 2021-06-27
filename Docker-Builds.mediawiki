@@ -107,7 +107,12 @@ __TOC__
 [[https://user-images.githubusercontent.com/36441664/121767478-8c011400-cb82-11eb-8fce-5f9f1c068177.png]]
 [[https://user-images.githubusercontent.com/36441664/121767477-8acfe700-cb82-11eb-9b33-fb45f33040f7.png]]
 [[https://user-images.githubusercontent.com/36441664/121767475-899eba00-cb82-11eb-8364-0f1222b7c66f.png]]
+
 ====Filosofi====
+
+* [[A self-sufficient runtime for containers.|https://docs.docker.com/engine/reference/commandline/dockerd/]]
+* [[configures Docker to keep images and containers in an alternate path|https://www.devopsschool.com/blog/how-to-configure-docker-daemon-with-a-configuration-file/]]
+
 [[https://user-images.githubusercontent.com/36441664/121767473-886d8d00-cb82-11eb-837a-95746e6d72a5.png]]
 [[https://user-images.githubusercontent.com/36441664/121767471-873c6000-cb82-11eb-9a74-1ea61187972f.png]]
 [[https://user-images.githubusercontent.com/36441664/121767470-86a3c980-cb82-11eb-8796-48224881efd9.png]]

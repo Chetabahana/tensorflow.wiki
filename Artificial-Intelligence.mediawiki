@@ -59,7 +59,8 @@
 
 ====Outline====
 
-* [[USB Boot and Run Linux from a Flash Drive|https://www.pendrivelinux.com/]]
+* [[USB Boot Linux from a Flash Drive|https://www.pendrivelinux.com/]]
+* [[How to make WSL run services at startup|https://superuser.com/questions/1343558/how-to-make-wsl-run-services-at-startup]]
 
 [[https://user-images.githubusercontent.com/36441664/123407435-2c6d2480-d5d6-11eb-8b5a-82694d1193b9.png]]
 [[https://user-images.githubusercontent.com/36441664/123399437-cfba3b80-d5ce-11eb-9890-21130c5e7164.png]]

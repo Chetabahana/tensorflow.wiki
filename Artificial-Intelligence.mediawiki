@@ -49,13 +49,14 @@
 [[https://user-images.githubusercontent.com/36441664/123529793-24200100-d71e-11eb-8129-adec54076d53.png]]
 [[https://user-images.githubusercontent.com/36441664/123529794-24b89780-d71e-11eb-8e7f-50023b87ef13.png]]
 
-====Outline====
-
 [[https://user-images.githubusercontent.com/36441664/123407435-2c6d2480-d5d6-11eb-8b5a-82694d1193b9.png]]
 [[https://user-images.githubusercontent.com/36441664/123399437-cfba3b80-d5ce-11eb-9890-21130c5e7164.png]]
 
+====Outline====
+
 Dengan segala keterbatasan yang ada di komputer kita masing², kita dapat kembangkan ide dengan bahasa dan mesin jenis apapun yang bisa Anda dapat secara online.
 
+[[<img src=https://user-images.githubusercontent.com/36441664/123531943-d5c92d00-d732-11eb-817a-6a910a7733d3.png>|https://docs.microsoft.com/en-us/virtualization/windowscontainers/about/]]
 [[Docker-Builds#Skema|<img src=https://chetabahana.github.io/images/docker/orchestra.png>]]
 [[<img src=https://user-images.githubusercontent.com/36441664/123406728-67bb2380-d5d5-11eb-8840-8d8170ab10de.png>|https://github.com/chetabahana/Ventoy/wiki]]
 

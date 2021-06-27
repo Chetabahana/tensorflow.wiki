@@ -92,6 +92,14 @@ Berikut kita bahas detil algoritmanya.
 
 ====Khusus====
 
+* [[How to Allow Bitlocker without Compatible TPM|https://www.passfab.com/bitlocker/allow-bitlocker-without-compatible-tpm.html#:~:text=You%20can%20do%20this%20in%20three%20easy%20steps%3A,Take%20Effect.%203%20Set%20Up%20Bitlocker%20on%20Computer]]
+
+[[https://user-images.githubusercontent.com/36441664/123493300-375f9d80-d646-11eb-969e-517b9db10f44.png]]
+[[https://user-images.githubusercontent.com/36441664/123493544-f1efa000-d646-11eb-825d-26d1d5c96787.png]]
+[[https://user-images.githubusercontent.com/36441664/123493266-23b43700-d646-11eb-85d6-3b81127d489f.png]]
+
+===System===
+
 * [[Trusted Platform Module Technology Overview|https://docs.microsoft.com/en-us/windows/security/information-protection/tpm/trusted-platform-module-overview]]
 * [[Find Windows 11 specs, features and computer requirements|https://www.microsoft.com/en-id/windows/windows-11-specifications]]
 
@@ -100,14 +108,6 @@ Berikut kita bahas detil algoritmanya.
 [[Docker-Builds#korelasi|<img src=https://user-images.githubusercontent.com/36441664/123414234-d7351100-d5dd-11eb-8a85-2708037a5b3c.png>]]
 [[https://user-images.githubusercontent.com/36441664/123420859-4a428580-d5e6-11eb-827d-4c7363404ffd.png]]
 [[https://user-images.githubusercontent.com/36441664/123424569-377e7f80-d5eb-11eb-9c85-1f5d72f14eed.png]]
-
-===System===
-
-* [[How to Allow Bitlocker without Compatible TPM|https://www.passfab.com/bitlocker/allow-bitlocker-without-compatible-tpm.html#:~:text=You%20can%20do%20this%20in%20three%20easy%20steps%3A,Take%20Effect.%203%20Set%20Up%20Bitlocker%20on%20Computer]]
-
-[[https://user-images.githubusercontent.com/36441664/123493300-375f9d80-d646-11eb-969e-517b9db10f44.png]]
-[[https://user-images.githubusercontent.com/36441664/123493544-f1efa000-d646-11eb-825d-26d1d5c96787.png]]
-[[https://user-images.githubusercontent.com/36441664/123493266-23b43700-d646-11eb-85d6-3b81127d489f.png]]
 
 ====Filosofi====
 ====Analogi====

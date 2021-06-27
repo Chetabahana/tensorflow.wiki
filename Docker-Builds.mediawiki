@@ -29,7 +29,7 @@ __TOC__
 [[https://user-images.githubusercontent.com/36441664/121989231-f6ee5d00-cdc5-11eb-9591-f486e7f96337.png]]
 [[<img src=https://user-images.githubusercontent.com/36441664/123531984-3d7f7800-d733-11eb-947c-da6ef0dcfa4d.png>|https://user-images.githubusercontent.com/36441664/123531984-3d7f7800-d733-11eb-947c-da6ef0dcfa4d.png]]
 [[<img src=https://user-images.githubusercontent.com/36441664/123531987-43755900-d733-11eb-9b04-0e7dd120706b.png>|https://user-images.githubusercontent.com/36441664/123531987-43755900-d733-11eb-9b04-0e7dd120706b.png]]
-[[Artificial-Intelligence#Outline|<img src=https://user-images.githubusercontent.com/36441664/123532729-f2b52e80-d739-11eb-94a4-99ee6bb693b7.png>]]
+[[Artificial-Intelligence#Outline|<img src=https://chetabahana.github.io/images/docker/orchestra.png>]]
 
 ===Pola===
 

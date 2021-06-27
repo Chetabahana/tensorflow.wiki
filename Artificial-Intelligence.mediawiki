@@ -56,7 +56,7 @@
 
 Dengan segala keterbatasan yang ada di komputer kita masing², kita dapat kembangkan ide dengan bahasa dan mesin jenis apapun yang bisa Anda dapat secara online.
 
-[[Docker-Builds#Skema|<img src=https://user-images.githubusercontent.com/36441664/123532729-f2b52e80-d739-11eb-94a4-99ee6bb693b7.png>]]
+[[Docker-Builds#Skema|<img src=https://chetabahana.github.io/images/docker/orchestra.png>]]
 [[<img src=https://user-images.githubusercontent.com/36441664/123406728-67bb2380-d5d5-11eb-8840-8d8170ab10de.png>|https://github.com/chetabahana/Ventoy/wiki]]
 
 Namun yang sulit itu sebenernya ide nya, segala bahasa atau mesin serumit apapun kita bisa pelajari. Tapi ide jitu dan benar mau dapat darimana?

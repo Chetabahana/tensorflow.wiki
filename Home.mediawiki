@@ -74,7 +74,6 @@ Kaspersky juga bisa kita setel untuk update software, itu akan lebih aman karena
 [[https://user-images.githubusercontent.com/36441664/121664400-a3cc8f80-cad1-11eb-9e3d-27a7de782fe4.jpg]]
 [[https://user-images.githubusercontent.com/36441664/121665421-9237b780-cad2-11eb-82f9-0e3790cfb0cb.png]]
 [[https://user-images.githubusercontent.com/36441664/123530598-7c5b0100-d726-11eb-9054-fce29ee0d32e.png]]
-[[]]
 
 ===Node===
 
@@ -93,8 +92,8 @@ Cara pengulangan dengan System Image akan lebih mumpuni. Hardisk akan diformat u
 Jika menggunakan SSD waktunya singkat hanya sekitar 10 menit.<br>
 Berikut saya jelaskan caranya.
 
-[[https://user-images.githubusercontent.com/36441664/123530596-7533f300-d726-11eb-8a41-5b3671273b34.png]]
 [[https://user-images.githubusercontent.com/36441664/122631611-fec83d00-d0f6-11eb-84b6-47ac591ab340.png]]
+[[https://user-images.githubusercontent.com/36441664/123530596-7533f300-d726-11eb-8a41-5b3671273b34.png]]
 [[https://user-images.githubusercontent.com/36441664/121504779-78cc3800-ca0c-11eb-8389-bf5f85642352.png]]
 [[https://user-images.githubusercontent.com/36441664/121501573-8e8c2e00-ca09-11eb-9f0a-ecbd2b80eb54.png]]
 

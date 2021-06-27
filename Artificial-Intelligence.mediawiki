@@ -50,6 +50,9 @@
 
 ====Theory====
 
+* [[ISO Windows 7 - Google Drive|https://drive.google.com/drive/folders/0BzCyEZsoMgBPX3lGcGhrUlh4UVE]]
+* [[Windows 7 Professional with SP1 x64 and x86 DVD ISO|https://archive.org/details/windows-7-professional-with-sp1-x64-dvd-iso]]
+
 [[https://user-images.githubusercontent.com/36441664/123529868-e4a5e480-d71e-11eb-9bec-8cc050f39781.png]]
 [[https://user-images.githubusercontent.com/36441664/123529793-24200100-d71e-11eb-8129-adec54076d53.png]]
 [[https://user-images.githubusercontent.com/36441664/123529794-24b89780-d71e-11eb-8e7f-50023b87ef13.png]]

@@ -34,19 +34,20 @@
 
 ====Profile====
 [[https://user-images.githubusercontent.com/36441664/123399523-e6609280-d5ce-11eb-9d2a-a3c361c2a624.png]]
-[[https://user-images.githubusercontent.com/36441664/123401631-2c1e5a80-d5d1-11eb-8902-c2b55bd1d40c.png]]
+[[https://user-images.githubusercontent.com/36441664/123529795-25512e00-d71e-11eb-81ce-e558383da9c9.png]]
 
 ===Node===
 
 * [[Boot Disk – Guide for Windows XP, Vista, 7, 8, 8.1, 10|https://neosmart.net/wiki/boot-disk/]]
 * [[Service Pack 2 for Windows XP Professional, x64 Edition - ISO-9660 CD Image File|https://www.microsoft.com/en-in/download/details.aspx?id=18242]]
 [[https://user-images.githubusercontent.com/36441664/123492988-4a25a280-d645-11eb-9660-0bd4a1feefe9.png]]
-[[https://user-images.githubusercontent.com/36441664/123399471-d779e000-d5ce-11eb-9177-179ffd9d73b7.png]]
+[[https://user-images.githubusercontent.com/36441664/123529791-22563d80-d71e-11eb-9bb7-72cdf8960fbf.png]
 
 ====Theory====
 
-[[https://user-images.githubusercontent.com/36441664/123399453-d34dc280-d5ce-11eb-84a5-0d4fe1d01fa0.png]]
-[[https://user-images.githubusercontent.com/36441664/123399447-d2b52c00-d5ce-11eb-9a01-3af247ac3c52.png]]
+[[https://user-images.githubusercontent.com/36441664/123529868-e4a5e480-d71e-11eb-9bec-8cc050f39781.png]]
+[[https://user-images.githubusercontent.com/36441664/123529793-24200100-d71e-11eb-8129-adec54076d53.png]]
+[[https://user-images.githubusercontent.com/36441664/123529794-24b89780-d71e-11eb-8e7f-50023b87ef13.png]]
 
 ====Outline====
 

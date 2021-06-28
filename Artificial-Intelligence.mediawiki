@@ -19,7 +19,7 @@
 
 ====Frame====
 
-* [[Bootsect Command-Line Options|https://docs.microsoft.com/en-us/previous-versions/windows/it-pro/windows-vista/cc749177(v=ws.10)?
+* [[Bootsect Command-Line Options|https://docs.microsoft.com/en-us/previous-versions/windows/it-pro/windows-vista/cc749177(v=ws.10)?]]
 * [[How To: Check if My USB Flash Drive is Bootable?|https://www.getusb.info/how-to-check-if-my-usb-flash-drive-is-bootable/]]
 
 

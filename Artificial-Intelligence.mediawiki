@@ -107,7 +107,7 @@ Berikut kita bahas detil algoritmanya.
 
 ====Khusus====
 
-* [[How to Allow Bitlocker without Compatible TPM|https://www.passfab.com/bitlocker/allow-bitlocker-without-compatible-tpm.html#:~:text=You%20can%20do%20this%20in%20three%20easy%20steps%3A,Take%20Effect.%203%20Set%20Up%20Bitlocker%20on%20Computer]]
+* [[How to enable BitLocker encryption without a TPM chip in Windows|https://www.digitalcitizen.life/how-enable-bitlocker-without-tpm-chip-windows-7-windows-8/]]
 
 [[https://user-images.githubusercontent.com/36441664/123493300-375f9d80-d646-11eb-969e-517b9db10f44.png]]
 [[https://user-images.githubusercontent.com/36441664/123530426-356c0c00-d724-11eb-992b-04555cd2e096.png]]

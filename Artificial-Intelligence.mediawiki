@@ -27,6 +27,7 @@
 ====Shape====
 
 * [[GOTEK wireless floppy emulator preview|https://github.com/chetabahana/floppy/tree/Chetabahana/src/gotek/manual]]
+* [[DVD Drive keeps opening by itself|https://www.dell.com/community/Storage-Drives-Media/DVD-Drive-keeps-opening-by-itself/td-p/3862695]]
 
 [[https://user-images.githubusercontent.com/36441664/123180870-57f8ed80-d4b6-11eb-89e1-cf8786d0dc14.jpg]]
 [[https://user-images.githubusercontent.com/36441664/123179535-cd16f380-d4b3-11eb-95c3-0a5b7ef21ad4.jpg]]

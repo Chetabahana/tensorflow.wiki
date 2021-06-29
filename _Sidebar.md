@@ -40,3 +40,4 @@ You are on the **[[wiki|Home]]** of our **[[maps|https://chetabahana.github.io/f
     * [[Connectors]]
     * [[Wireless USB]]
     * [[Bootable USB]]
+  * [[Intelligence]]

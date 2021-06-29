@@ -19,9 +19,6 @@
 * [[USB BIOS Boot Options|https://www.pendrivelinux.com/category/bios-usb-boot-options/]]
 * [[Create Bootable USB with Live CD|https://www.pendrivelinux.com/category/usb-installs-from-linux/]]
 
-* [[GUI Format FAT32 oleh Ridgecrop Consultants|http://ridgecrop.co.uk/index.htm?guiformat.htm]]
-* [[Cara Memformat Drive USB Lebih Besar Dari 32GB Dengan FAT32 di Windows|https://id.if-koubou.com/articles/how-to/how-to-format-usb-drives-larger-than-32gb-with-fat32-on-windows.html]]
-
 [[https://user-images.githubusercontent.com/36441664/123180346-511dab00-d4b5-11eb-8020-96b388b6b357.png]]
 [[https://user-images.githubusercontent.com/36441664/122685645-f119d100-d236-11eb-8a8d-f6febc829df6.png]]
 
@@ -130,7 +127,9 @@ Dengan cara konfigurasi ini maka segala keterbatasan yang ada di komputer kita m
 
 ===Logics===
 
-* [[Obtain Floppy Image Files|https://paulski.com/zpages.php?id=1712]]
+* [[GUI Format FAT32 oleh Ridgecrop Consultants|http://ridgecrop.co.uk/index.htm?guiformat.htm]]
+* [[Cara Memformat Drive USB Lebih Besar Dari 32GB Dengan FAT32 di Windows|https://id.if-koubou.com/articles/how-to/how-to-format-usb-drives-larger-than-32gb-with-fat32-on-windows.html]]
+
 
 Setelah kita setup perangkat selanjutnya kita akan bahas bagaimana cara memproses data yang kita jalankan.
 
@@ -149,6 +148,7 @@ Berikut kita bahas detil algoritmanya.
 
 ====Umum====
 
+* [[Obtain Floppy Image Files|https://paulski.com/zpages.php?id=1712]]
 * [[Cara Repair Windows 7 Tanpa Install Ulang|https://trestleontenth.com/cara-repair-windows-7/]]
 
 [[https://user-images.githubusercontent.com/36441664/123491057-fcf30200-d63f-11eb-9438-64f105324cfc.jpg]]

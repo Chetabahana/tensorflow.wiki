@@ -37,5 +37,6 @@ You are on the **[[wiki|Home]]** of our **[[maps|https://chetabahana.github.io/f
   * [[Hardware]]
     * [[Live CD]]
     * [[Emulator]]
+    * [[Connectors]]
     * [[Wireless USB]]
     * [[Bootable USB]]

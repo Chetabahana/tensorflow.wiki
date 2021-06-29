@@ -6,6 +6,9 @@
 [[https://user-images.githubusercontent.com/36441664/123180335-4cf18d80-d4b5-11eb-8df8-c1c16b2be76a.jpg]]
 ===Pola===
 
+* [[Make an exFAT Bootable USB Flash Drive|https://www.pendrivelinux.com/make-an-exfat-bootable-usb-flash-drive/]]
+* [[Make USB Bootable from Windows|https://www.pendrivelinux.com/category/new-usb-linux-tutorials/]]
+
 [[https://user-images.githubusercontent.com/36441664/123180341-4fec7e00-d4b5-11eb-8320-adf3aeb1b093.png]]
 [[https://user-images.githubusercontent.com/36441664/123180342-50851480-d4b5-11eb-803c-680746ebb902.png]]
 

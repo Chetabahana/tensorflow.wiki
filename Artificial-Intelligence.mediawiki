@@ -35,6 +35,7 @@
 [[https://user-images.githubusercontent.com/36441664/123187877-33f0d880-d4c5-11eb-9556-6ab79f69dc45.png]]
 
 ===Form===
+
 * [[Rufus Downloads|http://rufus.ie/downloads/]]
 * [[Ventoy LiveCD Instructions|https://www.ventoy.net/en/doc_livecd.html]]
 
@@ -80,8 +81,6 @@ grub-install.exe --force --no-floppy --target=i386-pc --boot-directory=J:\boot /
 grub-install.exe --force --removable --no-floppy --target=x86_64-efi --boot-directory=J:\boot --efi-directory=J:\
 grub-install.exe --force --removable --no-floppy --target=i386-efi --boot-directory=J:\boot --efi-directory=J:\
 ```
-
-
 
 [[https://user-images.githubusercontent.com/36441664/123399523-e6609280-d5ce-11eb-9d2a-a3c361c2a624.png]]
 [[https://user-images.githubusercontent.com/36441664/123529795-25512e00-d71e-11eb-81ce-e558383da9c9.png]]

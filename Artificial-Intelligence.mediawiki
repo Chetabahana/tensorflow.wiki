@@ -117,6 +117,7 @@ Namun yang sulit itu sebenernya ide nya, segala bahasa atau mesin serumit apapun
 ==Konsep==
 
 * [[Windows and Containers|https://docs.microsoft.com/en-us/virtualization/windowscontainers/about/]]
+* [[Portable App Directory|https://portableapps.com/apps]]
 
 Dengan cara konfigurasi ini maka segala keterbatasan yang ada di komputer kita memjadi terbuka lebar. Kita dapat kembangkan ide dengan bahasa dan mesin jenis apapun.
 

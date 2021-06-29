@@ -11,6 +11,9 @@
 
 ====Basis====
 
+* [[USB BIOS Boot Options|https://www.pendrivelinux.com/category/bios-usb-boot-options/]]
+* [[Create Bootable USB with Live CD|https://www.pendrivelinux.com/category/usb-installs-from-linux/]]
+
 * [[GUI Format FAT32 oleh Ridgecrop Consultants|http://ridgecrop.co.uk/index.htm?guiformat.htm]]
 * [[Cara Memformat Drive USB Lebih Besar Dari 32GB Dengan FAT32 di Windows|https://id.if-koubou.com/articles/how-to/how-to-format-usb-drives-larger-than-32gb-with-fat32-on-windows.html]]
 

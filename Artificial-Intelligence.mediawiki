@@ -41,7 +41,7 @@
 ====Shape====
 
 * [[GOTEK wireless floppy emulator preview|https://github.com/chetabahana/floppy/tree/Chetabahana/src/gotek/manual]]
-* [[Gotek drive - Flash Floppy custom firmware install (Youtube)|https://www.youtube.com/watch?v=-K31S2xqZIk&t=16m00s]]
+* [[Gotek drive - Flash Floppy custom firmware install (Youtube)|https://www.youtube.com/watch?v=-K31S2xqZIk&t=16m09s]]
 
 [[https://user-images.githubusercontent.com/36441664/123180870-57f8ed80-d4b6-11eb-89e1-cf8786d0dc14.jpg]]
 [[https://user-images.githubusercontent.com/36441664/123179535-cd16f380-d4b3-11eb-95c3-0a5b7ef21ad4.jpg]]

@@ -1,5 +1,7 @@
 ==Skema==
+
 * [[Ventoy LiveCD Instructions|https://www.ventoy.net/en/doc_livecd.html]]
+* [[DVD Drive keeps opening by itself|https://www.dell.com/community/Storage-Drives-Media/DVD-Drive-keeps-opening-by-itself/td-p/3862695]]
 
 ===Pola===
 ====Basis====

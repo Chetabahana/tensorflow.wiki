@@ -85,7 +85,7 @@ grub-install.exe --force --removable --no-floppy --target=i386-efi --boot-direct
 ===Node===
 
 * [[Boot Disk – Guide for Windows XP, Vista, 7, 8, 8.1, 10|https://neosmart.net/wiki/boot-disk/]]
-* [[Service Pack 2 for Windows XP Professional, x64 Edition - ISO-9660 CD Image File|https://www.microsoft.com/en-in/download/details.aspx?id=18242]]
+* [[Windows XP Professional X64 edition (Pre activated)|https://archive.org/details/WindowsXPProfessional64BitCorporateEdition]]
 
 [[https://user-images.githubusercontent.com/36441664/123492988-4a25a280-d645-11eb-9660-0bd4a1feefe9.png]]
 [[https://user-images.githubusercontent.com/36441664/123529791-22563d80-d71e-11eb-9bb7-72cdf8960fbf.png]]

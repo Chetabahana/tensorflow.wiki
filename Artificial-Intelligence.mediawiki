@@ -93,7 +93,7 @@ grub-install.exe --force --removable --no-floppy --target=i386-efi --boot-direct
 ====Theory====
 
 * [[Windows 7 Ultimate SP 1 Full Activated(x 86x 64)|https://archive.org/details/Windows7UltimateSP1FullActivatedx86x64Mshaz1000]]
-* [[Windows 7 Professional with SP1 x64 and x86 DVD ISO|https://archive.org/details/windows-7-professional-with-sp1-x64-dvd-iso]]
+* [[Windows 7 Professional SP1 (32/64 bit (virtual machines)|https://archive.org/details/windows-7-professional-with-sp1-x64-dvd-iso]]
 
 [[https://user-images.githubusercontent.com/36441664/123529868-e4a5e480-d71e-11eb-9bec-8cc050f39781.png]]
 [[https://user-images.githubusercontent.com/36441664/123529793-24200100-d71e-11eb-8129-adec54076d53.png]]

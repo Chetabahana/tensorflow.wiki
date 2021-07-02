@@ -129,6 +129,7 @@ Kita akan masuk lebih dalam lagi di sesi [[Op System|Operating System]].
 [[https://user-images.githubusercontent.com/36441664/121875940-361f9e00-cd33-11eb-83e5-b7817b19592b.png]]
 [[https://user-images.githubusercontent.com/36441664/121875964-3b7ce880-cd33-11eb-8ec1-74914b54945e.png]]
 [[https://user-images.githubusercontent.com/36441664/121658585-adeb8f80-cacb-11eb-9f94-4f03dcd7852c.png]]
+[[https://user-images.githubusercontent.com/36441664/124317108-d897a800-dba0-11eb-92f6-11431c53e18d.png]]
 [[https://user-images.githubusercontent.com/36441664/124317103-d6cde480-dba0-11eb-9834-d61bc912cfad.png]]
 
 ==Konsep==

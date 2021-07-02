@@ -47,3 +47,4 @@ You are on the **[[wiki|Home]]** of our **[[maps|https://chetabahana.github.io/f
     * [[Intelligence]]
     * [[Programming]]
     * [[Commissioning]]
+* [[Untouched Intelligence]]

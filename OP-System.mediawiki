@@ -1,5 +1,7 @@
 ==Skema==
 
+[[https://user-images.githubusercontent.com/36441664/124003679-6ccb0900-da01-11eb-84c6-783ef06ae156.png]]
+
 ===Pola===
 ====Basis====
 ====Frame====

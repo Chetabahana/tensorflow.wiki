@@ -116,7 +116,10 @@ Berikut saya jelaskan caranya.
 [[https://user-images.githubusercontent.com/36441664/122639377-b5421700-d123-11eb-8737-3a87c404c23e.png]]
 [[https://user-images.githubusercontent.com/36441664/122639376-b410ea00-d123-11eb-9370-20ea5a4cee51.png]]
 
+Anda bisa lihat bahwa cara mengatur partisi dari hardisk ini merupakan teknologi yang rumit, untyk sementara saya cukupkan dulu, kita akan bahas lebih dalam lagi di sesi [[Op System|Operating System]].
+
 ====Outline====
+
 * [[Repairing Storage Spaces After a Drive Failure|https://blog.ligos.net/2017-12-11/Repairing-Storage-Spaces-After-Drive-Failure.html]]
 * [[Create System Image on USB Drive in Windows 10/8/7|https://www.easeus.com/backup-recovery/create-system-image-on-usb-drive.html]]
 

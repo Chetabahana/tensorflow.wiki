@@ -81,7 +81,7 @@ Kaspersky juga bisa kita setel untuk update software, itu akan lebih aman karena
 
 Suatu hal yang penting dilakukan adalah cara kembali ke awal jika kita melalukan kesalahan fatal dalam proses setup. Kadang ini bisa makan waktu berjam² hanya untuk mengembalikan ke kondisi semula. Bahkan tidak jarang kita harus instal ulang.
 
-[[https://user-images.githubusercontent.com/36441664/121505948-79b19980-ca0d-11eb-84fd-12a7db21a384.png]]
+<br>[[https://user-images.githubusercontent.com/36441664/121505948-79b19980-ca0d-11eb-84fd-12a7db21a384.png]]
 
 Pengembalian system restore beresiko ada kemungkinan konflik dengan registry. Utamanya bila Anda ingin mengulang kembali ke status sebelum instal software atau driver.
 

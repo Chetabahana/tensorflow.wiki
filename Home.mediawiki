@@ -116,7 +116,7 @@ Berikut saya jelaskan caranya.
 [[https://user-images.githubusercontent.com/36441664/122639377-b5421700-d123-11eb-8737-3a87c404c23e.png]]
 [[https://user-images.githubusercontent.com/36441664/122639376-b410ea00-d123-11eb-9370-20ea5a4cee51.png]]
 
-Anda bisa lihat bahwa cara mengatur partisi dari hardisk ini merupakan suatu teknik yang rumit, untuk sementara saya cukupkan dulu, kita akan bahas lebih dalam lagi di sesi [[Op System|Operating System]].
+Anda bisa lihat bahwa cara mengatur partisi di dalam hardisk ini merupakan suatu teknik yang rumit, untuk sementara saya cukupkan dulu, kita akan bahas lebih dalam lagi di sesi [[Op System|Operating System]].
 
 ====Outline====
 

@@ -42,6 +42,7 @@ You are on the **[[wiki|Home]]** of our **[[maps|https://chetabahana.github.io/f
     * [[Emulator]]
     * [[Connectors]]
     * [[Wireless USB]]
+    * [[Virtual Machine]]
   * [[Brainware]]
     * [[Algorithm]]
     * [[Intelligence]]

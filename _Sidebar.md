@@ -36,6 +36,7 @@ You are on the **[[wiki|Home]]** of our **[[maps|https://chetabahana.github.io/f
     * [[Portable]]
     * [[Firmware]]
     * [[OP System]]
+    * [[Cloud Hubs]]
   * [[Hardware]]
     * [[Chips]]
     * [[Live CD]]

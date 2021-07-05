@@ -3,10 +3,13 @@
 * [[FREE resource for all Microsoft boot disks|https://www.allbootdisks.com/]]
 * [[ARCHIVED: In MS-DOS or PC-DOS, how do I make a bootable diskette?|https://kb.iu.edu/d/adav]]
 
+[[https://user-images.githubusercontent.com/36441664/124517778-084be780-de0f-11eb-81a5-69e8660aeaaa.png]]
+
+===Pola===
+
 [[https://user-images.githubusercontent.com/36441664/124402621-ae3e1a00-dd5b-11eb-9041-4ee2b4346d51.png]]
 [[https://user-images.githubusercontent.com/36441664/124003679-6ccb0900-da01-11eb-84c6-783ef06ae156.png]]
 
-===Pola===
 ====Basis====
 ====Frame====
 ===Form===

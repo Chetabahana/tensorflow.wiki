@@ -34,6 +34,7 @@
 ===Form===
 
 * [[Rufus Downloads|http://rufus.ie/downloads/]]
+* [[How to create a floppy boot disk in Windows|https://www.bleepingcomputer.com/tutorials/create-floppy-boot-disk-in-windows/]]
 
 [[https://user-images.githubusercontent.com/36441664/123233496-4fc79f00-d504-11eb-85ae-6869a2991f5b.png]]
 [[https://user-images.githubusercontent.com/36441664/123179408-8a551b80-d4b3-11eb-9396-9f328ac69fb4.jpg]]

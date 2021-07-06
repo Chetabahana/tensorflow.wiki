@@ -11,6 +11,10 @@
 [[https://user-images.githubusercontent.com/36441664/124003679-6ccb0900-da01-11eb-84c6-783ef06ae156.png]]
 
 ====Basis====
+
+* [[Dosbox in a Container|https://hub.docker.com/r/lacsap/dosbox]]
+* [[Windows 95 in a container|https://hub.docker.com/r/toolboc/windows95/]]
+
 ====Frame====
 ===Form===
 ====Shape====

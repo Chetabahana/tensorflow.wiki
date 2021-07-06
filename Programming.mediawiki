@@ -9,6 +9,7 @@
 ===Pola===
 
 * [[Fix System Restore Error 0x80070002|https://www.microsoft-watch.com/fix-system-restore-error-0x80070002-status_wait_2-on-windows-10/]]
+* [[4 Solutions to Windows Backup Error 0x80780166|https://www.minitool.com/news/0x80780166.html]]
 
 Backup Error Log
 ```dos

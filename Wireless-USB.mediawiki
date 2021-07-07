@@ -1,5 +1,10 @@
 ==Skema==
 
+* [[Top 5 Best Wireless Flash Drives|https://www.colourmylearning.com/2014/11/top-5-best-wireless-flash-drives/]]
+* [[Install and Boot all versions of Windows from VHD using Firadisk|http://agnipulse.com/2017/01/install-boot-all-versions-windows-vhd-using-firadisk/]]
+
+[[https://user-images.githubusercontent.com/36441664/124685964-78846700-defc-11eb-91e0-ead0c8dc89be.png]]
+
 ===Pola===
 ====Basis====
 ====Frame====

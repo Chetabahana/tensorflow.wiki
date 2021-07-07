@@ -15,6 +15,10 @@
 [[https://user-images.githubusercontent.com/36441664/124685964-78846700-defc-11eb-91e0-ead0c8dc89be.png]]
 [[https://user-images.githubusercontent.com/36441664/124695193-f05a8d80-df0c-11eb-97da-c2c6557f63ee.png]]
 
+Setelah mentok berkali² dan hampir nyerah akhirnya saya dapatkan cara mencapai tujuan yang saya uraikan di atas.
+
+Berikut saya uraikan detinya.
+
 ====Frame====
 
 * [[ROOT\FIRADISK perangkat driver untuk Windows 10 x64|http://reboot.pro/index.php?showtopic=8804]]

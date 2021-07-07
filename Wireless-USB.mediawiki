@@ -16,6 +16,7 @@ Berikut saya uraikan detinya.
 
 ====Basis====
 
+* [[How to create FreeDOS bootable USB drive x86?|https://www.poweriso.com/tutorials/create-freedos-bootable-usb-drive.htm]]
 * [[ROOT\FIRADISK perangkat driver untuk Windows 10 x64|https://reboot.pro/index.php?showtopic=8804]]
 
 [[https://user-images.githubusercontent.com/36441664/124685964-78846700-defc-11eb-91e0-ead0c8dc89be.png]]

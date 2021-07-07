@@ -10,10 +10,13 @@
 * [[Install and Boot all versions of Windows from VHD using Firadisk|http://agnipulse.com/2017/01/install-boot-all-versions-windows-vhd-using-firadisk/]]
 
 [[https://user-images.githubusercontent.com/36441664/123424569-377e7f80-d5eb-11eb-9c85-1f5d72f14eed.png]]
-[[https://user-images.githubusercontent.com/36441664/124685964-78846700-defc-11eb-91e0-ead0c8dc89be.png]]
 [[https://user-images.githubusercontent.com/36441664/124691188-9b674900-df05-11eb-9b2d-ced7ee11862c.png]]
 
 ====Basis====
+
+[[https://user-images.githubusercontent.com/36441664/124685964-78846700-defc-11eb-91e0-ead0c8dc89be.png]]
+[[https://user-images.githubusercontent.com/36441664/124695193-f05a8d80-df0c-11eb-97da-c2c6557f63ee.png]]
+
 ====Frame====
 ===Form===
 ====Shape====

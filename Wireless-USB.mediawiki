@@ -17,7 +17,9 @@
 
 ====Frame====
 
+* [[ROOT\FIRADISK perangkat driver untuk Windows 10 x64|http://reboot.pro/index.php?showtopic=8804]]
 * [[Install and Boot all versions of Windows from VHD using Firadisk|http://agnipulse.com/2017/01/install-boot-all-versions-windows-vhd-using-firadisk/]]
+
 ===Form===
 ====Shape====
 ====Profile====

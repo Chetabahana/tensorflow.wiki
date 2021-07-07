@@ -24,6 +24,7 @@ Berikut saya uraikan detinya.
 
 ====Frame====
 
+* [[The new USB multiboot solution (Legacy+UEFI)|https://www.easy2boot.com/add-payload-files/windows-install-isos/install-xp-using-dpms/]]
 * [[Windows 10 boot up displays Remove disks or other media Press any key to restart|https://answers.microsoft.com/en-us/windows/forum/windows_10-update-winpc/windows-10-boot-up-displays-remove-disks-or-other/3d1da2ae-738c-46d4-94e1-a5ece57fb53c]]
 
 [[https://user-images.githubusercontent.com/36441664/124703099-dd02ee80-df1b-11eb-875c-464a3dee7aab.png]]

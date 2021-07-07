@@ -16,13 +16,15 @@ Berikut saya uraikan detinya.
 
 ====Basis====
 
+* [[ROOT\FIRADISK perangkat driver untuk Windows 10 x64|http://reboot.pro/index.php?showtopic=8804]]
+* [[Install and Boot all versions of Windows from VHD using Firadisk|http://agnipulse.com/2017/01/install-boot-all-versions-windows-vhd-using-firadisk/]]
+
 [[https://user-images.githubusercontent.com/36441664/124685964-78846700-defc-11eb-91e0-ead0c8dc89be.png]]
 [[https://user-images.githubusercontent.com/36441664/124695193-f05a8d80-df0c-11eb-97da-c2c6557f63ee.png]]
 
 ====Frame====
 
-* [[ROOT\FIRADISK perangkat driver untuk Windows 10 x64|http://reboot.pro/index.php?showtopic=8804]]
-* [[Install and Boot all versions of Windows from VHD using Firadisk|http://agnipulse.com/2017/01/install-boot-all-versions-windows-vhd-using-firadisk/]]
+* [[Windows 10 boot up displays Remove disks or other media Press any key to restart|https://answers.microsoft.com/en-us/windows/forum/windows_10-update-winpc/windows-10-boot-up-displays-remove-disks-or-other/3d1da2ae-738c-46d4-94e1-a5ece57fb53c]]
 
 [[https://user-images.githubusercontent.com/36441664/124703099-dd02ee80-df1b-11eb-875c-464a3dee7aab.png]]
 

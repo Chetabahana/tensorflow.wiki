@@ -368,6 +368,7 @@ Hal ini penting dilakukan Agar menyamakan status ke awal sebelum kita melakukan 
 [[<img src=https://user-images.githubusercontent.com/36441664/121293645-2b6d9f00-c916-11eb-9b6e-2694c536f519.png>|https://developer.nvidia.com/rdp/cudnn-download]]
 
 [[<img src=https://user-images.githubusercontent.com/36441664/121295399-2fe78700-c919-11eb-8a1e-9ec54fcddc0d.png>|https://docs.nvidia.com/deeplearning/cudnn/install-guide/index.html#install-windows]]
+[[https://user-images.githubusercontent.com/36441664/124776025-4f4df000-df69-11eb-8929-bedb760cad32.png]]
 
 ===Delivery===
 

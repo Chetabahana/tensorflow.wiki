@@ -42,6 +42,13 @@
 
 [[https://user-images.githubusercontent.com/36441664/124936487-cc906800-e030-11eb-81f9-66a93185ada6.png]]
 
+```dos
+Location is not available
+
+A:\ is not accessoble.
+The flippy disk controller reported an error that is not recognized by the floppy disk driver.
+```
+
 ===Node===
 ====Theory====
 ====Outline====

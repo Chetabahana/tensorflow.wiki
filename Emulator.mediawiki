@@ -6,6 +6,9 @@
 
 ===Pola===
 
+* [[Ventoy LiveCD Instructions|https://www.ventoy.net/en/doc_livecd.html]]
+* [[DVD Drive keeps opening by itself|https://www.dell.com/community/Storage-Drives-Media/DVD-Drive-keeps-opening-by-itself/td-p/3862695]]
+
 [[https://user-images.githubusercontent.com/36441664/123896651-27202900-d98c-11eb-8eaf-a90ad77c57b9.png]]
 [[https://user-images.githubusercontent.com/36441664/123896619-1a033a00-d98c-11eb-8069-9194854b5a00.png]]
 [[https://user-images.githubusercontent.com/36441664/123896602-12dc2c00-d98c-11eb-8476-0bc79168d7aa.png]]

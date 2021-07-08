@@ -45,8 +45,8 @@
 ```dos
 Location is not available
 
-A:\ is not accessoble.
-The flippy disk controller reported an error that is not recognized by the floppy disk driver.
+A:\ is not accessible.
+The floppy disk controller reported an error that is not recognized by the floppy disk driver.
 ```
 
 ===Node===

@@ -29,14 +29,6 @@ Berikut saya uraikan detinya.
 
 [[https://user-images.githubusercontent.com/36441664/124703099-dd02ee80-df1b-11eb-875c-464a3dee7aab.png]]
 
-```dos
-Remove disks or other media.
-Press any key to restart
-_
-```
-
-[[https://user-images.githubusercontent.com/36441664/124703087-d70d0d80-df1b-11eb-9401-e246ceb3d383.png]]
-
 ===Form===
 ====Shape====
 ====Profile====

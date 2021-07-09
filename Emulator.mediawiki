@@ -103,6 +103,7 @@ byte and is at offset hexadecimal 21 (15h).
 
 [[https://user-images.githubusercontent.com/36441664/125009989-dbf2ce00-e08f-11eb-8ddc-e1594346ff72.png]]
 [[https://user-images.githubusercontent.com/36441664/125009986-da290a80-e08f-11eb-9143-5738cd5012af.png]]
+[[https://user-images.githubusercontent.com/36441664/125015474-bec2fd00-e099-11eb-9893-da3285056bd1.png]]
 
 ====Outline====
 
@@ -113,8 +114,8 @@ byte and is at offset hexadecimal 21 (15h).
 You can copy the files fdc.sys and flpydisk.sys from C:\Windows\System32\Drivers in Windows 7, 8 or 8.1 and copy them to the same place in Windows 10 to get the drive to work.
 ```
 
-[[https://user-images.githubusercontent.com/36441664/125015474-bec2fd00-e099-11eb-9893-da3285056bd1.png]]
-[[https://user-images.githubusercontent.com/36441664/125016042-de0e5a00-e09a-11eb-92ef-64ca7e098d50.png]]
+[[https://user-images.githubusercontent.com/36441664/125016922-5b869a00-e09c-11eb-8baa-eb8066f6b43f.png]]
+[[https://user-images.githubusercontent.com/36441664/125016917-59244000-e09c-11eb-8ba5-285b8a5173b8.png]]
 
 ==Konsep==
 ===Logics===

@@ -116,6 +116,7 @@ You can copy the files fdc.sys and flpydisk.sys from C:\Windows\System32\Drivers
 
 [[https://user-images.githubusercontent.com/36441664/125016922-5b869a00-e09c-11eb-8baa-eb8066f6b43f.png]]
 [[https://user-images.githubusercontent.com/36441664/125016917-59244000-e09c-11eb-8ba5-285b8a5173b8.png]]
+[[https://user-images.githubusercontent.com/36441664/125018712-d7ceac80-e09f-11eb-881c-d26cff95dde2.png]]
 
 ==Konsep==
 ===Logics===

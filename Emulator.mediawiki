@@ -64,7 +64,7 @@ _
 * [[Will Win 10 support a 3.5 floppy drive?|https://www.tenforums.com/drivers-hardware/74430-will-win-10-support-3-5-floppy-drive-5.html]]
 * [[Floppy Disk is Not Accessible, Not Formatted, or Not Recognized by Windows|https://support.microsoft.com/en-us/topic/floppy-disk-is-not-accessible-not-formatted-or-not-recognized-by-windows-17c4e169-ed8d-2d5a-aaf0-fd257b80ac3a]]
 
-[[<img src=https://user-images.githubusercontent.com/36441664/125006102-8ca89f80-e087-11eb-9301-d43b283cbf71.png?|https://support.microsoft.com/en-us/topic/floppy-disk-is-not-accessible-not-formatted-or-not-recognized-by-windows-17c4e169-ed8d-2d5a-aaf0-fd257b80ac3a]]
+[[<img src=https://user-images.githubusercontent.com/36441664/125034637-0312c500-e0bb-11eb-8cee-e0ab2437c8da.png>|https://support.microsoft.com/en-us/topic/floppy-disk-is-not-accessible-not-formatted-or-not-recognized-by-windows-17c4e169-ed8d-2d5a-aaf0-fd257b80ac3a]]
 
 
 [[https://user-images.githubusercontent.com/36441664/125006107-8dd9cc80-e087-11eb-81c7-7c59707f3ab0.png]]

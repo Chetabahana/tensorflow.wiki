@@ -67,6 +67,13 @@ _
 [[<img src=https://user-images.githubusercontent.com/36441664/125006102-8ca89f80-e087-11eb-9301-d43b283cbf71.png?|https://support.microsoft.com/en-us/topic/floppy-disk-is-not-accessible-not-formatted-or-not-recognized-by-windows-17c4e169-ed8d-2d5a-aaf0-fd257b80ac3a]]
 
 
+[[https://user-images.githubusercontent.com/36441664/125006107-8dd9cc80-e087-11eb-81c7-7c59707f3ab0.png]]
+
+====Theory====
+
+* [[The new USB multiboot solution (Legacy+UEFI)|https://www.easy2boot.com/add-payload-files/windows-install-isos/install-xp-using-dpms/]]
+* [[Windows 10 boot up displays Remove disks or other media Press any key to restart|https://answers.microsoft.com/en-us/windows/forum/windows_10-update-winpc/windows-10-boot-up-displays-remove-disks-or-other/3d1da2ae-738c-46d4-94e1-a5ece57fb53c]]
+
 ```txt
 
 The following table lists the most common media descriptor bytes:
@@ -94,12 +101,8 @@ xx <---- This byte above XX is the media descriptor
 byte and is at offset hexadecimal 21 (15h).
 ```
 
-[[https://user-images.githubusercontent.com/36441664/125006107-8dd9cc80-e087-11eb-81c7-7c59707f3ab0.png]]
-
-====Theory====
-
-* [[The new USB multiboot solution (Legacy+UEFI)|https://www.easy2boot.com/add-payload-files/windows-install-isos/install-xp-using-dpms/]]
-* [[Windows 10 boot up displays Remove disks or other media Press any key to restart|https://answers.microsoft.com/en-us/windows/forum/windows_10-update-winpc/windows-10-boot-up-displays-remove-disks-or-other/3d1da2ae-738c-46d4-94e1-a5ece57fb53c]]
+[[https://user-images.githubusercontent.com/36441664/125009989-dbf2ce00-e08f-11eb-8ddc-e1594346ff72.png]]
+[[https://user-images.githubusercontent.com/36441664/125009986-da290a80-e08f-11eb-9143-5738cd5012af.png]]
 
 ====Outline====
 

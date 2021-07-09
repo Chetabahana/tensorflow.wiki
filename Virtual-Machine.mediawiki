@@ -10,7 +10,6 @@
 
 ====Basis====
 
-
 * [[The new USB multiboot solution (Legacy+UEFI)|https://www.easy2boot.com/add-payload-files/windows-install-isos/install-xp-using-dpms/]]
 * [[Windows 10 boot up displays Remove disks or other media Press any key to restart|https://answers.microsoft.com/en-us/windows/forum/windows_10-update-winpc/windows-10-boot-up-displays-remove-disks-or-other/3d1da2ae-738c-46d4-94e1-a5ece57fb53c]]
 
@@ -25,6 +24,9 @@ _
 [[https://user-images.githubusercontent.com/36441664/124703087-d70d0d80-df1b-11eb-9401-e246ceb3d383.png]]
 
 ====Frame====
+
+[[https://user-images.githubusercontent.com/36441664/125006102-8ca89f80-e087-11eb-9301-d43b283cbf71.png]]
+[[https://user-images.githubusercontent.com/36441664/125006107-8dd9cc80-e087-11eb-81c7-7c59707f3ab0.png]]
 
 ===Form===
 ====Shape====

@@ -103,7 +103,6 @@ byte and is at offset hexadecimal 21 (15h).
 
 [[https://user-images.githubusercontent.com/36441664/125009989-dbf2ce00-e08f-11eb-8ddc-e1594346ff72.png]]
 [[https://user-images.githubusercontent.com/36441664/125009986-da290a80-e08f-11eb-9143-5738cd5012af.png]]
-[[https://user-images.githubusercontent.com/36441664/125015474-bec2fd00-e099-11eb-9893-da3285056bd1.png]]
 
 ====Outline====
 

@@ -132,6 +132,8 @@ Setelah coba beberapa alternatif solusi lain ahirnya tiada pilihan selain instal
 [[https://user-images.githubusercontent.com/36441664/125077882-d4611280-e0eb-11eb-892a-8bacd69676b1.png]]
 [[https://user-images.githubusercontent.com/36441664/125079753-2dca4100-e0ee-11eb-9f48-df8bc8e0d8c0.png]]
 
+Setelah kita susun booting dari hardisk yang akan diinstal maka kita siap instal WindowsXp. Pastikan untuk '''melepas hardisk utama''' yang kita sudah instal dengan Windows 10.
+ 
 ====Umum====
 ====Khusus====
 ===System===

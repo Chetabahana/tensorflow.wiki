@@ -118,7 +118,12 @@ You can copy the files fdc.sys and flpydisk.sys from C:\Windows\System32\Drivers
 [[https://user-images.githubusercontent.com/36441664/125016917-59244000-e09c-11eb-8ba5-285b8a5173b8.png]]
 [[https://user-images.githubusercontent.com/36441664/125018712-d7ceac80-e09f-11eb-881c-d26cff95dde2.png]]
 
+Setelah coba beberapa alternatif solusi lain ahirnya tiada pilihan selain instal Windows Xp. Berikut saya akan uraikan bagaimana cara instalnya di Windows 10.
+
 ==Konsep==
+
+* [[Windows XP Professional SP3 x86|https://archive.org/details/WinXPProSP3x86]]
+
 ===Logics===
 ====Umum====
 ====Khusus====

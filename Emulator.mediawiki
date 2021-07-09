@@ -123,7 +123,7 @@ Setelah coba beberapa alternatif solusi lain ahirnya tiada pilihan selain instal
 ==Konsep==
 
 * [[Windows XP Professional SP3 x86|https://archive.org/details/WinXPProSP3x86]]
-* [[Windows XP Professional SP1 64-bit:|https://filehare.com/download-297/]]
+* [[Windows XP Professional SP1 64-bit|https://filehare.com/download-297/]]
 
 ===Logics===
 ====Umum====

@@ -125,7 +125,7 @@ Setelah coba beberapa alternatif solusi lain ahirnya tiada pilihan selain instal
 * [[Windows XP Professional SP3 x86|https://archive.org/details/WinXPProSP3x86]]
 * [[Windows XP Professional SP1 64-bit|https://filehare.com/download-297/]]
 
-[[<img src=https://user-images.githubusercontent.com/36441664/125076107-b2669080-e0e9-11eb-9bc8-b859c8561278.png>|https://archive.org/details/WinXPProSP3x86]]
+[[<img src=https://user-images.githubusercontent.com/36441664/125076961-c232a480-e0ea-11eb-80c1-e6e572aad3d7.png>|https://archive.org/details/WinXPProSP3x86]]
 
 ===Logics===
 ====Umum====

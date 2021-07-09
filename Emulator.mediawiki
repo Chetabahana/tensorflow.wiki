@@ -107,6 +107,7 @@ byte and is at offset hexadecimal 21 (15h).
 ====Outline====
 
 * [[Floppy drive not working in Win 10|https://www.techsupportforum.com/threads/floppy-drive-not-working-in-win-10.1080713/#post-6828657]]
+* [[How to troubleshoot floppy disk drive issues|https://www.computerhope.com/issues/ch000277.htm]]
 
 ```
 You can copy the files fdc.sys and flpydisk.sys from C:\Windows\System32\Drivers in Windows 7, 8 or 8.1 and copy them to the same place in Windows 10 to get the drive to work.

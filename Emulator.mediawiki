@@ -66,6 +66,34 @@ _
 
 [[<img src=https://user-images.githubusercontent.com/36441664/125006102-8ca89f80-e087-11eb-9301-d43b283cbf71.png?|https://support.microsoft.com/en-us/topic/floppy-disk-is-not-accessible-not-formatted-or-not-recognized-by-windows-17c4e169-ed8d-2d5a-aaf0-fd257b80ac3a]]
 
+
+```txt
+
+The following table lists the most common media descriptor bytes:
+Byte Capacity Media Size and Type
+-------------------------------------------------
+
+F0 2.88 MB 3.5-inch, 2-sided, 36-sector
+F0 1.44 MB 3.5-inch, 2-sided, 18-sector
+F9 720K 3.5-inch, 2-sided, 9-sector
+F9 1.2 MB 5.25-inch, 2-sided, 15-sector
+FD 360K 5.25-inch, 2-sided, 9-sector
+FF 320K 5.25-inch, 2-sided, 8-sector
+FC 180K 5.25-inch, 1-sided, 9-sector
+FE 160K 5.25-inch, 1-sided, 8-sector
+FE 250K 8-inch, 1-sided, single-density
+FD 500K 8-inch, 2-sided, single-density
+FE 1.2 MB 8-inch, 2-sided, double-density
+F8 ----- Hard disk
+The BPB media descriptor byte is located in sector 0 of the disk, and looks similar to this:
+addr data:
+0000 EB 3C 90 4D 53 44 4F 53 35 2E 30 00 02 01 01 00
+0010 02 E0 00 40 0B F0 09 00 12 00 02 00 00 00 00 00
+
+xx <---- This byte above XX is the media descriptor
+byte and is at offset hexadecimal 21 (15h).
+```
+
 [[https://user-images.githubusercontent.com/36441664/125006107-8dd9cc80-e087-11eb-81c7-7c59707f3ab0.png]]
 
 ====Theory====

@@ -135,7 +135,12 @@ Setelah coba beberapa alternatif solusi lain ahirnya tiada pilihan selain instal
 Kedua link ini berfungsi dengan baik saat mendownload. Kita pilih untuk simpan downloadnya diluar hardisk utama agar pada saat instalasi tidak akan mengganggu sistem.
 
 [[https://user-images.githubusercontent.com/36441664/125077882-d4611280-e0eb-11eb-892a-8bacd69676b1.png]]
+
 [[https://user-images.githubusercontent.com/36441664/125079753-2dca4100-e0ee-11eb-9f48-df8bc8e0d8c0.png]]
+
+Sebelum kitakukan instalasi dari Windows Xp ini kita perlu lakukan pengamanan dengan cara backup berlapis yaitu System Restore, System Backup, dan System Image Restore.
+
+[[https://user-images.githubusercontent.com/36441664/125154855-5dc52300-e186-11eb-8ee9-5d56e0d21d00.png]]
 
 Setelah kita susun booting dari hardisk yang akan diinstal maka kita siap instal WindowsXp. Pastikan untuk '''melepas hardisk utama''' yang kita sudah instal dengan Windows 10.
 

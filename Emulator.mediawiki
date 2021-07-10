@@ -129,6 +129,9 @@ Setelah coba beberapa alternatif solusi lain ahirnya tiada pilihan selain instal
 
 ===Logics===
 
+* [[Error loading operating system: Fix for Windows XP, Vista, 7|https://neosmart.net/wiki/error-loading-operating-system/]]
+* [[Cara Mengatasi Error Access is denied Perintah bootrec /FixBoot|https://www.aplikasipc.com/cara-mengatasi-memperbaiki-error-access-is-denied-bootrec-fixboot/]]
+
 Kedua link ini berfungsi dengan baik saat mendownload. Kita pilih untuk simpan downloadnya diluar hardisk utama agar pada saat instalasi tidak akan mengganggu sistem.
 
 [[https://user-images.githubusercontent.com/36441664/125077882-d4611280-e0eb-11eb-892a-8bacd69676b1.png]]

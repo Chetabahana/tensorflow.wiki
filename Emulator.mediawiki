@@ -153,6 +153,8 @@ Setelah kita susun booting dari hardisk yang akan diinstal maka kita siap instal
 
 ====Khusus====
 
+*[[[SOLVED] Cannot mount selected partition|https://www.techsupportforum.com/threads/solved-cannot-mount-selected-partition.201817/]]
+
 [[https://user-images.githubusercontent.com/36441664/125156916-34aa8f80-e192-11eb-87d7-cbc92dcf7ad3.jpg]]
 [[https://user-images.githubusercontent.com/36441664/125156907-2fe5db80-e192-11eb-9ce2-19ef1ab2f2f2.jpg]]
 [[https://user-images.githubusercontent.com/36441664/125156919-36745300-e192-11eb-9eb1-d852a8bebd1f.jpg]]

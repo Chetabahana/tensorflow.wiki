@@ -144,6 +144,9 @@ Kedua link ini berfungsi dengan baik saat mendownload. Kita pilih untuk simpan d
 [[https://user-images.githubusercontent.com/36441664/125079753-2dca4100-e0ee-11eb-9f48-df8bc8e0d8c0.png]]
 
 ====Umum====
+
+* [[MultiBoot USB bootloader issues|https://msfn.org/board/topic/173908-multiboot-usb-bootloader-issues/]]
+
 Sebelum kitakukan instalasi dari Windows Xp ini kita perlu lakukan pengamanan dengan cara backup berlapis yaitu System Restore, System Backup, dan System Image Restore.
 
 [[https://user-images.githubusercontent.com/36441664/125154855-5dc52300-e186-11eb-8ee9-5d56e0d21d00.png]]

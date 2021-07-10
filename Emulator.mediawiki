@@ -142,17 +142,37 @@ Kedua link ini berfungsi dengan baik saat mendownload. Kita pilih untuk simpan d
 
 [[https://user-images.githubusercontent.com/36441664/125079753-2dca4100-e0ee-11eb-9f48-df8bc8e0d8c0.png]]
 
+====Umum====
 Sebelum kitakukan instalasi dari Windows Xp ini kita perlu lakukan pengamanan dengan cara backup berlapis yaitu System Restore, System Backup, dan System Image Restore.
 
 [[https://user-images.githubusercontent.com/36441664/125154855-5dc52300-e186-11eb-8ee9-5d56e0d21d00.png]]
 
 Setelah kita susun booting dari hardisk yang akan diinstal maka kita siap instal WindowsXp. Pastikan untuk '''melepas hardisk utama''' yang kita sudah instal dengan Windows 10.
 
-====Umum====
+[[https://user-images.githubusercontent.com/36441664/125156650-c3b6a800-e190-11eb-8559-acdc2f6663f7.png]]
+
 ====Khusus====
+
+[[https://user-images.githubusercontent.com/36441664/125156916-34aa8f80-e192-11eb-87d7-cbc92dcf7ad3.jpg]]
+[[https://user-images.githubusercontent.com/36441664/125156907-2fe5db80-e192-11eb-9ce2-19ef1ab2f2f2.jpg]]
+[[https://user-images.githubusercontent.com/36441664/125156919-36745300-e192-11eb-9eb1-d852a8bebd1f.jpg]]
+
 ===System===
+
+[[https://user-images.githubusercontent.com/36441664/125156901-2b212780-e192-11eb-9897-3c4f702d6cc9.jpg]]
+[[https://user-images.githubusercontent.com/36441664/125156908-307e7200-e192-11eb-86eb-e7efb907bf85.jpg]]
+[[https://user-images.githubusercontent.com/36441664/125156909-31af9f00-e192-11eb-8836-b594bbf68ded.jpg]]
+
 ====Filosofi====
+
+[[https://user-images.githubusercontent.com/36441664/125156913-32e0cc00-e192-11eb-8a8d-0420474d370c.jpg]]
+[[https://user-images.githubusercontent.com/36441664/125156921-370ce980-e192-11eb-864d-143824fc1d6d.jpg]]
+
 ====Analogi====
+
+[[https://user-images.githubusercontent.com/36441664/125156914-33796280-e192-11eb-8d7b-e1a3ed40c43d.jpg]]
+[[https://user-images.githubusercontent.com/36441664/125157274-32e1cb80-e194-11eb-94e2-401acad5f334.png]]
+
 ===Pattern===
 ====Outlook====
 ====Scheme====

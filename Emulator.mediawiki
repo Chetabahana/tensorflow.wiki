@@ -146,6 +146,7 @@ Kedua link ini berfungsi dengan baik saat mendownload. Kita pilih untuk simpan d
 ====Umum====
 
 * [[MultiBoot USB bootloader issues|https://msfn.org/board/topic/173908-multiboot-usb-bootloader-issues/]]
+* [[[SOLVED] Cannot mount selected partition|https://www.techsupportforum.com/threads/solved-cannot-mount-selected-partition.201817/]]
 
 Sebelum kitakukan instalasi dari Windows Xp ini kita perlu lakukan pengamanan dengan cara backup berlapis yaitu System Restore, System Backup, dan System Image Restore.
 
@@ -157,7 +158,6 @@ Setelah kita susun booting dari hardisk yang akan diinstal maka kita siap instal
 
 ====Khusus====
 
-* [[SOLVED] Cannot mount selected partition|https://www.techsupportforum.com/threads/solved-cannot-mount-selected-partition.201817/]]
 * [[Creating a FAT partition with a bootsector as an MBR|https://stackoverflow.com/questions/48464600/creating-a-fat-partition-with-a-bootsector-as-an-mbr]]
 
 [[https://user-images.githubusercontent.com/36441664/125156916-34aa8f80-e192-11eb-87d7-cbc92dcf7ad3.jpg]]

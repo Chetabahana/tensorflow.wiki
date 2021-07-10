@@ -31,6 +31,9 @@
 [[https://user-images.githubusercontent.com/36441664/124619169-9d4bf080-dea2-11eb-9198-e0fa0bcd8a0b.png]]
 
 ====Shape====
+
+* [[How to install Windows 11 on almost any unsupported PC|https://www.xda-developers.com/install-windows-11-unsupported-pc/]]
+
 [[https://user-images.githubusercontent.com/36441664/124802591-56352c80-df82-11eb-9bbd-658fa9ea2d1b.png]]
 [[https://user-images.githubusercontent.com/36441664/125173783-3e141600-e1eb-11eb-8339-001972d6727a.png]]
 [[https://user-images.githubusercontent.com/36441664/124802584-53d2d280-df82-11eb-99ef-2dabea0d5197.png]]

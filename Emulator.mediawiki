@@ -189,6 +189,8 @@ Setelah kita susun booting dari hardisk yang akan diinstal maka kita siap instal
 ====Outlook====
 
 
+* [[Windows Backup fails to create Shadow Copy|https://superuser.com/questions/262876/windows-backup-fails-to-create-shadow-copy]]
+
 [[]https://user-images.githubusercontent.com/36441664/125365102-da7e1a00-e39d-11eb-83bd-7d71f710e1c9.png]
 [[https://user-images.githubusercontent.com/36441664/125365082-d3efa280-e39d-11eb-8005-64abda407494.png]]
 [[https://user-images.githubusercontent.com/36441664/125365076-d225df00-e39d-11eb-8a79-750b81ef665b.png]]
@@ -199,6 +201,7 @@ Setelah kita susun booting dari hardisk yang akan diinstal maka kita siap instal
 * [[Enrolling in the Dev Channel using a script OfflineInsiderEnroll.cmd|https://github.com/abbodi1406/offlineinsiderenroll/blob/master/OfflineInsiderEnroll.cmd]]
 
 ```dos
+
 @echo off
 
 ::Borrowed from @abbodi1406's scripts
@@ -336,6 +339,7 @@ echo A reboot is required to finish applying changes.
 set /p choice="Would you like to reboot your PC? (y/N) "
 if /I "%choice%"=="y" shutdown -r -t 0
 goto :EOF
+
 ```
 
 

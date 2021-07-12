@@ -326,6 +326,9 @@ set /p choice="Would you like to reboot your PC? (y/N) "
 if /I "%choice%"=="y" shutdown -r -t 0
 goto :EOF
 ```
+
+[[https://user-images.githubusercontent.com/36441664/125214019-09818680-e2df-11eb-9ad1-679590fc09e8.png]]
+
 ====Outlook====
 ====Scheme====
 

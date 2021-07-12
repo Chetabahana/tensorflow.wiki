@@ -186,6 +186,15 @@ Setelah kita susun booting dari hardisk yang akan diinstal maka kita siap instal
 
 ===Pattern===
 
+====Outlook====
+
+
+[[]https://user-images.githubusercontent.com/36441664/125365102-da7e1a00-e39d-11eb-83bd-7d71f710e1c9.png]
+[[https://user-images.githubusercontent.com/36441664/125365082-d3efa280-e39d-11eb-8005-64abda407494.png]]
+[[https://user-images.githubusercontent.com/36441664/125365076-d225df00-e39d-11eb-8a79-750b81ef665b.png]]
+
+====Scheme====
+
 * [[How to install Windows 11 on almost any unsupported PC|https://www.xda-developers.com/install-windows-11-unsupported-pc/]]
 * [[Enrolling in the Dev Channel using a script OfflineInsiderEnroll.cmd|https://github.com/abbodi1406/offlineinsiderenroll/blob/master/OfflineInsiderEnroll.cmd]]
 
@@ -329,17 +338,13 @@ if /I "%choice%"=="y" shutdown -r -t 0
 goto :EOF
 ```
 
+
 [[https://user-images.githubusercontent.com/36441664/125214019-09818680-e2df-11eb-9ad1-679590fc09e8.png]]
-
-====Outlook====
-
-* [[Windows Backup fails to create Shadow Copy|https://superuser.com/questions/262876/windows-backup-fails-to-create-shadow-copy]]
-
 [[https://user-images.githubusercontent.com/36441664/125365725-fe8e2b00-e39e-11eb-8065-b86d690d0cc2.png]]
 [[https://user-images.githubusercontent.com/36441664/125365877-4319c680-e39f-11eb-9ebd-db69f031409a.png]]
-====Scheme====
 
 ==Realisasi==
+
 ===Korelasi===
 ====Grounds====
 ====Diagram====

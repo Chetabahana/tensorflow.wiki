@@ -22,6 +22,7 @@
 
 ====Frame====
 
+* [[Membuat boot disk/startup disk pada Windows XP|https://bnparte.wordpress.com/2007/06/07/membuat-boot-diskstartup-disk-pada-windows-xp/amp/]]
 * [[How to enter the BIOS Setup Utility in Window 8, 10|https://support.lenovo.com/ec/id/videos/vid100750]]
 
 [[https://user-images.githubusercontent.com/36441664/123899411-58e7be80-d991-11eb-926c-d7db5481a9b3.png]]

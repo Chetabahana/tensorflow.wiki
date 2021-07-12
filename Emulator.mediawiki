@@ -332,6 +332,9 @@ goto :EOF
 [[https://user-images.githubusercontent.com/36441664/125214019-09818680-e2df-11eb-9ad1-679590fc09e8.png]]
 
 ====Outlook====
+
+* [[Windows Backup fails to create Shadow Copy|https://superuser.com/questions/262876/windows-backup-fails-to-create-shadow-copy]]
+
 ====Scheme====
 
 ==Realisasi==

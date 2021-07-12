@@ -185,6 +185,7 @@ Setelah kita susun booting dari hardisk yang akan diinstal maka kita siap instal
 ===Pattern===
 
 * [[How to install Windows 11 on almost any unsupported PC|https://www.xda-developers.com/install-windows-11-unsupported-pc/]]
+* [[Enrolling in the Dev Channel using a script OfflineInsiderEnroll.cmd|https://github.com/abbodi1406/offlineinsiderenroll/blob/master/OfflineInsiderEnroll.cmd]]
 
 ```dos
 @echo off

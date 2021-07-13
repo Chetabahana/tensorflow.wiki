@@ -194,6 +194,8 @@ Setelah kita susun booting dari hardisk yang akan diinstal maka kita siap instal
 
 ====Outlook====
 
+Sebelum kita lanjut ke bagian akhir disesi ini kita akan bahas bagaimana cara update dari Windows 10 ke Windows 11. Untuk itu usahakan agar memakai '''hardisk cadangan'''.
+
 ====Scheme====
 
 * [[How to install Windows 11 on almost any unsupported PC|https://www.xda-developers.com/install-windows-11-unsupported-pc/]]

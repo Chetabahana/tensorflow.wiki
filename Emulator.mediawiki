@@ -345,7 +345,7 @@ goto :EOF
 [[https://user-images.githubusercontent.com/36441664/125365725-fe8e2b00-e39e-11eb-8065-b86d690d0cc2.png]]
 [[https://user-images.githubusercontent.com/36441664/125365877-4319c680-e39f-11eb-9ebd-db69f031409a.png]]
 
-Setelah mereview fitur² yang ditawarkan di Windows 11 saya lebih nyaman di Windows 10. Karena yang dipakai untuk update saya pakai hardisk cadangan maka saya pakai lagi hardisk Windows 10.
+Setelah mereview fitur² yang ditawarkan di Windows 11 saya lebih nyaman di Windows 10. Karena yang diupdate adalah hardisk cadangan maka saya pakai lagi hardisk Windows 10.
 
 ==Realisasi==
 

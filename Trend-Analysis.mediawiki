@@ -153,6 +153,9 @@ Jika muncul masalah dengan Microsoft Visual C++ v14.0 seperti dibawah ini maka s
 [[https://user-images.githubusercontent.com/36441664/122708312-18e45580-d286-11eb-9f57-3569c2b8bb96.png]]
 
 ====Outline====
+
+[[https://user-images.githubusercontent.com/36441664/122711023-aa09fb00-d28b-11eb-8a92-5f44f75faa82.jpg]]
+
 ==Konsep==
 
 * [[Stock Price Prediction Using Python & Machine Learning - Youtube|https://www.youtube.com/watch?v=QIUxPv5PJOY]]

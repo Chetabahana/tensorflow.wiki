@@ -350,10 +350,12 @@ Setelah mereview fitur² yang ditawarkan di Windows 11 saya lebih nyaman di Wind
 ==Realisasi==
 
 [[https://user-images.githubusercontent.com/36441664/125398255-48940280-e3d9-11eb-8811-865edcf73ce9.png]]
+
+===Korelasi===
+
 [[https://user-images.githubusercontent.com/36441664/125397505-3bc2df00-e3d8-11eb-97d5-799f9e5cb63e.jpg]]
 [[https://user-images.githubusercontent.com/36441664/125397486-36659480-e3d8-11eb-8e51-cfd39aa0bd4b.jpg]]
 
-===Korelasi===
 ====Grounds====
 ====Diagram====
 ===Template===

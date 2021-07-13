@@ -201,6 +201,7 @@ Sebelum kita lanjut ke bagian akhir disesi ini kita akan bahas bagaimana cara un
 * [[How to install Windows 11 on almost any unsupported PC|https://www.xda-developers.com/install-windows-11-unsupported-pc/]]
 * [[Enrolling in the Dev Channel using a script OfflineInsiderEnroll.cmd|https://github.com/abbodi1406/offlineinsiderenroll/blob/master/OfflineInsiderEnroll.cmd]]
 
+
 ```dos
 @echo off
 
@@ -342,6 +343,8 @@ goto :EOF
 ```
 
 [[https://user-images.githubusercontent.com/36441664/125214019-09818680-e2df-11eb-9ad1-679590fc09e8.png]]
+[[https://user-images.githubusercontent.com/36441664/125398684-d2dc6680-e3d9-11eb-8aca-a156f7b075c3.png]]
+[[https://user-images.githubusercontent.com/36441664/125399292-965d3a80-e3da-11eb-9f07-52a13616250a.jpg]]
 [[https://user-images.githubusercontent.com/36441664/125365725-fe8e2b00-e39e-11eb-8065-b86d690d0cc2.png]]
 [[https://user-images.githubusercontent.com/36441664/125365877-4319c680-e39f-11eb-9ebd-db69f031409a.png]]
 

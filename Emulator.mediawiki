@@ -361,6 +361,7 @@ Setelah mereview fitur² yang ditawarkan di Windows 11 saya lebih nyaman di Wind
 ==Realisasi==
 
 [[https://chetabahana.github.io/images/docker/symphony.png]]
+[[https://user-images.githubusercontent.com/36441664/125416087-68f3008a-9af7-4139-95db-50e88524c626.png]]
 [[Docker-Builds#Skema|<img src=https://chetabahana.github.io/images/docker/orchestra.png>]]
 
 ===Korelasi===

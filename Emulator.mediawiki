@@ -151,19 +151,24 @@ Kedua link ini berfungsi dengan baik saat mendownload. Kita pilih untuk simpan d
 ====Umum====
 
 * [[MultiBoot USB bootloader issues|https://msfn.org/board/topic/173908-multiboot-usb-bootloader-issues/]]
-* [[[SOLVED] Cannot mount selected partition|https://www.techsupportforum.com/threads/solved-cannot-mount-selected-partition.201817/]]
+* [[Windows Backup fails to create Shadow Copy|https://superuser.com/questions/262876/windows-backup-fails-to-create-shadow-copy]]
 
 Sebelum kitakukan instalasi dari Windows Xp ini kita perlu lakukan pengamanan dengan cara backup berlapis yaitu System Restore, System Backup, dan System Image Restore.
 
+<br>[[https://user-images.githubusercontent.com/36441664/125156650-c3b6a800-e190-11eb-8559-acdc2f6663f7.png]]
+
 [[https://user-images.githubusercontent.com/36441664/125154855-5dc52300-e186-11eb-8ee9-5d56e0d21d00.png]]
 
-Setelah kita susun booting dari hardisk yang akan diinstal maka kita siap instal WindowsXp. Pastikan untuk '''melepas hardisk utama''' yang kita sudah instal dengan Windows 10.
+[[https://user-images.githubusercontent.com/36441664/125365102-da7e1a00-e39d-11eb-83bd-7d71f710e1c9.png]]
+[[https://user-images.githubusercontent.com/36441664/125365082-d3efa280-e39d-11eb-8005-64abda407494.png]]
+[[https://user-images.githubusercontent.com/36441664/125365076-d225df00-e39d-11eb-8a79-750b81ef665b.png]]
 
-[[https://user-images.githubusercontent.com/36441664/125156650-c3b6a800-e190-11eb-8559-acdc2f6663f7.png]]
+Setelah kita susun booting dari hardisk yang akan diinstal maka kita siap instal WindowsXp. Pastikan untuk '''melepas hardisk utama''' yang kita sudah instal dengan Windows 10.
 
 ====Khusus====
 
 * [[Creating a FAT partition with a bootsector as an MBR|https://stackoverflow.com/questions/48464600/creating-a-fat-partition-with-a-bootsector-as-an-mbr]]
+* [[[SOLVED] Cannot mount selected partition|https://www.techsupportforum.com/threads/solved-cannot-mount-selected-partition.201817/]]
 
 [[https://user-images.githubusercontent.com/36441664/125156916-34aa8f80-e192-11eb-87d7-cbc92dcf7ad3.jpg]]
 [[https://user-images.githubusercontent.com/36441664/125156907-2fe5db80-e192-11eb-9ce2-19ef1ab2f2f2.jpg]]
@@ -188,13 +193,6 @@ Setelah kita susun booting dari hardisk yang akan diinstal maka kita siap instal
 ===Pattern===
 
 ====Outlook====
-
-
-* [[Windows Backup fails to create Shadow Copy|https://superuser.com/questions/262876/windows-backup-fails-to-create-shadow-copy]]
-
-[[https://user-images.githubusercontent.com/36441664/125365102-da7e1a00-e39d-11eb-83bd-7d71f710e1c9.png]]
-[[https://user-images.githubusercontent.com/36441664/125365082-d3efa280-e39d-11eb-8005-64abda407494.png]]
-[[https://user-images.githubusercontent.com/36441664/125365076-d225df00-e39d-11eb-8a79-750b81ef665b.png]]
 
 ====Scheme====
 

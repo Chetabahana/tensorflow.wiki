@@ -1,6 +1,6 @@
 ==Skema==
 
-[[https://user-images.githubusercontent.com/36441664/122685645-f119d100-d236-11eb-8a8d-f6febc829df6.png]]
+[[https://user-images.githubusercontent.com/36441664/122711023-aa09fb00-d28b-11eb-8a92-5f44f75faa82.jpg]]
 
 ===Pola===
 * [[plot is not defined - Stack Overflow|https://stackoverflow.com/questions/9532903/plot-is-not-defined]]
@@ -154,7 +154,7 @@ Jika muncul masalah dengan Microsoft Visual C++ v14.0 seperti dibawah ini maka s
 
 ====Outline====
 
-[[https://user-images.githubusercontent.com/36441664/122711023-aa09fb00-d28b-11eb-8a92-5f44f75faa82.jpg]]
+[[https://user-images.githubusercontent.com/36441664/122685645-f119d100-d236-11eb-8a8d-f6febc829df6.png]]
 
 ==Konsep==
 

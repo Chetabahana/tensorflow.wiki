@@ -360,7 +360,7 @@ Setelah mereview fitur² yang ditawarkan di Windows 11 saya lebih nyaman di Wind
 
 ==Realisasi==
 
-[[https://user-images.githubusercontent.com/36441664/125400260-e2f54580-e3db-11eb-8b92-f04ab688d788.png]]
+[[https://user-images.githubusercontent.com/36441664/125408144-c90c3080-e3e4-11eb-947a-4c6d3f865590.png]]
 [[Docker-Builds#Skema|<img src=https://chetabahana.github.io/images/docker/orchestra.png>]]
 [[Artificial-Intelligence#konsep|<img src=https://user-images.githubusercontent.com/36441664/123406728-67bb2380-d5d5-11eb-8840-8d8170ab10de.png>]]
 

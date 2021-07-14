@@ -20,6 +20,8 @@
 
 ====Frame====
 
+[[Trend-Analysis#logics|<img src=https://user-images.githubusercontent.com/36441664/125703241-8593f774-2316-411a-9c89-053822bd0303.png>]]
+
 ===Form===
 ====Shape====
 ====Profile====

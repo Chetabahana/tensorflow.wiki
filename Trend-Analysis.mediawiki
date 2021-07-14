@@ -193,6 +193,8 @@ $ exit
 [[https://user-images.githubusercontent.com/36441664/125572184-8ce8d56b-b93c-4d04-a500-f32f810c14f8.png]]
 [[https://user-images.githubusercontent.com/36441664/125570614-78a75519-533c-4937-9cbb-62a2015a9831.png]]
 [[https://user-images.githubusercontent.com/36441664/125571324-6ef0be29-e745-4f10-8717-6b1c70c996db.png]]
+[[https://user-images.githubusercontent.com/36441664/125700166-ab30379a-5b5d-4575-8dd1-8a6ade1d7306.png]]
+[[https://user-images.githubusercontent.com/36441664/125700137-e16d0f86-875b-4fe9-adab-3717e0b1d1ae.png]]
 [[https://user-images.githubusercontent.com/36441664/125571897-ab5276e0-f8ad-4f27-94ee-5eed19398623.png]]
 
 ====Khusus====
@@ -200,9 +202,11 @@ $ exit
 [[https://user-images.githubusercontent.com/36441664/125616993-4dc0fea7-71ba-476f-acc7-2762b22df162.png]]
 [[https://user-images.githubusercontent.com/36441664/125580668-10b10d58-9a0d-4b81-936c-f159aad020a0.png]]
 [[https://user-images.githubusercontent.com/36441664/125581558-fdeba4ee-f4ea-4f39-809d-82f7462fe482.png]]
-[[https://user-images.githubusercontent.com/36441664/125579945-1b7f2ae8-ac2b-458c-8795-05ab48ce9859.png]]
+[[https://user-images.githubusercontent.com/36441664/125700222-bc4cf75b-8a8e-44be-bd13-834fc670198a.png]]
 
 Bisa kita lihat bahwa modul tensorflow ini lumayan mengambil ruang / space. Maka penempatan envs di USB dapat menjadi solusi karena harganya jauh lebih murah dibanding Hardisk.
+
+[[https://user-images.githubusercontent.com/36441664/125579945-1b7f2ae8-ac2b-458c-8795-05ab48ce9859.png]]
 
 ===System===
 ====Filosofi====

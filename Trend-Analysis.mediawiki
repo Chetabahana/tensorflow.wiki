@@ -130,6 +130,8 @@ print(f"Prediction: {prediction}")
 $ conda info --envs
 $ conda.bat activate tf250
 (tf250)$ conda update --all
+(tf250)$ pip install --upgrade pip
+(tf250)$ pip install wheel
 (tf250)$ pip uninstall numpy
 (tf250)$ conda install numpy=1.19.2
 (tf250)$ pip install pandas

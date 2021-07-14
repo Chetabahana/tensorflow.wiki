@@ -116,7 +116,7 @@ print(f"Prediction: {prediction}")
 
 ===Form===
 
-[[https://user-images.githubusercontent.com/36441664/122685423-73a19100-d235-11eb-846c-2faad749eb84.png]]
+[[https://user-images.githubusercontent.com/36441664/125606431-d7868aaf-7659-43f7-a0aa-921ad1405c90.png]]
 [[https://user-images.githubusercontent.com/36441664/125606017-28622918-afd6-4716-a63d-325b8fef787c.png]]
 
 ====Shape====

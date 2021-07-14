@@ -128,9 +128,9 @@ print(f"Prediction: {prediction}")
 
 ```dos
 $ conda info --envs
+$ conda update --all
 $ conda.bat activate tf250
 (tf250)$ pip uninstall numpy
-(tf250)$ conda update --all
 (tf250)$ conda install numpy=1.19.2
 (tf250)$ conda install pandas
 (tf250)$ conda install pandas_datareader

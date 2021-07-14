@@ -177,7 +177,7 @@ Remove all packages in environment C:\Users\Chetabahana\AppData\Local\Packages\a
 $ exit
 ```
 
-[[https://user-images.githubusercontent.com/36441664/125569050-0d588e42-7dc7-401a-9fb7-07dd84568dea.png]]
+[[https://user-images.githubusercontent.com/36441664/125569942-96b74188-ca7d-4d3d-a645-353b7113dafc.png]]
 
 ====Umum====
 ====Khusus====

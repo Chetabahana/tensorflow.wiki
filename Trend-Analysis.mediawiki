@@ -202,7 +202,7 @@ $ exit
 [[https://user-images.githubusercontent.com/36441664/125581558-fdeba4ee-f4ea-4f39-809d-82f7462fe482.png]]
 [[https://user-images.githubusercontent.com/36441664/125579945-1b7f2ae8-ac2b-458c-8795-05ab48ce9859.png]]
 
-Bisa kota lihat bahwa modul tensorflow ini lumayan mengambil ruang / space. Maka penempatan envs di USB dapat menjadi solusi karena harganya jauh lebih murah dibanding Hardisk.
+Bisa kita lihat bahwa modul tensorflow ini lumayan mengambil ruang / space. Maka penempatan envs di USB dapat menjadi solusi karena harganya jauh lebih murah dibanding Hardisk.
 
 ===System===
 ====Filosofi====

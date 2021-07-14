@@ -126,6 +126,7 @@ print(f"Prediction: {prediction}")
 ====Profile====
 
 ```dos
+$ conda update --all
 $ conda info --envs
 $ conda.bat activate tf250
 (tf250)$ pip uninstall numpy

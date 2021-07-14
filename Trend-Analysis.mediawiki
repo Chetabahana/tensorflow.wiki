@@ -148,6 +148,7 @@ $ exit
 Jika muncul masalah dengan Microsoft Visual C++ v14.0 seperti dibawah ini maka siapkan space kira 10GB silahkan lihat cara download dan instalnya di [[Visual-Studio#pola|Visual-Studio]].
 
 [[Visual-Studio#pola|<img src=https://user-images.githubusercontent.com/36441664/122678203-f44d9680-d20f-11eb-8adc-29f431275046.png>]]
+[[https://user-images.githubusercontent.com/36441664/125645705-b555fe77-4347-44b2-bf39-1e701b19cffa.png]]
 
 ===Node===
 

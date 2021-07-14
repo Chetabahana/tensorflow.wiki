@@ -150,7 +150,7 @@ Jika muncul masalah dengan Microsoft Visual C++ v14.0 seperti dibawah ini maka s
 
 [[Visual-Studio#pola|<img src=https://user-images.githubusercontent.com/36441664/122678203-f44d9680-d20f-11eb-8adc-29f431275046.png>]]
 [[https://user-images.githubusercontent.com/36441664/125645705-b555fe77-4347-44b2-bf39-1e701b19cffa.png]]
-
+[[https://user-images.githubusercontent.com/36441664/125699867-cb9ca8af-17f1-4aab-9eb7-fc683ff5d0f2.png]]
 ===Node===
 
 [[https://user-images.githubusercontent.com/36441664/122757089-69c56f80-d2c1-11eb-9eb2-d01f43f57fff.png]]

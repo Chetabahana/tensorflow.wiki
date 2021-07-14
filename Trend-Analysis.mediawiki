@@ -132,12 +132,11 @@ $ conda.bat activate tf250
 (tf250)$ conda update --all
 (tf250)$ pip uninstall numpy
 (tf250)$ conda install numpy=1.19.2
-(tf250)$ pip install math
-(tf250)$ pip install keras
 (tf250)$ pip install pandas
 (tf250)$ pip install pandas_datareader
 (tf250)$ pip install sklearn
 (tf250)$ pip install matplotlib
+(tf250)$ pip install --default-timeout=100 tensorflow
 (tf250)$ conda deactivate
 $ exit
 ```

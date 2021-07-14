@@ -126,10 +126,10 @@ print(f"Prediction: {prediction}")
 ====Profile====
 
 ```dos
-$ conda update --all
 $ conda info --envs
 $ conda.bat activate tf250
 (tf250)$ pip uninstall numpy
+(tf250)$ conda update --all
 (tf250)$ conda install numpy=1.19.2
 (tf250)$ conda install pandas
 (tf250)$ conda install pandas_datareader

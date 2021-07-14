@@ -4,6 +4,7 @@
 * [[How to run a DOS program in Windows 10|https://www.pcworld.com/article/3085032/how-to-run-a-dos-program-in-windows-10.html]]
 
 [[https://user-images.githubusercontent.com/36441664/124517778-084be780-de0f-11eb-81a5-69e8660aeaaa.png]]
+[[<img src=https://chetabahana.github.io/images/docker/symphony.png>|https://github.com/chetabahana/MS-DOS]]
 
 ===Pola===
 

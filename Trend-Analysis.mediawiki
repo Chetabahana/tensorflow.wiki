@@ -246,8 +246,8 @@ Bisa kita lihat bahwa modul tensorflow ini lumayan mengambil ruang / space. Maka
 
 * [[HTTPSConnectionPool(host='finance.yahoo.com', port=443): Read timed out|https://stackoverflow.com/a/67011310/4058484]]
 
-[[https://user-images.githubusercontent.com/36441664/125772849-f082df50-e915-4520-b597-386600add606.png]]
 [[<img src=https://user-images.githubusercontent.com/36441664/125782160-ba341a79-736e-430d-91d3-532c1a937ab7.png>|https://www.youtube.com/watch?v=QIUxPv5PJOY?t=4m58s]]
+[[https://user-images.githubusercontent.com/36441664/125772849-f082df50-e915-4520-b597-386600add606.png]]
 [[https://user-images.githubusercontent.com/36441664/125774104-6f3f91a1-4ca0-4758-a4c6-3afba3cf125c.png]]
 [[https://user-images.githubusercontent.com/36441664/125799919-1d92350b-2db4-4a6e-abea-7fbb48305bfd.png]]
 [[https://user-images.githubusercontent.com/36441664/125786627-30a3bd23-bc20-415a-8f8e-1735c381c903.png]]

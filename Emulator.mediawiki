@@ -388,7 +388,7 @@ Barang ini tidak stock jadi harus pre-order. Link nya banyak tersebar di toko² 
 
 [[<img width=800 src=https://user-images.githubusercontent.com/36441664/125436511-7eded755-11c4-41e0-b809-c77820ef8c9c.png>|https://www.tokopedia.com/al3xa3xpress/1-44mb-3-5-floppy-drive-connector-34-pin-34p-to-usb-cable-adapter-pc]]
 [[https://user-images.githubusercontent.com/36441664/125418945-16cf17b8-64fa-4c5e-beb9-6fa355d5a99d.png]]
-[[https://user-images.githubusercontent.com/36441664/125420096-043cb1cd-899c-4f0b-9be8-d2d224f651ad.png]]
+[[Brainware#skema|<img src=https://user-images.githubusercontent.com/36441664/125420096-043cb1cd-899c-4f0b-9be8-d2d224f651ad.png>]]
 [[Artificial-Intelligence#konsep|<img src=https://user-images.githubusercontent.com/36441664/123406728-67bb2380-d5d5-11eb-8840-8d8170ab10de.png>]]
 
 ====Grounds====

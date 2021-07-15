@@ -34,6 +34,7 @@
 ===Form===
 
 [[Trend-Analysis#logics|<img src=https://user-images.githubusercontent.com/36441664/125709187-fb1e2e1e-a7e9-44cc-887b-80ec0a046cb9.png>]]
+[[https://user-images.githubusercontent.com/36441664/125710049-89e4e520-d3c6-4b88-898d-12309b487625.png]]
 
 ====Shape====
 ====Profile====

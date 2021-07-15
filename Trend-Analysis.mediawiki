@@ -244,6 +244,8 @@ Bisa kita lihat bahwa modul tensorflow ini lumayan mengambil ruang / space. Maka
 
 ====Analogi====
 
+* [[HTTPSConnectionPool(host='finance.yahoo.com', port=443): Read timed out|https://stackoverflow.com/q/63881566/4058484]]
+
 [[https://user-images.githubusercontent.com/36441664/125772849-f082df50-e915-4520-b597-386600add606.png]]
 [[https://user-images.githubusercontent.com/36441664/125774104-6f3f91a1-4ca0-4758-a4c6-3afba3cf125c.png]]
 [[https://user-images.githubusercontent.com/36441664/125781497-f528882c-17f0-48fb-9130-8af704ff51b3.png]]

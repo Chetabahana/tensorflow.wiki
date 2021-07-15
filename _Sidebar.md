@@ -53,4 +53,4 @@ You are on the **[[wiki|Home]]** of our **[[maps|https://chetabahana.github.io/f
   * [[Data Sciences]]
   * [[Deep Learnings]]
   * [[Accelerated Media]]
-* [[Untouched Intelligence]]
+* [[Untouched Intelligences]]

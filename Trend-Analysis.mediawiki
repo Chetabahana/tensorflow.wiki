@@ -232,6 +232,11 @@ Bisa kita lihat bahwa modul tensorflow ini lumayan mengambil ruang / space. Maka
 ===System===
 
 [[<img src=https://user-images.githubusercontent.com/36441664/125577516-38ba8486-376e-4cc4-9809-6e37f732d647.png>|https://www.youtube.com/watch?v=QIUxPv5PJOY?t=4m55s]]
+[[https://user-images.githubusercontent.com/36441664/125754451-ca93773a-14df-40a4-a254-3fec6a1e64b5.png]]
+[[https://user-images.githubusercontent.com/36441664/125750852-9e67abf5-5c5f-422d-8d62-e6437d997090.png]]
+[[https://user-images.githubusercontent.com/36441664/125751924-8d1508b2-187a-4d24-9e3b-58d9e4dcd3e5.png]]
+[[https://user-images.githubusercontent.com/36441664/125753905-36125fdf-4644-445b-bec8-b9b0142be8d3.png]]
+[[https://user-images.githubusercontent.com/36441664/125753916-c117862e-41c5-40d3-8ad2-3919dfe77543.png]]
 
 ====Filosofi====
 ====Analogi====

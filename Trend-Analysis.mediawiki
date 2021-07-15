@@ -188,9 +188,9 @@ You can use the following statements to calculate RMSE:
 
 [[<img src=https://user-images.githubusercontent.com/36441664/125423032-32407dbc-5978-480c-9f81-a048ee127e64.png>|https://www.youtube.com/watch?v=QIUxPv5PJOY]]
 
-[[<img src=https://user-images.githubusercontent.com/36441664/125736676-f2310106-8ac8-4f90-ab81-aa615f2d0367.png>|https://www.youtube.com/watch?v=QIUxPv5PJOY?t=3m55s]]
-
 [[<img src=https://user-images.githubusercontent.com/36441664/125737551-6a7354cd-abad-4e64-bb34-ccfc77087455.png>|https://www.youtube.com/watch?v=QIUxPv5PJOY?t=3m55s]]
+
+[[<img src=https://user-images.githubusercontent.com/36441664/125736676-f2310106-8ac8-4f90-ab81-aa615f2d0367.png>|https://www.youtube.com/watch?v=QIUxPv5PJOY?t=3m55s]]
 
 ===Logics===
 

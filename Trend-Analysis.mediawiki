@@ -188,9 +188,9 @@ You can use the following statements to calculate RMSE:
 
 [[<img src=https://user-images.githubusercontent.com/36441664/125423032-32407dbc-5978-480c-9f81-a048ee127e64.png>|https://www.youtube.com/watch?v=QIUxPv5PJOY]]
 
-[[<img src=https://user-images.githubusercontent.com/36441664/125738791-2a1f34f0-1fa0-4aa1-8e8e-0ccb402aa136.png>|https://www.youtube.com/watch?v=QIUxPv5PJOY?t=3m55s]]
+[[<img src=https://user-images.githubusercontent.com/36441664/125738791-2a1f34f0-1fa0-4aa1-8e8e-0ccb402aa136.png>|https://www.youtube.com/watch?v=QIUxPv5PJOY&t=3m55s]]
 
-[[<img src=https://user-images.githubusercontent.com/36441664/125736676-f2310106-8ac8-4f90-ab81-aa615f2d0367.png>|https://www.youtube.com/watch?v=QIUxPv5PJOY?t=3m55s]]
+[[<img src=https://user-images.githubusercontent.com/36441664/125736676-f2310106-8ac8-4f90-ab81-aa615f2d0367.png>|https://www.youtube.com/watch?v=QIUxPv5PJOY&t=3m55s]]
 
 ===Logics===
 
@@ -247,7 +247,7 @@ Bisa kita lihat bahwa modul tensorflow ini lumayan mengambil ruang / space. Maka
 * [[Yahoo returning: pandas_datareader._utils.RemoteDataError:|https://github.com/pydata/pandas-datareader/issues/170#issuecomment-873457302]]
 * [[HTTPSConnectionPool(host='finance.yahoo.com', port=443): Read timed out|https://stackoverflow.com/a/67011310/4058484]]
 
-[[<img src=https://user-images.githubusercontent.com/36441664/125782160-ba341a79-736e-430d-91d3-532c1a937ab7.png>|https://www.youtube.com/watch?v=QIUxPv5PJOY?t=4m58s]]
+[[<img src=https://user-images.githubusercontent.com/36441664/125782160-ba341a79-736e-430d-91d3-532c1a937ab7.png>|https://www.youtube.com/watch?v=QIUxPv5PJOY&t=4m58s]]
 [[https://user-images.githubusercontent.com/36441664/125772849-f082df50-e915-4520-b597-386600add606.png]]
 [[https://user-images.githubusercontent.com/36441664/125774104-6f3f91a1-4ca0-4758-a4c6-3afba3cf125c.png]]
 [[https://user-images.githubusercontent.com/36441664/125799919-1d92350b-2db4-4a6e-abea-7fbb48305bfd.png]]

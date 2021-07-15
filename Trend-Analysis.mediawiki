@@ -167,11 +167,30 @@ Jika muncul masalah dengan Microsoft Visual C++ v14.0 seperti dibawah ini maka s
 
 * [[Stock Price Prediction Using Python & Machine Learning - Youtube|https://www.youtube.com/watch?v=QIUxPv5PJOY]]
 
-[[<img src=https://user-images.githubusercontent.com/36441664/125736676-f2310106-8ac8-4f90-ab81-aa615f2d0367.png>|https://www.youtube.com/watch?v=QIUxPv5PJOY?t=3m55s]]
+```py
+Stock Price Prediction Using Python & Machine Learning (LSTM). 
+In this video you will learn how to create an artificial neural network called Long Short Term Memory to predict the future price of stock.
+
+Disclaimer: The material in this video is purely educational and should not be taken as professional investment advice. Invest at your own discretion.
+
+
+NOTE: In the video to calculate the RMSE I put the following statement:
+rmse=np.sqrt(np.mean((predictions- y_test)**2))
+
+When in fact I meant to put :
+rmse=np.sqrt(np.mean(((predictions- y_test)**2)))
+
+You can use the following statements to calculate RMSE:
+1. rmse =np.sqrt(np.mean(((predictions- y_test)**2)))
+2. rmse = np.sqrt(np.mean(np.power((np.array(y_test)-np.array(predictions)),2)))
+3. rmse = np.sqrt(((predictions - y_test) ** 2).mean())
+```
 
 [[<img src=https://user-images.githubusercontent.com/36441664/125423032-32407dbc-5978-480c-9f81-a048ee127e64.png>|https://www.youtube.com/watch?v=QIUxPv5PJOY]]
 
-[[<img src=https://user-images.githubusercontent.com/36441664/125577516-38ba8486-376e-4cc4-9809-6e37f732d647.png>|https://www.youtube.com/watch?v=QIUxPv5PJOY?t=4m55s]]
+[[<img src=https://user-images.githubusercontent.com/36441664/125736676-f2310106-8ac8-4f90-ab81-aa615f2d0367.png>|https://www.youtube.com/watch?v=QIUxPv5PJOY?t=3m55s]]
+
+[[<img src=https://user-images.githubusercontent.com/36441664/125737551-6a7354cd-abad-4e64-bb34-ccfc77087455.png>|https://www.youtube.com/watch?v=QIUxPv5PJOY?t=3m55s]]
 
 ===Logics===
 
@@ -211,6 +230,9 @@ Bisa kita lihat bahwa modul tensorflow ini lumayan mengambil ruang / space. Maka
 [[https://user-images.githubusercontent.com/36441664/125579945-1b7f2ae8-ac2b-458c-8795-05ab48ce9859.png]]
 
 ===System===
+
+[[<img src=https://user-images.githubusercontent.com/36441664/125577516-38ba8486-376e-4cc4-9809-6e37f732d647.png>|https://www.youtube.com/watch?v=QIUxPv5PJOY?t=4m55s]]
+
 ====Filosofi====
 ====Analogi====
 ===Pattern===

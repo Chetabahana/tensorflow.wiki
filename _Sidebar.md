@@ -52,5 +52,5 @@ You are on the **[[wiki|Home]]** of our **[[maps|https://chetabahana.github.io/f
   * [[Robotics]]
   * [[Data Sciences]]
   * [[Deep Learning]]
-  * [[Accelerated Graphics]]
+  * [[Accelerated Media]]
 * [[Untouched Intelligence]]

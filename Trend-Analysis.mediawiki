@@ -250,26 +250,29 @@ Bisa kita lihat bahwa modul tensorflow ini lumayan mengambil ruang / space. Maka
 [[<img src=https://user-images.githubusercontent.com/36441664/125782160-ba341a79-736e-430d-91d3-532c1a937ab7.png>|https://www.youtube.com/watch?v=QIUxPv5PJOY&t=4m58s]]
 [[https://user-images.githubusercontent.com/36441664/125772849-f082df50-e915-4520-b597-386600add606.png]]
 [[https://user-images.githubusercontent.com/36441664/125774104-6f3f91a1-4ca0-4758-a4c6-3afba3cf125c.png]]
+
+===Pattern===
+
 [[https://user-images.githubusercontent.com/36441664/125799919-1d92350b-2db4-4a6e-abea-7fbb48305bfd.png]]
 [[https://user-images.githubusercontent.com/36441664/125786627-30a3bd23-bc20-415a-8f8e-1735c381c903.png]]
 [[<img src=https://user-images.githubusercontent.com/36441664/125789352-711cd958-6a3f-4312-b227-88a30393f4ac.png>|https://finance.yahoo.com/chart/AAPL#eyJpbnRlcnZhbCI6Im1vbnRoIiwicGVyaW9kaWNpdHkiOjEsInRpbWVVbml0IjpudWxsLCJjYW5kbGVXaWR0aCI6MTAuNDE2NjY2NjY2NjY2NjY2LCJmbGlwcGVkIjpmYWxzZSwidm9sdW1lVW5kZXJsYXkiOnRydWUsImFkaiI6dHJ1ZSwiY3Jvc3NoYWlyIjp0cnVlLCJjaGFydFR5cGUiOiJsaW5lIiwiZXh0ZW5kZWQiOmZhbHNlLCJtYXJrZXRTZXNzaW9ucyI6e30sImFnZ3JlZ2F0aW9uVHlwZSI6Im9obGMiLCJjaGFydFNjYWxlIjoibGluZWFyIiwic3R1ZGllcyI6eyLigIx2b2wgdW5kcuKAjCI6eyJ0eXBlIjoidm9sIHVuZHIiLCJpbnB1dHMiOnsiaWQiOiLigIx2b2wgdW5kcuKAjCIsImRpc3BsYXkiOiLigIx2b2wgdW5kcuKAjCJ9LCJvdXRwdXRzIjp7IlVwIFZvbHVtZSI6IiMwMGIwNjEiLCJEb3duIFZvbHVtZSI6IiNmZjMzM2EifSwicGFuZWwiOiJjaGFydCIsInBhcmFtZXRlcnMiOnsid2lkdGhGYWN0b3IiOjAuNDUsImNoYXJ0TmFtZSI6ImNoYXJ0In19fSwicGFuZWxzIjp7ImNoYXJ0Ijp7InBlcmNlbnQiOjEsImRpc3BsYXkiOiJBQVBMIiwiY2hhcnROYW1lIjoiY2hhcnQiLCJpbmRleCI6MCwieUF4aXMiOnsibmFtZSI6ImNoYXJ0IiwicG9zaXRpb24iOm51bGx9LCJ5YXhpc0xIUyI6W10sInlheGlzUkhTIjpbImNoYXJ0Iiwi4oCMdm9sIHVuZHLigIwiXX19LCJsaW5lV2lkdGgiOjIsInN0cmlwZWRCYWNrZ3JvdW5kIjp0cnVlLCJldmVudHMiOnRydWUsImNvbG9yIjoiIzAwODFmMiIsInN0cmlwZWRCYWNrZ3JvdWQiOnRydWUsImV2ZW50TWFwIjp7ImNvcnBvcmF0ZSI6eyJkaXZzIjp0cnVlLCJzcGxpdHMiOnRydWV9LCJzaWdEZXYiOnt9fSwicmFuZ2UiOnsiZHRMZWZ0IjoiMjAxMS0xMi0zMVQxNzowMDowMC4xNzlaIiwiZHRSaWdodCI6IjIwMTktMTItMTdUMTY6NTk6MDAuMTc5WiIsInBlcmlvZGljaXR5Ijp7ImludGVydmFsIjoibW9udGgiLCJwZXJpb2QiOjF9LCJwYWRkaW5nIjowfSwiY3VzdG9tUmFuZ2UiOnsic3RhcnQiOjEzMjU1MjM2MDAwMDAsImVuZCI6MTU3MjU0MTIwMDAwMH0sInN5bWJvbHMiOlt7InN5bWJvbCI6IkFBUEwiLCJzeW1ib2xPYmplY3QiOnsic3ltYm9sIjoiQUFQTCIsInF1b3RlVHlwZSI6IkVRVUlUWSIsImV4Y2hhbmdlVGltZVpvbmUiOiJBbWVyaWNhL05ld19Zb3JrIn0sInBlcmlvZGljaXR5IjoxLCJpbnRlcnZhbCI6Im1vbnRoIiwidGltZVVuaXQiOm51bGx9XX0-]]
 
-===Pattern===
+====Outlook====
 
 * [[Python Pandas figsize not defined|https://stackoverflow.com/a/24845278/4058484]]
 
 [[https://user-images.githubusercontent.com/36441664/125804911-e2f440b2-dc64-481b-adff-973e9e9b4404.png]]
 [[<img src=https://user-images.githubusercontent.com/36441664/125804943-4a50bb2b-1938-443f-bcc8-a546520877c1.png>|https://www.youtube.com/watch?v=QIUxPv5PJOY&t=7m38s]]
-[[https://user-images.githubusercontent.com/36441664/125809913-887ef6e9-61a1-43ff-b9e3-cde17cf4dccb.png]]
-[[https://user-images.githubusercontent.com/36441664/125810333-863bf2f8-d9c5-49c1-bbd2-c2ca62076f02.png]]
-
-====Outlook====
-
-[[<img src=https://user-images.githubusercontent.com/36441664/125814143-41f74e7e-0845-4781-a57d-f877e44ffd8a.png>|https://www.youtube.com/watch?v=QIUxPv5PJOY&t=18m45s]]
 
 ====Scheme====
 
+[[https://user-images.githubusercontent.com/36441664/125809913-887ef6e9-61a1-43ff-b9e3-cde17cf4dccb.png]]
+[[https://user-images.githubusercontent.com/36441664/125810333-863bf2f8-d9c5-49c1-bbd2-c2ca62076f02.png]]
+
 ==Realisasi==
+
+[[<img src=https://user-images.githubusercontent.com/36441664/125814143-41f74e7e-0845-4781-a57d-f877e44ffd8a.png>|https://www.youtube.com/watch?v=QIUxPv5PJOY&t=18m45s]]
+
 ===Korelasi===
 ====Grounds====
 ====Diagram====

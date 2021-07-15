@@ -243,6 +243,9 @@ Bisa kita lihat bahwa modul tensorflow ini lumayan mengambil ruang / space. Maka
 [[https://user-images.githubusercontent.com/36441664/125756598-cfb2b2d5-585d-44b8-8bc7-ef94ad2d9e6c.png]]
 
 ====Analogi====
+
+[[https://user-images.githubusercontent.com/36441664/125772849-f082df50-e915-4520-b597-386600add606.png]]
+
 ===Pattern===
 ====Outlook====
 ====Scheme====

@@ -256,15 +256,16 @@ Bisa kita lihat bahwa modul tensorflow ini lumayan mengambil ruang / space. Maka
 
 ===Pattern===
 
+* [[Python Pandas figsize not defined|https://stackoverflow.com/a/24845278/4058484]]
+
 [[https://user-images.githubusercontent.com/36441664/125804911-e2f440b2-dc64-481b-adff-973e9e9b4404.png]]
 [[<img src=https://user-images.githubusercontent.com/36441664/125804943-4a50bb2b-1938-443f-bcc8-a546520877c1.png>|https://www.youtube.com/watch?v=QIUxPv5PJOY&t=7m38s]]
+[[https://user-images.githubusercontent.com/36441664/125809913-887ef6e9-61a1-43ff-b9e3-cde17cf4dccb.png]]
+[[https://user-images.githubusercontent.com/36441664/125810333-863bf2f8-d9c5-49c1-bbd2-c2ca62076f02.png]]
 
 ====Outlook====
 
-* [[Python Pandas figsize not defined|https://stackoverflow.com/a/24845278/4058484]]
-
-[[https://user-images.githubusercontent.com/36441664/125809913-887ef6e9-61a1-43ff-b9e3-cde17cf4dccb.png]]
-[[https://user-images.githubusercontent.com/36441664/125810333-863bf2f8-d9c5-49c1-bbd2-c2ca62076f02.png]]
+[[<img src=https://user-images.githubusercontent.com/36441664/125814143-41f74e7e-0845-4781-a57d-f877e44ffd8a.png>|https://www.youtube.com/watch?v=QIUxPv5PJOY&t=18m45s]]
 
 ====Scheme====
 

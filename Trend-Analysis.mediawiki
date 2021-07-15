@@ -245,6 +245,7 @@ Bisa kita lihat bahwa modul tensorflow ini lumayan mengambil ruang / space. Maka
 ====Analogi====
 
 * [[HTTPSConnectionPool(host='finance.yahoo.com', port=443): Read timed out|https://stackoverflow.com/a/67011310/4058484]]
+* [[Yahoo returning: pandas_datareader._utils.RemoteDataError:|https://github.com/pydata/pandas-datareader/issues/170#issuecomment-873457302]]
 
 [[<img src=https://user-images.githubusercontent.com/36441664/125782160-ba341a79-736e-430d-91d3-532c1a937ab7.png>|https://www.youtube.com/watch?v=QIUxPv5PJOY?t=4m58s]]
 [[https://user-images.githubusercontent.com/36441664/125772849-f082df50-e915-4520-b597-386600add606.png]]
@@ -255,7 +256,6 @@ Bisa kita lihat bahwa modul tensorflow ini lumayan mengambil ruang / space. Maka
 
 ===Pattern===
 
-* [[Yahoo returning: pandas_datareader._utils.RemoteDataError:|https://github.com/pydata/pandas-datareader/issues/170#issuecomment-873457302]]
 
 ====Outlook====
 ====Scheme====

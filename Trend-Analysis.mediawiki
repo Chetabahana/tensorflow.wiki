@@ -231,7 +231,36 @@ Bisa kita lihat bahwa modul tensorflow ini lumayan mengambil ruang / space. Maka
 
 ===System===
 
+```py
+# Description: This program uses an artificial neural network called Long Short Term Memory (LSTM)
+# to predict the closing stock price of a corporation (Apple Inc.) using the past 60 days stock price.
+
+import math
+import pandas_datareader as web
+import numpy as np
+import pandas as pd
+from sklearn.preprocessing import MinMaxScaler
+from keras.models import Sequential
+from keras.layers import Dense, LSTM
+import matplotlib.pyplot as plt
+plt.style.use('fivethirtyeight')
+
+# Get the stock quote
+df = web.DataReader('AAPL', data_source='yahoo', start='2012-01-01', end='2019-12-17')
+# Show the data
+print(df)
+
+# Visualize the closing price history
+plt.plot(figsize=(16,8))
+plt.title('Close Price History')
+plt.plot(df['Close'])
+plt.xlabel('Data', fontsize=18)
+plt.ylabel('Close Price USD($)', fontsize=18)
+plt.show() 
+```
+
 [[<img src=https://user-images.githubusercontent.com/36441664/125577516-38ba8486-376e-4cc4-9809-6e37f732d647.png>|https://www.youtube.com/watch?v=QIUxPv5PJOY?t=4m55s]]
+
 [[https://user-images.githubusercontent.com/36441664/125754451-ca93773a-14df-40a4-a254-3fec6a1e64b5.png]]
 
 ====Filosofi====
@@ -265,35 +294,6 @@ Bisa kita lihat bahwa modul tensorflow ini lumayan mengambil ruang / space. Maka
 [[<img src=https://user-images.githubusercontent.com/36441664/125804943-4a50bb2b-1938-443f-bcc8-a546520877c1.png>|https://www.youtube.com/watch?v=QIUxPv5PJOY&t=7m38s]]
 
 ====Scheme====
-
-```py
-# Description: This program uses an artificial neural network called Long Short Term Memory (LSTM)
-# to predict the closing stock price of a corporation (Apple Inc.) using the past 60 days stock price.
-
-import math
-import pandas_datareader as web
-import numpy as np
-import pandas as pd
-from sklearn.preprocessing import MinMaxScaler
-from keras.models import Sequential
-from keras.layers import Dense, LSTM
-import matplotlib.pyplot as plt
-plt.style.use('fivethirtyeight')
-
-# Get the stock quote
-df = web.DataReader('AAPL', data_source='yahoo', start='2012-01-01', end='2019-12-17')
-# Show the data
-print(df)
-
-# Visualize the closing price history
-plt.plot(figsize=(16,8))
-plt.title('Close Price History')
-plt.plot(df['Close'])
-plt.xlabel('Data', fontsize=18)
-plt.ylabel('Close Price USD($)', fontsize=18)
-plt.show() 
-
-```
 
 [[https://user-images.githubusercontent.com/36441664/125809913-887ef6e9-61a1-43ff-b9e3-cde17cf4dccb.png]]
 [[https://user-images.githubusercontent.com/36441664/125810333-863bf2f8-d9c5-49c1-bbd2-c2ca62076f02.png]]

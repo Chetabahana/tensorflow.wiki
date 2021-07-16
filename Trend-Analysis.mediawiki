@@ -284,7 +284,7 @@ Jika Anda jalankan kode ini ada ada kemungkinan kita akan menjunoai pesan koneks
 
 [[https://user-images.githubusercontent.com/36441664/125774104-6f3f91a1-4ca0-4758-a4c6-3afba3cf125c.png]]
 
-Hal kni terjadi karena koneksi internet yang kita gunakan lambat sehingga terjadi time out. Solusinya adalah gunakan koneksi yang lebih cepat maka data yang diminta akan muncul.
+Ini terjadi karena koneksi internet yang kita gunakan lambat sehingga terjadi time out. Solusinya adalah gunakan koneksi yang lebih cepat maka data yang diminta akan muncul.
 
 [[https://user-images.githubusercontent.com/36441664/125928346-30ff64e6-3a6c-429a-9728-f9cfb304b34a.png]]
 

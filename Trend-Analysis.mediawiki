@@ -420,7 +420,26 @@ x_test = np.array(x_test)
 #Reshape the data
 x_test = np.reshape(x_test, (y_test.shape[0], x_test.shape[1], 1 ))
 
+#Get the models predicted proce values
+predictions = models.predict(x_test)
+predictions = scaler.inverse_transform(predictions)
 
+#Get the root mean squared error (RMSE)
+rmse = np.sqrt( np.mean( predictions - y_test ) ** 2
+
+#Plot the data
+train = data[:training_data_len]
+valid = data[training_data_len:]
+valid['Prediction'] = predictions
+#Visualize the data
+plt.plot(figsize=(16,8))
+plt.title('Model')
+plt.xlabel('Data', fontsize=18)
+plt.ylabel('Close Price USD($)', fontsize=18)
+plt.plot(train['Close'])
+plt.plot(valid[['Close', Predictions']])
+plt.legend([['Train', 'Val'. 'Predictions'], loc='lowe right')
+plt.show()
 ```
 
 [[<img src=https://user-images.githubusercontent.com/36441664/125898453-d570e714-97e4-48b4-b155-e1972fd056c9.png>|https://www.youtube.com/watch?v=QIUxPv5PJOY&t=48m13s]]

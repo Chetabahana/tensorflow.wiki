@@ -462,7 +462,7 @@ See the caveats in the documentation: https://pandas.pydata.org/pandas-docs/stab
   valid['Predictions'] = predictions
 ```
 
-Karena grafiknya valid maka kita bisa abaikan pesan ini. Berikut akan ditunjukan detilnya detil datanya.
+Karena grafiknya valid maka kita bisa abaikan pesan ini. Berikut akan ditunjukan detil datanya.
 
 ===Delivery===
 

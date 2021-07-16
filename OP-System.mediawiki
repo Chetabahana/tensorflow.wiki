@@ -26,20 +26,16 @@
 
 [[<img src=https://user-images.githubusercontent.com/36441664/125704207-45dcd16c-46ee-43a8-b04a-62cffee9ea84.png>|https://www.cygwin.com/]]
 [[https://user-images.githubusercontent.com/36441664/125706363-50eae1a9-6bff-4a2e-87ab-16a44c88dfd5.png]]
+
+===Form===
 [[https://user-images.githubusercontent.com/36441664/125705990-1453bf59-d486-4b28-ba74-875d4cf018fd.png]]
 [[https://user-images.githubusercontent.com/36441664/125703759-43a4bc93-2814-4cf2-97b2-1a23ccbf4c4b.png]]
 [[https://user-images.githubusercontent.com/36441664/125705260-b83a8633-2ab3-4285-8868-8e7d1c772cc4.png]]
-
-===Form===
-
-[[Trend-Analysis#logics|<img src=https://user-images.githubusercontent.com/36441664/125709187-fb1e2e1e-a7e9-44cc-887b-80ec0a046cb9.png>]]
-[[https://user-images.githubusercontent.com/36441664/125710049-89e4e520-d3c6-4b88-898d-12309b487625.png]]
 
 ====Shape====
 
 [[<img src=https://user-images.githubusercontent.com/36441664/125705584-348548be-4893-4e73-ac80-c780eb14718d.png?|https://x.cygwin.com/]]
 [[https://user-images.githubusercontent.com/36441664/125708871-db9523c3-8d32-4423-976f-59a9c56a146d.png]]
-[[https://user-images.githubusercontent.com/36441664/125712145-2f60c6a1-52a5-4141-a9e8-20a3611184bf.png]]
 
 ====Profile====
 
@@ -78,6 +74,10 @@
 ====Scheme====
 
 ==Realisasi==
+[[Trend-Analysis#logics|<img src=https://user-images.githubusercontent.com/36441664/125709187-fb1e2e1e-a7e9-44cc-887b-80ec0a046cb9.png>]]
+[[https://user-images.githubusercontent.com/36441664/125710049-89e4e520-d3c6-4b88-898d-12309b487625.png]]
+[[https://user-images.githubusercontent.com/36441664/125712145-2f60c6a1-52a5-4141-a9e8-20a3611184bf.png]]
+
 ===Korelasi===
 ====Grounds====
 ====Diagram====

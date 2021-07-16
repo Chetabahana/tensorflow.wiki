@@ -440,6 +440,33 @@ plt.plot(train['Close'])
 plt.plot(valid[['Close', Predictions']])
 plt.legend([['Train', 'Val'. 'Predictions'], loc='lowe right')
 plt.show()
+
+
+#Get the quote
+apple_quote = web.DataReader('AAPL', data_source='yahoo', start='2012-01-01', end='2019-12-17')
+#Create a new Dataframe
+new_df = apple_quote.filter(['Close'])
+# Get the last 60 daya closing price values and conver the dataframe to an array
+last_60_days = new_df[-60:].values
+#Scale the data to be values between 0 and 1
+last_60_days_scaled = scaler.transfirm(last_60_days)
+#Create an empty list
+x_test = []
+#Append the past 60 days
+x_test.append(last_60_days_scaled)
+#Convert the x_test data set to a numpy array
+x_test = np.array(x_test)
+#Reshape the data
+x_test = np.reshape(X_test.shape[0], x_test.shape[1], 1))
+#Get the predicted scaled price
+pred_price = model.predict(X_test)
+#Undo the scaling
+pred_price = scakar.inverse_transform(pred_price)
+print(pred_price)
+
+#Ger the Quote
+apple_quote2 = web.DataReader('AAPL', data_source='yahoo', start='2012-01-01', end='2019-12-17')
+print(apple_quote2(['Close'])
 ```
 
 [[<img src=https://user-images.githubusercontent.com/36441664/125898453-d570e714-97e4-48b4-b155-e1972fd056c9.png>|https://www.youtube.com/watch?v=QIUxPv5PJOY&t=48m13s]]

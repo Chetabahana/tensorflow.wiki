@@ -366,6 +366,8 @@ print(x_train.shape)
 
 [[<img src=https://user-images.githubusercontent.com/36441664/125898288-14fa8913-25cf-4c72-a88a-56c1ac76b4f4.png>|https://www.youtube.com/watch?v=QIUxPv5PJOY&t=23m56s]]
 
+[[https://user-images.githubusercontent.com/36441664/125950219-edc9d2a4-7398-4674-b062-29a9dc4d31f8.png]]
+
 ===Template===
 
 [[<img src=https://user-images.githubusercontent.com/36441664/125898293-0b58a0ca-42ba-420a-afb5-125d249e2488.png>|https://www.youtube.com/watch?v=QIUxPv5PJOY&t=25m57s]]

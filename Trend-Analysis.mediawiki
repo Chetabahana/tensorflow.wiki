@@ -279,17 +279,17 @@ Bisa kita lihat bahwa modul tensorflow ini lumayan mengambil ruang / space. Maka
 
 ====Grounds====
 [[https://user-images.githubusercontent.com/36441664/125898275-636fc75e-54d2-459f-9b4d-60591521f335.png]]
+[[<img src=https://user-images.githubusercontent.com/36441664/125814143-41f74e7e-0845-4781-a57d-f877e44ffd8a.png>|https://www.youtube.com/watch?v=QIUxPv5PJOY&t=18m45s]]
 
 ====Diagram====
 [[https://user-images.githubusercontent.com/36441664/125898288-14fa8913-25cf-4c72-a88a-56c1ac76b4f4.png]]
 ===Template===
-[[<img src=https://user-images.githubusercontent.com/36441664/125814143-41f74e7e-0845-4781-a57d-f877e44ffd8a.png>|https://www.youtube.com/watch?v=QIUxPv5PJOY&t=18m45s]]
-====Package====
 [[https://user-images.githubusercontent.com/36441664/125898293-0b58a0ca-42ba-420a-afb5-125d249e2488.png]]
 [[https://user-images.githubusercontent.com/36441664/125898303-0de01e04-b150-470a-b45a-647f7a5e71de.png]]
-====Updating====
+====Package====
 [[https://user-images.githubusercontent.com/36441664/125898340-cac56490-4fc4-4324-a9fc-1b0ee31d43f6.png]]
 [[https://user-images.githubusercontent.com/36441664/125898366-967cca10-e8a8-49d1-bff8-5c0673fbdfc6.png]]
+====Updating====
 
 ===Delivery===
 

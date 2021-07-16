@@ -291,7 +291,7 @@ plt.show()
 * [[Python Pandas figsize not defined|https://stackoverflow.com/a/24845278/4058484]]
 
 [[https://user-images.githubusercontent.com/36441664/125804911-e2f440b2-dc64-481b-adff-973e9e9b4404.png]]
-[[<img src=https://user-images.githubusercontent.com/36441664/125804943-4a50bb2b-1938-443f-bcc8-a546520877c1.png>|https://www.youtube.com/watch?v=QIUxPv5PJOY&t=7m38s]]
+[[<img src=https://user-images.githubusercontent.com/36441664/125804943-4a50bb2b-1938-443f-bcc8-a546520877c1.png>|https://www.youtube.com/watch?v=QIUxPv5PJOY&t=11m11s]]
 
 ====Scheme====
 
@@ -299,42 +299,42 @@ plt.show()
 [[https://user-images.githubusercontent.com/36441664/125810333-863bf2f8-d9c5-49c1-bbd2-c2ca62076f02.png]]
 
 ==Realisasi==
-[[https://user-images.githubusercontent.com/36441664/125898242-d61fe41d-7dd4-4605-88e8-630bc287e037.png]]
+[[<img src=https://user-images.githubusercontent.com/36441664/125898242-d61fe41d-7dd4-4605-88e8-630bc287e037.png>|https://www.youtube.com/watch?v=QIUxPv5PJOY&t=11m21s]]
 
 
 ===Korelasi===
 
-[[https://user-images.githubusercontent.com/36441664/125898254-a0ebf542-f2cf-49f9-be60-521765355d48.png]]
+[[<img src=https://user-images.githubusercontent.com/36441664/125898254-a0ebf542-f2cf-49f9-be60-521765355d48.png>|https://www.youtube.com/watch?v=QIUxPv5PJOY&t=13m22s]]
 
 ====Grounds====
-[[https://user-images.githubusercontent.com/36441664/125898275-636fc75e-54d2-459f-9b4d-60591521f335.png]]
-[[<img src=https://user-images.githubusercontent.com/36441664/125814143-41f74e7e-0845-4781-a57d-f877e44ffd8a.png>|https://www.youtube.com/watch?v=QIUxPv5PJOY&t=18m45s]]
+[[<img src=https://user-images.githubusercontent.com/36441664/125898275-636fc75e-54d2-459f-9b4d-60591521f335.png>|https://www.youtube.com/watch?v=QIUxPv5PJOY&t=16m56s]]
+[[<img src=<img src=https://user-images.githubusercontent.com/36441664/125814143-41f74e7e-0845-4781-a57d-f877e44ffd8a.png>|https://www.youtube.com/watch?v=QIUxPv5PJOY&t=18m45s]]
 
 ====Diagram====
-[[https://user-images.githubusercontent.com/36441664/125898288-14fa8913-25cf-4c72-a88a-56c1ac76b4f4.png]]
+[[<img src=https://user-images.githubusercontent.com/36441664/125898288-14fa8913-25cf-4c72-a88a-56c1ac76b4f4.png>|https://www.youtube.com/watch?v=QIUxPv5PJOY&t=23m56s]]
 ===Template===
-[[https://user-images.githubusercontent.com/36441664/125898293-0b58a0ca-42ba-420a-afb5-125d249e2488.png]]
-[[https://user-images.githubusercontent.com/36441664/125898303-0de01e04-b150-470a-b45a-647f7a5e71de.png]]
+[[<img src=https://user-images.githubusercontent.com/36441664/125898293-0b58a0ca-42ba-420a-afb5-125d249e2488.png>|https://www.youtube.com/watch?v=QIUxPv5PJOY&t=25m57s]]
+[[<img src=https://user-images.githubusercontent.com/36441664/125898303-0de01e04-b150-470a-b45a-647f7a5e71de.png>|https://www.youtube.com/watch?v=QIUxPv5PJOY&t=25m44s]]
 ====Package====
-[[https://user-images.githubusercontent.com/36441664/125898340-cac56490-4fc4-4324-a9fc-1b0ee31d43f6.png]]
-[[https://user-images.githubusercontent.com/36441664/125898366-967cca10-e8a8-49d1-bff8-5c0673fbdfc6.png]]
+[[<img src=https://user-images.githubusercontent.com/36441664/125898340-cac56490-4fc4-4324-a9fc-1b0ee31d43f6.png>|https://www.youtube.com/watch?v=QIUxPv5PJOY&t=33m08s]]
+[[<img src=https://user-images.githubusercontent.com/36441664/125898366-967cca10-e8a8-49d1-bff8-5c0673fbdfc6.png>|https://www.youtube.com/watch?v=QIUxPv5PJOY&t=36m15s]]
 
 ====Updating====
 
-[[https://user-images.githubusercontent.com/36441664/125898374-924bd2d5-e79d-4540-a940-d10325474ba6.png]]
+[[<img src=https://user-images.githubusercontent.com/36441664/125898374-924bd2d5-e79d-4540-a940-d10325474ba6.png>|https://www.youtube.com/watch?v=QIUxPv5PJOY&t=39m45s]]
 
 ===Delivery===
-[[https://user-images.githubusercontent.com/36441664/125898385-6e98f170-c736-4e57-89d5-95f0a8262a7d.png]]
+[[<img src=https://user-images.githubusercontent.com/36441664/125898385-6e98f170-c736-4e57-89d5-95f0a8262a7d.png>|https://www.youtube.com/watch?v=QIUxPv5PJOY&t=39m53s]]
 
 ====Branching====
 
-[[https://user-images.githubusercontent.com/36441664/125898453-d570e714-97e4-48b4-b155-e1972fd056c9.png]]
+[[<img src=https://user-images.githubusercontent.com/36441664/125898453-d570e714-97e4-48b4-b155-e1972fd056c9.png>|https://www.youtube.com/watch?v=QIUxPv5PJOY&t=48m13s]]
 
 ====Manuscript====
 
-[[https://user-images.githubusercontent.com/36441664/125898461-3e74d6cb-937e-4b20-a118-f9521967e655.png]]
+[[<img src=https://user-images.githubusercontent.com/36441664/125898461-3e74d6cb-937e-4b20-a118-f9521967e655.png>|https://www.youtube.com/watch?v=QIUxPv5PJOY&t=49m22s]]
 
-[[https://user-images.githubusercontent.com/36441664/125898467-51d90203-2f0d-4f70-9e6f-f34be9aa3b0f.png]]
+[[<img src=https://user-images.githubusercontent.com/36441664/125898467-51d90203-2f0d-4f70-9e6f-f34be9aa3b0f.png>|https://www.youtube.com/watch?v=QIUxPv5PJOY&t=49m43s]]
 
 ==''Referensi''==
 

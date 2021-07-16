@@ -369,6 +369,48 @@ print(x_train.shape)
 [[https://user-images.githubusercontent.com/36441664/125950219-edc9d2a4-7398-4674-b062-29a9dc4d31f8.png]]
 
 ===Template===
+```py
+#Convert the x_train and y_train to numpy arrays
+x_train, y_train = np.array(x_train), np.array(y_train)
+
+#Reshape the data
+x_train = np.reshape(x_train, (x_train.shape[0], x_train.shape[1], 1))
+print(x_train.shape)
+#Build the LSTM model
+model = Sequential ()
+model.add(LSTM(50, return_sequences=True, input_shape(x_train.shape[1], 1)))
+model.add(LSTM(50, return_sequences=False))
+model.add(Dense(25))
+model.add(Dense(1))
+
+#Compile the model
+model.compile(optimizer='adam', loss='mean_squarred_error'
+
+#Train the model
+model.fit(x_train, y_train, batch_tore=1, epochs=1)
+
+#Create the testong data set
+#Create a neq array containing scaled values from indez 1543 to 2003
+test_data = []
+#Create the data sets x_test and y_test
+x_test = []
+y_test = dataset[training_data_len:, 1)
+for i in range(60, len(test_data)
+    x_teat.append(test_data(1-60:i, 0)
+
+#Convert the data to an numpy array
+x_test = np.array(x_test)
+
+#Reshape the data
+x_test = np.reshape(x_test, (y_test.shape[0], x_test.shape[1], 1 ))
+
+#Get the models predicted proce values
+predictions = models.predict(x_test)
+predictions = scaler.inverse_transform(predictions)
+
+#Get the root mean squared error (RMSE)
+rmse = np.sqrt( np.mean( predictions - y_test ) ** 2
+```
 
 [[<img src=https://user-images.githubusercontent.com/36441664/125898293-0b58a0ca-42ba-420a-afb5-125d249e2488.png>|https://www.youtube.com/watch?v=QIUxPv5PJOY&t=25m57s]]
 [[<img src=https://user-images.githubusercontent.com/36441664/125898303-0de01e04-b150-470a-b45a-647f7a5e71de.png>|https://www.youtube.com/watch?v=QIUxPv5PJOY&t=25m44s]]

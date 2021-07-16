@@ -123,7 +123,6 @@ print(f"Prediction: {prediction}")
 
 [[<img src=https://user-images.githubusercontent.com/36441664/122686845-98016b80-d23d-11eb-9ef5-e4124b99a2df.png>|https://colab.research.google.com/drive/1r40Y8n83st1GhBBfT8QmqdMhEPUF-61D#scrollTo=Tce3stUlHN0L]]
 
-
 ====Profile====
 
 ```dos
@@ -151,6 +150,7 @@ Jika muncul masalah dengan Microsoft Visual C++ v14.0 seperti dibawah ini maka s
 [[Visual-Studio#pola|<img src=https://user-images.githubusercontent.com/36441664/122678203-f44d9680-d20f-11eb-8adc-29f431275046.png>]]
 [[https://user-images.githubusercontent.com/36441664/125645705-b555fe77-4347-44b2-bf39-1e701b19cffa.png]]
 [[https://user-images.githubusercontent.com/36441664/125699867-cb9ca8af-17f1-4aab-9eb7-fc683ff5d0f2.png]]
+
 ===Node===
 
 [[https://user-images.githubusercontent.com/36441664/122757089-69c56f80-d2c1-11eb-9eb2-d01f43f57fff.png]]
@@ -282,8 +282,7 @@ plt.show()
 
 ===Pattern===
 
-[[https://user-images.githubusercontent.com/36441664/125799919-1d92350b-2db4-4a6e-abea-7fbb48305bfd.png]]
-[[https://user-images.githubusercontent.com/36441664/125786627-30a3bd23-bc20-415a-8f8e-1735c381c903.png]]
+[[https://user-images.githubusercontent.com/36441664/125928346-30ff64e6-3a6c-429a-9728-f9cfb304b34a.png]]
 [[<img src=https://user-images.githubusercontent.com/36441664/125789352-711cd958-6a3f-4312-b227-88a30393f4ac.png>|https://finance.yahoo.com/chart/AAPL#eyJpbnRlcnZhbCI6Im1vbnRoIiwicGVyaW9kaWNpdHkiOjEsInRpbWVVbml0IjpudWxsLCJjYW5kbGVXaWR0aCI6MTAuNDE2NjY2NjY2NjY2NjY2LCJmbGlwcGVkIjpmYWxzZSwidm9sdW1lVW5kZXJsYXkiOnRydWUsImFkaiI6dHJ1ZSwiY3Jvc3NoYWlyIjp0cnVlLCJjaGFydFR5cGUiOiJsaW5lIiwiZXh0ZW5kZWQiOmZhbHNlLCJtYXJrZXRTZXNzaW9ucyI6e30sImFnZ3JlZ2F0aW9uVHlwZSI6Im9obGMiLCJjaGFydFNjYWxlIjoibGluZWFyIiwic3R1ZGllcyI6eyLigIx2b2wgdW5kcuKAjCI6eyJ0eXBlIjoidm9sIHVuZHIiLCJpbnB1dHMiOnsiaWQiOiLigIx2b2wgdW5kcuKAjCIsImRpc3BsYXkiOiLigIx2b2wgdW5kcuKAjCJ9LCJvdXRwdXRzIjp7IlVwIFZvbHVtZSI6IiMwMGIwNjEiLCJEb3duIFZvbHVtZSI6IiNmZjMzM2EifSwicGFuZWwiOiJjaGFydCIsInBhcmFtZXRlcnMiOnsid2lkdGhGYWN0b3IiOjAuNDUsImNoYXJ0TmFtZSI6ImNoYXJ0In19fSwicGFuZWxzIjp7ImNoYXJ0Ijp7InBlcmNlbnQiOjEsImRpc3BsYXkiOiJBQVBMIiwiY2hhcnROYW1lIjoiY2hhcnQiLCJpbmRleCI6MCwieUF4aXMiOnsibmFtZSI6ImNoYXJ0IiwicG9zaXRpb24iOm51bGx9LCJ5YXhpc0xIUyI6W10sInlheGlzUkhTIjpbImNoYXJ0Iiwi4oCMdm9sIHVuZHLigIwiXX19LCJsaW5lV2lkdGgiOjIsInN0cmlwZWRCYWNrZ3JvdW5kIjp0cnVlLCJldmVudHMiOnRydWUsImNvbG9yIjoiIzAwODFmMiIsInN0cmlwZWRCYWNrZ3JvdWQiOnRydWUsImV2ZW50TWFwIjp7ImNvcnBvcmF0ZSI6eyJkaXZzIjp0cnVlLCJzcGxpdHMiOnRydWV9LCJzaWdEZXYiOnt9fSwicmFuZ2UiOnsiZHRMZWZ0IjoiMjAxMS0xMi0zMVQxNzowMDowMC4xNzlaIiwiZHRSaWdodCI6IjIwMTktMTItMTdUMTY6NTk6MDAuMTc5WiIsInBlcmlvZGljaXR5Ijp7ImludGVydmFsIjoibW9udGgiLCJwZXJpb2QiOjF9LCJwYWRkaW5nIjowfSwiY3VzdG9tUmFuZ2UiOnsic3RhcnQiOjEzMjU1MjM2MDAwMDAsImVuZCI6MTU3MjU0MTIwMDAwMH0sInN5bWJvbHMiOlt7InN5bWJvbCI6IkFBUEwiLCJzeW1ib2xPYmplY3QiOnsic3ltYm9sIjoiQUFQTCIsInF1b3RlVHlwZSI6IkVRVUlUWSIsImV4Y2hhbmdlVGltZVpvbmUiOiJBbWVyaWNhL05ld19Zb3JrIn0sInBlcmlvZGljaXR5IjoxLCJpbnRlcnZhbCI6Im1vbnRoIiwidGltZVVuaXQiOm51bGx9XX0-]]
 
 ====Outlook====

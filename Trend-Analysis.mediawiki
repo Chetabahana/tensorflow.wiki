@@ -457,7 +457,7 @@ plt.show()
 #Show the valid and predicted price
 print(valid)
 ```
-
+[[<img src=https://user-images.githubusercontent.com/36441664/125898414-8cb124c3-5fd3-4e28-8e3a-68f74189e444.png>|https://www.youtube.com/watch?v=QIUxPv5PJOY&t=41m34s]]
 [[https://user-images.githubusercontent.com/36441664/125974272-e87a4d42-4cde-4209-a667-07ceda6f5eec.png]]
 
 ====Branching====

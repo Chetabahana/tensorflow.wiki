@@ -347,7 +347,7 @@ for i in range(60, len(train_data)):
 ```
 
 [[<img src=https://user-images.githubusercontent.com/36441664/125898275-636fc75e-54d2-459f-9b4d-60591521f335.png>|https://www.youtube.com/watch?v=QIUxPv5PJOY&t=16m56s]]
-[[<img src=<img src=https://user-images.githubusercontent.com/36441664/125814143-41f74e7e-0845-4781-a57d-f877e44ffd8a.png>|https://www.youtube.com/watch?v=QIUxPv5PJOY&t=18m45s]]
+[[https://user-images.githubusercontent.com/36441664/125814143-41f74e7e-0845-4781-a57d-f877e44ffd8a.png]]
 
 ====Diagram====
 

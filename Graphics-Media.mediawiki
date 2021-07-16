@@ -1,15 +1,19 @@
 ==Skema==
 
-[[https://user-images.githubusercontent.com/36441664/121793948-308c6000-cc2e-11eb-807a-9c92521ad907.png]]
+* [[Membuat klasifikasi gambar(images), Menggunakan Keras-Tensorflow (tf.keras) di Python|https://medium.com/@hafizhan.aliady/membuat-klasifikasi-gambar-images-menggunakan-keras-tensorflow-tf-keras-dan-python-53f7ae953cea]]
 
-[[https://user-images.githubusercontent.com/36441664/124776025-4f4df000-df69-11eb-8929-bedb760cad32.png]]
+[[https://user-images.githubusercontent.com/36441664/125981482-16fb7f9a-30a8-47f5-b759-3f57d15af113.png]]
 
 ===Pola===
 
 * [[Build your First Image Classification Model in just 10 Minutes!|https://www.analyticsvidhya.com/blog/2019/01/build-image-classification-model-10-minutes/]]
-* [[Membuat klasifikasi gambar(images), Menggunakan Keras-Tensorflow (tf.keras) di Python|https://medium.com/@hafizhan.aliady/membuat-klasifikasi-gambar-images-menggunakan-keras-tensorflow-tf-keras-dan-python-53f7ae953cea]]
 
 ====Basis====
+
+[[https://user-images.githubusercontent.com/36441664/121793948-308c6000-cc2e-11eb-807a-9c92521ad907.png]]
+
+[[https://user-images.githubusercontent.com/36441664/124776025-4f4df000-df69-11eb-8929-bedb760cad32.png]]
+
 ====Frame====
 ===Form===
 ====Shape====

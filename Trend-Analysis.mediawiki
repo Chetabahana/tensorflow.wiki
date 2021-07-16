@@ -428,9 +428,28 @@ print(rmse)
 
 ====Updating====
 
+```py
+#Plot the data
+train = data[:training_data_len]
+valid = data[training_data_len:]
+valid['Prediction'] = predictions
+
+#Visualize the data
+plt.plot(figsize=(16,8))
+plt.title('Model')
+plt.xlabel('Date', fontsize=18)
+plt.ylabel('Close Price USD($)', fontsize=18)
+plt.plot(train['Close'])
+plt.plot(valid[['Close', 'Predictions']])
+plt.legend(['Train', 'Val', 'Predictions'], loc='lower right')
+plt.show()
+```
+
 [[<img src=https://user-images.githubusercontent.com/36441664/125898374-924bd2d5-e79d-4540-a940-d10325474ba6.png>|https://www.youtube.com/watch?v=QIUxPv5PJOY&t=39m45s]]
 
 [[<img src=https://user-images.githubusercontent.com/36441664/125898385-6e98f170-c736-4e57-89d5-95f0a8262a7d.png>|https://www.youtube.com/watch?v=QIUxPv5PJOY&t=39m53s]]
+
+[[https://user-images.githubusercontent.com/36441664/125968711-65bce539-06e8-424c-aa99-1f9b326c9d10.png]]
 
 ===Delivery===
 

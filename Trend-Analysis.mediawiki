@@ -451,6 +451,19 @@ plt.show()
 
 [[https://user-images.githubusercontent.com/36441664/125969816-13421cc3-73ea-4f15-bf6c-9cfdb61b5441.png]]
 
+Disini muncul pesan berikut:
+
+```dos
+C:\Users\Chetabahana\assets\_feeds\eksekusi\tensorflow\tensorflow\python\pycharm\main.py:101: SettingWithCopyWarning: 
+A value is trying to be set on a copy of a slice from a DataFrame.
+Try using .loc[row_indexer,col_indexer] = value instead
+
+See the caveats in the documentation: https://pandas.pydata.org/pandas-docs/stable/user_guide/indexing.html#returning-a-view-versus-a-copy
+  valid['Predictions'] = predictions
+```
+
+Karena valid maka kita bisa abaikan pesan ini. Berikut akan ditunjukan detilnya detilnya.
+
 ===Delivery===
 
 ```py

@@ -657,5 +657,7 @@ print(apple_quote2['Close'])
 
 [[<img src=https://user-images.githubusercontent.com/36441664/125898467-51d90203-2f0d-4f70-9e6f-f34be9aa3b0f.png>|https://www.youtube.com/watch?v=QIUxPv5PJOY&t=49m43s]]
 
+Sekian bahasan untuk topik ''[[Trend Analysis]]'' berikutnya kita akan bahas ''[[Graphics Media]]''.
+
 ==''Referensi''==
 

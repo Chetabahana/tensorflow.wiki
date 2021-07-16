@@ -63,6 +63,8 @@
 ==Konsep==
 
 [[https://user-images.githubusercontent.com/36441664/125876907-e9e282b3-41b9-4e25-bbf4-cfe9f9af36e3.jpg]]
+[[Docker-Builds#Skema|<img src=https://chetabahana.github.io/images/docker/orchestra.png>]]
+[[<img src=https://chetabahana.github.io/images/docker/symphony.png>|https://github.com/chetabahana/MS-DOS]]
 [[https://user-images.githubusercontent.com/36441664/125873831-87c0d036-a991-482b-8693-0699260cad9d.png]]
 
 ===Logics===

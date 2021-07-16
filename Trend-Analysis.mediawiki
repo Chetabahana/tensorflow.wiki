@@ -422,6 +422,8 @@ print(rmse)
 [[<img src=https://user-images.githubusercontent.com/36441664/125898340-cac56490-4fc4-4324-a9fc-1b0ee31d43f6.png>|https://www.youtube.com/watch?v=QIUxPv5PJOY&t=33m08s]]
 [[<img src=https://user-images.githubusercontent.com/36441664/125898366-967cca10-e8a8-49d1-bff8-5c0673fbdfc6.png>|https://www.youtube.com/watch?v=QIUxPv5PJOY&t=36m15s]]
 
+[[https://user-images.githubusercontent.com/36441664/125957120-fe72a3cc-fee9-405e-a0a0-426d41eade4f.png]]
+
 ====Updating====
 
 [[<img src=https://user-images.githubusercontent.com/36441664/125898374-924bd2d5-e79d-4540-a940-d10325474ba6.png>|https://www.youtube.com/watch?v=QIUxPv5PJOY&t=39m45s]]

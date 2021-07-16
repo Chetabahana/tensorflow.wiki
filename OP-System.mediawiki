@@ -52,6 +52,10 @@
 [[https://user-images.githubusercontent.com/36441664/125873831-87c0d036-a991-482b-8693-0699260cad9d.png]]
 
 ===Node===
+
+* [[Copy full disk image from Android to computer|https://stackoverflow.com/questions/29442630/copy-full-disk-image-from-android-to-computer]]
+* [[UNPACK/EKSTRAK ANDROID SYSTEM.IMG DENGAN CYGWIN KITCHEN - Youtube|https://www.youtube.com/watch?v=i_piyar2ytE]]
+
 ====Theory====
 ====Outline====
 

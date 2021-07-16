@@ -454,6 +454,15 @@ plt.show()
 ===Delivery===
 
 ```py
+#Show the valid and predicted price
+print(valid)
+```
+
+[[https://user-images.githubusercontent.com/36441664/125974272-e87a4d42-4cde-4209-a667-07ceda6f5eec.png]]
+
+====Branching====
+
+```py
 #Get the quote
 apple_quote = web.DataReader('AAPL', data_source='yahoo', start='2012-01-01', end='2019-12-17')
 #Create a new Dataframe
@@ -482,8 +491,6 @@ print(apple_quote2(['Close'])
 ```
 
 [[<img src=https://user-images.githubusercontent.com/36441664/125898453-d570e714-97e4-48b4-b155-e1972fd056c9.png>|https://www.youtube.com/watch?v=QIUxPv5PJOY&t=48m13s]]
-
-====Branching====
 
 [[<img src=https://user-images.githubusercontent.com/36441664/125898461-3e74d6cb-937e-4b20-a118-f9521967e655.png>|https://www.youtube.com/watch?v=QIUxPv5PJOY&t=49m22s]]
 

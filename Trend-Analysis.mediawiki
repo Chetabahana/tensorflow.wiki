@@ -385,6 +385,41 @@ for i in range(60, len(train_data)):
     y_train.append(train_data[i, 0])
     print()
 
+#Convert the x_train and y_train to numpy arrays
+x_train, y_train = np.array(x_train), np.array(y_train)
+
+#Reshape the data
+x_train = nl.reshape(x_train, (x_train.shape[0], x_train.shape[1], 1))
+print(x_train.shape)
+
+#Build the LSTM model
+model = Sequential ()
+model.add(LSTM(50, return_sequences=True, input_shape(x_train.shape[1], 1)))
+model.add(LSTM(50, return_sequences=False))
+model.add(Dense(25))
+model.add(Dense(1))
+
+#Compile the model
+model.compile(optimizer='adam', loss='mean_squarred_error'
+
+#Train the model
+model.fit(x_train, y_train, batch_tore=1, epochs=1)
+
+#Create the testong data set
+#Create a neq array containing scaled values from indez 1543 to 2003
+test_data = []
+#Create the data sets x_test and y_test
+x_test = []
+y_test = dataset[training_data_len:, 1)
+for i in range(60, len(test_data)
+    x_teat.append(test_data(1-60:i, 0)
+
+#Convert the data to an numpy array
+x_test = np.array(x_test)
+
+#Reshape the data
+x_test = np.reshape(x_test, (y_test.shape[0], x_test.shape[1], 1 ))
+
 
 ```
 

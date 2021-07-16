@@ -11,7 +11,6 @@
 * [[How do I Create a DOS Bootable USB Flash Drive?|https://www.cybernetman.com/kb/article/how-do-i-create-a-dos-bootable-usb-flash-drive]]
 * [[In MS-DOS or PC-DOS, how do I make a bootable diskette?|https://kb.iu.edu/d/adav]]
 
-[[https://user-images.githubusercontent.com/36441664/124003679-6ccb0900-da01-11eb-84c6-783ef06ae156.png]]
 [[https://user-images.githubusercontent.com/36441664/124402621-ae3e1a00-dd5b-11eb-9041-4ee2b4346d51.png]]
 
 ====Basis====
@@ -68,6 +67,7 @@
 
 ===Logics===
 [[https://user-images.githubusercontent.com/36441664/125876907-e9e282b3-41b9-4e25-bbf4-cfe9f9af36e3.jpg]]
+[[https://user-images.githubusercontent.com/36441664/124003679-6ccb0900-da01-11eb-84c6-783ef06ae156.png]]
 ====Umum====
 ====Khusus====
 ===System===

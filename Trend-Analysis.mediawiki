@@ -467,7 +467,7 @@ print(valid)
 apple_quote = web.DataReader('AAPL', data_source='yahoo', start='2012-01-01', end='2019-12-17')
 #Create a new Dataframe
 new_df = apple_quote.filter(['Close'])
-# Get the last 60 daya closing price values and conver the dataframe to an array
+#Get the last 60 daya closing price values and conver the dataframe to an array
 last_60_days = new_df[-60:].values
 #Scale the data to be values between 0 and 1
 last_60_days_scaled = scaler.transform(last_60_days)
@@ -486,13 +486,15 @@ pred_price = scaler.inverse_transform(pred_price)
 print(pred_price)
 
 #Ger the Quote
-apple_quote2 = web.DataReader('AAPL', data_source='yahoo', start='2012-01-01', end='2019-12-17')
+apple_quote2 = web.DataReader('AAPL', data_source='yahoo', start='2019-12-18', end='2019-12-18')
 print(apple_quote2['Close'])
 ```
 
 [[<img src=https://user-images.githubusercontent.com/36441664/125898453-d570e714-97e4-48b4-b155-e1972fd056c9.png>|https://www.youtube.com/watch?v=QIUxPv5PJOY&t=48m13s]]
 
 [[<img src=https://user-images.githubusercontent.com/36441664/125898461-3e74d6cb-937e-4b20-a118-f9521967e655.png>|https://www.youtube.com/watch?v=QIUxPv5PJOY&t=49m22s]]
+
+[[https://user-images.githubusercontent.com/36441664/125978620-0d3fa8a0-5ff2-40cf-8e35-299ea89ff573.png]]
 
 ====Manuscript====
 
@@ -521,7 +523,7 @@ plt.title('Close Price History')
 plt.plot(df['Close'])
 plt.xlabel('Data', fontsize=18)
 plt.ylabel('Close Price USD($)', fontsize=18)
-#plt.show()
+plt.show()
 
 #Create a new dataframe with only the 'Close column'
 data = df.filter(['Close'])
@@ -607,7 +609,7 @@ plt.ylabel('Close Price USD($)', fontsize=18)
 plt.plot(train['Close'])
 plt.plot(valid[['Close', 'Predictions']])
 plt.legend(['Train', 'Val', 'Predictions'], loc='lower right')
-#plt.show()
+plt.show()
 
 #Show the valid and predicted price
 print(valid)
@@ -616,7 +618,7 @@ print(valid)
 apple_quote = web.DataReader('AAPL', data_source='yahoo', start='2012-01-01', end='2019-12-17')
 #Create a new Dataframe
 new_df = apple_quote.filter(['Close'])
-# Get the last 60 daya closing price values and conver the dataframe to an array
+#Get the last 60 daya closing price values and conver the dataframe to an array
 last_60_days = new_df[-60:].values
 #Scale the data to be values between 0 and 1
 last_60_days_scaled = scaler.transform(last_60_days)
@@ -635,8 +637,9 @@ pred_price = scaler.inverse_transform(pred_price)
 print(pred_price)
 
 #Ger the Quote
-apple_quote2 = web.DataReader('AAPL', data_source='yahoo', start='2012-01-01', end='2019-12-17')
+apple_quote2 = web.DataReader('AAPL', data_source='yahoo', start='2019-12-18', end='2019-12-18')
 print(apple_quote2['Close'])
+
 ```
 
 [[<img src=https://user-images.githubusercontent.com/36441664/125898467-51d90203-2f0d-4f70-9e6f-f34be9aa3b0f.png>|https://www.youtube.com/watch?v=QIUxPv5PJOY&t=49m43s]]

@@ -341,8 +341,9 @@ x_train = []
 y_train = []
 
 for i in range(60, len(train_data)):
-    x_train.append(train_data[i-60:i, 0])
-    y_train.append(train_data[i, 0])
+  x_train.append(train_data[i-60:i, 0])
+  y_train.append(train_data[i, 0])
+  if i<=60:
     print(x_train)
     print(y_train)
     print()
@@ -350,8 +351,18 @@ for i in range(60, len(train_data)):
 
 [[<img src=https://user-images.githubusercontent.com/36441664/125898275-636fc75e-54d2-459f-9b4d-60591521f335.png>|https://www.youtube.com/watch?v=QIUxPv5PJOY&t=16m56s]]
 [[https://user-images.githubusercontent.com/36441664/125814143-41f74e7e-0845-4781-a57d-f877e44ffd8a.png]]
+[[https://user-images.githubusercontent.com/36441664/125949180-4eec2255-2920-4230-90a3-bb1419e061bf.png]]
 
 ====Diagram====
+
+```py
+#Convert the x_train and y_train to numpy arrays
+x_train, y_train = np.array(x_train), np.array(y_train)
+
+#Reshape the data
+x_train = nl.reshape(x_train, (x_train.shape[0], x_train.shape[1], 1))
+print(x_train.shape)
+```
 
 [[<img src=https://user-images.githubusercontent.com/36441664/125898288-14fa8913-25cf-4c72-a88a-56c1ac76b4f4.png>|https://www.youtube.com/watch?v=QIUxPv5PJOY&t=23m56s]]
 
@@ -428,8 +439,9 @@ x_train = []
 y_train = []
 
 for i in range(60, len(train_data)):
-    x_train.append(train_data[i-60:i, 0])
-    y_train.append(train_data[i, 0])
+  x_train.append(train_data[i-60:i, 0])
+  y_train.append(train_data[i, 0])
+  if i<=60:
     print(x_train)
     print(y_train)
     print()

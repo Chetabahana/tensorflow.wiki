@@ -56,6 +56,8 @@
 * [[Copy full disk image from Android to computer|https://stackoverflow.com/questions/29442630/copy-full-disk-image-from-android-to-computer]]
 * [[UNPACK/EKSTRAK ANDROID SYSTEM.IMG DENGAN CYGWIN KITCHEN - Youtube|https://www.youtube.com/watch?v=i_piyar2ytE]]
 
+[[https://user-images.githubusercontent.com/36441664/125876123-5f13051e-d4f0-4af6-b5c5-b49d5551fa28.jpg]]
+
 ====Theory====
 ====Outline====
 

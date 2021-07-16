@@ -451,7 +451,7 @@ plt.show()
 
 [[https://user-images.githubusercontent.com/36441664/125969816-13421cc3-73ea-4f15-bf6c-9cfdb61b5441.png]]
 
-Disini muncul pesan berikut:
+Disini muncul pesan seoerti berikut ini:
 
 ```dos
 C:\Users\Chetabahana\assets\_feeds\eksekusi\tensorflow\tensorflow\python\pycharm\main.py:101: SettingWithCopyWarning: 
@@ -462,7 +462,7 @@ See the caveats in the documentation: https://pandas.pydata.org/pandas-docs/stab
   valid['Predictions'] = predictions
 ```
 
-Karena valid maka kita bisa abaikan pesan ini. Berikut akan ditunjukan detilnya detilnya.
+Karena grafiknya valid maka kita bisa abaikan pesan ini. Berikut akan ditunjukan detilnya detil datanya.
 
 ===Delivery===
 

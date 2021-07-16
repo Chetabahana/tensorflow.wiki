@@ -560,7 +560,8 @@ rmse = np.sqrt( np.mean( predictions - y_test ) ** 2
 #Plot the data
 train = data[:training_data_len]
 valid = data[training_data_len:]
-valid['Prediction'] = predictions
+valid['Predictions'] = predictions
+
 #Visualize the data
 plt.plot(figsize=(16,8))
 plt.title('Model')

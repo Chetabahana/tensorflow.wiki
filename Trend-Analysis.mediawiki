@@ -280,7 +280,7 @@ plt.show()
 
 ===Pattern===
 
-Jika Anda jalankan kode ini ada ada kemungkinan kita akan menjunoai pesan koneksi internet ke finance.yahoo.com mengalami timeout seperti tampak pada tangkapan layar berikut:
+Jika Anda jalankan kode ini ada ada kemungkinan kita akan menjumpai pesan koneksi internet ke '''finance.yahoo.com''' mengalami timeout seperti tampak pada tangkapan layar berikut:
 
 [[https://user-images.githubusercontent.com/36441664/125774104-6f3f91a1-4ca0-4758-a4c6-3afba3cf125c.png]]
 

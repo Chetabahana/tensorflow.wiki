@@ -364,8 +364,7 @@ x_train = np.reshape(x_train, (x_train.shape[0], x_train.shape[1], 1))
 print(x_train.shape)
 ```
 
-[[<img src=https://user-images.githubusercontent.com/36441664/125898288-14fa8913-25cf-4c72-a88a-56c1ac76b4f4.png>|https://www.youtube.com/watch?v=QIUxPv5PJOY&t=23m56s]]
-
+[[<img src=https://user-images.githubusercontent.com/36441664/125898279-455b599a-0118-466f-9626-732319a2261a.png>|https://www.youtube.com/watch?v=QIUxPv5PJOY&t=21m40s]]
 [[https://user-images.githubusercontent.com/36441664/125950219-edc9d2a4-7398-4674-b062-29a9dc4d31f8.png]]
 
 ===Template===
@@ -412,6 +411,7 @@ predictions = scaler.inverse_transform(predictions)
 rmse = np.sqrt( np.mean( predictions - y_test ) ** 2
 ```
 
+[[<img src=https://user-images.githubusercontent.com/36441664/125898288-14fa8913-25cf-4c72-a88a-56c1ac76b4f4.png>|https://www.youtube.com/watch?v=QIUxPv5PJOY&t=23m56s]]
 [[<img src=https://user-images.githubusercontent.com/36441664/125898293-0b58a0ca-42ba-420a-afb5-125d249e2488.png>|https://www.youtube.com/watch?v=QIUxPv5PJOY&t=25m57s]]
 [[<img src=https://user-images.githubusercontent.com/36441664/125898303-0de01e04-b150-470a-b45a-647f7a5e71de.png>|https://www.youtube.com/watch?v=QIUxPv5PJOY&t=25m44s]]
 

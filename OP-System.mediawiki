@@ -92,12 +92,14 @@ multi(0)disk(0)rdisk(1)partition(1)\WINDOWS="Windows Server 2003" /fastdetect
 ===System===
 
 * [[Uninstall GRUB and use Windows bootloader|https://askubuntu.com/questions/429610/uninstall-grub-and-use-windows-bootloader]]
+* [[Create a Windows XP Startup Disk to access TFS or FAT partitions|https://www.techrepublic.com/article/get-it-done-create-a-windows-xp-startup-disk-to-access-tfs-or-fat-partitions/]]
 
 [[https://user-images.githubusercontent.com/36441664/125876907-e9e282b3-41b9-4e25-bbf4-cfe9f9af36e3.jpg]]
 [[https://user-images.githubusercontent.com/36441664/126034233-892f5672-2218-4076-89b9-5d1513dfd893.jpg]]
 [[https://user-images.githubusercontent.com/36441664/126034235-53284d29-582c-48dd-91c3-03802db87e32.jpg]]
 
 ====Filosofi====
+
 [[https://user-images.githubusercontent.com/36441664/126034325-82193498-02cc-401b-9739-14a8e4bc0c46.jpg]]
 [[https://user-images.githubusercontent.com/36441664/126034460-73bb31a3-898a-42de-8576-f807e6c69c59.jpg]]
 

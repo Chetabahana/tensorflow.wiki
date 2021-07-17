@@ -60,10 +60,10 @@
 [[Docker-Builds#Skema|<img src=https://chetabahana.github.io/images/docker/orchestra.png>]]
 [[https://user-images.githubusercontent.com/36441664/126021767-5f0ec441-15ca-458b-8cda-8b5fb6321f82.png]]
 ===Logics===
+[[<img src=https://user-images.githubusercontent.com/36441664/126021487-f9b61c1d-463e-4e0a-b5b7-1ff70feda673.png>|https://github.com/chetabahana/MS-DOS/tree/Chetabahana/v1.25]]
 [[<img src=https://chetabahana.github.io/images/docker/symphony.png>|https://github.com/chetabahana/MS-DOS]]
 ====Umum====
 [[https://user-images.githubusercontent.com/36441664/125873831-87c0d036-a991-482b-8693-0699260cad9d.png]]
-[[<img src=https://user-images.githubusercontent.com/36441664/126021487-f9b61c1d-463e-4e0a-b5b7-1ff70feda673.png>|https://github.com/chetabahana/MS-DOS/tree/Chetabahana/v1.25]]
 ====Khusus====
 [[https://user-images.githubusercontent.com/36441664/125876907-e9e282b3-41b9-4e25-bbf4-cfe9f9af36e3.jpg]]
 [[https://user-images.githubusercontent.com/36441664/124003679-6ccb0900-da01-11eb-84c6-783ef06ae156.png]]

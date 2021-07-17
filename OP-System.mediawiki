@@ -64,11 +64,11 @@
 [[<img src=https://chetabahana.github.io/images/docker/symphony.png>|https://github.com/chetabahana/MS-DOS]]
 ====Umum====
 [[https://user-images.githubusercontent.com/36441664/125873831-87c0d036-a991-482b-8693-0699260cad9d.png]]
-====Khusus====
 [[https://user-images.githubusercontent.com/36441664/125876907-e9e282b3-41b9-4e25-bbf4-cfe9f9af36e3.jpg]]
+====Khusus====
 [[https://user-images.githubusercontent.com/36441664/124003679-6ccb0900-da01-11eb-84c6-783ef06ae156.png]]
-===System===
 [[https://user-images.githubusercontent.com/36441664/124402621-ae3e1a00-dd5b-11eb-9041-4ee2b4346d51.png]]
+===System===
 ====Filosofi====
 ====Analogi====
 ===Pattern===

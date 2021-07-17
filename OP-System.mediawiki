@@ -59,7 +59,7 @@
 ====Outline====
 
 * [[Rebuilding Boot.ini|https://neosmart.net/wiki/rebuilding-boot-ini-file/]]
-
+* [[How to copy a floppy boot disk?|https://superuser.com/questions/664475/how-to-copy-a-floppy-boot-disk]]
 ```dos
 [boot loader] 
 timeout=30 

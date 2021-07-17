@@ -60,9 +60,12 @@
 
 [[Docker-Builds#Skema|<img src=https://chetabahana.github.io/images/docker/orchestra.png>]]
 [[https://user-images.githubusercontent.com/36441664/126021767-5f0ec441-15ca-458b-8cda-8b5fb6321f82.png]]
-[[https://user-images.githubusercontent.com/36441664/126022952-45e99dff-617b-4948-a0e5-7bb9d735c583.png]]
-====Umum====
 [[<img src=https://chetabahana.github.io/images/docker/symphony.png>|https://github.com/chetabahana/MS-DOS]]
+
+====Umum====
+
+[[https://user-images.githubusercontent.com/36441664/126025157-b0f7e430-ffaf-4483-bdfd-093f7143c04b.png]]
+
 ====Khusus====
 
 * [[Rebuilding Boot.ini|https://neosmart.net/wiki/rebuilding-boot-ini-file/]]

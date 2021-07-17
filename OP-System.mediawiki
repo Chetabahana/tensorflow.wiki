@@ -92,18 +92,18 @@ multi(0)disk(0)rdisk(1)partition(1)\WINDOWS="Windows Server 2003" /fastdetect
 ===System===
 
 [[https://user-images.githubusercontent.com/36441664/125876907-e9e282b3-41b9-4e25-bbf4-cfe9f9af36e3.jpg]]
+
+====Filosofi====
 [[https://user-images.githubusercontent.com/36441664/126028618-e5833f53-0e4c-4a08-bb68-ad32d46f8bf4.jpg]]
 [[https://user-images.githubusercontent.com/36441664/126029020-8bc6b493-a0db-412d-9592-2e058f11f1b9.jpg]]
 
-====Filosofi====
-
-[[https://user-images.githubusercontent.com/36441664/124003679-6ccb0900-da01-11eb-84c6-783ef06ae156.png]]
 
 ====Analogi====
 
-[[https://user-images.githubusercontent.com/36441664/124402621-ae3e1a00-dd5b-11eb-9041-4ee2b4346d51.png]]
+[[https://user-images.githubusercontent.com/36441664/124003679-6ccb0900-da01-11eb-84c6-783ef06ae156.png]]
 
 ===Pattern===
+[[https://user-images.githubusercontent.com/36441664/124402621-ae3e1a00-dd5b-11eb-9041-4ee2b4346d51.png]]
 ====Outlook====
 ====Scheme====
 

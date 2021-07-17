@@ -98,7 +98,7 @@ multi(0)disk(0)rdisk(1)partition(1)\WINDOWS="Windows Server 2003" /fastdetect
 
 ====Filosofi====
 [[https://user-images.githubusercontent.com/36441664/126034325-82193498-02cc-401b-9739-14a8e4bc0c46.jpg]]
-[[https://user-images.githubusercontent.com/36441664/126029020-8bc6b493-a0db-412d-9592-2e058f11f1b9.jpg]]
+[[https://user-images.githubusercontent.com/36441664/126034460-73bb31a3-898a-42de-8576-f807e6c69c59.jpg]]
 
 Disini filosofinya adalah bahwasanya sumber kode dari MS- DOS versi 1.25 dan 2.0 sudah menjadi milik publik. Sedangkan boot nya di start dari BIOS yang tidak ada digital signature disitu.
 

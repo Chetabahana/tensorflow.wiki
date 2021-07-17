@@ -97,7 +97,7 @@ multi(0)disk(0)rdisk(1)partition(1)\WINDOWS="Windows Server 2003" /fastdetect
 [[https://user-images.githubusercontent.com/36441664/126028618-e5833f53-0e4c-4a08-bb68-ad32d46f8bf4.jpg]]
 [[https://user-images.githubusercontent.com/36441664/126029020-8bc6b493-a0db-412d-9592-2e058f11f1b9.jpg]]
 
-Disini filosofinya adalah bahwasanya sumber kode dari MS- DOS versi 1.25 dan 2.0 sudah menjadi milik publik. Sedangkan boot nya di start dari BIOS yang tidak ada digital signature ditempatkan disitu.
+Disini filosofinya adalah bahwasanya sumber kode dari MS- DOS versi 1.25 dan 2.0 sudah menjadi milik publik. Sedangkan boot nya di start dari BIOS yang tidak ada digital signature disitu.
 
 ====Analogi====
 

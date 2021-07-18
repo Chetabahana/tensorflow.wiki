@@ -20,17 +20,6 @@
 #Model Evaluation
 #Create Predict Function.
 
-#Apa yang perlu disiapkan untuk membuat sebuah image classifier ?
-#Mempersiapkan dataset
-#Membuat Pipeline untuk input dataset
-#Membangun Model Convolutional Neural Network,
-#Menggunakan Arsitektur Model CNN yang sudah ada.
-#Meng-Compile Model
-#Model Training
-#Model Save
-#Model Evaluation
-#Create Predict Function.
-
 ====Basis====
 
 [[https://user-images.githubusercontent.com/36441664/124776025-4f4df000-df69-11eb-8929-bedb760cad32.png]]

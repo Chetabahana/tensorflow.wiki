@@ -86,7 +86,7 @@ Dalam proses yang pertama ini, kita ingin membagi datanya menjadi 3 bagian. yait
 
 ==Realisasi==
 
-[[<img srchttps://user-images.githubusercontent.com/36441664/126068377-0d6539a9-dada-4fc1-bb59-104fe6cd54dc.jpeg>|https://gist.github.com/afif2100/b34681b70ca171d69e8f5b9d0d8178be#file-3-predict-function-ipynb]]
+[[<img src=https://user-images.githubusercontent.com/36441664/126068377-0d6539a9-dada-4fc1-bb59-104fe6cd54dc.jpeg>|https://gist.github.com/afif2100/b34681b70ca171d69e8f5b9d0d8178be#file-3-predict-function-ipynb]]
 
 ===Korelasi===
 ====Grounds====

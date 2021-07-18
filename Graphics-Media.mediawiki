@@ -20,6 +20,45 @@
 #Model Evaluation
 #Create Predict Function.
 
+```
+└── flowers
+        ├── daisy
+        ├── dandelion
+        ├── flowers
+        │   ├── daisy
+        │   ├── dandelion
+        │   ├── rose
+        │   ├── sunflower
+        │   └── tulip
+        ├── rose
+        ├── sunflower
+        └── tulip
+```
+
+Dalam proses yang pertama ini, kita ingin membagi datanya menjadi 3 bagian. yaitu train, test, dan validation. dengan proporsi (80,10,10).
+
+```
+├── dataset
+    │   ├── test
+    │   │   ├── daisy
+    │   │   ├── dandelion
+    │   │   ├── rose
+    │   │   ├── sunflower
+    │   │   └── tulip
+    │   ├── train
+    │   │   ├── daisy
+    │   │   ├── dandelion
+    │   │   ├── rose
+    │   │   ├── sunflower
+    │   │   └── tulip
+    │   └── validation
+    │       ├── daisy
+    │       ├── dandelion
+    │       ├── rose
+    │       ├── sunflower
+    │       └── tulip
+```
+
 ====Basis====
 
 ====Frame====

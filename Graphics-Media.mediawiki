@@ -5,6 +5,11 @@
 
 [[<img src=https://user-images.githubusercontent.com/36441664/125981482-16fb7f9a-30a8-47f5-b759-3f57d15af113.png>|https://medium.com/@hafizhan.aliady/membuat-klasifikasi-gambar-images-menggunakan-keras-tensorflow-tf-keras-dan-python-53f7ae953cea]]
 
+[[<img src=https://user-images.githubusercontent.com/36441664/126069289-12f51f54-3bf2-439f-8974-ca53b2f2b169.png>|https://github.com/afif2100/image-clasifier-tf-keras]]
+
+
+===Pola===
+
 #Image classification, apa itu ?
 #Apa yang perlu disiapkan untuk membuat sebuah image classifier ?
 #Mempersiapkan dataset
@@ -56,17 +61,17 @@ Dalam proses yang pertama ini, kita ingin membagi datanya menjadi 3 bagian. yait
     │       └── tulip
 ```
 
-===Pola===
+
+====Basis====
 
 [[<img src=https://user-images.githubusercontent.com/36441664/126069003-52afdbd5-3df8-4413-bc88-92f0f5b36e9a.jpeg>|https://gist.github.com/afif2100/fbb0c5a1f90997eb7b5f5d3964fedd0d#file-1-file-preparation-ipynb]]
 
-====Basis====
+====Frame====
 
 [[https://user-images.githubusercontent.com/36441664/126068007-5947e484-bad4-4987-b082-ae046c094250.png]]
 [[https://user-images.githubusercontent.com/36441664/126068005-ec9cf65b-a7b7-4af1-82bd-f40b0159142a.png]]
 [[https://user-images.githubusercontent.com/36441664/126068002-f1ef8f03-a6ca-4b05-bd2e-0b84170ff6d2.png]]
 
-====Frame====
 ===Form===
 ====Shape====
 ====Profile====

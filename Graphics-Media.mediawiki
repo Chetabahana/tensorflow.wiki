@@ -1,7 +1,6 @@
 ==Skema==
 
 * [[Membuat klasifikasi gambar(images), Menggunakan Keras-Tensorflow (tf.keras) di Python|https://medium.com/@hafizhan.aliady/membuat-klasifikasi-gambar-images-menggunakan-keras-tensorflow-tf-keras-dan-python-53f7ae953cea]]
-* [[Build your First Image Classification Model in just 10 Minutes!|https://www.analyticsvidhya.com/blog/2019/01/build-image-classification-model-10-minutes/]]
 
 [[<img src=https://user-images.githubusercontent.com/36441664/125981482-16fb7f9a-30a8-47f5-b759-3f57d15af113.png>|https://medium.com/@hafizhan.aliady/membuat-klasifikasi-gambar-images-menggunakan-keras-tensorflow-tf-keras-dan-python-53f7ae953cea]]
 
@@ -109,3 +108,4 @@ Dalam proses yang pertama ini, kita ingin membagi datanya menjadi 3 bagian. yait
 ====Manuscript====
 ==''Referensi''==
 
+* [[Build your First Image Classification Model in just 10 Minutes!|https://www.analyticsvidhya.com/blog/2019/01/build-image-classification-model-10-minutes/]]

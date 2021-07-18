@@ -60,6 +60,8 @@ Dalam proses yang pertama ini, kita ingin membagi datanya menjadi 3 bagian. yait
 ```
 
 [[<img src=https://user-images.githubusercontent.com/36441664/126069677-669cda30-64a8-4ff4-8ca5-beea4cd93f40.png>|https://github.com/chetabahana/image-clasifier-tf-keras]]
+[[https://user-images.githubusercontent.com/36441664/126069974-0b0e0451-02e4-4642-bf51-a3c10eb5e6b2.png]]
+
 ====Basis====
 
 [[<img src=https://user-images.githubusercontent.com/36441664/126069003-52afdbd5-3df8-4413-bc88-92f0f5b36e9a.jpeg>|https://gist.github.com/afif2100/fbb0c5a1f90997eb7b5f5d3964fedd0d#file-1-file-preparation-ipynb]]

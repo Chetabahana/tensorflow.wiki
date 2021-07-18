@@ -390,9 +390,20 @@ Barang ini tidak stock jadi harus pre-order. Link nya banyak tersebar di toko² 
 [[https://user-images.githubusercontent.com/36441664/125418945-16cf17b8-64fa-4c5e-beb9-6fa355d5a99d.png]]
 
 ====Grounds====
+
 [[Brainware#skema|<img src=https://user-images.githubusercontent.com/36441664/125420096-043cb1cd-899c-4f0b-9be8-d2d224f651ad.png>]]
 [[Artificial-Intelligence#konsep|<img src=https://user-images.githubusercontent.com/36441664/123406728-67bb2380-d5d5-11eb-8840-8d8170ab10de.png>]]
+
 ====Diagram====
+
+Untuk mendapatkan konfigurasi seperti yang diuraikan di atas maka pengaturan emulator dari floppy ini  dilakukan dengan cara seperti berikut:
+
+* Saat booting yang berlaku sebagai drive A/B adalah floppy driver dan USB 2.0.
+* Saat masuk Windows Xp yang berlaku adalah floppy driver dan Gotek.
+* Saat masuk Windows 10/11 yang berlaku adalah USB 2.0 dan Gotek.
+
+Dengan demikian interface dari emulator pada kondisi booting ke Windows akan berjalan secara berurut dari floppy driver ke USB terlebih dahulu, baru kemudian dengan Gotek setelah masuk ke Windows.
+
 ===Template===
 ====Package====
 ====Updating====

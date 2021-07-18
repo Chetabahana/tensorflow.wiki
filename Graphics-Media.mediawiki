@@ -74,6 +74,9 @@ Dalam proses yang pertama ini, kita ingin membagi datanya menjadi 3 bagian. yait
 ====Outline====
 
 ==Konsep==
+
+[[<img src=https://user-images.githubusercontent.com/36441664/126068792-2af45f87-ec66-4e81-b7d0-de3ea607df30.jpeg>|https://gist.github.com/afif2100/efcbda6f5c7f1b3267b858f7865169dc]]
+
 ===Logics===
 ====Umum====
 ====Khusus====

@@ -422,7 +422,7 @@ Untuk mudahnya kita berinama: hda, hdb untuk hardisk cadangan dan hardisk utaman
 
 [[https://user-images.githubusercontent.com/36441664/126098115-04d7ee90-d3ab-436c-b207-619fe24b0066.png]]
 
-Untuk USB ini saya beli dari penjualan online terlaris dengan 5 (lima) tipe yang berbeda. Diantaranya ''[[Wireless USB]]'' yang detilnya akan saya bahas tersendiri.
+Untuk USB ini saya cari dan beli dari penjualan online terlaris dengan 5 (lima) tipe yang berbeda. Diantaranya ''[[Wireless USB]]'' yang detilnya akan saya bahas tersendiri.
 
 ====Diagram====
 ===Template===

@@ -21,7 +21,7 @@ Kita ingin agar load default menjadi sistem pemulihan atau restore seperti halny
 
 Tujuan akhirnya adalah kita ingin memindahkan sistem pemulihan ini pada saat ''[[Chips]]'' sudah lepas kendali dengan menggunakan algoritma yang persis sama secara online di ''[[Cloud Hubs]]'' dimana tensorflow kita gunakan sebagai sensornya.
 
-Kegagalan sudah jadi hal biasa disini. Tidak terhitung berapa kali terpaksa instal maupun restore Windows nya. Jadi bagi saya yang paling terkuras disini bukan otak atau tenaga melainkan kesabaran..
+Kegagalan sudah jadi hal biasa disini. Tidak terhitung berapa kali terpaksa instal maupun restore Windows nya. Bagi saya yang paling terkuras disini bukan otak atau tenaga melainkan kesabaran..
 
 ===Pola===
 

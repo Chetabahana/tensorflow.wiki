@@ -273,13 +273,13 @@ Cara instalnya sangat bergantung dengan System Restore dan System Backup.
 
 Prosesnya terbagi dalam tiga tahap yaitu:
 
-* 1st backup (di hd1): system restore/image dari hardisk saat sebelum instal (hda)
-* 2nd backup (di hd2): ke hdb saat proses, ini bisa berlangsung secara berulang kali
-* 3rd backup (di hd1): saat setelah semua instalasinya berjalan normal, dari a sampai z.
+* 1st backup (di hd2): system restore/image dari hardisk saat sebelum instal (hda)
+* 2nd backup (di hd0): ke hdb saat proses, ini bisa berlangsung secara berulang kali
+* 3rd backup (di hd2): saat setelah semua instalasinya berjalan normal, dari a sampai z.
 
 [[https://user-images.githubusercontent.com/36441664/126098115-04d7ee90-d3ab-436c-b207-619fe24b0066.png]]
 
-Sangat mungkin bahwa dalam tengah proses kita temui kegagalan fatal, sehingga hd0 harus kembali restore ke 1st backup karena itulah maka kita perlukan 3 + 2 hardisk. Cara membagi hardisknya tergantung kondisi yang penting bisa berfungsi dengan baik.
+Sangat mungkin bahwa dalam tengah proses kita temui kegagalan fatal, sehingga hd1 harus kembali restore ke 1st backup karena itulah maka kita perlukan 3 + 2 hardisk. Cara membagi hardisknya tergantung kondisi yang penting bisa berfungsi dengan baik.
 
 ===Template===
 ====Package====

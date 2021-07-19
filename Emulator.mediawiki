@@ -267,7 +267,7 @@ Untuk mudahnya kita berinama: hda, hdb untuk hardisk cadangan dan hardisk utaman
 Untuk USB ini saya cari dan beli dari penjualan online terlaris dengan 5 (lima) tipe yang berbeda. Diantaranya ''[[Wireless USB]]'' yang detilnya akan saya bahas tersendiri.
 
 ====Diagram====
-Cara instalnya sangat bergantung dengan System Restore dan System Backup.
+Cara instalnya sangat bergantung dengan System Restore dan System Backup. Kita akan membuat sistem dimana kmputer bisa memperbaiki dirinya sendiri secara otomatis berdasarkan kesalahan yang terukur via tensorflow.
 
 [[https://user-images.githubusercontent.com/36441664/125401459-68c5c080-e3dd-11eb-8db4-8eb4fe4860cd.png]]
 

@@ -21,7 +21,7 @@ Kita ingin agar load default menjadi sistem pemulihan atau restore seperti halny
 
 Tujuan akhirnya adalah kita ingin memindahkan sistem pemulihan ini pada saat ''[[Chips]]'' sudah lepas kendali. Dengan menggunakan algoritma yang persis sama secara online di ''[[Cloud Hubs]]''.
 
-Disinj tensorflow kita gunakan sebagai sensornya. Logika sederhana adalah bahwa kita tidak bisa akses ke sistem dari provider kecuali default. Itu yang kita anggap sebagai BIOS.
+Disini tensorflow kita gunakan sebagai sensornya. Logika sederhana adalah bahwa kita tidak bisa akses ke sistem dari provider kecuali default. Itu yang kita analogikan sebagai BIOS di komputer.
 
 Kegagalan sudah jadi hal biasa disini. Tidak terhitung berapa kali terpaksa instal maupun restore Windows nya. Bagi saya yang paling terkuras disini bukan otak atau tenaga melainkan kesabaran..
 

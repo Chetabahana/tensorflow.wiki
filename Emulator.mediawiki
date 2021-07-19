@@ -283,7 +283,7 @@ Sangat mungkin bahwa dalam tengah proses kita temui kegagalan fatal, sehingga hd
 
 ===Template===
 
-Yang perlu dipertimbangkan adalah hd0 karena dia ini yang paling banyak mengalami format ulang. Sebaiknya kita pilih hardiks lama yang murah saja namun kuat dihantam booting.
+Yang perlu dipertimbangkan adalah hd0 karena dia ini yang paling banyak mengalami format ulang. Sebaiknya kita pilih hardiks IDE bekas yang murah saja namun kuat dihantam booting.
 
 [[https://user-images.githubusercontent.com/36441664/126108961-ab5bb7ad-a601-4aee-ac5a-70d95af0851b.png]]
 

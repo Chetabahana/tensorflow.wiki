@@ -279,6 +279,8 @@ Prosesnya terbagi dalam tiga tahap yaitu:
 
 [[https://user-images.githubusercontent.com/36441664/126098115-04d7ee90-d3ab-436c-b207-619fe24b0066.png]]
 
+Sangat mungkin bahwa dalam tengah proses kita temui kegagalan fatal, sehingga kita harus kembali restore ke 1st backup karena itulah maka kita perlukan 3 proses ini.
+
 ===Template===
 ====Package====
 ====Updating====

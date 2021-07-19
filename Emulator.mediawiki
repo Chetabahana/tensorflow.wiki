@@ -385,10 +385,17 @@ goto :EOF
 Setelah mereview fitur² yang ditawarkan di Windows 11 saya lebih nyaman di Windows 10. Karena yang diupdate adalah hardisk cadangan maka saya pakai lagi hardisk Windows 10.
 
 ==Realisasi==
-===Korelasi===
-====Grounds====
 
-====Diagram====
+[[Docker-Builds#Skema|<img src=https://chetabahana.github.io/images/docker/orchestra.png>]]
+[[<img src=https://chetabahana.github.io/images/docker/symphony.png>|https://github.com/chetabahana/MS-DOS]]
+
+[[MS-DOS|https://en.wikipedia.org/wiki/MS-DOS]] dirilis pada tanggal 12 Augustus 1981. Sumber [[kodenya|https://github.com/chetabahana/MS-DOS]] di Musem kan hingga dapat dipublikasikan tanggal 25 Maret 2014. Jadi makan waktu 33 tahun. Dalam perkembangannya saat ini sudah jadi [[Windows 11|https://en.wikipedia.org/wiki/Windows_11]].
+
+[[https://user-images.githubusercontent.com/36441664/125416715-a67901a6-1cc1-46fc-9b0c-739827092441.png]]
+[[Trend-Analysis#outline|<img src=https://user-images.githubusercontent.com/36441664/122711023-aa09fb00-d28b-11eb-8a92-5f44f75faa82.jpg>]]
+
+
+===Korelasi===
 
 Untuk mendapatkan konfigurasi seperti yang diuraikan di atas maka pengaturan emulator dari floppy ini  dilakukan dengan cara seperti berikut:
 
@@ -398,6 +405,9 @@ Untuk mendapatkan konfigurasi seperti yang diuraikan di atas maka pengaturan emu
 
 Dengan demikian interface dari emulator pada kondisi booting ke Windows akan berjalan secara berurut dari floppy driver ke USB terlebih dahulu. Baru kemudian ditemukan dengan Gotek setelah masuk ke Windows. Sehingga saat booting peran Gotek diambil alih lagi oleh floppy dan USB.
 
+====Grounds====
+
+====Diagram====
 ===Template===
 ====Package====
 ====Updating====

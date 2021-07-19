@@ -283,7 +283,7 @@ Sangat mungkin bahwa dalam tengah proses kita temui kegagalan fatal, sehingga hd
 
 Yang perlu dipertimbangkan adalah hd0 karena dia ini yang paling banyak mengalami format ulang. Sebaiknya kita pilih hardiks IDE bekas yang murah saja namun kuat dihantam booting.
 
-Hardisk SATA yang lebih baru dari IDE belum tentu kuat diformat ulang. Saya mengalami hardisk tidak bisa detek lagi setelah saya coba format sampai saya kembalikan namun penjualnya tidak mau ganti sesuai janjinya.
+Hardisk SATA yang lebih baru dari IDE belum tentu kuat diformat ulang. Saya mengalami hardisk tidak bisa detek lagi setelah saya coba format sampai saya kembalikan namun penjualnya tidak mau ganti sesuai janjinya..
 
 ===Template===
 

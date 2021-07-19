@@ -308,7 +308,7 @@ Hardisk SATA yang lebih baru dari IDE belum tentu kuat diformat ulang. Saya meng
 [[https://user-images.githubusercontent.com/36441664/126165247-81b973d4-7d74-4a92-9067-1ec51728cb45.png]]
 
 ====Updating====
-[[]]
+[[<img src=https://user-images.githubusercontent.com/36441664/126190299-41dbe952-a315-4b8c-a798-ff295b2017c3.png>|https://neosmart.net/wiki/error-loading-operating-system/]]
 [[]]
 [[]]
 

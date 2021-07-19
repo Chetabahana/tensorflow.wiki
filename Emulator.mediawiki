@@ -418,7 +418,7 @@ Cara instalnya sangat bergantung dengan System Restore dan System Backup. Proses
 
 [[https://user-images.githubusercontent.com/36441664/125401459-68c5c080-e3dd-11eb-8db4-8eb4fe4860cd.png]]
 
-Untuk mudahnya kita berinama hda, hdb untuk hardisk cadangan, sedangkan hardisk utamanya hd0, hd1, dan hd2. Sedangka hd3 dan selanjutnya akan ditempati oleh USB.
+Untuk mudahnya kita berinama: hda, hdb untuk hardisk cadangan. Hardisk utamanya: hd0, hd1, dan hd2. Sedangka hd3 dan selanjutnya akan ditempati oleh USB.
 
 [[https://user-images.githubusercontent.com/36441664/126098115-04d7ee90-d3ab-436c-b207-619fe24b0066.png]]
 

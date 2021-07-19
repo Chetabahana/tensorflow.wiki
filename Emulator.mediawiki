@@ -287,6 +287,8 @@ Yang perlu dipertimbangkan adalah hd0 karena dia ini yang paling banyak mengalam
 
 Hardisk SATA yang lebih baru dari IDE belum tentu kuat diformat ulang. Saya mengalami hardisk tidak bisa detek lagi setelah saya coba format sampai saya kembalikan namun penjualnya tidak mau ganti sesuai janjinya.
 
+[[https://user-images.githubusercontent.com/36441664/126108961-ab5bb7ad-a601-4aee-ac5a-70d95af0851b.png]]
+
 ====Package====
 ====Updating====
 ===Delivery===

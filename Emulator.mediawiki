@@ -300,8 +300,17 @@ Hardisk SATA yang lebih baru dari IDE belum tentu kuat diformat ulang. Saya meng
 [[https://user-images.githubusercontent.com/36441664/126121521-13b1664d-7529-49d6-8038-e01e8629238f.png]]
 
 ====Package====
+[[https://user-images.githubusercontent.com/36441664/126164321-d2c60b9d-775f-4272-babe-a36088dba53a.jpg]]
+[[https://user-images.githubusercontent.com/36441664/126164327-02f97ddf-e658-4baa-8476-0c183698c9ba.jpg]]
+[[https://user-images.githubusercontent.com/36441664/126164337-bda9f798-41ef-4c03-aeda-1d7f347f5fa4.jpg]]
+[[https://user-images.githubusercontent.com/36441664/126164298-3b088254-f95d-46d9-8aaa-185407a79776.jpg]]
+[[https://user-images.githubusercontent.com/36441664/126165247-81b973d4-7d74-4a92-9067-1ec51728cb45.png]]
 
 ====Updating====
+[[]]
+[[]]
+[[]]
+
 ===Delivery===
 ====Branching====
 

@@ -19,7 +19,7 @@ Kita ingin agar load default menjadi sistem pemulihan atau restore seperti halny
 
 [[https://user-images.githubusercontent.com/36441664/123896165-39e62e00-d98b-11eb-8c42-7f1c83faf94a.png]]
 
-Kegagalan sudah jadi hal biasa disini. Tidak terhitung berapa kali terpaksa instal maupun restore Windows nya. Jadi bagi saya yang paling terkuras disini bukan otak melainkan kesabaran..
+Kegagalan sudah jadi hal biasa disini. Tidak terhitung berapa kali terpaksa instal maupun restore Windows nya. Jadi bagi saya yang paling terkuras disini bukan otak atau tenaga melainkan kesabaran..
 
 ===Pola===
 

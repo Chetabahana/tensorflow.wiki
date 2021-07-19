@@ -408,13 +408,15 @@ Dengan demikian interface dari emulator pada kondisi booting ke Windows akan ber
 
 Disini yang penting bukan mutu barang karena itu bergantung budget namun yang jauh lebih diutamakan adalah lengkap. Dari yang paling kuno atau jadul sampai keluarab terkini dan semuanya berfungsi.
 
-[[https://user-images.githubusercontent.com/36441664/126093583-b2a5940d-bdfb-4df3-8348-7cb8eb4cb808.jpg]]
-
 Berikut akan saya uraikan secara detil. Tahapan ini tidak termasuk Setup ''[[Firmware]]'' dari Gotek nya sendiri dengan menggunakan ''[[Connectors]]'' yang akan diulas pada sesi berikutnya.
 
 ====Grounds====
 
-Cara instalnya sangat bergantung dengan System Restore dan System Backup. Proses ini akan memerlukan minimum 5 (lima) hardisk terdiri dari 3 (tiga) hardisk terpasang dan 2 (dua) hardisk cadangan. 
+Cara instalnya sangat bergantung dengan System Restore dan System Backup.
+
+Proses ini akan memerlukan sedikitnya 5 (lima) hardisk terdiri dari 3 (tiga) hardisk terpasang dan 2 (dua) hardisk cadangan. 
+
+[[https://user-images.githubusercontent.com/36441664/126093583-b2a5940d-bdfb-4df3-8348-7cb8eb4cb808.jpg]]
 
 [[https://user-images.githubusercontent.com/36441664/125401459-68c5c080-e3dd-11eb-8db4-8eb4fe4860cd.png]]
 

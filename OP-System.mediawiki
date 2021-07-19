@@ -108,13 +108,14 @@ Disini filosofinya adalah bahwasanya sumber kode dari MS- DOS versi 1.25 dan 2.0
 ====Analogi====
 
 [[https://user-images.githubusercontent.com/36441664/124003679-6ccb0900-da01-11eb-84c6-783ef06ae156.png]]
-
-===Pattern===
 [[https://user-images.githubusercontent.com/36441664/124402621-ae3e1a00-dd5b-11eb-9041-4ee2b4346d51.png]]
 [[https://user-images.githubusercontent.com/36441664/126034136-405e715d-401d-4430-ae94-8dc6c82b940d.png]]
-====Outlook====
-====Scheme====
 
+
+===Pattern===
+[[https://user-images.githubusercontent.com/36441664/125402192-50a27100-e3de-11eb-867a-57b33aa73392.png]]
+
+====Outlook====
 
 * [[How to install Windows 11 on almost any unsupported PC|https://www.xda-developers.com/install-windows-11-unsupported-pc/]]
 * [[Enrolling in the Dev Channel using a script OfflineInsiderEnroll.cmd|https://github.com/abbodi1406/offlineinsiderenroll/blob/master/OfflineInsiderEnroll.cmd]]
@@ -260,8 +261,10 @@ if /I "%choice%"=="y" shutdown -r -t 0
 goto :EOF
 ```
 
-[[https://user-images.githubusercontent.com/36441664/125402192-50a27100-e3de-11eb-867a-57b33aa73392.png]]
 [[https://user-images.githubusercontent.com/36441664/125214019-09818680-e2df-11eb-9ad1-679590fc09e8.png]]
+
+====Scheme====
+
 [[https://user-images.githubusercontent.com/36441664/125398684-d2dc6680-e3d9-11eb-8aca-a156f7b075c3.png]]
 [[https://user-images.githubusercontent.com/36441664/125399292-965d3a80-e3da-11eb-9f07-52a13616250a.jpg]]
 [[https://user-images.githubusercontent.com/36441664/125365725-fe8e2b00-e39e-11eb-8065-b86d690d0cc2.png]]

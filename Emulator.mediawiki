@@ -405,7 +405,7 @@ Untuk mendapatkan konfigurasi seperti yang diuraikan di atas maka pengaturan emu
 
 Dengan demikian interface dari emulator pada kondisi booting ke Windows akan berjalan secara berurut dari floppy driver ke USB terlebih dahulu. Baru kemudian ditemukan dengan Gotek setelah masuk ke Windows. Sehingga saat booting peran Gotek diambil alih lagi oleh floppy dan USB.
 
-Cara instalnya sangat bergantung dengan System Restore dan System Backup. Proses ini akan memerlukan minimum 5 (lima) hardisk terdiri dari 3 (tiga) hardisk terpasang dan 2 (dua) hardisk cadangan.
+Cara instalnya sangat bergantung dengan System Restore dan System Backup. Proses ini akan memerlukan minimum 5 (lima) hardisk terdiri dari 3 (tiga) hardisk terpasang dan 2 (dua) hardisk cadangan. Sedangkan untuk USB saya gunakan 5 (lima) tipe yang berbeda.
 
 Berikut akan saya uraikan secara detil. Tahapan ini tidak termasuk Setup Gotek dengnan menggunakan ''[[Connectors]]'' yang akan diulas pada sesi berikutnya.
 

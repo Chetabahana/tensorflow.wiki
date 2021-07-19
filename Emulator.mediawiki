@@ -412,11 +412,11 @@ Berikut akan saya uraikan secara detil. Tahapan ini tidak termasuk Setup ''[[Fir
 
 ====Grounds====
 
-Cara instalnya sangat bergantung dengan System Restore dan System Backup.
-
 Proses ini akan memerlukan sedikitnya 5 (lima) hardisk terdiri dari 3 (tiga) hardisk terpasang dan 2 (dua) hardisk cadangan. 
 
 [[https://user-images.githubusercontent.com/36441664/126093583-b2a5940d-bdfb-4df3-8348-7cb8eb4cb808.jpg]]
+
+Cara instalnya sangat bergantung dengan System Restore dan System Backup.
 
 [[https://user-images.githubusercontent.com/36441664/125401459-68c5c080-e3dd-11eb-8db4-8eb4fe4860cd.png]]
 

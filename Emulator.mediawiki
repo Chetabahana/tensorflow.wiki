@@ -277,9 +277,9 @@ Prosesnya terbagi dalam tiga tahap yaitu:
 * 2nd backup (di hd0): ke hdb saat proses, ini bisa berlangsung secara berulang kali
 * 3rd backup (di hd2): saat setelah semua instalasinya berjalan normal, dari a sampai z.
 
-[[https://user-images.githubusercontent.com/36441664/126106756-f6325a0a-e1b7-46b4-99c3-a80282929885.png]]
-
 Sangat mungkin bahwa dalam tengah proses kita temui kegagalan fatal, sehingga hd1 harus kembali restore ke backup hdb karena itulah maka kita perlukan 3 + 2 hardisk. Cara membagi hardisknya tergantung kondisi yang penting bisa berfungsi dengan baik.
+
+[[https://user-images.githubusercontent.com/36441664/126106756-f6325a0a-e1b7-46b4-99c3-a80282929885.png]]
 
 Yang perlu dipertimbangkan adalah hd0 karena dia ini yang paling banyak mengalami format ulang. Sebaiknya kita pilih hardiks IDE bekas yang murah saja namun kuat dihantam booting.
 

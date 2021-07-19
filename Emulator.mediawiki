@@ -408,7 +408,7 @@ Dengan demikian interface dari emulator pada kondisi booting ke Windows akan ber
 
 Cara instalnya sangat bergantung dengan System Restore dan System Backup. Proses ini akan memerlukan minimum 5 (lima) hardisk terdiri dari 3 (tiga) hardisk terpasang dan 2 (dua) hardisk cadangan. Untuk USB saya beli dari penjualan terlaris dengan 5 (lima) tipe yang berbeda.
 
-Berikut akan saya uraikan secara detil. Tahapan ini tidak termasuk Setup dari Gotek dengan menggunakan ''[[Connectors]]'' yang akan diulas pada sesi berikutnya.
+Berikut akan saya uraikan secara detil. Tahapan ini tidak termasuk Setup ''[[Firmware]]'' dari Gotek dengan menggunakan ''[[Connectors]]'' yang akan diulas pada sesi berikutnya.
 
 ====Grounds====
 

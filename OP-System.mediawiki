@@ -28,27 +28,18 @@
 [[https://user-images.githubusercontent.com/36441664/125549113-9ff56034-af53-4d3d-a888-046dc4e51314.PNG]]
 
 ===Form===
-====Shape====
-====Profile====
-
-===Node===
-====Theory====
-====Outline====
-==Konsep==
-
-====Umum====
 
 [[https://user-images.githubusercontent.com/36441664/126026268-8143367b-7f0d-43d9-af06-aa649fc704a0.png]]
 [[https://user-images.githubusercontent.com/36441664/126024967-c4dbf308-7f95-4f4f-8390-1daaa727c07c.png]]
 [[https://user-images.githubusercontent.com/36441664/126024998-7f925b47-c227-4dcf-bc1a-0d77e69673e5.png]]
 
-====Khusus====
+====Shape====
 
 [[https://user-images.githubusercontent.com/36441664/126024921-c393e6e2-e80d-44d1-8a4f-f4be8d3ebe90.png]]
 [[https://user-images.githubusercontent.com/36441664/126025157-b0f7e430-ffaf-4483-bdfd-093f7143c04b.png]]
 [[https://user-images.githubusercontent.com/36441664/126025054-76ff133e-c57c-4912-be8f-3848f8a9f0fc.png]]
 
-===System===
+====Profile====
 
 * [[Fix Grub 2 Error 11: unrecognized device string|http://ubuntuguide.net/fix-grub-2-error-11-unrecognized-device-string]]
 * [[Create a Windows XP Startup Disk to access TFS or FAT partitions|https://www.techrepublic.com/article/get-it-done-create-a-windows-xp-startup-disk-to-access-tfs-or-fat-partitions/]]
@@ -58,7 +49,7 @@
 [[https://user-images.githubusercontent.com/36441664/126034235-53284d29-582c-48dd-91c3-03802db87e32.jpg]]
 [[<img src=https://user-images.githubusercontent.com/36441664/126260882-5e6ce7a3-e603-4c89-a907-f75de291bff6.jpg>|http://ubuntuguide.net/fix-grub-2-error-11-unrecognized-device-string]]
 
-====Filosofi====
+===Node===
 
 * [[Uninstall GRUB and use Windows bootloader|https://askubuntu.com/questions/429610/uninstall-grub-and-use-windows-bootloader]]
 
@@ -67,12 +58,22 @@
 
 Disini filosofinya adalah bahwasanya sumber kode dari MS- DOS versi 1.25 dan 2.0 sudah menjadi milik publik. Sedangkan boot nya di start dari BIOS yang tidak ada digital signature disitu.
 
-====Analogi====
+====Theory====
 
 [[https://user-images.githubusercontent.com/36441664/124003679-6ccb0900-da01-11eb-84c6-783ef06ae156.png]]
 [[https://user-images.githubusercontent.com/36441664/124402621-ae3e1a00-dd5b-11eb-9041-4ee2b4346d51.png]]
 [[https://user-images.githubusercontent.com/36441664/126034136-405e715d-401d-4430-ae94-8dc6c82b940d.png]]
 
+====Outline====
+==Konsep==
+
+====Umum====
+====Khusus====
+
+===System===
+
+====Filosofi====
+====Analogi====
 ===Pattern===
 
 [[<img src=https://user-images.githubusercontent.com/36441664/125704207-45dcd16c-46ee-43a8-b04a-62cffee9ea84.png>|https://www.cygwin.com/]]

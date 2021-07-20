@@ -23,20 +23,8 @@
 [[https://user-images.githubusercontent.com/36441664/125549113-9ff56034-af53-4d3d-a888-046dc4e51314.PNG]]
 
 ====Frame====
-
-[[<img src=https://user-images.githubusercontent.com/36441664/125704207-45dcd16c-46ee-43a8-b04a-62cffee9ea84.png>|https://www.cygwin.com/]]
-[[https://user-images.githubusercontent.com/36441664/125706363-50eae1a9-6bff-4a2e-87ab-16a44c88dfd5.png]]
-
 ===Form===
-[[https://user-images.githubusercontent.com/36441664/125705990-1453bf59-d486-4b28-ba74-875d4cf018fd.png]]
-[[https://user-images.githubusercontent.com/36441664/125703759-43a4bc93-2814-4cf2-97b2-1a23ccbf4c4b.png]]
-[[https://user-images.githubusercontent.com/36441664/125705260-b83a8633-2ab3-4285-8868-8e7d1c772cc4.png]]
-
 ====Shape====
-
-[[<img src=https://user-images.githubusercontent.com/36441664/125705584-348548be-4893-4e73-ac80-c780eb14718d.png?|https://x.cygwin.com/]]
-[[https://user-images.githubusercontent.com/36441664/125708871-db9523c3-8d32-4423-976f-59a9c56a146d.png]]
-
 ====Profile====
 
 [[https://user-images.githubusercontent.com/36441664/125731461-9a23a982-8352-4b46-b504-09e0b232c09f.png]]
@@ -116,8 +104,18 @@ Disini filosofinya adalah bahwasanya sumber kode dari MS- DOS versi 1.25 dan 2.0
 
 ===Pattern===
 
+[[<img src=https://user-images.githubusercontent.com/36441664/125704207-45dcd16c-46ee-43a8-b04a-62cffee9ea84.png>|https://www.cygwin.com/]]
+[[https://user-images.githubusercontent.com/36441664/125706363-50eae1a9-6bff-4a2e-87ab-16a44c88dfd5.png]]
+
 ====Outlook====
+[[https://user-images.githubusercontent.com/36441664/125705990-1453bf59-d486-4b28-ba74-875d4cf018fd.png]]
+[[https://user-images.githubusercontent.com/36441664/125703759-43a4bc93-2814-4cf2-97b2-1a23ccbf4c4b.png]]
+[[https://user-images.githubusercontent.com/36441664/125705260-b83a8633-2ab3-4285-8868-8e7d1c772cc4.png]]
+
 ====Scheme====
+
+[[<img src=https://user-images.githubusercontent.com/36441664/125705584-348548be-4893-4e73-ac80-c780eb14718d.png?|https://x.cygwin.com/]]
+[[https://user-images.githubusercontent.com/36441664/125708871-db9523c3-8d32-4423-976f-59a9c56a146d.png]]
 
 ==Realisasi==
 

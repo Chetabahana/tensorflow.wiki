@@ -314,7 +314,9 @@ Hardisk SATA yang lebih baru dari IDE belum tentu kuat diformat ulang. Saya meng
 ===Delivery===
 [[<img src=https://user-images.githubusercontent.com/36441664/126190299-41dbe952-a315-4b8c-a798-ff295b2017c3.png>|https://neosmart.net/wiki/error-loading-operating-system/]]
 ====Branching====
+* [[Empty bootsector (IMG, 512 Byte)|https://github.com/chetabahana/multiboot/files/6848189/bootsector.zip]]
 
+[[<img src=https://user-images.githubusercontent.com/36441664/126323193-24d5d3ba-a199-4693-a809-2aeb34cc1ce5.png>|https://www.alexpage.de/usb-image-tool/download/]]
 ====Manuscript====
 ==''Referensi''==
 

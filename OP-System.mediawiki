@@ -14,6 +14,11 @@
 [[Artificial-Intelligence#basis|<img src=https://user-images.githubusercontent.com/36441664/126021489-9c2ea2b6-6ff0-4e0a-acfe-0e2ea1cfc51c.png>]]
 
 ====Basis====
+[[Docker-Builds#Skema|<img src=https://chetabahana.github.io/images/docker/orchestra.png>]]
+[[https://user-images.githubusercontent.com/36441664/126021767-5f0ec441-15ca-458b-8cda-8b5fb6321f82.png]]
+[[<img src=https://chetabahana.github.io/images/docker/symphony.png>|https://github.com/chetabahana/MS-DOS]]
+
+====Frame====
 
 * [[Dosbox in a Container|https://hub.docker.com/r/lacsap/dosbox]]
 * [[Windows 95 in a container|https://hub.docker.com/r/toolboc/windows95/]]
@@ -22,7 +27,6 @@
 [[https://user-images.githubusercontent.com/36441664/125712858-fd635048-1970-48f7-a063-758c9c99a3a7.png]]
 [[https://user-images.githubusercontent.com/36441664/125549113-9ff56034-af53-4d3d-a888-046dc4e51314.PNG]]
 
-====Frame====
 ===Form===
 ====Shape====
 ====Profile====
@@ -31,10 +35,6 @@
 ====Theory====
 ====Outline====
 ==Konsep==
-
-[[Docker-Builds#Skema|<img src=https://chetabahana.github.io/images/docker/orchestra.png>]]
-[[https://user-images.githubusercontent.com/36441664/126021767-5f0ec441-15ca-458b-8cda-8b5fb6321f82.png]]
-[[<img src=https://chetabahana.github.io/images/docker/symphony.png>|https://github.com/chetabahana/MS-DOS]]
 
 ====Umum====
 

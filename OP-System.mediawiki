@@ -17,7 +17,7 @@
 
 * [[ImageUSB - free utility|https://www.osforensics.com/tools/write-usb-images.html]]
 
-[[https://user-images.githubusercontent.com/36441664/126326491-4fe72184-e476-4dd4-b625-bac1c4eff217.png]]
+[[<img src=https://user-images.githubusercontent.com/36441664/126326491-4fe72184-e476-4dd4-b625-bac1c4eff217.png>|https://www.osforensics.com/tools/write-usb-images.html]]
 [[Docker-Builds#Skema|<img src=https://chetabahana.github.io/images/docker/orchestra.png>]]
 [[https://user-images.githubusercontent.com/36441664/126021767-5f0ec441-15ca-458b-8cda-8b5fb6321f82.png]]
 [[<img src=https://chetabahana.github.io/images/docker/symphony.png>|https://github.com/chetabahana/MS-DOS]]

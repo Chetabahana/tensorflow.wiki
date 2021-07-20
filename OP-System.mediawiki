@@ -34,31 +34,8 @@
 [[https://user-images.githubusercontent.com/36441664/125735445-ae628e94-5014-432e-a355-4598e897cdf5.png]]
 
 ===Node===
-
-* [[Copy full disk image from Android to computer|https://stackoverflow.com/questions/29442630/copy-full-disk-image-from-android-to-computer]]
-* [[UNPACK/EKSTRAK ANDROID SYSTEM.IMG DENGAN CYGWIN KITCHEN - Youtube|https://www.youtube.com/watch?v=i_piyar2ytE]]
-
-[[https://user-images.githubusercontent.com/36441664/125876123-5f13051e-d4f0-4af6-b5c5-b49d5551fa28.jpg]]
-
 ====Theory====
-
-[[<img src=https://user-images.githubusercontent.com/36441664/126021487-f9b61c1d-463e-4e0a-b5b7-1ff70feda673.png>|https://github.com/chetabahana/MS-DOS/tree/Chetabahana/v1.25]]
-
 ====Outline====
-
-* [[Rebuilding Boot.ini|https://neosmart.net/wiki/rebuilding-boot-ini-file/]]
-* [[How to copy a floppy boot disk?|https://superuser.com/questions/664475/how-to-copy-a-floppy-boot-disk]]
-```dos
-[boot loader] 
-timeout=30 
-default=multi(0)disk(0)rdisk(0)partition(1)\WINDOWS 
-[operating systems] 
-multi(0)disk(0)rdisk(0)partition(1)\WINDOWS="Windows XP Professional" /fastdetect 
-multi(0)disk(0)rdisk(1)partition(1)\WINDOWS="Windows Server 2003" /fastdetect
-```
-
-[[https://user-images.githubusercontent.com/36441664/125873831-87c0d036-a991-482b-8693-0699260cad9d.png]]
-
 ==Konsep==
 
 [[Docker-Builds#Skema|<img src=https://chetabahana.github.io/images/docker/orchestra.png>]]
@@ -129,8 +106,30 @@ Disini filosofinya adalah bahwasanya sumber kode dari MS- DOS versi 1.25 dan 2.0
 ====Grounds====
 ====Diagram====
 ===Template===
+
+* [[Copy full disk image from Android to computer|https://stackoverflow.com/questions/29442630/copy-full-disk-image-from-android-to-computer]]
+* [[UNPACK/EKSTRAK ANDROID SYSTEM.IMG DENGAN CYGWIN KITCHEN - Youtube|https://www.youtube.com/watch?v=i_piyar2ytE]]
+
+[[https://user-images.githubusercontent.com/36441664/125876123-5f13051e-d4f0-4af6-b5c5-b49d5551fa28.jpg]]
+
 ====Package====
+
+[[<img src=https://user-images.githubusercontent.com/36441664/126021487-f9b61c1d-463e-4e0a-b5b7-1ff70feda673.png>|https://github.com/chetabahana/MS-DOS/tree/Chetabahana/v1.25]]
+
 ====Updating====
+
+* [[Rebuilding Boot.ini|https://neosmart.net/wiki/rebuilding-boot-ini-file/]]
+* [[How to copy a floppy boot disk?|https://superuser.com/questions/664475/how-to-copy-a-floppy-boot-disk]]
+```dos
+[boot loader] 
+timeout=30 
+default=multi(0)disk(0)rdisk(0)partition(1)\WINDOWS 
+[operating systems] 
+multi(0)disk(0)rdisk(0)partition(1)\WINDOWS="Windows XP Professional" /fastdetect 
+multi(0)disk(0)rdisk(1)partition(1)\WINDOWS="Windows Server 2003" /fastdetect
+```
+
+[[https://user-images.githubusercontent.com/36441664/125873831-87c0d036-a991-482b-8693-0699260cad9d.png]]
 
 ===Delivery===
 

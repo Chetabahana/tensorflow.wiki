@@ -113,11 +113,32 @@ Disini filosofinya adalah bahwasanya sumber kode dari MS- DOS versi 1.25 dan 2.0
 
 ===Pattern===
 
-Sebelum kita lanjut ke bagian akhir disesi ini kita akan bahas bagaimana cara untuk update dari Windows 10 ke Windows 11. Untuk itu usahakan agar memakai '''hardisk cadangan'''.
+====Outlook====
+====Scheme====
+
+==Realisasi==
+
+[[Trend-Analysis#logics|<img src=https://user-images.githubusercontent.com/36441664/125709187-fb1e2e1e-a7e9-44cc-887b-80ec0a046cb9.png>]]
+
+===Korelasi===
+
+[[https://user-images.githubusercontent.com/36441664/125710049-89e4e520-d3c6-4b88-898d-12309b487625.png]]
+[[https://user-images.githubusercontent.com/36441664/125712145-2f60c6a1-52a5-4141-a9e8-20a3611184bf.png]]
+
+====Grounds====
+====Diagram====
+===Template===
+====Package====
+====Updating====
+
+===Delivery===
+
+Kita lanjut ke bagian akhir disesi ini kita akan bahas bagaimana cara untuk update dari Windows 10 ke Windows 11. Untuk itu usahakan agar memakai '''hardisk cadangan'''.
 
 [[https://user-images.githubusercontent.com/36441664/125402192-50a27100-e3de-11eb-867a-57b33aa73392.png]]
 
-====Outlook====
+====Branching====
+
 
 * [[How to install Windows 11 on almost any unsupported PC|https://www.xda-developers.com/install-windows-11-unsupported-pc/]]
 * [[Enrolling in the Dev Channel using a script OfflineInsiderEnroll.cmd|https://github.com/abbodi1406/offlineinsiderenroll/blob/master/OfflineInsiderEnroll.cmd]]
@@ -265,7 +286,7 @@ goto :EOF
 
 [[https://user-images.githubusercontent.com/36441664/125214019-09818680-e2df-11eb-9ad1-679590fc09e8.png]]
 
-====Scheme====
+====Manuscript====
 
 [[https://user-images.githubusercontent.com/36441664/125398684-d2dc6680-e3d9-11eb-8aca-a156f7b075c3.png]]
 [[https://user-images.githubusercontent.com/36441664/125399292-965d3a80-e3da-11eb-9f07-52a13616250a.jpg]]
@@ -274,23 +295,6 @@ goto :EOF
 
 Setelah mereview fitur² yang ditawarkan di Windows 11 saya lebih nyaman di Windows 10. Karena yang diupdate adalah hardisk cadangan maka saya pakai lagi hardisk Windows 10.
 
-==Realisasi==
 
-[[Trend-Analysis#logics|<img src=https://user-images.githubusercontent.com/36441664/125709187-fb1e2e1e-a7e9-44cc-887b-80ec0a046cb9.png>]]
-
-===Korelasi===
-
-[[https://user-images.githubusercontent.com/36441664/125710049-89e4e520-d3c6-4b88-898d-12309b487625.png]]
-[[https://user-images.githubusercontent.com/36441664/125712145-2f60c6a1-52a5-4141-a9e8-20a3611184bf.png]]
-
-====Grounds====
-====Diagram====
-===Template===
-====Package====
-====Updating====
-===Delivery===
-====Branching====
-
-====Manuscript====
 ==''Referensi''==
 

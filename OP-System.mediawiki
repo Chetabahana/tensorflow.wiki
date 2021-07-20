@@ -27,12 +27,6 @@
 ====Shape====
 ====Profile====
 
-[[https://user-images.githubusercontent.com/36441664/125731461-9a23a982-8352-4b46-b504-09e0b232c09f.png]]
-[[https://user-images.githubusercontent.com/36441664/125731454-430d759b-9f25-4ca8-adee-f2fb9ce246ef.png]]
-[[https://user-images.githubusercontent.com/36441664/125733257-194f4ae2-447f-4dff-8d14-05f35c6bcfd2.png]]
-[[https://user-images.githubusercontent.com/36441664/125734464-f2a23adb-30a7-4b32-b6f1-34c640a26302.png]]
-[[https://user-images.githubusercontent.com/36441664/125735445-ae628e94-5014-432e-a355-4598e897cdf5.png]]
-
 ===Node===
 ====Theory====
 ====Outline====
@@ -104,7 +98,13 @@ Disini filosofinya adalah bahwasanya sumber kode dari MS- DOS versi 1.25 dan 2.0
 [[https://user-images.githubusercontent.com/36441664/125712145-2f60c6a1-52a5-4141-a9e8-20a3611184bf.png]]
 
 ====Grounds====
+[[https://user-images.githubusercontent.com/36441664/125731461-9a23a982-8352-4b46-b504-09e0b232c09f.png]]
+[[https://user-images.githubusercontent.com/36441664/125731454-430d759b-9f25-4ca8-adee-f2fb9ce246ef.png]]
+
 ====Diagram====
+[[https://user-images.githubusercontent.com/36441664/125733257-194f4ae2-447f-4dff-8d14-05f35c6bcfd2.png]]
+[[https://user-images.githubusercontent.com/36441664/125734464-f2a23adb-30a7-4b32-b6f1-34c640a26302.png]]
+[[https://user-images.githubusercontent.com/36441664/125735445-ae628e94-5014-432e-a355-4598e897cdf5.png]]
 ===Template===
 
 * [[Copy full disk image from Android to computer|https://stackoverflow.com/questions/29442630/copy-full-disk-image-from-android-to-computer]]

@@ -69,15 +69,49 @@ Dalam proses yang pertama ini, kita ingin membagi datanya menjadi 3 bagian. yait
 [[<img src=https://user-images.githubusercontent.com/36441664/126069003-52afdbd5-3df8-4413-bc88-92f0f5b36e9a.jpeg>|https://gist.github.com/afif2100/fbb0c5a1f90997eb7b5f5d3964fedd0d#file-1-file-preparation-ipynb]]
 
 ====Frame====
+```py
+# extract melalui notebook jika diperlukan
+# !unzip flowers-recognition.zip
+
+import os
+
+mypath= 'flowers/'
+
+file_name = []
+tag = []
+full_path = []
+for path, subdirs, files in os.walk(mypath):
+    for name in files:
+        full_path.append(os.path.join(path, name)) 
+        tag.append(path.split('/')[-1])        
+        file_name.append(name)
+
+import pandas as pd
+
+# memasukan variabel yang sudah dikumpulkan pada looping di atas menjadi sebuah dataframe agar rapih
+df = pd.DataFrame({"path":full_path,'file_name':file_name,"tag":tag})
+df.groupby(['tag']).size()
+
+tag
+daisy        1538
+dandelion    2110
+rose         1568
+sunflower    1468
+tulip        1968
+dtype: int64
+
+#cek sample datanya
+print(df.head())
+```
 
 [[https://user-images.githubusercontent.com/36441664/126068007-5947e484-bad4-4987-b082-ae046c094250.png]]
-[[https://user-images.githubusercontent.com/36441664/126068005-ec9cf65b-a7b7-4af1-82bd-f40b0159142a.png]]
-[[https://user-images.githubusercontent.com/36441664/126068002-f1ef8f03-a6ca-4b05-bd2e-0b84170ff6d2.png]]
 
 ===Form===
+[[https://user-images.githubusercontent.com/36441664/126068005-ec9cf65b-a7b7-4af1-82bd-f40b0159142a.png]]
 ====Shape====
 ====Profile====
 ===Node===
+[[https://user-images.githubusercontent.com/36441664/126068002-f1ef8f03-a6ca-4b05-bd2e-0b84170ff6d2.png]]
 ====Theory====
 ====Outline====
 

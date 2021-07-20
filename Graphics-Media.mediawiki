@@ -20,45 +20,6 @@
 #Model Evaluation
 #Create Predict Function.
 
-```
-└── flowers
-        ├── daisy
-        ├── dandelion
-        ├── flowers
-        │   ├── daisy
-        │   ├── dandelion
-        │   ├── rose
-        │   ├── sunflower
-        │   └── tulip
-        ├── rose
-        ├── sunflower
-        └── tulip
-```
-
-Dalam proses yang pertama ini, kita ingin membagi datanya menjadi 3 bagian. yaitu train, test, dan validation. dengan proporsi (80,10,10).
-
-```
-├── dataset
-    │   ├── test
-    │   │   ├── daisy
-    │   │   ├── dandelion
-    │   │   ├── rose
-    │   │   ├── sunflower
-    │   │   └── tulip
-    │   ├── train
-    │   │   ├── daisy
-    │   │   ├── dandelion
-    │   │   ├── rose
-    │   │   ├── sunflower
-    │   │   └── tulip
-    │   └── validation
-    │       ├── daisy
-    │       ├── dandelion
-    │       ├── rose
-    │       ├── sunflower
-    │       └── tulip
-```
-
 [[<img src=https://user-images.githubusercontent.com/36441664/126069677-669cda30-64a8-4ff4-8ca5-beea4cd93f40.png>|https://github.com/chetabahana/image-clasifier-tf-keras]]
 [[<img src=https://user-images.githubusercontent.com/36441664/126070060-d5a24fc7-5fbf-42cc-b5c0-926eb327ad2b.png>|https://desktop.github.com/]]
 [[https://user-images.githubusercontent.com/36441664/126069974-0b0e0451-02e4-4642-bf51-a3c10eb5e6b2.png]]
@@ -109,7 +70,50 @@ print(df.head())
 [[https://user-images.githubusercontent.com/36441664/126275339-ec9135c3-7ee6-4eff-89b2-f23fac84881c.png]]
 
 ===Form===
+```
+└── flowers
+        ├── daisy
+        ├── dandelion
+        ├── flowers
+        │   ├── daisy
+        │   ├── dandelion
+        │   ├── rose
+        │   ├── sunflower
+        │   └── tulip
+        ├── rose
+        ├── sunflower
+        └── tulip
+```
+
+[[<img src=https://user-images.githubusercontent.com/36441664/126306542-b28210c4-555d-4f95-a771-f344b2dc8820.png>|https://www.kaggle.com/alxmamaev/flowers-recognition/data]]
+[[https://user-images.githubusercontent.com/36441664/126306536-e9d0ce5f-c9f8-4ba0-a436-c8e7ae3095a5.png]]
+[[https://user-images.githubusercontent.com/36441664/126306498-4a2af055-49ee-49f0-935d-6093cecf071b.png]]
+
 ====Shape====
+Dalam proses yang pertama ini, kita ingin membagi datanya menjadi 3 bagian. yaitu train, test, dan validation. dengan proporsi (80,10,10).
+
+```
+├── dataset
+    │   ├── test
+    │   │   ├── daisy
+    │   │   ├── dandelion
+    │   │   ├── rose
+    │   │   ├── sunflower
+    │   │   └── tulip
+    │   ├── train
+    │   │   ├── daisy
+    │   │   ├── dandelion
+    │   │   ├── rose
+    │   │   ├── sunflower
+    │   │   └── tulip
+    │   └── validation
+    │       ├── daisy
+    │       ├── dandelion
+    │       ├── rose
+    │       ├── sunflower
+    │       └── tulip
+```
+
 ====Profile====
 ===Node===
 [[https://user-images.githubusercontent.com/36441664/126068005-ec9cf65b-a7b7-4af1-82bd-f40b0159142a.png]]

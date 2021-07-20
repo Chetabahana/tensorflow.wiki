@@ -145,4 +145,5 @@ print(df.head())
 ====Manuscript====
 ==''Referensi''==
 
+* [[Starting for graphic interface|https://github.com/chetabahana/tensorflow/pull/9]]
 * [[Build your First Image Classification Model in just 10 Minutes!|https://www.analyticsvidhya.com/blog/2019/01/build-image-classification-model-10-minutes/]]

@@ -66,8 +66,7 @@ print(df.head())
 ```
 
 [[https://user-images.githubusercontent.com/36441664/126068007-5947e484-bad4-4987-b082-ae046c094250.png]]
-[[https://user-images.githubusercontent.com/36441664/126274773-722cbcf6-467e-4df9-8188-620de9cc2b6d.png]]
-[[https://user-images.githubusercontent.com/36441664/126275339-ec9135c3-7ee6-4eff-89b2-f23fac84881c.png]]
+[[https://user-images.githubusercontent.com/36441664/126311225-4ee811c4-9488-4c76-ba2a-f195025a183f.png]]
 
 ===Form===
 ```

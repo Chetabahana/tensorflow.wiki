@@ -225,6 +225,54 @@ HBox(children=(FloatProgress(value=1.0, bar_style='info', max=1.0), HTML(value='
 ====Outline====
 * [[Errno 2 using python shutil.py No such file or directory for file destination|https://stackoverflow.com/questions/31693272/errno-2-using-python-shutil-py-no-such-file-or-directory-for-file-destination]]
 
+```txt
+C:\Users\Chetabahana\AppData\Local\Packages\anaconda3\envs\tf250\python.exe C:/Users/Chetabahana/assets/_feeds/eksekusi/tensorflow/tensorflow/python/emulator/main.py
+                                         path  ...    tag
+0    flowers/daisy\100080576_f52e8ee070_n.jpg  ...  daisy
+1    flowers/daisy\10140303196_b88d3d6cec.jpg  ...  daisy
+2  flowers/daisy\10172379554_b296050f82_n.jpg  ...  daisy
+3    flowers/daisy\10172567486_2748826a8b.jpg  ...  daisy
+4  flowers/daisy\10172636503_21bededa75_n.jpg  ...  daisy
+
+[5 rows x 3 columns]
+train size 3453
+val size 432
+test size 432
+===================================================== 
+
+set         tag      
+test        daisy         79
+            dandelion    112
+            rose          86
+            sunflower     67
+            tulip         88
+train       daisy        608
+            dandelion    834
+            rose         614
+            sunflower    602
+            tulip        795
+validation  daisy         77
+            dandelion    106
+            rose          84
+            sunflower     64
+            tulip        101
+dtype: int64 
+
+===================================================== 
+
+Traceback (most recent call last):
+  File "C:\Users\Chetabahana\assets\_feeds\eksekusi\tensorflow\tensorflow\python\emulator\main.py", line 104, in <module>
+    shutil.copy2(file_path,file_dest)
+  File "C:\Users\Chetabahana\AppData\Local\Packages\anaconda3\envs\tf250\lib\shutil.py", line 435, in copy2
+    copyfile(src, dst, follow_symlinks=follow_symlinks)
+  File "C:\Users\Chetabahana\AppData\Local\Packages\anaconda3\envs\tf250\lib\shutil.py", line 264, in copyfile
+    with open(src, 'rb') as fsrc, open(dst, 'wb') as fdst:
+FileNotFoundError: [Errno 2] No such file or directory: 'dataset/train\\daisy\\daisy\\2599662355_7782218c83.jpg'
+0it [00:00, ?it/s]
+
+Process finished with exit code 1
+```
+
 ==Konsep==
 
 [[<img src=https://user-images.githubusercontent.com/36441664/126068792-2af45f87-ec66-4e81-b7d0-de3ea607df30.jpeg>|https://gist.github.com/afif2100/efcbda6f5c7f1b3267b858f7865169dc]]

@@ -169,6 +169,7 @@ df_all.sample(3)
 [[https://user-images.githubusercontent.com/36441664/126419877-371fbd9e-2750-4827-8362-ad5746aafe85.png]]
 
 ===Node===
+
 ```py
 # menghapus folder dataset jika diperlukan
 #!rm -rf dataset/
@@ -205,6 +206,12 @@ HBox(children=(FloatProgress(value=1.0, bar_style='info', max=1.0), HTML(value='
 [[https://user-images.githubusercontent.com/36441664/126422042-62daceae-5cc9-41f5-9bf5-329f7bbb7821.png]]
 
 ====Theory====
+
+* [[No module named 'tqdm'|https://stackoverflow.com/questions/47529792/no-module-named-tqdm]]
+
+[[https://user-images.githubusercontent.com/36441664/126423886-d2767813-1833-4ae2-9c22-4e626c69c4c5.png]]
+[[https://user-images.githubusercontent.com/36441664/126423879-1c361ca6-ae72-4fe5-b5cf-acd4764f5db7.png]]
+
 ====Outline====
 
 ==Konsep==

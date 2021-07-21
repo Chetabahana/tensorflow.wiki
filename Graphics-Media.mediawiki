@@ -291,6 +291,10 @@ $ conda info --envs
 $ conda.bat activate tf250
 (tf250)$ pip install ipywidgets
 (tf250)$ jupyter nbextension enable --py widgetsnbextension
+(tf250)$ conda update -n base -c defaults conda
+(tf250)$ conda install -c conda-forge ipywidgets
+(tf250)$ conda install -c conda-forge nodejs
+(tf250)$ node --version
 (tf250)$ jupyter labextension install @jupyter-widgets/jupyterlab-manager
 (tf250)$ conda deactivate
 $ exit

@@ -5,6 +5,7 @@
 [[<img src=https://user-images.githubusercontent.com/36441664/125981482-16fb7f9a-30a8-47f5-b759-3f57d15af113.png>|https://medium.com/@hafizhan.aliady/membuat-klasifikasi-gambar-images-menggunakan-keras-tensorflow-tf-keras-dan-python-53f7ae953cea]]
 
 [[https://user-images.githubusercontent.com/36441664/126428105-451461b6-9216-40a2-9f9c-9dd166a0fa0d.png]]
+[[https://user-images.githubusercontent.com/36441664/126429604-5c842c6f-4dc9-4d99-9bed-e0540d46b654.png]]
 
 ===Pola===
 

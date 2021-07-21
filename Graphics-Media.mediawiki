@@ -289,6 +289,7 @@ Process finished with exit code 1
 ```dos
 $ conda info --envs
 $ conda.bat activate tf250
+(tf250)$ pip install --upgrade pip
 (tf250)$ pip install ipywidgets
 (tf250)$ jupyter nbextension enable --py widgetsnbextension
 (tf250)$ conda update -n base -c defaults conda

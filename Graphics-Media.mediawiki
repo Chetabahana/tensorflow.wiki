@@ -32,6 +32,9 @@
 [[<img src=https://user-images.githubusercontent.com/36441664/126069003-52afdbd5-3df8-4413-bc88-92f0f5b36e9a.jpeg>|https://gist.github.com/afif2100/fbb0c5a1f90997eb7b5f5d3964fedd0d#file-1-file-preparation-ipynb]]
 
 ====Frame====
+
+* [[Install nodejs and execute javascript in Jupyter Notebook Anaconda|https://pythonbaba.com/install-nodejs-and-execute-javascript-in-jupyter-notebook-anaconda]]
+
 ```py
 # extract melalui notebook jika diperlukan
 # !unzip flowers-recognition.zip

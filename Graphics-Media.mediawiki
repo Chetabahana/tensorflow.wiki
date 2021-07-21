@@ -223,6 +223,7 @@ HBox(children=(FloatProgress(value=1.0, bar_style='info', max=1.0), HTML(value='
 [[https://user-images.githubusercontent.com/36441664/126433564-8aa539ed-7ec6-4c93-b88b-14043885ed3d.png]]
 
 ====Outline====
+* [[Errno 2 using python shutil.py No such file or directory for file destination|https://stackoverflow.com/questions/31693272/errno-2-using-python-shutil-py-no-such-file-or-directory-for-file-destination]]
 
 ==Konsep==
 

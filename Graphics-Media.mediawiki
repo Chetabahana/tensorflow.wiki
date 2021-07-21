@@ -4,7 +4,7 @@
 
 [[<img src=https://user-images.githubusercontent.com/36441664/125981482-16fb7f9a-30a8-47f5-b759-3f57d15af113.png>|https://medium.com/@hafizhan.aliady/membuat-klasifikasi-gambar-images-menggunakan-keras-tensorflow-tf-keras-dan-python-53f7ae953cea]]
 
-[[<img src=https://user-images.githubusercontent.com/36441664/126069289-12f51f54-3bf2-439f-8974-ca53b2f2b169.png>|https://github.com/afif2100/image-clasifier-tf-keras]]
+[[https://user-images.githubusercontent.com/36441664/126428105-451461b6-9216-40a2-9f9c-9dd166a0fa0d.png]]
 
 ===Pola===
 
@@ -20,6 +20,7 @@
 #Model Evaluation
 #Create Predict Function.
 
+[[<img src=https://user-images.githubusercontent.com/36441664/126069289-12f51f54-3bf2-439f-8974-ca53b2f2b169.png>|https://github.com/afif2100/image-clasifier-tf-keras]]
 [[<img src=https://user-images.githubusercontent.com/36441664/126069677-669cda30-64a8-4ff4-8ca5-beea4cd93f40.png>|https://github.com/chetabahana/image-clasifier-tf-keras]]
 [[<img src=https://user-images.githubusercontent.com/36441664/126070060-d5a24fc7-5fbf-42cc-b5c0-926eb327ad2b.png>|https://desktop.github.com/]]
 [[https://user-images.githubusercontent.com/36441664/126069974-0b0e0451-02e4-4642-bf51-a3c10eb5e6b2.png]]

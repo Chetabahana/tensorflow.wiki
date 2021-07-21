@@ -158,6 +158,7 @@ print('test size', len(df_val))
 [[https://user-images.githubusercontent.com/36441664/126419421-6dad303f-4e50-4969-b617-08758afe1932.png]]
 
 ====Profile====
+
 ```py
 # melihat proporsi pada masing masing set apakah sudah ok atau masih ada yang ingin diubah
 df_all = df_tr.append([df_te,df_val]).reset_index(drop=1)\
@@ -223,49 +224,7 @@ HBox(children=(FloatProgress(value=1.0, bar_style='info', max=1.0), HTML(value='
 [[https://user-images.githubusercontent.com/36441664/126426767-183b2228-bf5a-46c8-8056-13b27c64988b.png]]
 [[https://user-images.githubusercontent.com/36441664/126426692-2e28e0e4-85a6-4108-83e3-de4a730165af.png]]
 [[https://user-images.githubusercontent.com/36441664/126426687-0d13fa87-96cd-4af1-90b1-e6ad7654e370.png]]
-[[https://user-images.githubusercontent.com/36441664/126433560-5ef6da96-8561-402e-ab84-f7ceda1a1553.png]]
-[[https://user-images.githubusercontent.com/36441664/126433564-8aa539ed-7ec6-4c93-b88b-14043885ed3d.png]]
-
-====Outline====
-
-* [[Errno 2 using python shutil.py No such file or directory for file destination|https://stackoverflow.com/questions/31693272/errno-2-using-python-shutil-py-no-such-file-or-directory-for-file-destination]]
-* [[How to fix “FileNotFoundError: [Errno 2]” in Python 3 with shutil.copy|https://stackoverflow.com/questions/54537182/how-to-fix-filenotfounderror-errno-2-in-python-3-with-shutil-copy]]
-
 ```txt
-C:\Users\Chetabahana\AppData\Local\Packages\anaconda3\envs\tf250\python.exe C:/Users/Chetabahana/assets/_feeds/eksekusi/tensorflow/tensorflow/python/emulator/main.py
-                                         path  ...    tag
-0    flowers/daisy\100080576_f52e8ee070_n.jpg  ...  daisy
-1    flowers/daisy\10140303196_b88d3d6cec.jpg  ...  daisy
-2  flowers/daisy\10172379554_b296050f82_n.jpg  ...  daisy
-3    flowers/daisy\10172567486_2748826a8b.jpg  ...  daisy
-4  flowers/daisy\10172636503_21bededa75_n.jpg  ...  daisy
-
-[5 rows x 3 columns]
-train size 3453
-val size 432
-test size 432
-===================================================== 
-
-set         tag      
-test        daisy         79
-            dandelion    112
-            rose          86
-            sunflower     67
-            tulip         88
-train       daisy        608
-            dandelion    834
-            rose         614
-            sunflower    602
-            tulip        795
-validation  daisy         77
-            dandelion    106
-            rose          84
-            sunflower     64
-            tulip        101
-dtype: int64 
-
-===================================================== 
-
 Traceback (most recent call last):
   File "C:\Users\Chetabahana\assets\_feeds\eksekusi\tensorflow\tensorflow\python\emulator\main.py", line 104, in <module>
     shutil.copy2(file_path,file_dest)
@@ -278,17 +237,13 @@ FileNotFoundError: [Errno 2] No such file or directory: 'dataset/train\\daisy\\d
 
 Process finished with exit code 1
 ```
-[[https://user-images.githubusercontent.com/36441664/126438215-2d4d733c-45e6-4216-8220-bbe863de3684.png]]
+[[https://user-images.githubusercontent.com/36441664/126433560-5ef6da96-8561-402e-ab84-f7ceda1a1553.png]]
+[[https://user-images.githubusercontent.com/36441664/126433564-8aa539ed-7ec6-4c93-b88b-14043885ed3d.png]]
 
-```txt
-Traceback (most recent call last):
-  File "C:\Users\Chetabahana\assets\_feeds\eksekusi\tensorflow\tensorflow\python\emulator\main.py", line 106, in <module>
-    HBox(children=(FloatProgress(value=1.0, bar_style='info', max=1.0), HTML(value='')))
-NameError: name 'HBox' is not defined
+====Outline====
 
-Process finished with exit code 1
-```
-[[https://user-images.githubusercontent.com/36441664/126438208-773d62b9-8417-44ad-858e-854b5d882cfd.png]]
+* [[Errno 2 using python shutil.py No such file or directory for file destination|https://stackoverflow.com/questions/31693272/errno-2-using-python-shutil-py-no-such-file-or-directory-for-file-destination]]
+* [[How to fix “FileNotFoundError: [Errno 2]” in Python 3 with shutil.copy|https://stackoverflow.com/questions/54537182/how-to-fix-filenotfounderror-errno-2-in-python-3-with-shutil-copy]]
 
 ```dos
 $ conda info --envs
@@ -303,7 +258,20 @@ $ conda.bat activate tf250
 (tf250)$ jupyter labextension install @jupyter-widgets/jupyterlab-manager
 (tf250)$ conda deactivate
 $ exit
+
 ```
+[[https://user-images.githubusercontent.com/36441664/126438215-2d4d733c-45e6-4216-8220-bbe863de3684.png]]
+
+```txt
+Traceback (most recent call last):
+  File "C:\Users\Chetabahana\assets\_feeds\eksekusi\tensorflow\tensorflow\python\emulator\main.py", line 106, in <module>
+    HBox(children=(FloatProgress(value=1.0, bar_style='info', max=1.0), HTML(value='')))
+NameError: name 'HBox' is not defined
+
+Process finished with exit code 1
+```
+[[https://user-images.githubusercontent.com/36441664/126438208-773d62b9-8417-44ad-858e-854b5d882cfd.png]]
+
 [[<img src=https://user-images.githubusercontent.com/36441664/126440519-f3ed4530-dbce-48c2-b6ea-cf685408a768.png>|https://www.codegrepper.com/code-examples/python/HBox%28children%3D%28FloatProgress%28value%3D]]
 [[https://user-images.githubusercontent.com/36441664/126473888-af9db8cf-8d65-4a6b-be90-4a6fd329614a.png]]
 [[]]

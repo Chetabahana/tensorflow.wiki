@@ -87,8 +87,10 @@ print(df.head())
 [[<img src=https://user-images.githubusercontent.com/36441664/126306542-b28210c4-555d-4f95-a771-f344b2dc8820.png>|https://www.kaggle.com/alxmamaev/flowers-recognition/data]]
 [[https://user-images.githubusercontent.com/36441664/126306536-e9d0ce5f-c9f8-4ba0-a436-c8e7ae3095a5.png]]
 [[https://user-images.githubusercontent.com/36441664/126306498-4a2af055-49ee-49f0-935d-6093cecf071b.png]]
+[[https://user-images.githubusercontent.com/36441664/126417002-99b54e80-87d8-4cde-966f-e6fd657e8ae0.png]]
 
 ====Shape====
+
 Dalam proses yang pertama ini, kita ingin membagi datanya menjadi 3 bagian. yaitu train, test, dan validation. dengan proporsi (80,10,10).
 
 ```

@@ -286,8 +286,13 @@ Process finished with exit code 1
 [[https://user-images.githubusercontent.com/36441664/126438208-773d62b9-8417-44ad-858e-854b5d882cfd.png]]
 
 ```dos
-jupyter nbextension enable --py widgetsnbextension
-jupyter labextension install @jupyter-widgets/jupyterlab-manager
+$ conda info --envs
+$ conda.bat activate tf250
+(tf250)$ pip install ipywidgets
+(tf250)$ jupyter nbextension enable --py widgetsnbextension
+(tf250)$ jupyter labextension install @jupyter-widgets/jupyterlab-manager
+(tf250)$ conda deactivate
+$ exit
 ```
 [[<img src=https://user-images.githubusercontent.com/36441664/126440519-f3ed4530-dbce-48c2-b6ea-cf685408a768.png>|https://www.codegrepper.com/code-examples/python/HBox%28children%3D%28FloatProgress%28value%3D]]
 [[]]

@@ -114,11 +114,11 @@ Dalam proses yang pertama ini, kita ingin membagi datanya menjadi 3 bagian. yait
     │       ├── sunflower
     │       └── tulip
 ```
-[[https://user-images.githubusercontent.com/36441664/126068005-ec9cf65b-a7b7-4af1-82bd-f40b0159142a.png]]
+[[https://user-images.githubusercontent.com/36441664/126418148-29dfd7fb-acd3-438c-a402-7ec301cf1de7.png]]
 
 ====Profile====
 ===Node===
-[[https://user-images.githubusercontent.com/36441664/126068002-f1ef8f03-a6ca-4b05-bd2e-0b84170ff6d2.png]]
+[[https://user-images.githubusercontent.com/36441664/126418262-a502a9ac-19a1-45fb-b856-982e8cece326.png]]
 ====Theory====
 ====Outline====
 

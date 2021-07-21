@@ -176,6 +176,8 @@ df_all.sample(3)
 
 ===Node===
 
+* [[Python ipywidgets 模块，HBox()|https://codingdict.com/sources/py/ipywidgets/20585.html]]
+
 ```py
 # menghapus folder dataset jika diperlukan
 #!rm -rf dataset/

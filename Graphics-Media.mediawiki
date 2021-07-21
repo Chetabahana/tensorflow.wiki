@@ -213,6 +213,7 @@ HBox(children=(FloatProgress(value=1.0, bar_style='info', max=1.0), HTML(value='
 [[https://user-images.githubusercontent.com/36441664/126423879-1c361ca6-ae72-4fe5-b5cf-acd4764f5db7.png]]
 
 ====Outline====
+[[https://user-images.githubusercontent.com/36441664/126424672-4eb79e57-f61a-4315-93aa-319421a6084f.png]]
 
 ==Konsep==
 

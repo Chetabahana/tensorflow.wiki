@@ -201,6 +201,7 @@ for index, row in tq(df_all.iterrows()):
 HBox(children=(FloatProgress(value=1.0, bar_style='info', max=1.0), HTML(value='')))
 ```
 
+[[https://user-images.githubusercontent.com/36441664/126422522-53a6aaf2-ba7a-4d81-ba4f-d689ad59867f.png]]
 [[https://user-images.githubusercontent.com/36441664/126422042-62daceae-5cc9-41f5-9bf5-329f7bbb7821.png]]
 
 ====Theory====

@@ -117,7 +117,45 @@ Dalam proses yang pertama ini, kita ingin membagi datanya menjadi 3 bagian. yait
 [[https://user-images.githubusercontent.com/36441664/126418148-29dfd7fb-acd3-438c-a402-7ec301cf1de7.png]]
 
 ====Profile====
+```py
+#load library untuk train test split
+from sklearn.model_selection import train_test_split
+
+#variabel yang digunakan pada pemisahan data ini
+X= df['path']
+y= df['tag']
+
+# split dataset awal menjadi data train dan test
+X_train, X_test, y_train, y_test = train_test_split(
+    X, y, test_size=0.20, random_state=300)
+
+# kemudian data test dibagi menjadi 2 sehingga menjadi data test dan data validation.
+X_test, X_val, y_test, y_val = train_test_split(
+    X_test, y_test, test_size=0.5, random_state=100)
+
+# menyatukan kedalam masing-masing dataframe
+
+df_tr = pd.DataFrame({'path':X_train
+              ,'tag':y_train
+             ,'set':'train'})
+
+df_te = pd.DataFrame({'path':X_test
+              ,'tag':y_test
+             ,'set':'test'})
+
+df_val = pd.DataFrame({'path':X_val
+              ,'tag':y_val
+             ,'set':'validation'})
+
+print('train size', len(df_tr))
+print('val size', len(df_te))
+print('test size', len(df_val))
+```
+
+[[https://user-images.githubusercontent.com/36441664/126419421-6dad303f-4e50-4969-b617-08758afe1932.png]]
+
 ===Node===
+
 [[https://user-images.githubusercontent.com/36441664/126418262-a502a9ac-19a1-45fb-b856-982e8cece326.png]]
 ====Theory====
 ====Outline====

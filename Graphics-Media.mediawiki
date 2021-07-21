@@ -216,14 +216,13 @@ HBox(children=(FloatProgress(value=1.0, bar_style='info', max=1.0), HTML(value='
 [[https://user-images.githubusercontent.com/36441664/126424672-4eb79e57-f61a-4315-93aa-319421a6084f.png]]
 [[https://user-images.githubusercontent.com/36441664/126425384-ed4457e9-eb09-45d0-b293-adbdfd2a0fab.png]]
 [[https://user-images.githubusercontent.com/36441664/126425661-4d5b42ae-3a1d-4670-abb2-bf00fd7a569a.png]]
-
-====Outline====
-
 [[https://user-images.githubusercontent.com/36441664/126426767-183b2228-bf5a-46c8-8056-13b27c64988b.png]]
 [[https://user-images.githubusercontent.com/36441664/126426692-2e28e0e4-85a6-4108-83e3-de4a730165af.png]]
 [[https://user-images.githubusercontent.com/36441664/126426687-0d13fa87-96cd-4af1-90b1-e6ad7654e370.png]]
 [[https://user-images.githubusercontent.com/36441664/126433560-5ef6da96-8561-402e-ab84-f7ceda1a1553.png]]
 [[https://user-images.githubusercontent.com/36441664/126433564-8aa539ed-7ec6-4c93-b88b-14043885ed3d.png]]
+
+====Outline====
 
 ==Konsep==
 

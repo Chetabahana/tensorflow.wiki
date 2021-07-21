@@ -239,7 +239,17 @@ Process finished with exit code 1
 ```
 [[https://user-images.githubusercontent.com/36441664/126433560-5ef6da96-8561-402e-ab84-f7ceda1a1553.png]]
 [[https://user-images.githubusercontent.com/36441664/126433564-8aa539ed-7ec6-4c93-b88b-14043885ed3d.png]]
+[[https://user-images.githubusercontent.com/36441664/126438215-2d4d733c-45e6-4216-8220-bbe863de3684.png]]
+[[https://user-images.githubusercontent.com/36441664/126438208-773d62b9-8417-44ad-858e-854b5d882cfd.png]]
 
+```txt
+Traceback (most recent call last):
+  File "C:\Users\Chetabahana\assets\_feeds\eksekusi\tensorflow\tensorflow\python\emulator\main.py", line 106, in <module>
+    HBox(children=(FloatProgress(value=1.0, bar_style='info', max=1.0), HTML(value='')))
+NameError: name 'HBox' is not defined
+
+Process finished with exit code 1
+```
 ====Outline====
 
 * [[Errno 2 using python shutil.py No such file or directory for file destination|https://stackoverflow.com/questions/31693272/errno-2-using-python-shutil-py-no-such-file-or-directory-for-file-destination]]
@@ -260,21 +270,11 @@ $ conda.bat activate tf250
 $ exit
 
 ```
-[[https://user-images.githubusercontent.com/36441664/126438215-2d4d733c-45e6-4216-8220-bbe863de3684.png]]
-
-```txt
-Traceback (most recent call last):
-  File "C:\Users\Chetabahana\assets\_feeds\eksekusi\tensorflow\tensorflow\python\emulator\main.py", line 106, in <module>
-    HBox(children=(FloatProgress(value=1.0, bar_style='info', max=1.0), HTML(value='')))
-NameError: name 'HBox' is not defined
-
-Process finished with exit code 1
-```
-[[https://user-images.githubusercontent.com/36441664/126438208-773d62b9-8417-44ad-858e-854b5d882cfd.png]]
 
 [[<img src=https://user-images.githubusercontent.com/36441664/126440519-f3ed4530-dbce-48c2-b6ea-cf685408a768.png>|https://www.codegrepper.com/code-examples/python/HBox%28children%3D%28FloatProgress%28value%3D]]
+
 [[https://user-images.githubusercontent.com/36441664/126473888-af9db8cf-8d65-4a6b-be90-4a6fd329614a.png]]
-[[]]
+[[https://user-images.githubusercontent.com/36441664/126477063-45949577-cb7b-458b-8bc0-aec28f5b5ac4.png]]
 [[]]
 [[]]
 

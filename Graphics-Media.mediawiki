@@ -224,6 +224,7 @@ HBox(children=(FloatProgress(value=1.0, bar_style='info', max=1.0), HTML(value='
 
 ====Outline====
 * [[Errno 2 using python shutil.py No such file or directory for file destination|https://stackoverflow.com/questions/31693272/errno-2-using-python-shutil-py-no-such-file-or-directory-for-file-destination]]
+* [[How to fix “FileNotFoundError: [Errno 2]” in Python 3 with shutil.copy|https://stackoverflow.com/questions/54537182/how-to-fix-filenotfounderror-errno-2-in-python-3-with-shutil-copy]]
 
 ```txt
 C:\Users\Chetabahana\AppData\Local\Packages\anaconda3\envs\tf250\python.exe C:/Users/Chetabahana/assets/_feeds/eksekusi/tensorflow/tensorflow/python/emulator/main.py
@@ -272,6 +273,8 @@ FileNotFoundError: [Errno 2] No such file or directory: 'dataset/train\\daisy\\d
 
 Process finished with exit code 1
 ```
+[[https://user-images.githubusercontent.com/36441664/126438215-2d4d733c-45e6-4216-8220-bbe863de3684.png]]
+[[https://user-images.githubusercontent.com/36441664/126438208-773d62b9-8417-44ad-858e-854b5d882cfd.png]]
 
 ==Konsep==
 

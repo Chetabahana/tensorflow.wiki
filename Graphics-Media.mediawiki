@@ -114,9 +114,6 @@ Dalam proses yang pertama ini, kita ingin membagi datanya menjadi 3 bagian. yait
     │       ├── sunflower
     │       └── tulip
 ```
-[[https://user-images.githubusercontent.com/36441664/126418148-29dfd7fb-acd3-438c-a402-7ec301cf1de7.png]]
-
-====Profile====
 ```py
 #load library untuk train test split
 from sklearn.model_selection import train_test_split
@@ -152,11 +149,27 @@ print('val size', len(df_te))
 print('test size', len(df_val))
 ```
 
+[[https://user-images.githubusercontent.com/36441664/126418148-29dfd7fb-acd3-438c-a402-7ec301cf1de7.png]]
 [[https://user-images.githubusercontent.com/36441664/126419421-6dad303f-4e50-4969-b617-08758afe1932.png]]
+
+====Profile====
+```py
+# melihat proporsi pada masing masing set apakah sudah ok atau masih ada yang ingin diubah
+df_all = df_tr.append([df_te,df_val]).reset_index(drop=1)\
+
+print('===================================================== \n')
+print(df_all.groupby(['set','tag']).size(),'\n')
+
+print('===================================================== \n')
+
+#cek sample datanya
+df_all.sample(3)
+```
+[[https://user-images.githubusercontent.com/36441664/126418262-a502a9ac-19a1-45fb-b856-982e8cece326.png]]
+[[https://user-images.githubusercontent.com/36441664/126419877-371fbd9e-2750-4827-8362-ad5746aafe85.png]]
 
 ===Node===
 
-[[https://user-images.githubusercontent.com/36441664/126418262-a502a9ac-19a1-45fb-b856-982e8cece326.png]]
 ====Theory====
 ====Outline====
 

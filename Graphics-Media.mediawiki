@@ -268,6 +268,17 @@ Process finished with exit code 1
 
 [[https://user-images.githubusercontent.com/36441664/126658038-1e463077-e748-4291-bd3d-af5d2e772ef0.png]]
 
+
+```py
+import time
+from tqdm.notebook import tqdm as tq
+example_iter = [1,2,3,4,5]
+for rec in tq(example_iter):
+    time.sleep(.1)
+```
+
+[[https://user-images.githubusercontent.com/36441664/126671782-192f39d1-dfb7-495c-9ba9-13d0fad6e838.png]]
+
 ====Outline====
 
 * [[Errno 2 using python shutil.py No such file or directory for file destination|https://stackoverflow.com/questions/31693272/errno-2-using-python-shutil-py-no-such-file-or-directory-for-file-destination]]
@@ -284,6 +295,7 @@ $ conda.bat activate tf250
 (tf250)$ conda install -c conda-forge nodejs
 (tf250)$ node --version
 (tf250)$ jupyter labextension install @jupyter-widgets/jupyterlab-manager
+(tf250)$ jupyter labextension install js
 (tf250)$ conda deactivate
 $ exit
 

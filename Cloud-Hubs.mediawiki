@@ -24,7 +24,7 @@ Cakar² ini selanjutnya akan berfungsi sebagai cakram untuk mengunci kita menuju
 [[<img src=https://user-images.githubusercontent.com/36441664/126595455-34b49240-4da1-40b0-b497-b9acda8a3e26.png>|https://chetabahana.github.io/#chetabahana-skema?pad=1]]
 [[<img src=https://user-images.githubusercontent.com/36441664/126595451-57575017-27e8-48e3-8b84-c63b0ed9ede7.png>|https://chetabahana.github.io/#chetabahana-skema?pad=6]]
 
-Type diagram yang terakhir ini dijalankan dengan nodejs yang ''[[Graphics Media|dipasang]]'' di environment python '''tf250'''. Karena dia ini bekerja untuk tensorflow maka kita bisa sinkronkan keduanya.
+Type diagram yang terakhir ini dijalankan dengan nodejs yang ''[[Graphics Media|dipasang]]'' di environment python '''[[tf250|https://github.com/chetabahana/tensorflow/wiki/Cloud-Hubs#frame]]'''. Karena dia ini bekerja untuk tensorflow maka kita bisa sinkronkan keduanya.
 
 ====Profile====
 

@@ -4,12 +4,12 @@
 [[https://user-images.githubusercontent.com/36441664/121989231-f6ee5d00-cdc5-11eb-9591-f486e7f96337.png]]
 
 ===Pola===
-[[https://user-images.githubusercontent.com/36441664/126596280-b2248de1-b7cb-4330-a8ec-74dcfcb8dac5.png]]
-[[https://user-images.githubusercontent.com/36441664/126594838-672b5471-dce3-46ec-acba-18b13b2f2a36.png]]
-====Basis====
 [[https://user-images.githubusercontent.com/36441664/121763202-3ddd1800-cb64-11eb-90fc-503988bb99a3.png]]
 [[https://raw.githubusercontent.com/chetabahana/chetabahana.github.io/master/images/google/gcp_cheat_sheet.png]]
+====Basis====
 [[https://user-images.githubusercontent.com/36441664/56132350-f1ade180-5fb3-11e9-9842-5325fd4a8cc6.png]]
+[[https://user-images.githubusercontent.com/36441664/126596280-b2248de1-b7cb-4330-a8ec-74dcfcb8dac5.png]]
+[[https://user-images.githubusercontent.com/36441664/126601033-df61769e-7828-4974-b47f-8a8c3933d2af.png]]
 ====Frame====
 [[Tensor-Kit#frame|<img src=https://user-images.githubusercontent.com/36441664/126391001-adbcefde-15bd-405b-b00a-ce782b6718a5.png>]]
 ===Form===

@@ -28,7 +28,7 @@ Cakar² ini selanjutnya akan berfungsi sebagai cakram untuk mengunci kita menuju
 [[<img src=https://user-images.githubusercontent.com/36441664/126597792-ac1181c6-fac0-4606-b76e-566da1b985a6.png>|https://github.com/tensorflow/tfjs/blob/9610a1a3b685b2297ecb2a6fed9dbf827693131c/README.md#via-script-tag]]
 [[https://user-images.githubusercontent.com/36441664/126602934-501e1ffc-39d4-4099-b456-112660c18584.png]]
 
-Karena mereka ini berasal dari datu provider yaitu Google maka kita bisa berharap bahwa apa yang kita setel di software akan nyambung dengan cloud dan hubs di internet (netware).
+Karena mereka ini berasal dari datu provider yaitu Google LLC, maka kita bisa berharap bahwa apa yang kita setel di software akan nyambung dengan cloud dan hubs di internet (netware).
 
 ===Node===
 ====Theory====

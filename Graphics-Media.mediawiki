@@ -74,6 +74,7 @@ Dalam proses yang pertama ini, kita ingin membagi datanya menjadi 3 bagian. yait
 [[https://user-images.githubusercontent.com/36441664/126629642-ef199192-2de2-476a-8f82-a00f78e90749.png]]
 [[https://user-images.githubusercontent.com/36441664/126625698-177c6393-0e7d-4023-bcb5-70f064f41c91.png]]
 [[https://user-images.githubusercontent.com/36441664/126628664-431895e5-bf49-4f42-a042-a3c580e62d44.png]]
+[[https://user-images.githubusercontent.com/36441664/126644121-231955b0-034b-461e-a376-084417ef3f67.png]]
 [[https://user-images.githubusercontent.com/36441664/126643294-aa456d91-77a4-4576-8691-3c4f2b03d8c4.png]]
 [[https://user-images.githubusercontent.com/36441664/126643336-0bb61945-1433-4b51-86be-3b4c2f634965.png]]
 [[https://user-images.githubusercontent.com/36441664/126643327-22484de2-cc71-4bca-8736-f489333be6ac.png]]

@@ -14,6 +14,7 @@
 ====Frame====
 [[<img src=https://user-images.githubusercontent.com/36441664/126589825-884eaeff-4fea-4e32-898d-c2384c945d29.png>|https://chetabahana.github.io/feed.json]]
 [[<img src=https://user-images.githubusercontent.com/36441664/126591285-77f428db-a7fd-4f0d-80a5-d7f48197bca1.png>|https://chetabahana.github.io/#chetabahana-skema?pad=1]]
+[[<img src=https://user-images.githubusercontent.com/36441664/126591285-77f428db-a7fd-4f0d-80a5-d7f48197bca1.png>|https://chetabahana.github.io/#chetabahana-skema?pad=6]]
 
 ===Form===
 ====Shape====

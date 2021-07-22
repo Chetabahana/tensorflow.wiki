@@ -31,9 +31,9 @@ Karena mereka ini berasal dari provider yang sama yaitu Google LLC, maka kita bi
 
 [[https://user-images.githubusercontent.com/36441664/126602934-501e1ffc-39d4-4099-b456-112660c18584.png]]
 
-Yang perlu kita juga cermati adalah versi dari repository. Kita tidak perlu update sampai versi terkini yang penting justru versinya itu yang paling updatr atau sesuai dengan tujuan kita.
+Yang perlu kita juga cermati adalah versi dari repository. Kita tidak harus update sampai versi terkini yang penting justru versinya itu yang paling update atau sesuai dengan tujuan kita.
 
-Contoh rilnya adalah seperti Tensorflow versi 2.5.0 masih mengunci di versi numpy 1.19.2 padahal numpy sudah merilis sampai versi 1.20.2.
+Contoh rilnya adalah seperti Tensorflow versi 2.5.0 yang masih mengunci di versi numpy 1.19.2 padahal numpy sudah merilis sampai versi 1.20.2.
 
 ===Node===
 ====Theory====

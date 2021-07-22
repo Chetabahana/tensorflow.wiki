@@ -9,7 +9,7 @@
 ====Basis====
 [[https://user-images.githubusercontent.com/36441664/56132350-f1ade180-5fb3-11e9-9842-5325fd4a8cc6.png]]
 [[https://user-images.githubusercontent.com/36441664/126596280-b2248de1-b7cb-4330-a8ec-74dcfcb8dac5.png]]
-[[https://user-images.githubusercontent.com/36441664/126601033-df61769e-7828-4974-b47f-8a8c3933d2af.png]]
+[[https://user-images.githubusercontent.com/36441664/126601937-bb11ec93-8956-4dc1-adb2-adb3f77e7fe4.png]]
 ====Frame====
 [[Tensor-Kit#frame|<img src=https://user-images.githubusercontent.com/36441664/126391001-adbcefde-15bd-405b-b00a-ce782b6718a5.png>]]
 ===Form===

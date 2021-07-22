@@ -83,6 +83,7 @@ Dalam proses yang pertama ini, kita ingin membagi datanya menjadi 3 bagian. yait
 [[https://user-images.githubusercontent.com/36441664/126643313-1df2bb68-e07e-42b9-a0a0-839e17f05a06.png]]
 
 ===Form===
+* [[How to use PIL(Pillow Library) to upload images|https://www.nfaicompany.com/how-to-use-pilpillow-library-to-upload-images-for-flowers-recognition-machine-learning-model/]]
 
 [[https://user-images.githubusercontent.com/36441664/126428105-451461b6-9216-40a2-9f9c-9dd166a0fa0d.png]]
 
@@ -292,6 +293,8 @@ $ exit
 [[https://user-images.githubusercontent.com/36441664/126616400-4088dcf9-46dc-4130-8439-af57a12d7d21.png]]
 
 ==Konsep==
+
++ [[Build and Train the Classifier|https://shan.codes/project-code/machine-learning/imageclassifierflower/Project_Image_Classifier_Project(1).html]]
 
 [[<img src=https://user-images.githubusercontent.com/36441664/126068792-2af45f87-ec66-4e81-b7d0-de3ea607df30.jpeg>|https://gist.github.com/afif2100/efcbda6f5c7f1b3267b858f7865169dc]]
 

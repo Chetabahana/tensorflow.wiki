@@ -1,17 +1,17 @@
 ==Skema==
 
 [[<img src=https://user-images.githubusercontent.com/36441664/126593568-0ff80c34-f498-4897-b888-7da8760052ea.png>|https://chetabahana.github.io/feed.json]]
-[[https://user-images.githubusercontent.com/36441664/121989231-f6ee5d00-cdc5-11eb-9591-f486e7f96337.png]]
 
 ===Pola===
+[[https://user-images.githubusercontent.com/36441664/121989231-f6ee5d00-cdc5-11eb-9591-f486e7f96337.png]]
 [[https://user-images.githubusercontent.com/36441664/121763202-3ddd1800-cb64-11eb-90fc-503988bb99a3.png]]
-[[https://raw.githubusercontent.com/chetabahana/chetabahana.github.io/master/images/google/gcp_cheat_sheet.png]]
 ====Basis====
+[[https://raw.githubusercontent.com/chetabahana/chetabahana.github.io/master/images/google/gcp_cheat_sheet.png]]
 [[https://user-images.githubusercontent.com/36441664/56132350-f1ade180-5fb3-11e9-9842-5325fd4a8cc6.png]]
-[[https://user-images.githubusercontent.com/36441664/126596280-b2248de1-b7cb-4330-a8ec-74dcfcb8dac5.png]]
-[[https://user-images.githubusercontent.com/36441664/126601937-bb11ec93-8956-4dc1-adb2-adb3f77e7fe4.png]]
 ====Frame====
 [[Tensor-Kit#frame|<img src=https://user-images.githubusercontent.com/36441664/126391001-adbcefde-15bd-405b-b00a-ce782b6718a5.png>]]
+[[https://user-images.githubusercontent.com/36441664/126601937-bb11ec93-8956-4dc1-adb2-adb3f77e7fe4.png]]
+[[https://user-images.githubusercontent.com/36441664/126596280-b2248de1-b7cb-4330-a8ec-74dcfcb8dac5.png]]
 ===Form===
 [[<img src=https://user-images.githubusercontent.com/36441664/126589825-884eaeff-4fea-4e32-898d-c2384c945d29.png>|https://chetabahana.github.io/feed.json]]
 [[https://user-images.githubusercontent.com/36441664/126592011-428f1e3c-2cab-4a5b-9108-1c924a0f4306.png]]

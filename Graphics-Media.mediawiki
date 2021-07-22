@@ -1,7 +1,6 @@
 ==Skema==
 
 * [[Membuat klasifikasi gambar(images), Menggunakan Keras-Tensorflow (tf.keras) di Python|https://medium.com/@hafizhan.aliady/membuat-klasifikasi-gambar-images-menggunakan-keras-tensorflow-tf-keras-dan-python-53f7ae953cea]]
-* [[Flower Classification using Transfer Learning and CNN (Step-by-Step)|https://blog.jovian.ai/flower-classification-using-transfer-learning-and-cnn-step-by-step-e16c7966305e]]
 
 #Image classification, apa itu ?
 #Apa yang perlu disiapkan untuk membuat sebuah image classifier ?
@@ -26,6 +25,8 @@
 [[https://user-images.githubusercontent.com/36441664/126242679-e5872fa0-7b2b-43e0-b51d-15fa01dec98d.png]]
 
 ====Basis====
+* [[Classify Flower Images Using Machine Learning & Python|https://randerson112358.medium.com/classify-flower-images-using-machine-learning-python-549c98173ca4]]
+* [[Flower Classification using Transfer Learning and CNN (Step-by-Step)|https://blog.jovian.ai/flower-classification-using-transfer-learning-and-cnn-step-by-step-e16c7966305e]]
 
 ```
 └── flowers

@@ -31,8 +31,58 @@
 
 [[<img src=https://user-images.githubusercontent.com/36441664/126069003-52afdbd5-3df8-4413-bc88-92f0f5b36e9a.jpeg>|https://gist.github.com/afif2100/fbb0c5a1f90997eb7b5f5d3964fedd0d#file-1-file-preparation-ipynb]]
 
-====Frame====
 
+```
+└── flowers
+        ├── daisy
+        ├── dandelion
+        ├── flowers
+        │   ├── daisy
+        │   ├── dandelion
+        │   ├── rose
+        │   ├── sunflower
+        │   └── tulip
+        ├── rose
+        ├── sunflower
+        └── tulip
+```
+
+[[<img src=https://user-images.githubusercontent.com/36441664/126306542-b28210c4-555d-4f95-a771-f344b2dc8820.png>|https://www.kaggle.com/alxmamaev/flowers-recognition/data]]
+[[https://user-images.githubusercontent.com/36441664/126306536-e9d0ce5f-c9f8-4ba0-a436-c8e7ae3095a5.png]]
+[[https://user-images.githubusercontent.com/36441664/126306498-4a2af055-49ee-49f0-935d-6093cecf071b.png]]
+
+[[https://user-images.githubusercontent.com/36441664/126625698-177c6393-0e7d-4023-bcb5-70f064f41c91.png]]
+
+====Frame====
+[[https://user-images.githubusercontent.com/36441664/126417002-99b54e80-87d8-4cde-966f-e6fd657e8ae0.png]]
+
+===Form===
+
+Dalam proses yang pertama ini, kita ingin membagi datanya menjadi 3 bagian. yaitu train, test, dan validation. dengan proporsi (80,10,10).
+
+```
+├── dataset
+    │   ├── test
+    │   │   ├── daisy
+    │   │   ├── dandelion
+    │   │   ├── rose
+    │   │   ├── sunflower
+    │   │   └── tulip
+    │   ├── train
+    │   │   ├── daisy
+    │   │   ├── dandelion
+    │   │   ├── rose
+    │   │   ├── sunflower
+    │   │   └── tulip
+    │   └── validation
+    │       ├── daisy
+    │       ├── dandelion
+    │       ├── rose
+    │       ├── sunflower
+    │       └── tulip
+```
+
+====Shape====
 * [[Install nodejs and execute javascript in Jupyter Notebook Anaconda|https://pythonbaba.com/install-nodejs-and-execute-javascript-in-jupyter-notebook-anaconda]]
 
 ```py
@@ -73,52 +123,6 @@ print(df.head())
 [[https://user-images.githubusercontent.com/36441664/126068007-5947e484-bad4-4987-b082-ae046c094250.png]]
 [[https://user-images.githubusercontent.com/36441664/126311225-4ee811c4-9488-4c76-ba2a-f195025a183f.png]]
 
-===Form===
-```
-└── flowers
-        ├── daisy
-        ├── dandelion
-        ├── flowers
-        │   ├── daisy
-        │   ├── dandelion
-        │   ├── rose
-        │   ├── sunflower
-        │   └── tulip
-        ├── rose
-        ├── sunflower
-        └── tulip
-```
-
-[[<img src=https://user-images.githubusercontent.com/36441664/126306542-b28210c4-555d-4f95-a771-f344b2dc8820.png>|https://www.kaggle.com/alxmamaev/flowers-recognition/data]]
-[[https://user-images.githubusercontent.com/36441664/126306536-e9d0ce5f-c9f8-4ba0-a436-c8e7ae3095a5.png]]
-[[https://user-images.githubusercontent.com/36441664/126306498-4a2af055-49ee-49f0-935d-6093cecf071b.png]]
-[[https://user-images.githubusercontent.com/36441664/126417002-99b54e80-87d8-4cde-966f-e6fd657e8ae0.png]]
-
-====Shape====
-
-Dalam proses yang pertama ini, kita ingin membagi datanya menjadi 3 bagian. yaitu train, test, dan validation. dengan proporsi (80,10,10).
-
-```
-├── dataset
-    │   ├── test
-    │   │   ├── daisy
-    │   │   ├── dandelion
-    │   │   ├── rose
-    │   │   ├── sunflower
-    │   │   └── tulip
-    │   ├── train
-    │   │   ├── daisy
-    │   │   ├── dandelion
-    │   │   ├── rose
-    │   │   ├── sunflower
-    │   │   └── tulip
-    │   └── validation
-    │       ├── daisy
-    │       ├── dandelion
-    │       ├── rose
-    │       ├── sunflower
-    │       └── tulip
-```
 ```py
 #load library untuk train test split
 from sklearn.model_selection import train_test_split

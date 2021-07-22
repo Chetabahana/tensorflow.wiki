@@ -229,7 +229,7 @@ HBox(children=(FloatProgress(value=1.0, bar_style='info', max=1.0), HTML(value='
 ====Theory====
 
 * [[No module named 'tqdm'|https://stackoverflow.com/questions/47529792/no-module-named-tqdm]]
-* [[could not use tqdm_notebook in notebook|https://stackoverflow.com/questions/54430121/could-not-use-tqdm-notebook-in-notebook]]
+* [[Jupyter Notebooks not displaying progress bars|https://stackoverflow.com/questions/57343134/jupyter-notebooks-not-displaying-progress-bars]]
 
 [[https://user-images.githubusercontent.com/36441664/126423886-d2767813-1833-4ae2-9c22-4e626c69c4c5.png]]
 [[https://user-images.githubusercontent.com/36441664/126423879-1c361ca6-ae72-4fe5-b5cf-acd4764f5db7.png]]

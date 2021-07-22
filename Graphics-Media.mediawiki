@@ -70,9 +70,9 @@ Dalam proses yang pertama ini, kita ingin membagi datanya menjadi 3 bagian. yait
     │       └── tulip
 ```
 
+[[<img src=https://user-images.githubusercontent.com/36441664/126069003-52afdbd5-3df8-4413-bc88-92f0f5b36e9a.jpeg>|https://gist.github.com/afif2100/fbb0c5a1f90997eb7b5f5d3964fedd0d#file-1-file-preparation-ipynb]]
 [[https://user-images.githubusercontent.com/36441664/126629642-ef199192-2de2-476a-8f82-a00f78e90749.png]]
 [[https://user-images.githubusercontent.com/36441664/126625698-177c6393-0e7d-4023-bcb5-70f064f41c91.png]]
-[[<img src=https://user-images.githubusercontent.com/36441664/126069003-52afdbd5-3df8-4413-bc88-92f0f5b36e9a.jpeg>|https://gist.github.com/afif2100/fbb0c5a1f90997eb7b5f5d3964fedd0d#file-1-file-preparation-ipynb]]
 [[https://user-images.githubusercontent.com/36441664/126628664-431895e5-bf49-4f42-a042-a3c580e62d44.png]]
 
 ===Form===

@@ -133,6 +133,8 @@ print(df.head())
 
 ====Profile====
 
+* [[Python: Progress Bar with tqdm - YouTube|https://www.youtube.com/watch?v=qVHM3ly-Amg]]
+
 ```py
 #load library untuk train test split
 from sklearn.model_selection import train_test_split

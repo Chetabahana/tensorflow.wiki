@@ -333,6 +333,7 @@ Jadi untuk sementara progress bar ini kita skip dulu, kita lanjut ke langkah sel
 ====Scheme====
 
 ==Realisasi==
+* [[Build your First Image Classification Model in just 10 Minutes!|https://www.analyticsvidhya.com/blog/2019/01/build-image-classification-model-10-minutes/]]
 
 [[<img src=https://user-images.githubusercontent.com/36441664/126068377-0d6539a9-dada-4fc1-bb59-104fe6cd54dc.jpeg>|https://gist.github.com/afif2100/b34681b70ca171d69e8f5b9d0d8178be#file-3-predict-function-ipynb]]
 
@@ -350,4 +351,3 @@ Jadi untuk sementara progress bar ini kita skip dulu, kita lanjut ke langkah sel
 
 * [[Starting for graphic interface|https://github.com/chetabahana/tensorflow/pull/9]]
 * [[Test pycharm image-for clasifier-tf-keras-master|https://github.com/chetabahana/tensorflow/pull/10]]
-* [[Build your First Image Classification Model in just 10 Minutes!|https://www.analyticsvidhya.com/blog/2019/01/build-image-classification-model-10-minutes/]]

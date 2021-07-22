@@ -1,9 +1,5 @@
 ==Skema==
 
-* [[Machine Learning Buat yang Ngerasa Bodo|https://piyut-dyoni.medium.com/machine-learning-buat-yang-ngerasa-bodo-e37bc5b26d9d]]
-
-[[<img src=https://user-images.githubusercontent.com/36441664/122640446-d9a0f200-d129-11eb-8916-5f83d525e06b.png>|https://www.quora.com/What-is-the-most-efficient-way-to-learn-TensorFlow]]
-
 [[Brainware#skema|<img src=https://user-images.githubusercontent.com/36441664/123180335-4cf18d80-d4b5-11eb-8df8-c1c16b2be76a.jpg>]]
 
 ===Pola===

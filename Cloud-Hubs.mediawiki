@@ -20,7 +20,7 @@
 [[<img src=https://user-images.githubusercontent.com/36441664/126595455-34b49240-4da1-40b0-b497-b9acda8a3e26.png>|https://chetabahana.github.io/#chetabahana-skema?pad=1]]
 [[<img src=https://user-images.githubusercontent.com/36441664/126595451-57575017-27e8-48e3-8b84-c63b0ed9ede7.png>|https://chetabahana.github.io/#chetabahana-skema?pad=6]]
 ====Profile====
-[[<img src=https://user-images.githubusercontent.com/36441664/126597093-2d65312b-ef2b-444f-8cca-1f1cdfd56751.png>|https://chetabahana.github.io/]]
+[[<img src=https://user-images.githubusercontent.com/36441664/126597093-2d65312b-ef2b-444f-8cca-1f1cdfd56751.png>|https://cdn.jsdelivr.net/npm/@tensorflow/tfjs@2.0.0/dist/tf.min.js]]
 ===Node===
 ====Theory====
 ====Outline====

@@ -50,7 +50,10 @@
 
 [[<img src=https://user-images.githubusercontent.com/36441664/126069003-52afdbd5-3df8-4413-bc88-92f0f5b36e9a.jpeg>|https://gist.github.com/afif2100/fbb0c5a1f90997eb7b5f5d3964fedd0d#file-1-file-preparation-ipynb]]
 
+[[https://user-images.githubusercontent.com/36441664/126628664-431895e5-bf49-4f42-a042-a3c580e62d44.png]]
+
 ====Frame====
+
 [[https://user-images.githubusercontent.com/36441664/126428105-451461b6-9216-40a2-9f9c-9dd166a0fa0d.png]]
 
 [[https://user-images.githubusercontent.com/36441664/126429604-5c842c6f-4dc9-4d99-9bed-e0540d46b654.png]]
@@ -83,6 +86,7 @@ Dalam proses yang pertama ini, kita ingin membagi datanya menjadi 3 bagian. yait
 ```
 
 ====Shape====
+
 * [[Install nodejs and execute javascript in Jupyter Notebook Anaconda|https://pythonbaba.com/install-nodejs-and-execute-javascript-in-jupyter-notebook-anaconda]]
 
 ```py

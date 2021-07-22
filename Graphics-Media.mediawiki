@@ -309,7 +309,12 @@ $ exit
 [[https://user-images.githubusercontent.com/36441664/126473888-af9db8cf-8d65-4a6b-be90-4a6fd329614a.png]]
 [[https://user-images.githubusercontent.com/36441664/126477063-45949577-cb7b-458b-8bc0-aec28f5b5ac4.png]]
 [[https://user-images.githubusercontent.com/36441664/126616400-4088dcf9-46dc-4130-8439-af57a12d7d21.png]]
+
+Dari perbagai sumber belum juga didapatkan solusi untuk dapat mengaktifkan progress bar ini. Hasilnya masih belum beranjak dari kondisi semula. Namun hasil dataset sudah benar.
+
 [[https://user-images.githubusercontent.com/36441664/126687567-f99b8d06-130e-4b23-9b6b-6dc60697d48c.png]]
+
+Jadi untuk sementara progress bar ini kita skip dulu, kita lanjut ke langkah selanjutnya.
 
 ==Konsep==
 

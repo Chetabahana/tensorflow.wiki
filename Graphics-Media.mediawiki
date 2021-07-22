@@ -349,4 +349,5 @@ Jadi untuk sementara progress bar ini kita skip dulu, kita lanjut ke langkah sel
 ==''Referensi''==
 
 * [[Starting for graphic interface|https://github.com/chetabahana/tensorflow/pull/9]]
+* [[Test pycharm image-for clasifier-tf-keras-master|https://github.com/chetabahana/tensorflow/pull/10]]
 * [[Build your First Image Classification Model in just 10 Minutes!|https://www.analyticsvidhya.com/blog/2019/01/build-image-classification-model-10-minutes/]]

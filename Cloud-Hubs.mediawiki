@@ -1,16 +1,16 @@
 ==Skema==
 
 [[<img src=https://user-images.githubusercontent.com/36441664/126593568-0ff80c34-f498-4897-b888-7da8760052ea.png>|https://chetabahana.github.io/feed.json]]
-[[Tensor-Kit#frame|<img src=https://user-images.githubusercontent.com/36441664/126391001-adbcefde-15bd-405b-b00a-ce782b6718a5.png>]]
-[[https://user-images.githubusercontent.com/36441664/126592011-428f1e3c-2cab-4a5b-9108-1c924a0f4306.png]]
 
 ===Pola===
 
+====Basis====
+=[[Tensor-Kit#frame|<img src=https://user-images.githubusercontent.com/36441664/126391001-adbcefde-15bd-405b-b00a-ce782b6718a5.png>]]
+[[https://user-images.githubusercontent.com/36441664/126592011-428f1e3c-2cab-4a5b-9108-1c924a0f4306.png]]
+===Frame====
 [[<img src=https://user-images.githubusercontent.com/36441664/126589825-884eaeff-4fea-4e32-898d-c2384c945d29.png>|https://chetabahana.github.io/feed.json]]
 [[<img src=https://user-images.githubusercontent.com/36441664/126591285-77f428db-a7fd-4f0d-80a5-d7f48197bca1.png>|https://chetabahana.github.io/#chetabahana-skema?pad=1]]
 
-====Basis====
-====Frame====
 ===Form===
 ====Shape====
 ====Profile====

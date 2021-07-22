@@ -78,6 +78,7 @@ Dalam proses yang pertama ini, kita ingin membagi datanya menjadi 3 bagian. yait
 [[https://user-images.githubusercontent.com/36441664/126643294-aa456d91-77a4-4576-8691-3c4f2b03d8c4.png]]
 [[https://user-images.githubusercontent.com/36441664/126643336-0bb61945-1433-4b51-86be-3b4c2f634965.png]]
 [[https://user-images.githubusercontent.com/36441664/126643327-22484de2-cc71-4bca-8736-f489333be6ac.png]]
+[[https://user-images.githubusercontent.com/36441664/126643313-1df2bb68-e07e-42b9-a0a0-839e17f05a06.png]]
 
 ===Form===
 

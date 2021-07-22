@@ -13,7 +13,7 @@
 [[https://user-images.githubusercontent.com/36441664/126601937-bb11ec93-8956-4dc1-adb2-adb3f77e7fe4.png]]
 [[https://user-images.githubusercontent.com/36441664/126596280-b2248de1-b7cb-4330-a8ec-74dcfcb8dac5.png]]
 
-Cakar² ini srlanjutnya akan berfungsi sebagai cakram untuk mengunci kita menuju suatu tujuan yang kita tentukan semula. Berikut akan saya uraikan contohnya.
+Cakar² ini selanjutnya akan berfungsi sebagai cakram untuk mengunci kita menuju suatu tujuan yang kita tentukan semula. Berikut akan saya uraikan contohnya.
 
 ===Form===
 [[<img src=https://user-images.githubusercontent.com/36441664/126589825-884eaeff-4fea-4e32-898d-c2384c945d29.png>|https://chetabahana.github.io/feed.json]]

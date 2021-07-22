@@ -24,12 +24,7 @@
 [[https://user-images.githubusercontent.com/36441664/126069974-0b0e0451-02e4-4642-bf51-a3c10eb5e6b2.png]]
 [[https://user-images.githubusercontent.com/36441664/126242679-e5872fa0-7b2b-43e0-b51d-15fa01dec98d.png]]
 
-[[https://user-images.githubusercontent.com/36441664/126428105-451461b6-9216-40a2-9f9c-9dd166a0fa0d.png]]
-[[https://user-images.githubusercontent.com/36441664/126429604-5c842c6f-4dc9-4d99-9bed-e0540d46b654.png]]
-
 ====Basis====
-
-[[<img src=https://user-images.githubusercontent.com/36441664/126069003-52afdbd5-3df8-4413-bc88-92f0f5b36e9a.jpeg>|https://gist.github.com/afif2100/fbb0c5a1f90997eb7b5f5d3964fedd0d#file-1-file-preparation-ipynb]]
 
 
 ```
@@ -53,7 +48,12 @@
 
 [[https://user-images.githubusercontent.com/36441664/126625698-177c6393-0e7d-4023-bcb5-70f064f41c91.png]]
 
+[[<img src=https://user-images.githubusercontent.com/36441664/126069003-52afdbd5-3df8-4413-bc88-92f0f5b36e9a.jpeg>|https://gist.github.com/afif2100/fbb0c5a1f90997eb7b5f5d3964fedd0d#file-1-file-preparation-ipynb]]
+
 ====Frame====
+[[https://user-images.githubusercontent.com/36441664/126428105-451461b6-9216-40a2-9f9c-9dd166a0fa0d.png]]
+
+[[https://user-images.githubusercontent.com/36441664/126429604-5c842c6f-4dc9-4d99-9bed-e0540d46b654.png]]
 [[https://user-images.githubusercontent.com/36441664/126417002-99b54e80-87d8-4cde-966f-e6fd657e8ae0.png]]
 
 ===Form===

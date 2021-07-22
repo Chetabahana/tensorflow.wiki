@@ -1,6 +1,7 @@
 ==Skema==
 
 [[<img src=https://user-images.githubusercontent.com/36441664/126592656-424f2b6c-b0e3-4b46-b672-f232bdce0856.png>|https://chetabahana.github.io/feed.json]]
+[[<img src=https://user-images.githubusercontent.com/36441664/126391001-adbcefde-15bd-405b-b00a-ce782b6718a5.png>]]
 [[https://user-images.githubusercontent.com/36441664/126592011-428f1e3c-2cab-4a5b-9108-1c924a0f4306.png]]
 
 ===Pola===

@@ -265,6 +265,9 @@ NameError: name 'HBox' is not defined
 
 Process finished with exit code 1
 ```
+
+[[https://user-images.githubusercontent.com/36441664/126658038-1e463077-e748-4291-bd3d-af5d2e772ef0.png]]
+
 ====Outline====
 
 * [[Errno 2 using python shutil.py No such file or directory for file destination|https://stackoverflow.com/questions/31693272/errno-2-using-python-shutil-py-no-such-file-or-directory-for-file-destination]]

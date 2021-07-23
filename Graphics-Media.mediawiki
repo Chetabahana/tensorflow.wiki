@@ -431,7 +431,7 @@ for index, row in tq(df_all.iterrows()):
 
 Dari perbagai sumber belum juga didapatkan solusi untuk dapat mengaktifkan progress bar ini. Hasilnya masih belum beranjak dari kondisi semula. Namun hasil dataset sudah benar.
 
-[[https://user-images.githubusercontent.com/36441664/126687567-f99b8d06-130e-4b23-9b6b-6dc60697d48c.png]]
+[[https://user-images.githubusercontent.com/36441664/126797329-efce68d9-040e-4377-adec-9e0dab5e9143.png]]
 
 Jadi untuk sementara progress bar ini kita skip dulu, kita lanjut ke langkah selanjutnya.
 

@@ -445,7 +445,7 @@ Jadi untuk sementara progress bar ini kita skip dulu, kita lanjut ke langkah sel
 
 * [[ImportError: cannot import name 'function_pb2'|https://github.com/tensorflow/tensorflow/issues/40182#issuecomment-641810207]]
 
-Karena dataset kita sudah ready maka di babak kedua ini kita tidak perlu ulang kode python yang diuraikan di atas. Kita buka lembar baru dengan memasukan kode berikut ini:
+Karena dataset kita sudah ready maka di babak kedua ini kita tidak perlu ulang kode python yang diuraikan di atas. Kita buka lembar baru dengan memasukan kode berikut ini:<br><br>
 
 ```py
 import tensorflow as tf
@@ -504,7 +504,7 @@ labels = train_generator.class_indices.keys()
 print(labels)
 ```
 
-Jika ditemukan error tidak bisa import tensorflow maka kita ubah direktory project misalkan ke dekstop. Kemudian klik kanan foldernya dan pilih pycharm community.
+Jika ditemukan error tidak bisa import tensorflow maka kita pindahkan direktory project misalkan ke C:\ atau dekstop. Kemudian klik kanan foldernya dan pilih pycharm community.
 
 Namun jika masih juga error maka lakukan instal ulang dengan perintah berkut:
 

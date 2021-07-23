@@ -306,7 +306,7 @@ $ exit
 
 Setelah itu kita jalankan python dari awal, berikut saya salin secara keseluruhan sampai tahap ini:
 
-'''py
+```py
 # extract melalui notebook jika diperlukan
 # !unzip flowers-recognition.zip
 

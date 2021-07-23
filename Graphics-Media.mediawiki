@@ -442,6 +442,64 @@ Jadi untuk sementara progress bar ini kita skip dulu, kita lanjut ke langkah sel
 [[<img src=https://user-images.githubusercontent.com/36441664/126068792-2af45f87-ec66-4e81-b7d0-de3ea607df30.jpeg>|https://gist.github.com/afif2100/efcbda6f5c7f1b3267b858f7865169dc]]
 
 ===Logics===
+
+```py
+import tensorflow as tf
+# Define Input Parameters
+dim = (150, 150)
+# dim = (456, 456)
+channel = (3, )
+input_shape = dim + channel
+
+#batch size
+batch_size = 16
+
+#Epoch
+epoch = 10
+
+from tensorflow.keras.preprocessing.image import ImageDataGenerator
+train_datagen = ImageDataGenerator(rescale=1. / 255,
+                                   shear_range=0.2,
+                                   zoom_range=0.2,
+                                   horizontal_flip=True)
+
+val_datagen = ImageDataGenerator(rescale=1. / 255,
+                                 shear_range=0.2,
+                                 zoom_range=0.2,
+                                 horizontal_flip=True)
+
+test_datagen = ImageDataGenerator(rescale=1. / 255,
+                                  shear_range=0.2,
+                                  zoom_range=0.2,
+                                  horizontal_flip=True)
+
+# binary = [1,0,0,0,0] [0,1,0,0,0] [0,0,1,0,0] [0,0,0,1,0] [0,0,0,0,1]
+# categorical = 1,2,3,4,5
+
+train_generator = train_datagen.flow_from_directory('dataset/train/',
+                                                    target_size=dim,
+                                                    batch_size=batch_size,
+                                                    class_mode='categorical',
+                                                    shuffle=True)
+
+val_generator = val_datagen.flow_from_directory('dataset/validation/',
+                                                target_size=dim,
+                                                batch_size=batch_size,
+                                                class_mode='categorical',
+                                                shuffle=True)
+
+test_generator = test_datagen.flow_from_directory('dataset/test/',
+                                                  target_size=dim,
+                                                  batch_size=batch_size,
+                                                  class_mode='categorical',
+                                                  shuffle=True)
+
+num_class = test_generator.num_classes
+labels = train_generator.class_indices.keys()
+
+print(labels)
+```
+
 ====Umum====
 ====Khusus====
 ===System===

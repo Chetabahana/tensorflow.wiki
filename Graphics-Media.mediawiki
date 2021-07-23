@@ -546,6 +546,51 @@ val_data = tf_data_generator(val_generator, input_shape)
 [[https://user-images.githubusercontent.com/36441664/126849582-3aff11b7-5c1d-4547-9d02-9645d4c1a8f3.png]]
 
 ===System===
+
+```py
+# Membuat Struktur CNN
+## Manualy define network
+
+from tensorflow.keras import layers, Sequential
+from tensorflow.keras.models import Model
+from tensorflow.keras.layers import Conv2D, Activation, MaxPooling2D, Dropout, Flatten, Dense
+
+model = Sequential()
+model.add(Conv2D(128, (3, 3), padding='same', input_shape=input_shape))
+
+model.add(Activation('relu'))
+model.add(Conv2D(32, (3, 3)))
+model.add(Activation('relu'))
+model.add(MaxPooling2D(pool_size=(2, 2)))
+model.add(Dropout(0.25))
+
+model.add(Conv2D(64, (3, 3), padding='same'))
+model.add(Activation('relu'))
+model.add(Conv2D(64, (3, 3)))
+model.add(Activation('relu'))
+model.add(MaxPooling2D(pool_size=(2, 2)))
+model.add(Dropout(0.25))
+
+model.add(Flatten())
+model.add(Dense(512))
+model.add(Activation('relu'))
+model.add(Dropout(0.5))
+model.add(Dense(num_class))
+model.add(Activation('softmax'))
+
+# Compile the model
+print('Compiling Model.......')
+model.compile(optimizer='adam',
+              loss='categorical_crossentropy',
+              metrics=['accuracy'])
+
+
+model.summary()
+
+```
+
+[[https://user-images.githubusercontent.com/36441664/126849813-2e18dce3-c0e3-4a3a-b4df-436285d7a984.png]]
+
 ====Filosofi====
 ====Analogi====
 ===Pattern===

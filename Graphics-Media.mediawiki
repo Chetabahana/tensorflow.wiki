@@ -500,12 +500,15 @@ labels = train_generator.class_indices.keys()
 print(labels)
 ```
 
-'''dos
+```dos
 $ conda.bat activate tf250
 (tf250)$ pip install --upgrade --no-deps --force-reinstall tensorflow
 (tf250)$ conda deactivate
 $ exit
 ```
+
+[[https://user-images.githubusercontent.com/36441664/126803036-fec9c958-e77f-4fec-add8-3c3db70b9a14.png]]
+
 ====Umum====
 ====Khusus====
 ===System===

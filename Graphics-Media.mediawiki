@@ -506,6 +506,8 @@ print(labels)
 
 Jika ditemukan error tidak bisa import tensorflow maka kita pindahkan direktory project misalkan ke C:\ atau dekstop. Kemudian klik kanan foldernya dan pilih pycharm community.
 
+====Umum====
+
 Namun jika masih juga error maka lakukan instal ulang dengan perintah berkut:
 
 ```dos
@@ -517,7 +519,6 @@ $ exit
 
 [[https://user-images.githubusercontent.com/36441664/126803036-fec9c958-e77f-4fec-add8-3c3db70b9a14.png]]
 
-====Umum====
 ====Khusus====
 ===System===
 ====Filosofi====

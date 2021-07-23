@@ -635,6 +635,25 @@ model.compile(optimizer='adam',
 [[https://user-images.githubusercontent.com/36441664/126850111-c4b4e7af-18b2-4799-b62d-fe51485e18e2.png]]
 
 ====Analogi====
+```py
+# ## Effinet
+# !pip install -U --pre efficientnet
+
+from efficientnet.tfkeras import EfficientNetB1
+```
+
+[[https://user-images.githubusercontent.com/36441664/126850507-7d30bcf0-63df-414b-bbe2-14663fb1c394.png]]
+
+```dos
+$ conda.bat activate tf250
+(tf250)$ pip install efficientnet
+(tf250)$ conda deactivate
+$ exit
+```
+
+[[https://user-images.githubusercontent.com/36441664/126850708-a77a928f-6702-4ce8-8f1d-4dfef477612c.png]]
+[[]]
+
 ===Pattern===
 ====Outlook====
 ====Scheme====

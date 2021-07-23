@@ -1,11 +1,12 @@
 ==Skema==
 
 [[https://user-images.githubusercontent.com/36441664/124776025-4f4df000-df69-11eb-8929-bedb760cad32.png]]
-[[https://user-images.githubusercontent.com/36441664/121793948-308c6000-cc2e-11eb-807a-9c92521ad907.png]]
-
 
 ===Pola===
 
+[[https://user-images.githubusercontent.com/36441664/126748494-9468b2e8-33c8-450f-9691-b2a16ed32da6.png]]
+
+====Basis====
 
 * [[Microsoft C++ Build Tools|https://visualstudio.microsoft.com/visual-cpp-build-tools/]]
 * [[Microsoft Visual C++ 14.0|https://answers.microsoft.com/en-us/windows/forum/windows_other-windows_install/microsoft-visual-c-140/6f0726e2-6c32-4719-9fe5-aa68b5ad8e6d]]
@@ -16,7 +17,6 @@
 [[https://user-images.githubusercontent.com/36441664/122714919-53ec8600-d292-11eb-8196-21c2261d52ad.png]]
 [[https://user-images.githubusercontent.com/36441664/126254090-bd9f7e85-2524-46d5-945b-8c9554e607ba.png]]
 
-====Basis====
 
 ====Frame====
 

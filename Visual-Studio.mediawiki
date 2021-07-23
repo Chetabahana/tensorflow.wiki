@@ -1,6 +1,7 @@
 ==Skema==
 
 [[https://user-images.githubusercontent.com/36441664/124776025-4f4df000-df69-11eb-8929-bedb760cad32.png]]
+[[https://user-images.githubusercontent.com/36441664/126750785-0e480719-a1d6-467c-a56c-6738434b6bf2.png]]
 
 ===Pola===
 
@@ -18,8 +19,11 @@
 [[https://user-images.githubusercontent.com/36441664/122714919-53ec8600-d292-11eb-8196-21c2261d52ad.png]]
 [[https://user-images.githubusercontent.com/36441664/126254090-bd9f7e85-2524-46d5-945b-8c9554e607ba.png]]
 
-
 ====Frame====
+
+[[https://user-images.githubusercontent.com/36441664/126751433-d614084d-4769-4e95-bf9b-75f8e429a36f.png]]
+[[https://user-images.githubusercontent.com/36441664/126750797-a7a75981-c3da-412e-8f00-595e5c250dba.png]]
+[[https://user-images.githubusercontent.com/36441664/126750791-135c62ea-6073-4c2b-91d0-2f9d5e5a9150.png]]
 
 ===Form===
 ====Shape====

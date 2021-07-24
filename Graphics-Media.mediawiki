@@ -91,7 +91,6 @@ Dalam proses yang pertama ini, kita ingin membagi datanya menjadi 3 bagian. yait
 * [[How to use PIL(Pillow Library) to upload images|https://www.nfaicompany.com/how-to-use-pilpillow-library-to-upload-images-for-flowers-recognition-machine-learning-model/]]
 
 [[https://user-images.githubusercontent.com/36441664/126428105-451461b6-9216-40a2-9f9c-9dd166a0fa0d.png]]
-
 [[https://user-images.githubusercontent.com/36441664/126429604-5c842c6f-4dc9-4d99-9bed-e0540d46b654.png]]
 
 ====Shape====

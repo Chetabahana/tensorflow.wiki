@@ -17,6 +17,7 @@
 [[<img src=https://user-images.githubusercontent.com/36441664/125981482-16fb7f9a-30a8-47f5-b759-3f57d15af113.png>|https://medium.com/@hafizhan.aliady/membuat-klasifikasi-gambar-images-menggunakan-keras-tensorflow-tf-keras-dan-python-53f7ae953cea]]
 
 [[<img src=https://user-images.githubusercontent.com/36441664/126069289-12f51f54-3bf2-439f-8974-ca53b2f2b169.png>|https://github.com/afif2100/image-clasifier-tf-keras]]
+
 ===Pola===
 
 [[<img src=https://user-images.githubusercontent.com/36441664/126069677-669cda30-64a8-4ff4-8ca5-beea4cd93f40.png>|https://github.com/chetabahana/image-clasifier-tf-keras]]
@@ -25,6 +26,7 @@
 [[https://user-images.githubusercontent.com/36441664/126242679-e5872fa0-7b2b-43e0-b51d-15fa01dec98d.png]]
 
 ====Basis====
+
 * [[Classify Flower Images Using Machine Learning & Python|https://randerson112358.medium.com/classify-flower-images-using-machine-learning-python-549c98173ca4]]
 * [[Flower Classification using Transfer Learning and CNN (Step-by-Step)|https://blog.jovian.ai/flower-classification-using-transfer-learning-and-cnn-step-by-step-e16c7966305e]]
 
@@ -48,6 +50,7 @@
 [[https://user-images.githubusercontent.com/36441664/126306498-4a2af055-49ee-49f0-935d-6093cecf071b.png]]
 
 ====Frame====
+
 Dalam proses yang pertama ini, kita ingin membagi datanya menjadi 3 bagian. yaitu train, test, dan validation. dengan proporsi (80,10,10).
 
 ```
@@ -81,8 +84,10 @@ Dalam proses yang pertama ini, kita ingin membagi datanya menjadi 3 bagian. yait
 [[https://user-images.githubusercontent.com/36441664/126643336-0bb61945-1433-4b51-86be-3b4c2f634965.png]]
 [[https://user-images.githubusercontent.com/36441664/126643327-22484de2-cc71-4bca-8736-f489333be6ac.png]]
 [[https://user-images.githubusercontent.com/36441664/126643313-1df2bb68-e07e-42b9-a0a0-839e17f05a06.png]]
+[[https://user-images.githubusercontent.com/36441664/126856329-2c64e6fb-41e6-4cb1-ad56-7ff2ccb8890e.png]]
 
 ===Form===
+
 * [[How to use PIL(Pillow Library) to upload images|https://www.nfaicompany.com/how-to-use-pilpillow-library-to-upload-images-for-flowers-recognition-machine-learning-model/]]
 
 [[https://user-images.githubusercontent.com/36441664/126428105-451461b6-9216-40a2-9f9c-9dd166a0fa0d.png]]

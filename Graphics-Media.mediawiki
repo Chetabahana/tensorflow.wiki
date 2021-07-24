@@ -640,6 +640,38 @@ model.compile(optimizer='adam',
 # !pip install -U --pre efficientnet
 
 from efficientnet.tfkeras import EfficientNetB1
+
+
+# ### Build Base model
+# get base models
+base_model = EfficientNetB1(
+    input_shape=input_shape,
+    include_top=False,
+    weights='noisy-student',
+    classes=num_class,
+)
+
+
+# ### Add top network layer to models
+from tensorflow.keras import layers,Sequential
+from tensorflow.keras.models import Model
+
+#Adding custom layers
+x = base_model.output
+x = layers.GlobalAveragePooling2D()(x)
+x = layers.Dropout(0.5)(x)
+x = layers.Dense(1024, activation="relu")(x)
+
+predictions = layers.Dense(num_class, activation="softmax")(x)
+model = Model(inputs=base_model.input, outputs=predictions)
+
+model.summary()
+# Compile the model
+print('Compiling Model.......')
+model.compile(optimizer='adam',
+              loss='categorical_crossentropy',
+              metrics=['accuracy'])
+
 ```
 
 [[https://user-images.githubusercontent.com/36441664/126850507-7d30bcf0-63df-414b-bbe2-14663fb1c394.png]]

@@ -798,11 +798,8 @@ $ exit
 
 ```dos
 $ conda.bat activate tf250
-(tf250)$ pip uninstall pydot
-(tf250)$ pip uninstall pydotplus
-(tf250)$ pip uninstall graphviz
-(tf250)$ conda install pydot
-(tf250)$ conda install pydotplus
+(tf250)$ pip uninstall -y pydot pydotplus graphviz
+(tf250)$ conda install -y pydot pydotplus
 (tf250)$ conda deactivate
 $ exit
 ```

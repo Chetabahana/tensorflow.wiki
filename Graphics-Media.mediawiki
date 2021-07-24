@@ -1066,8 +1066,7 @@ print('Accuracy on training data: {:.4f} \nLoss on training data: {:.4f}'.format
 loss, acc = model.evaluate(test_data,steps=len(test_generator),verbose=0)
 print('Accuracy on test data: {:.4f} \nLoss on test data: {:.4f}'.format(acc,loss),'\n')    
 
-
-``
+```
 
 [[https://user-images.githubusercontent.com/36441664/126854966-7cc09154-8008-4f37-8acc-0263ac05a53e.png]]
 

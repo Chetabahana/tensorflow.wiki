@@ -665,6 +665,9 @@ $ exit
 [[<img src=https://user-images.githubusercontent.com/36441664/126068377-0d6539a9-dada-4fc1-bb59-104fe6cd54dc.jpeg>|https://gist.github.com/afif2100/b34681b70ca171d69e8f5b9d0d8178be#file-3-predict-function-ipynb]]
 
 ===Korelasi===
+
+[[https://user-images.githubusercontent.com/36441664/126851827-1baa3a95-33e0-4205-92f5-90b5456a1a73.png]]
+[[<IMG SRC=https://user-images.githubusercontent.com/36441664/126851704-41632236-ede3-4242-8c5b-2704d22ace51.png>|https://www.jetbrains.com/pycharm/features/scientific_tools.html]]
 ====Grounds====
 ====Diagram====
 ===Template===

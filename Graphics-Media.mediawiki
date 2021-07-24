@@ -440,11 +440,25 @@ for index, row in tq(df_all.iterrows()):
 [[https://user-images.githubusercontent.com/36441664/126477063-45949577-cb7b-458b-8bc0-aec28f5b5ac4.png]]
 [[https://user-images.githubusercontent.com/36441664/126616400-4088dcf9-46dc-4130-8439-af57a12d7d21.png]]
 
-Dari perbagai sumber belum juga didapatkan solusi untuk dapat mengaktifkan progress bar ini. Hasilnya masih belum beranjak dari kondisi semula. Namun hasil dataset sudah benar.
+Namun hasilnya masih juga error. Dari perbagai sumber akhirnya didapatkan solusi untuk dapat mengaktifkan progress bar ini dengan merubah dua (2) baris berikut.
 
-[[https://user-images.githubusercontent.com/36441664/126797329-efce68d9-040e-4377-adec-9e0dab5e9143.png]]
+```py
+from tqdm.notebook import tqdm as tq
+for index, row in tq(df_all.iterrows()):
+```
 
-Jadi untuk sementara progress bar ini kita skip dulu, kita lanjut ke langkah selanjutnya.
+unah ke
+
+```py
+from tqdm import tqdm as tq
+for index, row in tq(df_all.iterrows(), total=df_all.shape[0]):
+```
+
+Progress bar nya muncul..
+
+[[https://user-images.githubusercontent.com/36441664/126882501-7bec9b7f-3f30-4d69-9ca6-de69088d93aa.png]]
+
+Kita lanjut ke babaj selanjutnya.
 
 ====Khusus====
 

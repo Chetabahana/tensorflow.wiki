@@ -1081,7 +1081,7 @@ Setelah itu bisa keluar epochnya. Jadi sekali lagi conda menjadi penyelamat pip:
 
 Tidak seperti ''[[Trend Analysis]]'' disini epoch nya berlangsung cukup lama, ini karena yang diiterasi adalah kalkulasi grafik atau gambar jadi akan bergantung ke kecepatan VGA nya.
 
-[[]]
+[[https://user-images.githubusercontent.com/36441664/126856480-504c1a09-c779-472a-84b8-07a7c19d5047.png]]
 
 Komputer saya Compute Capabilitynya 1.1, dia selesai dalam waktu kurang lebih satu (1) jam per epoch. Bila kita gunakan VGA yang tinggi tentu akan lebih cepat lagi.
 

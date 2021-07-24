@@ -1086,6 +1086,8 @@ Komputer saya Compute Capabilitynya 1.1, dia selesai dalam waktu kurang lebih sa
 
 [[https://user-images.githubusercontent.com/36441664/126857429-45588198-fe94-473f-9fd8-5c59a533cf2e.png]]
 
+Berikutbya kita bahas babak ketiga atau terakhir.
+
 ==Realisasi==
 
 * [[Build your First Image Classification Model in just 10 Minutes!|https://www.analyticsvidhya.com/blog/2019/01/build-image-classification-model-10-minutes/]]

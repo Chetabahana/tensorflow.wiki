@@ -775,7 +775,7 @@ print('Accuracy on test data: {:.4f} \nLoss on test data: {:.4f}'.format(acc,los
 
 ====Outlook====
 
-[[https://user-images.githubusercontent.com/36441664/126853454-27825ceb-57ad-4fee-9fe4-741f28237101.png]]
+[[<img src=https://user-images.githubusercontent.com/36441664/126853454-27825ceb-57ad-4fee-9fe4-741f28237101.png>|https://graphviz.gitlab.io/download/]]
 [[<img src=https://user-images.githubusercontent.com/36441664/126853455-f672c5a9-ca9e-4d98-87e5-92db4efc725e.jpeg>|https://graphviz.gitlab.io/doc/winbuild.html]]
 
 ====Scheme====

@@ -1070,12 +1070,11 @@ print('Accuracy on training data: {:.4f} \nLoss on training data: {:.4f}'.format
  
 loss, acc = model.evaluate(test_data,steps=len(test_generator),verbose=0)
 print('Accuracy on test data: {:.4f} \nLoss on test data: {:.4f}'.format(acc,loss),'\n')    
-
 ```
 
 [[https://user-images.githubusercontent.com/36441664/126854966-7cc09154-8008-4f37-8acc-0263ac05a53e.png]]
 
-Setelah itu bisa keluar epochnya. Jadi sekali lagi conda menjadi penyelamat pip:
+Disini sekali lagi conda menjadi penyelamat. Bisa keluar epochnya. Jadi walaupun graphic nya tidak muncul krn komputer tidak suport tapi minimal kita tahu setelan python nya sudah benar.
 
 [[https://user-images.githubusercontent.com/36441664/126856636-cfc58c43-9d5f-4f23-b941-12bbd9fa9b74.png]]
 

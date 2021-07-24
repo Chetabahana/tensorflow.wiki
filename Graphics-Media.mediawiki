@@ -646,7 +646,7 @@ from efficientnet.tfkeras import EfficientNetB1
 
 ```dos
 $ conda.bat activate tf250
-(tf250)$ pip install efficientnet
+(tf250)$ pip install -U --pre efficientnet
 (tf250)$ conda deactivate
 $ exit
 ```

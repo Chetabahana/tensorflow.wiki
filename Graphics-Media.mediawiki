@@ -687,6 +687,88 @@ $ exit
 [[]]
 
 ===Pattern===
+
+````py
+
+# ## Visualize The final model
+import tensorflow as tf
+
+model_viz = tf.keras.utils.plot_model(model,
+                          to_file='model.png',
+                          show_shapes=True,
+                          show_layer_names=True,
+                          rankdir='TB',
+                          expand_nested=True,
+                          dpi=55)
+model_viz
+
+# # Train Model
+
+# In[108]:
+
+
+EPOCH = 2
+
+
+history = model.fit(x=train_data,
+        steps_per_epoch=len(train_generator),
+        epochs=EPOCH,
+        validation_data=val_data,
+        validation_steps=len(val_generator), 
+        shuffle=True,
+        verbose = 1)
+
+
+history.history['loss']
+history.history['accuracy']
+
+
+# # Plot the training
+from matplotlib import pyplot as plt
+
+
+# Plot history: MAE
+plt.plot(history.history['loss'], label='Training Loss')
+plt.plot(history.history['val_loss'], label='Validation Loss')
+plt.title('Training and Validation Loss')
+plt.ylabel('value')
+plt.xlabel('No. epoch')
+plt.legend(loc="upper left")
+plt.show()
+
+
+# Plot history: MSE
+plt.plot(history.history['accuracy'], label='Training Accuracy')
+plt.plot(history.history['val_accuracy'], label='Validation Accuracy')
+plt.title('Training and Validation Accuracy')
+plt.ylabel('value')
+plt.xlabel('No. epoch')
+plt.legend(loc="upper left")
+plt.show()
+
+# # Save Model
+import os
+
+
+MODEL_BASE_PATH = "model"
+PROJECT_NAME = "medium_project"
+SAVE_MODEL_NAME = "model.h5"
+save_model_path = os.path.join(MODEL_BASE_PATH, PROJECT_NAME, SAVE_MODEL_NAME)
+
+if os.path.exists(os.path.join(MODEL_BASE_PATH, PROJECT_NAME)) == False:
+    os.makedirs(os.path.join(MODEL_BASE_PATH, PROJECT_NAME))
+    
+print('Saving Model At {}...'.format(save_model_path))
+model.save(save_model_path,include_optimizer=False)    
+
+# # Evaluate Models
+loss, acc = model.evaluate(test_data,steps=len(test_generator),verbose=0)
+print('Accuracy on training data: {:.4f} \nLoss on training data: {:.4f}'.format(acc,loss),'\n')
+ 
+loss, acc = model.evaluate(test_data,steps=len(test_generator),verbose=0)
+print('Accuracy on test data: {:.4f} \nLoss on test data: {:.4f}'.format(acc,loss),'\n')    
+
+```
 ====Outlook====
 ====Scheme====
 

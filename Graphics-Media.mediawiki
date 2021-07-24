@@ -775,6 +775,8 @@ print('Accuracy on test data: {:.4f} \nLoss on test data: {:.4f}'.format(acc,los
 
 ====Outlook====
 
+Jadi persis seperti babaj pertama maka di babak kedua pun masalahnya ada di ujung. Kali ini kasusnya adalah instalasi dari ''[[Graphviz|https://graphviz.gitlab.io/doc/winbuild.html]]''.
+
 [[<img src=https://user-images.githubusercontent.com/36441664/126853454-27825ceb-57ad-4fee-9fe4-741f28237101.png>|https://graphviz.gitlab.io/download/]]
 [[<img src=https://user-images.githubusercontent.com/36441664/126853455-f672c5a9-ca9e-4d98-87e5-92db4efc725e.jpeg>|https://graphviz.gitlab.io/doc/winbuild.html]]
 
@@ -790,6 +792,7 @@ print('Accuracy on test data: {:.4f} \nLoss on test data: {:.4f}'.format(acc,los
 
 [[https://user-images.githubusercontent.com/36441664/126851827-1baa3a95-33e0-4205-92f5-90b5456a1a73.png]]
 [[<IMG SRC=https://user-images.githubusercontent.com/36441664/126851704-41632236-ede3-4242-8c5b-2704d22ace51.png>|https://www.jetbrains.com/pycharm/features/scientific_tools.html]]
+
 ====Grounds====
 ====Diagram====
 ===Template===

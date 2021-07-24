@@ -683,8 +683,9 @@ $ conda.bat activate tf250
 $ exit
 ```
 
-[[https://user-images.githubusercontent.com/36441664/126850708-a77a928f-6702-4ce8-8f1d-4dfef477612c.png]]
-[[]]
+[[https://user-images.githubusercontent.com/36441664/126852996-a656639b-aadc-4dd4-8591-e88b3720158c.png]]
+[[https://user-images.githubusercontent.com/36441664/126852994-2854c458-7664-4d7b-abe1-e0d1d5ceb0cc.png]]
+[[https://user-images.githubusercontent.com/36441664/126852992-65062228-76ce-40ef-8233-7aaacbf098f1.png]]
 
 ===Pattern===
 

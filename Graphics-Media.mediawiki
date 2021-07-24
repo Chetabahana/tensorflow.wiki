@@ -770,7 +770,12 @@ loss, acc = model.evaluate(test_data,steps=len(test_generator),verbose=0)
 print('Accuracy on test data: {:.4f} \nLoss on test data: {:.4f}'.format(acc,loss),'\n')    
 
 ```
+
+[[https://user-images.githubusercontent.com/36441664/126853239-d7ed481c-2e5b-457d-a3c1-a2fc02bd1b1b.png]]
+
 ====Outlook====
+
+
 ====Scheme====
 
 ==Realisasi==

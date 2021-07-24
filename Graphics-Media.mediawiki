@@ -816,7 +816,7 @@ Tidak seperti ''[[Trend Analysis]]'' disini epoch nya berlangsung cukup lama, in
 
 [[]]
 
-Di komputer saya dia selesai dalam waktu kurang lebih satu (1) jam per epoch. Bila kita gunakan VGA yang Compute Capability nya tinggi tentu akan lebih cepat lagi.
+Komputer saya Compute Capabilitynya 1.1, dia selesai dalam waktu kurang lebih satu (1) jam per epoch. Bila kita gunakan VGA yang tinggi tentu akan lebih cepat lagi.
 
 ==Realisasi==
 

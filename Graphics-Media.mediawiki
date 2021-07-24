@@ -803,7 +803,7 @@ $ conda.bat activate tf250
 (tf250)$ conda deactivate
 $ exit
 ```
-
+[[https://user-images.githubusercontent.com/36441664/126854869-32bed163-478b-4e2a-ad77-78f838b08370.png]]
 
 ==Realisasi==
 

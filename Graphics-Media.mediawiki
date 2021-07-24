@@ -279,17 +279,6 @@ Process finished with exit code 1
 
 [[https://user-images.githubusercontent.com/36441664/126658038-1e463077-e748-4291-bd3d-af5d2e772ef0.png]]
 
-
-```py
-import time
-from tqdm.notebook import tqdm as tq
-example_iter = [1,2,3,4,5]
-for rec in tq(example_iter):
-    time.sleep(.1)
-```
-
-[[https://user-images.githubusercontent.com/36441664/126671782-192f39d1-dfb7-495c-9ba9-13d0fad6e838.png]]
-
 ===Logics===
 
 * [[Errno 2 using python shutil.py No such file or directory for file destination|https://stackoverflow.com/questions/31693272/errno-2-using-python-shutil-py-no-such-file-or-directory-for-file-destination]]
@@ -436,18 +425,25 @@ for index, row in tq(df_all.iterrows()):
 
 ====Umum====
 
+* [[Use TQDM Progress Bar with Pandas|https://stackoverflow.com/questions/47087741/use-tqdm-progress-bar-with-pandas]]
+* [[tqdm.notebook shows message with “HBox” instead of progress bar|https://stackoverflow.com/questions/62440322/tqdm-notebook-shows-message-with-hbox-instead-of-progress-bar-in-jupyter-noteb?noredirect=1&lq=1]]
+
 [[https://user-images.githubusercontent.com/36441664/126473888-af9db8cf-8d65-4a6b-be90-4a6fd329614a.png]]
 [[https://user-images.githubusercontent.com/36441664/126477063-45949577-cb7b-458b-8bc0-aec28f5b5ac4.png]]
 [[https://user-images.githubusercontent.com/36441664/126616400-4088dcf9-46dc-4130-8439-af57a12d7d21.png]]
 
-Namun hasilnya masih juga error. Dari perbagai sumber akhirnya didapatkan solusi untuk dapat mengaktifkan progress bar ini dengan merubah dua (2) baris berikut.
+Namun hasilnya masih juga error.
+
+[[https://user-images.githubusercontent.com/36441664/126882937-61e3c760-4640-4f58-9599-1c7cb82921da.png]]
+
+Dari perbagai sumber akhirnya didapatkan solusi untuk dapat mengaktifkan progress bar ini dengan merubah dua (2) baris berikut.
 
 ```py
 from tqdm.notebook import tqdm as tq
 for index, row in tq(df_all.iterrows()):
 ```
 
-unah ke
+ubah ke
 
 ```py
 from tqdm import tqdm as tq
@@ -566,7 +562,7 @@ for index, row in tq(df_all.iterrows(), total=df_all.shape[0]):
 
 # Output progress bar (notebook):
 # HBox(children=(FloatProgress(value=1.0, bar_style='info', max=1.0), HTML(value='')))
-``
+```
 
 Maka progress bar nya muncul..
 

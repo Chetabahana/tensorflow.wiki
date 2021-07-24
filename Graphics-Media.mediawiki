@@ -76,11 +76,13 @@ Dalam proses yang pertama ini, kita ingin membagi datanya menjadi 3 bagian. yait
 ```
 
 [[<img src=https://user-images.githubusercontent.com/36441664/126069003-52afdbd5-3df8-4413-bc88-92f0f5b36e9a.jpeg>|https://gist.github.com/afif2100/fbb0c5a1f90997eb7b5f5d3964fedd0d#file-1-file-preparation-ipynb]]
+===Form===
+
 [[https://user-images.githubusercontent.com/36441664/126644516-d22440e0-97be-4611-a860-072d3e55dc52.png]]
 [[https://user-images.githubusercontent.com/36441664/126625698-177c6393-0e7d-4023-bcb5-70f064f41c91.png]]
 [[https://user-images.githubusercontent.com/36441664/126628664-431895e5-bf49-4f42-a042-a3c580e62d44.png]]
 
-===Form===
+====Shape====
 
 [[https://user-images.githubusercontent.com/36441664/126644121-231955b0-034b-461e-a376-084417ef3f67.png]]
 [[https://user-images.githubusercontent.com/36441664/126643294-aa456d91-77a4-4576-8691-3c4f2b03d8c4.png]]
@@ -89,14 +91,14 @@ Dalam proses yang pertama ini, kita ingin membagi datanya menjadi 3 bagian. yait
 [[https://user-images.githubusercontent.com/36441664/126643327-22484de2-cc71-4bca-8736-f489333be6ac.png]]
 [[https://user-images.githubusercontent.com/36441664/126643313-1df2bb68-e07e-42b9-a0a0-839e17f05a06.png]]
 
-====Shape====
+====Profile====
 
 * [[How to use PIL(Pillow Library) to upload images|https://www.nfaicompany.com/how-to-use-pilpillow-library-to-upload-images-for-flowers-recognition-machine-learning-model/]]
 
 [[https://user-images.githubusercontent.com/36441664/126428105-451461b6-9216-40a2-9f9c-9dd166a0fa0d.png]]
 [[https://user-images.githubusercontent.com/36441664/126429604-5c842c6f-4dc9-4d99-9bed-e0540d46b654.png]]
 
-====Profile====
+===Node===
 
 * [[Install nodejs and execute javascript in Jupyter Notebook Anaconda|https://pythonbaba.com/install-nodejs-and-execute-javascript-in-jupyter-notebook-anaconda]]
 
@@ -138,7 +140,7 @@ print(df.head())
 [[https://user-images.githubusercontent.com/36441664/126068007-5947e484-bad4-4987-b082-ae046c094250.png]]
 [[https://user-images.githubusercontent.com/36441664/126417002-99b54e80-87d8-4cde-966f-e6fd657e8ae0.png]]
 
-===Node===
+====Theory====
 
 * [[Python: Progress Bar with tqdm - YouTube|https://www.youtube.com/watch?v=qVHM3ly-Amg]]
 
@@ -195,7 +197,7 @@ df_all.sample(3)
 [[https://user-images.githubusercontent.com/36441664/126418262-a502a9ac-19a1-45fb-b856-982e8cece326.png]]
 [[https://user-images.githubusercontent.com/36441664/126419877-371fbd9e-2750-4827-8362-ad5746aafe85.png]]
 
-====Theory====
+====Outline====
 
 * [[Python ipywidgets 模块，HBox()|https://codingdict.com/sources/py/ipywidgets/20585.html]]
 * [[One line code solution for using the latest tqdm|https://www.kaggle.com/questions-and-answers/126888]]
@@ -235,7 +237,7 @@ HBox(children=(FloatProgress(value=1.0, bar_style='info', max=1.0), HTML(value='
 [[https://user-images.githubusercontent.com/36441664/126422522-53a6aaf2-ba7a-4d81-ba4f-d689ad59867f.png]]
 [[https://user-images.githubusercontent.com/36441664/126422042-62daceae-5cc9-41f5-9bf5-329f7bbb7821.png]]
 
-====Outline====
+==Konsep==
 
 * [[No module named 'tqdm'|https://stackoverflow.com/questions/47529792/no-module-named-tqdm]]
 * [[Jupyter Notebooks not displaying progress bars|https://stackoverflow.com/questions/57343134/jupyter-notebooks-not-displaying-progress-bars]]
@@ -288,7 +290,7 @@ for rec in tq(example_iter):
 
 [[https://user-images.githubusercontent.com/36441664/126671782-192f39d1-dfb7-495c-9ba9-13d0fad6e838.png]]
 
-==Konsep==
+===Logics===
 
 * [[Errno 2 using python shutil.py No such file or directory for file destination|https://stackoverflow.com/questions/31693272/errno-2-using-python-shutil-py-no-such-file-or-directory-for-file-destination]]
 * [[How to fix “FileNotFoundError: [Errno 2]” in Python 3 with shutil.copy|https://stackoverflow.com/questions/54537182/how-to-fix-filenotfounderror-errno-2-in-python-3-with-shutil-copy]]
@@ -432,7 +434,7 @@ for index, row in tq(df_all.iterrows()):
 [[<img src=https://user-images.githubusercontent.com/36441664/126440519-f3ed4530-dbce-48c2-b6ea-cf685408a768.png>|https://www.codegrepper.com/code-examples/python/HBox%28children%3D%28FloatProgress%28value%3D]]
 [[<img src=https://user-images.githubusercontent.com/36441664/126478978-e0f30448-5342-4f2d-be7e-7e342920de4e.png>|https://blog.csdn.net/songyuc/article/details/104225001]]
 
-===Logics===
+====Umum====
 
 [[https://user-images.githubusercontent.com/36441664/126473888-af9db8cf-8d65-4a6b-be90-4a6fd329614a.png]]
 [[https://user-images.githubusercontent.com/36441664/126477063-45949577-cb7b-458b-8bc0-aec28f5b5ac4.png]]
@@ -444,13 +446,13 @@ Dari perbagai sumber belum juga didapatkan solusi untuk dapat mengaktifkan progr
 
 Jadi untuk sementara progress bar ini kita skip dulu, kita lanjut ke langkah selanjutnya.
 
-====Umum====
+====Khusus====
 
 * [[Build and Train the Classifier|https://shan.codes/project-code/machine-learning/imageclassifierflower/Project_Image_Classifier_Project(1).html]]
 
 [[<img src=https://user-images.githubusercontent.com/36441664/126068792-2af45f87-ec66-4e81-b7d0-de3ea607df30.jpeg>|https://gist.github.com/afif2100/efcbda6f5c7f1b3267b858f7865169dc]]
 
-====Khusus====
+===System===
 
 * [[ImportError: cannot import name 'function_pb2'|https://github.com/tensorflow/tensorflow/issues/40182#issuecomment-641810207]]
 
@@ -515,7 +517,7 @@ print(labels)
 
 Jika ditemukan error tidak bisa import tensorflow maka kita pindahkan direktory project misalkan ke C:\ atau dekstop. Kemudian klik kanan foldernya dan pilih pycharm community.
 
-===System===
+====Filosofi====
 
 Namun jika masih juga error maka lakukan instal ulang dengan perintah berkut:
 
@@ -529,7 +531,7 @@ $ exit
 [[https://user-images.githubusercontent.com/36441664/126803036-fec9c958-e77f-4fec-add8-3c3db70b9a14.png]]
 [[https://user-images.githubusercontent.com/36441664/126849178-491626ce-86cb-499d-b3d4-de16c9375dce.png]]
 
-====Filosofi====
+====Analogi====
 
 ```py
 # Membuat tf.data untuk kompabilitas yang lebih baik untuk tensorflow 2.1 (tf.keras)
@@ -554,7 +556,7 @@ val_data = tf_data_generator(val_generator, input_shape)
 
 [[https://user-images.githubusercontent.com/36441664/126849582-3aff11b7-5c1d-4547-9d02-9645d4c1a8f3.png]]
 
-====Analogi====
+===Pattern===
 
 ```py
 # Membuat Struktur CNN
@@ -600,7 +602,7 @@ model.summary()
 
 [[https://user-images.githubusercontent.com/36441664/126849813-2e18dce3-c0e3-4a3a-b4df-436285d7a984.png]]
 
-===Pattern===
+====Outlook====
 
 ```py
 # ## Using Pre-trained model / Transfer Learning
@@ -643,7 +645,7 @@ model.compile(optimizer='adam',
 [[https://user-images.githubusercontent.com/36441664/126850114-9810b74c-8445-448f-a9d8-25cc00c89465.png]]
 [[https://user-images.githubusercontent.com/36441664/126850111-c4b4e7af-18b2-4799-b62d-fe51485e18e2.png]]
 
-====Outlook====
+====Scheme====
 
 ```py
 # ## Effinet
@@ -697,7 +699,7 @@ $ exit
 [[https://user-images.githubusercontent.com/36441664/126852994-2854c458-7664-4d7b-abe1-e0d1d5ceb0cc.png]]
 [[https://user-images.githubusercontent.com/36441664/126852992-65062228-76ce-40ef-8233-7aaacbf098f1.png]]
 
-====Scheme====
+==Realisasi==
 
 ````py
 
@@ -784,7 +786,6 @@ print('Accuracy on test data: {:.4f} \nLoss on test data: {:.4f}'.format(acc,los
 [[https://user-images.githubusercontent.com/36441664/126853239-d7ed481c-2e5b-457d-a3c1-a2fc02bd1b1b.png]]
 [[https://user-images.githubusercontent.com/36441664/126851827-1baa3a95-33e0-4205-92f5-90b5456a1a73.png]]
 
-==Realisasi==
 [[<IMG SRC=https://user-images.githubusercontent.com/36441664/126851704-41632236-ede3-4242-8c5b-2704d22ace51.png>|https://www.jetbrains.com/pycharm/features/scientific_tools.html]]
 [[https://user-images.githubusercontent.com/36441664/126879714-966b0e39-be14-4120-9258-42af73d943d8.png]]
 

@@ -796,6 +796,8 @@ $ exit
 
 * [[You must install pydot and graphviz for `pydotprint` to work|https://stackoverflow.com/questions/47605558/importerror-failed-to-import-pydot-you-must-install-pydot-and-graphviz-for-py]]
 
+Berdasarkan pencaharian online maka dua (baris) cmd ini bisa jadi solusi:
+
 ```dos
 $ conda.bat activate tf250
 (tf250)$ pip uninstall -y pydot pydotplus graphviz
@@ -803,17 +805,18 @@ $ conda.bat activate tf250
 (tf250)$ conda deactivate
 $ exit
 ```
+
 [[https://user-images.githubusercontent.com/36441664/126854966-7cc09154-8008-4f37-8acc-0263ac05a53e.png]]
 
-Sekarang bisa keluar epochnya. Jadi sekali lagi conda menjadi penyelamat pip:
+Setelah itu bisa keluar epochnya. Jadi sekali lagi conda menjadi penyelamat pip:
 
 [[https://user-images.githubusercontent.com/36441664/126855210-c2ae7c2d-4cea-467f-aa1e-3e592f489cbd.png]]
 
-Tidak seperti ''[[Trend Analysis]]'' disino epoch nya kana berlangsung cukup lama, ini karena yang diiterasi adalah kalkulasi grafik atau gambar jadi akan bergantung ke kecepatan VGA nya.
+Tidak seperti ''[[Trend Analysis]]'' disini epoch nya kana berlangsung cukup lama, ini karena yang diiterasi adalah kalkulasi grafik atau gambar jadi akan bergantung ke kecepatan VGA nya.
 
 [[]]
 
-Di komputer saya dia selesai dalam waktu kurang lebih satu (1) jam per epoch. Bila kita gunakan VGA yang computeCapability nya tinggi tentu akan lebih cepat lagi.
+Di komputer saya dia selesai dalam waktu kurang lebih satu (1) jam per epoch. Bila kita gunakan VGA yang Compute Capability nya tinggi tentu akan lebih cepat lagi.
 
 ==Realisasi==
 

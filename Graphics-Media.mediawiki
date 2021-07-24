@@ -1074,7 +1074,7 @@ print('Accuracy on test data: {:.4f} \nLoss on test data: {:.4f}'.format(acc,los
 
 [[https://user-images.githubusercontent.com/36441664/126854966-7cc09154-8008-4f37-8acc-0263ac05a53e.png]]
 
-Disini sekali lagi conda menjadi penyelamat. Bisa keluar epochnya. Jadi walaupun graphic nya tidak muncul krn komputer tidak suport tapi minimal kita tahu setelan python nya sudah benar.
+Disini sekali lagi conda menjadi penyelamat. Bisa keluar epochnya. Jadi walaupun komputer tidak lolos Graphic MLIR Optimization tapi minimal kita tahu setelan python nya sudah benar.
 
 [[https://user-images.githubusercontent.com/36441664/126856636-cfc58c43-9d5f-4f23-b941-12bbd9fa9b74.png]]
 
@@ -1083,6 +1083,8 @@ Tidak seperti ''[[Trend Analysis]]'' disini epoch nya berlangsung cukup lama, in
 [[https://user-images.githubusercontent.com/36441664/126856480-504c1a09-c779-472a-84b8-07a7c19d5047.png]]
 
 Komputer saya Compute Capabilitynya 1.1, dia selesai dalam waktu kurang lebih satu (1) jam per epoch. Bila kita gunakan VGA yang tinggi tentu akan lebih cepat lagi.
+
+[[https://user-images.githubusercontent.com/36441664/126857429-45588198-fe94-473f-9fd8-5c59a533cf2e.png]]
 
 ==Realisasi==
 

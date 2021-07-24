@@ -429,23 +429,25 @@ for index, row in tq(df_all.iterrows()):
 [[<img src=https://user-images.githubusercontent.com/36441664/126440519-f3ed4530-dbce-48c2-b6ea-cf685408a768.png>|https://www.codegrepper.com/code-examples/python/HBox%28children%3D%28FloatProgress%28value%3D]]
 [[<img src=https://user-images.githubusercontent.com/36441664/126478978-e0f30448-5342-4f2d-be7e-7e342920de4e.png>|https://blog.csdn.net/songyuc/article/details/104225001]]
 
+==Konsep==
 [[https://user-images.githubusercontent.com/36441664/126473888-af9db8cf-8d65-4a6b-be90-4a6fd329614a.png]]
 [[https://user-images.githubusercontent.com/36441664/126477063-45949577-cb7b-458b-8bc0-aec28f5b5ac4.png]]
 [[https://user-images.githubusercontent.com/36441664/126616400-4088dcf9-46dc-4130-8439-af57a12d7d21.png]]
 
+===Logics===
 Dari perbagai sumber belum juga didapatkan solusi untuk dapat mengaktifkan progress bar ini. Hasilnya masih belum beranjak dari kondisi semula. Namun hasil dataset sudah benar.
 
 [[https://user-images.githubusercontent.com/36441664/126797329-efce68d9-040e-4377-adec-9e0dab5e9143.png]]
 
 Jadi untuk sementara progress bar ini kita skip dulu, kita lanjut ke langkah selanjutnya.
 
-==Konsep==
+====Umum====
 
 * [[Build and Train the Classifier|https://shan.codes/project-code/machine-learning/imageclassifierflower/Project_Image_Classifier_Project(1).html]]
 
 [[<img src=https://user-images.githubusercontent.com/36441664/126068792-2af45f87-ec66-4e81-b7d0-de3ea607df30.jpeg>|https://gist.github.com/afif2100/efcbda6f5c7f1b3267b858f7865169dc]]
 
-===Logics===
+====Khusus====
 
 * [[ImportError: cannot import name 'function_pb2'|https://github.com/tensorflow/tensorflow/issues/40182#issuecomment-641810207]]
 
@@ -510,7 +512,7 @@ print(labels)
 
 Jika ditemukan error tidak bisa import tensorflow maka kita pindahkan direktory project misalkan ke C:\ atau dekstop. Kemudian klik kanan foldernya dan pilih pycharm community.
 
-====Umum====
+===System===
 
 Namun jika masih juga error maka lakukan instal ulang dengan perintah berkut:
 
@@ -524,7 +526,7 @@ $ exit
 [[https://user-images.githubusercontent.com/36441664/126803036-fec9c958-e77f-4fec-add8-3c3db70b9a14.png]]
 [[https://user-images.githubusercontent.com/36441664/126849178-491626ce-86cb-499d-b3d4-de16c9375dce.png]]
 
-====Khusus====
+====Filosofi====
 
 ```py
 # Membuat tf.data untuk kompabilitas yang lebih baik untuk tensorflow 2.1 (tf.keras)
@@ -549,7 +551,7 @@ val_data = tf_data_generator(val_generator, input_shape)
 
 [[https://user-images.githubusercontent.com/36441664/126849582-3aff11b7-5c1d-4547-9d02-9645d4c1a8f3.png]]
 
-===System===
+====Analogi====
 
 ```py
 # Membuat Struktur CNN
@@ -595,7 +597,7 @@ model.summary()
 
 [[https://user-images.githubusercontent.com/36441664/126849813-2e18dce3-c0e3-4a3a-b4df-436285d7a984.png]]
 
-====Filosofi====
+===Pattern===
 
 ```py
 # ## Using Pre-trained model / Transfer Learning
@@ -638,7 +640,7 @@ model.compile(optimizer='adam',
 [[https://user-images.githubusercontent.com/36441664/126850114-9810b74c-8445-448f-a9d8-25cc00c89465.png]]
 [[https://user-images.githubusercontent.com/36441664/126850111-c4b4e7af-18b2-4799-b62d-fe51485e18e2.png]]
 
-====Analogi====
+====Outlook====
 
 ```py
 # ## Effinet
@@ -692,7 +694,7 @@ $ exit
 [[https://user-images.githubusercontent.com/36441664/126852994-2854c458-7664-4d7b-abe1-e0d1d5ceb0cc.png]]
 [[https://user-images.githubusercontent.com/36441664/126852992-65062228-76ce-40ef-8233-7aaacbf098f1.png]]
 
-===Pattern===
+====Scheme====
 
 ````py
 
@@ -778,10 +780,12 @@ print('Accuracy on test data: {:.4f} \nLoss on test data: {:.4f}'.format(acc,los
 
 [[https://user-images.githubusercontent.com/36441664/126853239-d7ed481c-2e5b-457d-a3c1-a2fc02bd1b1b.png]]
 [[https://user-images.githubusercontent.com/36441664/126851827-1baa3a95-33e0-4205-92f5-90b5456a1a73.png]]
+
+==Realisasi==
 [[<IMG SRC=https://user-images.githubusercontent.com/36441664/126851704-41632236-ede3-4242-8c5b-2704d22ace51.png>|https://www.jetbrains.com/pycharm/features/scientific_tools.html]]
 [[https://user-images.githubusercontent.com/36441664/126879714-966b0e39-be14-4120-9258-42af73d943d8.png]]
 
-====Outlook====
+===Korelasi===
 
 Jadi persis seperti babak pertama maka di babak kedua pun masalahnya ada di ujung. Kali ini kasusnya adalah kita harus instal Visualisasi Grafik dari ''[[Graphviz|https://graphviz.org/about/]]''.
 
@@ -796,10 +800,13 @@ $ exit
 [[https://user-images.githubusercontent.com/36441664/126854253-a238e52a-a6b6-4849-932a-cdc5467043f6.png]]
 [[https://user-images.githubusercontent.com/36441664/126854256-943f81a4-ed58-490d-9cb4-fff313bcf33d.png]]
 [[https://user-images.githubusercontent.com/36441664/126854007-b0904c24-1398-4796-b767-8ccc7e446f0d.png]]
+
+====Grounds====
+
 [[<img src=https://user-images.githubusercontent.com/36441664/126853454-27825ceb-57ad-4fee-9fe4-741f28237101.png>|https://graphviz.gitlab.io/download/]]
 [[<img src=https://user-images.githubusercontent.com/36441664/126853455-f672c5a9-ca9e-4d98-87e5-92db4efc725e.jpeg>|https://graphviz.gitlab.io/doc/winbuild.html]]
 
-====Scheme====
+====Diagram====
 
 * [[You must install pydot and graphviz for `pydotprint` to work|https://stackoverflow.com/questions/47605558/importerror-failed-to-import-pydot-you-must-install-pydot-and-graphviz-for-py]]
 
@@ -1076,6 +1083,8 @@ print('Accuracy on test data: {:.4f} \nLoss on test data: {:.4f}'.format(acc,los
 
 [[https://user-images.githubusercontent.com/36441664/126854966-7cc09154-8008-4f37-8acc-0263ac05a53e.png]]
 
+===Template===
+
 Disini sekali lagi conda menjadi penyelamat. Bisa keluar epochnya. Jadi walaupun ada warning soal [[Graphic MLIR Optimization|https://stackoverflow.com/questions/63886762/tensorflow-none-of-the-mlir-optimization-passes-are-enabled-registered-1]] tapi minimal kita tahu setelan python nya sudah benar.
 
 [[https://user-images.githubusercontent.com/36441664/126856636-cfc58c43-9d5f-4f23-b941-12bbd9fa9b74.png]]
@@ -1085,6 +1094,8 @@ Tidak seperti ''[[Trend Analysis]]'' disini epoch nya berlangsung cukup lama, in
 [[https://user-images.githubusercontent.com/36441664/126856480-504c1a09-c779-472a-84b8-07a7c19d5047.png]]
 
 Komputer saya Compute Capabilitynya 1.1, dia selesai dalam waktu kurang lebih satu (1) jam per epoch. Bila kita gunakan VGA yang tinggi tentu akan lebih cepat lagi.
+
+====Package====
 
 [[https://user-images.githubusercontent.com/36441664/126857429-45588198-fe94-473f-9fd8-5c59a533cf2e.png]]
 
@@ -1098,16 +1109,16 @@ Setelah grafiknya kita tutup maka python akan menyimpan model.
 
 Berikutbya kita bahas babak ketiga atau terakhir.
 
-==Realisasi==
+====Updating====
 
 [[https://user-images.githubusercontent.com/36441664/126858509-fb223539-5960-4c0b-98d5-8033fa936cb9.png]]
 
-===Korelasi===
+===Delivery===
 
 [[https://user-images.githubusercontent.com/36441664/126858898-457a7a7a-9d55-45db-8a4d-7c86bc03d25e.jpg]]
 [[https://user-images.githubusercontent.com/36441664/126858711-83038835-ecef-4d28-b2d5-99a1b6fef439.png]]
 
-====Grounds====
+====Branching====
 
 * [[Build your First Image Classification Model in just 10 Minutes!|https://www.analyticsvidhya.com/blog/2019/01/build-image-classification-model-10-minutes/]]
 
@@ -1168,20 +1179,11 @@ print( labels[np.argmax(y)], np.max(y) )
 
 [[<img src=https://user-images.githubusercontent.com/36441664/126068377-0d6539a9-dada-4fc1-bb59-104fe6cd54dc.jpeg>|https://gist.github.com/afif2100/b34681b70ca171d69e8f5b9d0d8178be#file-3-predict-function-ipynb]]
 
-====Diagram====
+====Manuscript====
 
 [[https://user-images.githubusercontent.com/36441664/126879450-e74f6f9f-7e11-47bb-9f6b-7185a9749461.png]]
 [[https://user-images.githubusercontent.com/36441664/126879453-580deb87-0bb7-4c82-8c88-b2a40c88fef1.png]]
 
-===Template===
-
-
-====Package====
-====Updating====
-===Delivery===
-====Branching====
-
-====Manuscript====
 ==''Referensi''==
 
 * [[Starting for graphic interface|https://github.com/chetabahana/tensorflow/pull/9]]

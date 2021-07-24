@@ -1087,7 +1087,12 @@ Komputer saya Compute Capabilitynya 1.1, dia selesai dalam waktu kurang lebih sa
 
 [[https://user-images.githubusercontent.com/36441664/126857429-45588198-fe94-473f-9fd8-5c59a533cf2e.png]]
 
+Grafik ini kita skrinshot kemudian kita tutup. Maka akan muncul grafik berikutnya.
+
 [[https://user-images.githubusercontent.com/36441664/126857860-ec7f55e6-93f9-445c-8479-863d6a6c8940.png]]
+
+Setelah grafiknya kita tutup maka python akan menyimpan model.
+
 [[https://user-images.githubusercontent.com/36441664/126857858-f0c047e2-04ee-4cb9-9212-98da31663aab.png]]
 
 Berikutbya kita bahas babak ketiga atau terakhir.

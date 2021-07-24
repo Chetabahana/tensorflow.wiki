@@ -785,6 +785,8 @@ $ conda.bat activate tf250
 $ exit
 ```
 
+[[https://user-images.githubusercontent.com/36441664/126854253-a238e52a-a6b6-4849-932a-cdc5467043f6.png]]
+[[https://user-images.githubusercontent.com/36441664/126854256-943f81a4-ed58-490d-9cb4-fff313bcf33d.png]]
 [[https://user-images.githubusercontent.com/36441664/126854007-b0904c24-1398-4796-b767-8ccc7e446f0d.png]]
 
 ====Scheme====

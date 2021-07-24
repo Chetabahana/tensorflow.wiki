@@ -772,6 +772,8 @@ print('Accuracy on test data: {:.4f} \nLoss on test data: {:.4f}'.format(acc,los
 ```
 
 [[https://user-images.githubusercontent.com/36441664/126853239-d7ed481c-2e5b-457d-a3c1-a2fc02bd1b1b.png]]
+[[https://user-images.githubusercontent.com/36441664/126851827-1baa3a95-33e0-4205-92f5-90b5456a1a73.png]]
+[[<IMG SRC=https://user-images.githubusercontent.com/36441664/126851704-41632236-ede3-4242-8c5b-2704d22ace51.png>|https://www.jetbrains.com/pycharm/features/scientific_tools.html]]
 
 ====Outlook====
 
@@ -790,7 +792,6 @@ $ exit
 [[https://user-images.githubusercontent.com/36441664/126854007-b0904c24-1398-4796-b767-8ccc7e446f0d.png]]
 [[<img src=https://user-images.githubusercontent.com/36441664/126853454-27825ceb-57ad-4fee-9fe4-741f28237101.png>|https://graphviz.gitlab.io/download/]]
 [[<img src=https://user-images.githubusercontent.com/36441664/126853455-f672c5a9-ca9e-4d98-87e5-92db4efc725e.jpeg>|https://graphviz.gitlab.io/doc/winbuild.html]]
-
 
 ====Scheme====
 
@@ -1142,9 +1143,6 @@ print( labels[np.argmax(y)], np.max(y) )
 [[<img src=https://user-images.githubusercontent.com/36441664/126068377-0d6539a9-dada-4fc1-bb59-104fe6cd54dc.jpeg>|https://gist.github.com/afif2100/b34681b70ca171d69e8f5b9d0d8178be#file-3-predict-function-ipynb]]
 
 ===Korelasi===
-
-[[https://user-images.githubusercontent.com/36441664/126851827-1baa3a95-33e0-4205-92f5-90b5456a1a73.png]]
-[[<IMG SRC=https://user-images.githubusercontent.com/36441664/126851704-41632236-ede3-4242-8c5b-2704d22ace51.png>|https://www.jetbrains.com/pycharm/features/scientific_tools.html]]
 
 ====Grounds====
 ====Diagram====

@@ -1077,7 +1077,7 @@ print('Accuracy on test data: {:.4f} \nLoss on test data: {:.4f}'.format(acc,los
 
 Setelah itu bisa keluar epochnya. Jadi sekali lagi conda menjadi penyelamat pip:
 
-[[https://user-images.githubusercontent.com/36441664/126855210-c2ae7c2d-4cea-467f-aa1e-3e592f489cbd.png]]
+[[https://user-images.githubusercontent.com/36441664/126856636-cfc58c43-9d5f-4f23-b941-12bbd9fa9b74.png]]
 
 Tidak seperti ''[[Trend Analysis]]'' disini epoch nya berlangsung cukup lama, ini karena yang diiterasi adalah kalkulasi grafik atau gambar jadi akan bergantung ke kecepatan VGA nya.
 

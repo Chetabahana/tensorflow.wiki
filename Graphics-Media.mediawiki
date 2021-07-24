@@ -639,6 +639,7 @@ model.compile(optimizer='adam',
 [[https://user-images.githubusercontent.com/36441664/126850111-c4b4e7af-18b2-4799-b62d-fe51485e18e2.png]]
 
 ====Analogi====
+
 ```py
 # ## Effinet
 # !pip install -U --pre efficientnet
@@ -781,7 +782,7 @@ print('Accuracy on test data: {:.4f} \nLoss on test data: {:.4f}'.format(acc,los
 
 ====Outlook====
 
-Jadi persis seperti babaj pertama maka di babak kedua pun masalahnya ada di ujung. Kali ini kasusnya adalah kita harus instal Visualisasi Grafik dari ''[[Graphviz|https://graphviz.org/about/]]''.
+Jadi persis seperti babak pertama maka di babak kedua pun masalahnya ada di ujung. Kali ini kasusnya adalah kita harus instal Visualisasi Grafik dari ''[[Graphviz|https://graphviz.org/about/]]''.
 
 ```dos
 $ conda.bat activate tf250
@@ -1074,7 +1075,7 @@ print('Accuracy on test data: {:.4f} \nLoss on test data: {:.4f}'.format(acc,los
 
 [[https://user-images.githubusercontent.com/36441664/126854966-7cc09154-8008-4f37-8acc-0263ac05a53e.png]]
 
-Disini sekali lagi conda menjadi penyelamat. Bisa keluar epochnya. Jadi walaupun muncul warning soal [[Graphic MLIR Optimization|https://stackoverflow.com/questions/63886762/tensorflow-none-of-the-mlir-optimization-passes-are-enabled-registered-1]] tapi minimal kita tahu setelan python nya sudah benar.
+Disini sekali lagi conda menjadi penyelamat. Bisa keluar epochnya. Jadi walaupun ada warning soal [[Graphic MLIR Optimization|https://stackoverflow.com/questions/63886762/tensorflow-none-of-the-mlir-optimization-passes-are-enabled-registered-1]] tapi minimal kita tahu setelan python nya sudah benar.
 
 [[https://user-images.githubusercontent.com/36441664/126856636-cfc58c43-9d5f-4f23-b941-12bbd9fa9b74.png]]
 

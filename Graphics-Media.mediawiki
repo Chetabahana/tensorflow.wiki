@@ -279,8 +279,8 @@ Process finished with exit code 1
 
 [[https://user-images.githubusercontent.com/36441664/126658038-1e463077-e748-4291-bd3d-af5d2e772ef0.png]]
 
-Jadi output dari Google Lab: <code>
-HBox(children=(FloatProgress(value=1.0, bar_style='info', max=1.0), HTML(value='')))</code> sebenarnya adalah Error. Tapi sang penulis tidak menjadikannya masalah.
+Jadi <code>
+HBox(children=(FloatProgress(value=1.0, bar_style='info', max=1.0), HTML(value='')))</code> sebenarnya bukan kode melainkan error output dari Google Lab. Tapi sang penulis tidak menjadikannya masalah.
 
 [[<img src=https://user-images.githubusercontent.com/36441664/126883048-43e5279d-a385-465c-a7f9-8129113c5861.png>|https://medium.com/@hafizhan.aliady/membuat-klasifikasi-gambar-images-menggunakan-keras-tensorflow-tf-keras-dan-python-53f7ae953cea#ccaa]]
 

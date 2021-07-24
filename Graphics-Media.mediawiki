@@ -336,6 +336,7 @@ ubah ke
 from tqdm import tqdm as tq
 for index, row in tq(df_all.iterrows(), total=df_all.shape[0]):
 ```
+[[https://user-images.githubusercontent.com/36441664/126883404-8ab86b38-a05f-4cc4-a16d-c7276d810e14.png]]
 
 Brikut saya salin kode yang sudah benar secara keseluruhan sampai tahap ini
 

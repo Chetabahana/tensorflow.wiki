@@ -1175,3 +1175,4 @@ print( labels[np.argmax(y)], np.max(y) )
 
 * [[Starting for graphic interface|https://github.com/chetabahana/tensorflow/pull/9]]
 * [[Test pycharm image-for clasifier-tf-keras-master|https://github.com/chetabahana/tensorflow/pull/10]]
+* [[Setup predict function based on model|https://github.com/chetabahana/tensorflow/pull/11]]

@@ -1093,7 +1093,7 @@ Grafik ini kita skrinshot kemudian kita tutup. Maka akan muncul grafik berikutny
 
 Setelah grafiknya kita tutup maka python akan menyimpan model.
 
-[[https://user-images.githubusercontent.com/36441664/126857858-f0c047e2-04ee-4cb9-9212-98da31663aab.png]]
+[[https://user-images.githubusercontent.com/36441664/126858008-146c9a24-58bb-43e4-8458-b38f5bab8b73.png]]
 
 Berikutbya kita bahas babak ketiga atau terakhir.
 

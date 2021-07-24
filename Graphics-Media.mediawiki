@@ -813,6 +813,10 @@ $ exit
 
 [[<img src=https://user-images.githubusercontent.com/36441664/126068377-0d6539a9-dada-4fc1-bb59-104fe6cd54dc.jpeg>|https://gist.github.com/afif2100/b34681b70ca171d69e8f5b9d0d8178be#file-3-predict-function-ipynb]]
 
+Namun tidak seperti ''[[Trend Analysis]]'' disino epoch nya kana berlangsung cukup lama, ini karena yang diiterasi adalah kalkulasi grafik atau gambar jadi akan bergantung ke kecepatan VGA nya.
+
+Di komputer saya dia selesai dalam waktu kurang lebih satu (1) jam per epoch. Bila kita gunakan VGA yang computeCapability nya tinggi tenru akan lebih cepat lagi.
+
 ===Korelasi===
 
 [[https://user-images.githubusercontent.com/36441664/126851827-1baa3a95-33e0-4205-92f5-90b5456a1a73.png]]

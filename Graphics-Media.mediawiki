@@ -1157,13 +1157,13 @@ print( labels[np.argmax(y)], np.max(y) )
 ```
 
 [[<img src=https://user-images.githubusercontent.com/36441664/126068377-0d6539a9-dada-4fc1-bb59-104fe6cd54dc.jpeg>|https://gist.github.com/afif2100/b34681b70ca171d69e8f5b9d0d8178be#file-3-predict-function-ipynb]]
-[[https://user-images.githubusercontent.com/36441664/126858898-457a7a7a-9d55-45db-8a4d-7c86bc03d25e.jpg]]
 ===Korelasi===
 
 [[https://user-images.githubusercontent.com/36441664/126858711-83038835-ecef-4d28-b2d5-99a1b6fef439.png]]
 [[https://user-images.githubusercontent.com/36441664/126858509-fb223539-5960-4c0b-98d5-8033fa936cb9.png]]
 
 ====Grounds====
+[[https://user-images.githubusercontent.com/36441664/126858898-457a7a7a-9d55-45db-8a4d-7c86bc03d25e.jpg]]
 
 [[https://user-images.githubusercontent.com/36441664/126858079-d245e774-1e54-4f5d-8dc8-c289dc5fadbd.png]]
 

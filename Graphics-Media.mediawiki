@@ -1392,7 +1392,7 @@ Model h5 itu alur algoritmanya sangat panjang. kita dapat lihat dengan klik file
 
 [[https://user-images.githubusercontent.com/36441664/126858711-83038835-ecef-4d28-b2d5-99a1b6fef439.png]]
 
-Model pertama merupakan model.h5yang tanpa optimizer dan model2.h5 adalah model dengan optimizer didalamnya.
+Model pertama merupakan '''model.h5''' yang tanpa optimizer dan '''model2.h5''' adalah model dengan optimizer didalamnya.
 
 [[https://user-images.githubusercontent.com/36441664/126907242-0bb39fc0-3efb-406a-b0cd-83db20510c1e.png]]
 

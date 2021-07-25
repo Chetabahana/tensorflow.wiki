@@ -1184,8 +1184,6 @@ Setelah grafiknya kita tutup maka python akan menyimpan '''model.h5'''
 
 [[https://user-images.githubusercontent.com/36441664/126858008-146c9a24-58bb-43e4-8458-b38f5bab8b73.png]]
 
-Berikutbya kita bahas babak ketiga atau terakhir.
-
 ====Updating====
 
 Dan itu hasilnya sangat panjang. kita dapat membuka filenya dengan nama file '''model.png'''
@@ -1197,6 +1195,8 @@ Dan itu hasilnya sangat panjang. kita dapat membuka filenya dengan nama file '''
 Model pertama merupakan model.h5yang tanpa optimizer dan model2.h5 adalah model dengan optimizer didalamnya. 
 
 [[https://user-images.githubusercontent.com/36441664/126858711-83038835-ecef-4d28-b2d5-99a1b6fef439.png]]
+
+Berikutbya kita bahas babak ketiga atau terakhir.
 
 ====Branching====
 

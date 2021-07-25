@@ -619,7 +619,7 @@ for index, row in tq(df_all.iterrows(), total=df_all.shape[0]):
 # HBox(children=(FloatProgress(value=1.0, bar_style='info', max=1.0), HTML(value='')))
 ```
 
-Maka progress bar nya muncul..<br>Temtu ini lebih informatif daripada layar komputernya diam saja.
+Maka progress bar nya muncul..<br>Tentu ini lebih informatif daripada layar komputernya diam saja.
 
 [[https://user-images.githubusercontent.com/36441664/126892410-aae0b8e4-d84e-4c7d-9245-5b2f33fb9023.png]]
 

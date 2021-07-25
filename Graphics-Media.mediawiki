@@ -428,8 +428,6 @@ NameError: name 'HBox' is not defined
 Process finished with exit code 1
 ```
 
-Jadi seperti itu kira² cara cari solusi. Jika beruntung kita bisa dapat solusi dlaam sesaat. Namun bisa juga sampe berhari². Disini yang membantu tinggal kesabaran.
-
 ===Logics===
 
 Nah akhirnya ketemu. Jadi HBox sebenarnya dia ini bukan kode melainkan output dari Google Colab yang harusnya berupa progress bar namun tidak berjalan dengan semestinya.
@@ -498,7 +496,7 @@ for index, row in tq(df_all.iterrows(), total=df_all.shape[0]):
 ```
 [[https://user-images.githubusercontent.com/36441664/126883404-8ab86b38-a05f-4cc4-a16d-c7276d810e14.png]]
 
-Brikut saya salin kode yang sudah benar secara keseluruhan sampai tahap ini
+Berikut saya salin kode yang sudah benar secara keseluruhan sampai tahap ini
 
 ```py
 # extract melalui notebook jika diperlukan
@@ -615,6 +613,8 @@ for index, row in tq(df_all.iterrows(), total=df_all.shape[0]):
 Maka progress bar nya muncul..<br>Temtu ini lebih informatif daripada layar komputernya diam saja.
 
 [[https://user-images.githubusercontent.com/36441664/126892410-aae0b8e4-d84e-4c7d-9245-5b2f33fb9023.png]]
+
+Jadi seperti itu kira² cara cari solusi. Jika beruntung kita bisa dapat solusi dalam sesaat. Namun tidak jarang bisa sampe berhari². Disini yang membantu tinggal kesabaran.
 
 Kita lanjut ke babak selanjutnya.
 

@@ -387,7 +387,7 @@ Process finished with exit code 1
 
 ===Logics===
 
-Jadi sebenarnya dia ini bukan kode melainkan error output dari Google Lab. Tapi sang penulis tidak menjadikannya masalah.
+Jadi sebenarnya dia ini bukan kode melainkan error output dari Google Colab. Tapi sang penulis tidak menjadikannya masalah.
 
 ```py
 HBox(children=(FloatProgress(value=1.0, bar_style='info', max=1.0), HTML(value='')))</code> 

@@ -140,7 +140,7 @@ Karena filenya notebook kita coba '''Jupyter Notebook''' bawaan instal dari ''[[
 
 [[https://user-images.githubusercontent.com/36441664/126643294-aa456d91-77a4-4576-8691-3c4f2b03d8c4.png]]
 
-Tanpilannya seperti kita masuk website karena dijalankan di localhost:
+Tampilannya persis seperti kita masuk website karena dijalankan di localhost:
 
 [[https://user-images.githubusercontent.com/36441664/126643336-0bb61945-1433-4b51-86be-3b4c2f634965.png]]
 

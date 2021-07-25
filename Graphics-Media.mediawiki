@@ -122,7 +122,7 @@ Sayangnya di Google Colab belum apa2 hasil outputnya sudah error.
 
 [[https://user-images.githubusercontent.com/36441664/126628664-431895e5-bf49-4f42-a042-a3c580e62d44.png]]
 
-Biasanya kalau di awal sudah error maka berikutnya tambah ribet lagi solusinya.
+Biasanya kalau di awal sudah error maka berikutnya tambah ribet lagi mikirin solusinya. 
 
 Karena itu kita coba opsi lain.
 
@@ -148,7 +148,7 @@ Di beberapa bagian lain juga error.
 
 [[https://user-images.githubusercontent.com/36441664/126643313-1df2bb68-e07e-42b9-a0a0-839e17f05a06.png]]
 
-Kalau saya sudah lemas lihat error macam begini. Minimal mestinya awal² gak error. 
+Kalau saya sudah lemas lihat error macam begini. Minimal mestinya awal² gak error. Apalagi bahasa Inggris juga ala kadarnya. Baca kalimatnya aja puyeng.
 
 [[https://user-images.githubusercontent.com/36441664/126856329-2c64e6fb-41e6-4cb1-ad56-7ff2ccb8890e.png]] 
 
@@ -213,7 +213,7 @@ Kode ini diambil dari yang ada di '''paling awal''' (Lihat di bagian di bawah in
 
 [[https://user-images.githubusercontent.com/36441664/126068007-5947e484-bad4-4987-b082-ae046c094250.png]]
 
-Walhasil di pycharm bisa jalan tanpa error:
+Walhasil bisa jalan tanpa error. Berarti bisa lanjut dengan pycharm. Mantap.
 
 [[https://user-images.githubusercontent.com/36441664/126417002-99b54e80-87d8-4cde-966f-e6fd657e8ae0.png]]
 

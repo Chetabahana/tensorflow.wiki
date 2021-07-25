@@ -132,7 +132,7 @@ Di halaman tertulis jika pakai lokal juga bisa.
 
 [[https://user-images.githubusercontent.com/36441664/126644121-231955b0-034b-461e-a376-084417ef3f67.png]]
 
-Karena filenya notebook kita coba '''Jupyter Notebook''' bawaan dari Anaconda.
+Karena filenya notebook kita coba '''Jupyter Notebook''' bawaan instal dari ''[[Home#Realisasi|Anaconda]]''.
 
 [[https://user-images.githubusercontent.com/36441664/126643294-aa456d91-77a4-4576-8691-3c4f2b03d8c4.png]]
 

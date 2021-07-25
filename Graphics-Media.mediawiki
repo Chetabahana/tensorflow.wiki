@@ -1023,7 +1023,7 @@ Jadi kita tetap di pycahrm community. Apalagi sejauh ini masalah python nya bisa
 
 ====Grounds====
 
-Jadi persis seperti babak pertama maka di babak kedua pun masalahnya ada di ujung. Kali ini kasusnya adalah kita harus instal Visualisasi Grafik dari ''[[Graphviz|https://graphviz.org/about/]]''.
+Ini ersis seperti babak pertama maka di babak kedua pun masalahnya ada di ujung. Kali ini kasusnya adalah kita harus instal Visualisasi Grafik dari ''[[Graphviz|https://graphviz.org/about/]]''.
 
 ```dos
 $ conda.bat activate tf250

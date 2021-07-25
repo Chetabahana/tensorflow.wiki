@@ -1459,15 +1459,19 @@ X = reshape([X])
 y = model.predict(X)
 
 print( labels[np.argmax(y)], np.max(y) )
-
 ```
+
+Letak persis kodenya ada di bagian halaman ini:
 
 [[<img src=https://user-images.githubusercontent.com/36441664/126068377-0d6539a9-dada-4fc1-bb59-104fe6cd54dc.jpeg>|https://gist.github.com/afif2100/b34681b70ca171d69e8f5b9d0d8178be#file-3-predict-function-ipynb]]
 
+Nerikut ini cara untuk menjalankannya.
+
 ====Manuscript====
+
 * [[Build your First Image Classification Model in just 10 Minutes!|https://www.analyticsvidhya.com/blog/2019/01/build-image-classification-model-10-minutes/]]
 
-Selanjutnya adalah melakukan prediksi terhadap sebuah gambar. Kita ambil contoh gambar berikut:
+Siaini kita akan melakukan prediksi terhadap sebuah gambar. Kita ambil contoh gambar berikut:
 
 <br>[[https://user-images.githubusercontent.com/36441664/126858898-457a7a7a-9d55-45db-8a4d-7c86bc03d25e.jpg]]
 

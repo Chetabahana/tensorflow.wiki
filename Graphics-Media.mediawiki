@@ -631,7 +631,11 @@ Kita lanjut ke babak selanjutnya.
 
 * [[Build and Train the Classifier|https://shan.codes/project-code/machine-learning/imageclassifierflower/Project_Image_Classifier_Project(1).html]]
 
+Jadi sejauh ini kita baru melewati babak pertama. Untuk babak kedua saya sajikan terlebih dahulu halaman panjang yang memuat kode dari sang penulisnya.
+
 [[<img src=https://user-images.githubusercontent.com/36441664/126068792-2af45f87-ec66-4e81-b7d0-de3ea607df30.jpeg>|https://gist.github.com/afif2100/efcbda6f5c7f1b3267b858f7865169dc]]
+
+Panjang juga kan halamannya. Nah kita mulai lagi jalankan kodenya..
 
 ====Filosofi====
 
@@ -710,9 +714,14 @@ $ exit
 ```
 
 [[https://user-images.githubusercontent.com/36441664/126803036-fec9c958-e77f-4fec-add8-3c3db70b9a14.png]]
+
+Jika tensorflow nya baik² saja mestinya kode ini lolos tanpa error:
+
 [[https://user-images.githubusercontent.com/36441664/126849178-491626ce-86cb-499d-b3d4-de16c9375dce.png]]
 
 ===Pattern===
+
+Selajutnya kita jalankan lagi kode berikutnya:
 
 ```py
 # Membuat tf.data untuk kompabilitas yang lebih baik untuk tensorflow 2.1 (tf.keras)
@@ -735,9 +744,13 @@ test_data = tf_data_generator(test_generator, input_shape)
 val_data = tf_data_generator(val_generator, input_shape)
 ```
 
+Kode ini juga lolos tanpa error.
+
 [[https://user-images.githubusercontent.com/36441664/126849582-3aff11b7-5c1d-4547-9d02-9645d4c1a8f3.png]]
 
 ====Outlook====
+
+Begitu juga kode terusannya:
 
 ```py
 # Membuat Struktur CNN
@@ -780,9 +793,15 @@ model.compile(optimizer='adam',
 model.summary()
 ```
 
+Kode ini juda lolos tanpa masalah:
+
 [[https://user-images.githubusercontent.com/36441664/126849813-2e18dce3-c0e3-4a3a-b4df-436285d7a984.png]]
 
+Nah di kode berikutnya masalah akan muncul lagi.
+
 ====Scheme====
+
+Berikut kode yang dimaksud:
 
 ```py
 # ## Using Pre-trained model / Transfer Learning
@@ -822,10 +841,18 @@ model.compile(optimizer='adam',
               metrics=['accuracy'])
 ```
 
+Penampakan layarnya seperti ini:
+
 [[https://user-images.githubusercontent.com/36441664/126850114-9810b74c-8445-448f-a9d8-25cc00c89465.png]]
+Namun itu ternyata bukan masalah namum pemberitahuan saja 
+
 [[https://user-images.githubusercontent.com/36441664/126850111-c4b4e7af-18b2-4799-b62d-fe51485e18e2.png]]
 
+Maka kita bisa lanjutkan.
+
 ==Realisasi==
+
+Nah kali ini benar² muncul errornya di kode ini:
 
 ```py
 # ## Effinet
@@ -866,7 +893,11 @@ model.compile(optimizer='adam',
 
 ```
 
+Penampakanya seperti ini:
+
 [[https://user-images.githubusercontent.com/36441664/126850507-7d30bcf0-63df-414b-bbe2-14663fb1c394.png]]
+
+Kita perlu instal yang namanya efficientnet. Ini adalah tool untuk grafik.
 
 ```dos
 $ conda.bat activate tf250
@@ -875,14 +906,23 @@ $ conda.bat activate tf250
 $ exit
 ```
 
+Insatalsinya berjalan lancar. Namun waktunya cukup panjang. Kira sejam.
+
 [[https://user-images.githubusercontent.com/36441664/126852996-a656639b-aadc-4dd4-8591-e88b3720158c.png]]
+
+Ketika dijalankan pesan yang sama akan tetap muncul. Jadi ini tidak biasa seperti modul yang lain karena dijalankannya harus via download oleh python.
+
 [[https://user-images.githubusercontent.com/36441664/126852994-2854c458-7664-4d7b-abe1-e0d1d5ceb0cc.png]]
+
+Sejauh ini tak ada masalah yang signifikan, karena tidak ada pesan error lagi.
+
 [[https://user-images.githubusercontent.com/36441664/126852992-65062228-76ce-40ef-8233-7aaacbf098f1.png]]
 
 ===Korelasi===
 
-````py
+Maslaahnya akan muncul di kode berikut:
 
+````py
 # ## Visualize The final model
 import tensorflow as tf
 
@@ -963,11 +1003,23 @@ print('Accuracy on test data: {:.4f} \nLoss on test data: {:.4f}'.format(acc,los
 
 ```
 
+Berikut penampakannya:
+
 [[https://user-images.githubusercontent.com/36441664/126853239-d7ed481c-2e5b-457d-a3c1-a2fc02bd1b1b.png]]
+
+Selain itu juga muncul pesan otomatis dari pycharmnya:
+
 [[https://user-images.githubusercontent.com/36441664/126851827-1baa3a95-33e0-4205-92f5-90b5456a1a73.png]]
 
+Infonya kita sebaiknya beralih ke pycharm profesional karena lebih sesuai untuk kode yang kita jalankan.
+
 [[<IMG SRC=https://user-images.githubusercontent.com/36441664/126851704-41632236-ede3-4242-8c5b-2704d22ace51.png>|https://www.jetbrains.com/pycharm/features/scientific_tools.html]]
+
+Namun ternyata ada warning oleh Windows.
+
 [[https://user-images.githubusercontent.com/36441664/126879714-966b0e39-be14-4120-9258-42af73d943d8.png]]
+
+Jadi kita tetap di pycahrm community. Apalagi sejauh ini masalah python nya bisa kita atasi satu persatu.
 
 ====Grounds====
 
@@ -981,21 +1033,36 @@ $ conda.bat activate tf250
 $ exit
 ```
 
+Setelah itu kita cek di pycharm modulnya sudah masuk.
+
 [[https://user-images.githubusercontent.com/36441664/126854253-a238e52a-a6b6-4849-932a-cdc5467043f6.png]]
+
+Untuk kedua modul sudah terinstalasi di pycharm.
+
 [[https://user-images.githubusercontent.com/36441664/126854256-943f81a4-ed58-490d-9cb4-fff313bcf33d.png]]
+
+Namun ketika dijalankan muncul error yang sama seperti sebelumnya.
+
 [[https://user-images.githubusercontent.com/36441664/126854007-b0904c24-1398-4796-b767-8ccc7e446f0d.png]]
 
 ====Diagram====
 
+Berikut ini saya masukan detil.dari modul yang error ini:
+
 [[<img src=https://user-images.githubusercontent.com/36441664/126853454-27825ceb-57ad-4fee-9fe4-741f28237101.png>|https://graphviz.gitlab.io/download/]]
+
+Instalasi nya di Wondows ternuata tidak mudah diikuti.
+
 [[<img src=https://user-images.githubusercontent.com/36441664/126853455-f672c5a9-ca9e-4d98-87e5-92db4efc725e.jpeg>|https://graphviz.gitlab.io/doc/winbuild.html]]
+
+Jadi kita cari cara instal yang lebih simpel dan tepatnya.
 
 ===Template===
 
 * [[You must install pydot and graphviz for `pydotprint` to work|https://stackoverflow.com/questions/47605558/importerror-failed-to-import-pydot-you-must-install-pydot-and-graphviz-for-py]]
 * [[Layers with arguments in `__init__` must override `get_config`|https://stackoverflow.com/questions/58678836/notimplementederror-layers-with-arguments-in-init-must-override-get-conf]]
 
-Berdasarkan pencaharian online maka dua (baris) cmd ini bisa jadi solusi:
+Disini sekali lagi conda menjadi penyelamat. 
 
 ```dos
 $ conda.bat activate tf250
@@ -1005,7 +1072,18 @@ $ conda.bat activate tf250
 $ exit
 ```
 
-Berikut saya salin seluruh kode python untuk babak ini:
+Berdasarkan pencaharian online maka dua (baris) cmd ini bisa jadi solusi:
+
+[[https://user-images.githubusercontent.com/36441664/126854966-7cc09154-8008-4f37-8acc-0263ac05a53e.png]]
+
+Berikutnya kita lanjut ke pycharm lagi.
+
+====Package====
+
+* [[Image classification via fine-tuning with EfficientNet|https://colab.research.google.com/github/keras-team/keras-io/blob/master/examples/vision/ipynb/image_classification_efficientnet_fine_tuning.ipynb#scrollTo=-jrObaiihPxN]]
+* [[None of the MLIR optimization passes are enabled|https://flutterq.com/tensorflow-none-of-the-mlir-optimization-passes-are-enabled-registered-1/]]
+
+Saya salin seluruh kode python untuk babak ini:
 
 ```py
 import tensorflow as tf
@@ -1265,14 +1343,6 @@ print('Accuracy on training data: {:.4f} \nLoss on training data: {:.4f}'.format
 loss, acc = model.evaluate(test_data,steps=len(test_generator),verbose=0)
 print('Accuracy on test data: {:.4f} \nLoss on test data: {:.4f}'.format(acc,loss),'\n')    
 ```
-
-====Package====
-* [[Image classification via fine-tuning with EfficientNet|https://colab.research.google.com/github/keras-team/keras-io/blob/master/examples/vision/ipynb/image_classification_efficientnet_fine_tuning.ipynb#scrollTo=-jrObaiihPxN]]
-* [[None of the MLIR optimization passes are enabled|https://flutterq.com/tensorflow-none-of-the-mlir-optimization-passes-are-enabled-registered-1/]]
-
-Disini sekali lagi conda menjadi penyelamat. 
-
-[[https://user-images.githubusercontent.com/36441664/126854966-7cc09154-8008-4f37-8acc-0263ac05a53e.png]]
 
 Bisa keluar epochnya. Jadi walaupun ada warning soal [[Graphic MLIR Optimization|https://stackoverflow.com/questions/63886762/tensorflow-none-of-the-mlir-optimization-passes-are-enabled-registered-1]] tapi minimal kita tahu setelan python nya sudah benar.
 

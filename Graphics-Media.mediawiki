@@ -1380,8 +1380,10 @@ Pdda proses ini muncul pesan warning seperti berikut:
 
 ```py
 Saving Model At model\medium_project\model.h5...
-C:\Users\Chetabahana\AppData\Local\Packages\anaconda3\envs\tf250\lib\site-packages\tensorflow\python\keras\utils\generic_utils.py:494: CustomMaskWarning: Custom mask layers require a config and must override get_config. When loading, the custom mask layer must be passed to the custom_objects argument.
-  warnings.warn('Custom mask layers require a config and must override '
+C:\Users\Chetabahana\AppData\Local\Packages\anaconda3\envs\tf250\lib\site-packages\tensorflow\python\keras\utils\generic_utils.py:494:
+CustomMaskWarning: Custom mask layers require a config and must override get_config.
+When loading, the custom mask layer must be passed to the custom_objects argument.
+  warnings.warn('Custom mask layers require a config and must override get_config')
 ```
 
 Namun ini ternyata berupa bug saja, jadi bisa kita abaikan.

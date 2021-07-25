@@ -1083,7 +1083,7 @@ Berikutnya kita lanjut ke pycharm lagi.
 * [[Image classification via fine-tuning with EfficientNet|https://colab.research.google.com/github/keras-team/keras-io/blob/master/examples/vision/ipynb/image_classification_efficientnet_fine_tuning.ipynb#scrollTo=-jrObaiihPxN]]
 * [[None of the MLIR optimization passes are enabled|https://flutterq.com/tensorflow-none-of-the-mlir-optimization-passes-are-enabled-registered-1/]]
 
-Saya salin seluruh kode python untuk babak ini:
+Saya salin seluruh kode python untuk babak kedua ini:<br><br>
 
 ```py
 import tensorflow as tf
@@ -1344,7 +1344,7 @@ loss, acc = model.evaluate(test_data,steps=len(test_generator),verbose=0)
 print('Accuracy on test data: {:.4f} \nLoss on test data: {:.4f}'.format(acc,loss),'\n')    
 ```
 
-Bisa keluar epochnya. Jadi walaupun ada warning soal [[Graphic MLIR Optimization|https://stackoverflow.com/questions/63886762/tensorflow-none-of-the-mlir-optimization-passes-are-enabled-registered-1]] tapi minimal kita tahu setelan python nya sudah benar.
+Nah keluar epochnya. Jadi walaupun ada warning soal [[Graphic MLIR Optimization|https://stackoverflow.com/questions/63886762/tensorflow-none-of-the-mlir-optimization-passes-are-enabled-registered-1]] tapi minimal kita tahu setelan python nya sudah benar.
 
 [[https://user-images.githubusercontent.com/36441664/126856636-cfc58c43-9d5f-4f23-b941-12bbd9fa9b74.png]]
 

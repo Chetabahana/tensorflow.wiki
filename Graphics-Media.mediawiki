@@ -168,6 +168,8 @@ Dari ulasan² sebelumnya '''pillow''' ini belum kita gunakan. Karena itu kita co
 
 [[https://user-images.githubusercontent.com/36441664/126429604-5c842c6f-4dc9-4d99-9bed-e0540d46b654.png]]
 
+Ternyata sudah terpasang. Jadi kita bisa langsung lanjut.
+
 ===Node===
 
 * [[Install nodejs and execute javascript in Jupyter Notebook Anaconda|https://pythonbaba.com/install-nodejs-and-execute-javascript-in-jupyter-notebook-anaconda]]

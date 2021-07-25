@@ -1229,7 +1229,7 @@ Tidak seperti ''[[Trend Analysis]]'' disini epoch nya berlangsung cukup lama, in
 
 Komputer saya Compute Capabilitynya 1.1, dia selesai dalam waktu kurang lebih satu (1) jam per epoch. Bila ingin iterasi yang lebih tinggi maka bisa sampai dua (2) jam lebih.
 
-[[2021-07-25 (5)](https://user-images.githubusercontent.com/36441664/126882501-7bec9b7f-3f30-4d69-9ca6-de69088d93aa.png]]
+[[https://user-images.githubusercontent.com/36441664/126882501-7bec9b7f-3f30-4d69-9ca6-de69088d93aa.png]]
 
 Bila kita gunakan VGA yang tinggi tentu akan lebih cepat lagi seperti yang ditunjukkan di halaman sumber dengan menggunakan Google Colab:
 

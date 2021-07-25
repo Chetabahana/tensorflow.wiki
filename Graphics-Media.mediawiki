@@ -1227,7 +1227,11 @@ Tidak seperti ''[[Trend Analysis]]'' disini epoch nya berlangsung cukup lama, in
 
 [[https://user-images.githubusercontent.com/36441664/126856480-504c1a09-c779-472a-84b8-07a7c19d5047.png]]
 
-Komputer saya Compute Capabilitynya 1.1, dia selesai dalam waktu kurang lebih satu (1) jam per epoch. Bila kita gunakan VGA yang tinggi tentu akan lebih cepat lagi.
+Komputer saya Compute Capabilitynya 1.1, dia selesai dalam waktu kurang lebih satu (1) jam per epoch. 
+
+[[https://user-images.githubusercontent.com/36441664/126898625-3f3e2cf0-4142-4b14-89f4-0c514ffb41de.gif]]
+
+Bila kita gunakan VGA yang tinggi tentu akan lebih cepat lagi seperti yang ditunjukkan di halaman sumber dengan menggunakan Google Colab:
 
 ====Updating====
 

@@ -1235,7 +1235,7 @@ Bila kita gunakan VGA yang tinggi tentu akan lebih cepat lagi seperti yang ditun
 
 [[https://user-images.githubusercontent.com/36441664/126898625-3f3e2cf0-4142-4b14-89f4-0c514ffb41de.gif]]
 
-Tak heran jika Google membutuhkan komputer super cepat dalam operasi epoch nya. Bisa jadi spek tertinggi disewakan di Google Cloud adalah sebenarnya bekas yang sudah jauh terbelakang.
+Tak heran jika Google membutuhkan komputer super cepat dalam operasi epoch nya. Bisa jadi spek tertinggi yang disewakan Google Cloud adalah sebenarnya bekas yang sudah jauh terbelakang.
 
 ====Updating====
 

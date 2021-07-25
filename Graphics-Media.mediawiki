@@ -83,7 +83,7 @@ Dalam proses yang pertama ini, kita ingin membagi datanya menjadi 3 bagian. yait
     │       └── tulip
 ```
 
-Berikut kode daribsang penulis:
+Berikut kode untuk babak awal dari sang penulis:
 
 [[<img src=https://user-images.githubusercontent.com/36441664/126069003-52afdbd5-3df8-4413-bc88-92f0f5b36e9a.jpeg>|https://gist.github.com/afif2100/fbb0c5a1f90997eb7b5f5d3964fedd0d#file-1-file-preparation-ipynb]]
 
@@ -128,7 +128,6 @@ Di beberpa bagian lain juga error.
 Untungnya di menunya kita bisa download halaman dengan kode python. Lumayan bisa kita pakai daripada ketik ulang.
 
 [[https://user-images.githubusercontent.com/36441664/126856329-2c64e6fb-41e6-4cb1-ad56-7ff2ccb8890e.png]]
-
 
 Beikut kita coba lagi di pycharm seperto contoh sebelumnya.
 

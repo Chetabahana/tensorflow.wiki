@@ -156,12 +156,19 @@ Beikut kita coba lagi di pycharm seperti yang dibahas contoh sebelumnya.
 
 * [[How to use PIL(Pillow Library) to upload images|https://www.nfaicompany.com/how-to-use-pilpillow-library-to-upload-images-for-flowers-recognition-machine-learning-model/]]
 
+Sebelum kita jalankan pycharm kita simak dahulu apa saja yang harus kita persiapkan.
+
 [[https://user-images.githubusercontent.com/36441664/126428105-451461b6-9216-40a2-9f9c-9dd166a0fa0d.png]]
+
+Dari ulasan² sebelumnya pillow ini belum kita gunakan. Karena itu kita coba install.
+
 [[https://user-images.githubusercontent.com/36441664/126429604-5c842c6f-4dc9-4d99-9bed-e0540d46b654.png]]
 
 ===Node===
 
 * [[Install nodejs and execute javascript in Jupyter Notebook Anaconda|https://pythonbaba.com/install-nodejs-and-execute-javascript-in-jupyter-notebook-anaconda]]
+
+Setelah semua siap kita masukan kode paling awal.
 
 ```py
 # extract melalui notebook jika diperlukan
@@ -198,12 +205,15 @@ dtype: int64
 print(df.head())
 ```
 
+Kode ini diambil daro babak ke-1 di halaman sang penulis:
+
 [[https://user-images.githubusercontent.com/36441664/126068007-5947e484-bad4-4987-b082-ae046c094250.png]]
+
+Walhasil di pycharm bisa jalan tanpa error:
+
 [[https://user-images.githubusercontent.com/36441664/126417002-99b54e80-87d8-4cde-966f-e6fd657e8ae0.png]]
 
-====Theory====
-
-* [[Python: Progress Bar with tqdm - YouTube|https://www.youtube.com/watch?v=qVHM3ly-Amg]]
+Berikutnya kita masukkan kode terusannya:
 
 ```py
 #load library untuk train test split
@@ -240,8 +250,15 @@ print('val size', len(df_te))
 print('test size', len(df_val))
 ```
 
+Kode ini diambil dari di halaman sang penulis  (Lihat: '''Train test split'''):
+
 [[https://user-images.githubusercontent.com/36441664/126418148-29dfd7fb-acd3-438c-a402-7ec301cf1de7.png]]
+
+Walhasil kode ini juga selamat, lolos tanpa error.
+
 [[https://user-images.githubusercontent.com/36441664/126419421-6dad303f-4e50-4969-b617-08758afe1932.png]]
+
+Lanjut kode berikutnya:
 
 ```py
 # melihat proporsi pada masing masing set apakah sudah ok atau masih ada yang ingin diubah
@@ -255,13 +272,20 @@ print('===================================================== \n')
 #cek sample datanya
 df_all.sample(3)
 ```
+
+Kode ini diambil dari halaman bagian ini:
+
 [[https://user-images.githubusercontent.com/36441664/126418262-a502a9ac-19a1-45fb-b856-982e8cece326.png]]
+
+Kode ini juga selamat tanpa error:
+
 [[https://user-images.githubusercontent.com/36441664/126419877-371fbd9e-2750-4827-8362-ad5746aafe85.png]]
 
-====Outline====
+====Theory====
 
-* [[Python ipywidgets 模块，HBox()|https://codingdict.com/sources/py/ipywidgets/20585.html]]
-* [[One line code solution for using the latest tqdm|https://www.kaggle.com/questions-and-answers/126888]]
+* [[Python: Progress Bar with tqdm - YouTube|https://www.youtube.com/watch?v=qVHM3ly-Amg]]
+
+Nah di kode ino baru masalahnya muncul:
 
 ```py
 # menghapus folder dataset jika diperlukan
@@ -295,19 +319,30 @@ for index, row in tq(df_all.iterrows()):
 HBox(children=(FloatProgress(value=1.0, bar_style='info', max=1.0), HTML(value='')))
 ```
 
+Kode ini letaknyandi bagian yang dibawah ini:
+
 [[https://user-images.githubusercontent.com/36441664/126422522-53a6aaf2-ba7a-4d81-ba4f-d689ad59867f.png]]
+
+Berikut penampakan dari errornya:
+
 [[https://user-images.githubusercontent.com/36441664/126422042-62daceae-5cc9-41f5-9bf5-329f7bbb7821.png]]
 
-==Konsep==
+====Outline====
 
-* [[No module named 'tqdm'|https://stackoverflow.com/questions/47529792/no-module-named-tqdm]]
-* [[Jupyter Notebooks not displaying progress bars|https://stackoverflow.com/questions/57343134/jupyter-notebooks-not-displaying-progress-bars]]
+* [[Python ipywidgets 模块，HBox()|https://codingdict.com/sources/py/ipywidgets/20585.html]]
+* [[One line code solution for using the latest tqdm|https://www.kaggle.com/questions-and-answers/126888]]
 
 [[https://user-images.githubusercontent.com/36441664/126423886-d2767813-1833-4ae2-9c22-4e626c69c4c5.png]]
 [[https://user-images.githubusercontent.com/36441664/126423879-1c361ca6-ae72-4fe5-b5cf-acd4764f5db7.png]]
 [[https://user-images.githubusercontent.com/36441664/126424672-4eb79e57-f61a-4315-93aa-319421a6084f.png]]
 [[https://user-images.githubusercontent.com/36441664/126425384-ed4457e9-eb09-45d0-b293-adbdfd2a0fab.png]]
 [[https://user-images.githubusercontent.com/36441664/126425661-4d5b42ae-3a1d-4670-abb2-bf00fd7a569a.png]]
+
+==Konsep==
+
+* [[No module named 'tqdm'|https://stackoverflow.com/questions/47529792/no-module-named-tqdm]]
+* [[Jupyter Notebooks not displaying progress bars|https://stackoverflow.com/questions/57343134/jupyter-notebooks-not-displaying-progress-bars]]
+
 [[https://user-images.githubusercontent.com/36441664/126426767-183b2228-bf5a-46c8-8056-13b27c64988b.png]]
 [[https://user-images.githubusercontent.com/36441664/126426692-2e28e0e4-85a6-4108-83e3-de4a730165af.png]]
 [[https://user-images.githubusercontent.com/36441664/126426687-0d13fa87-96cd-4af1-90b1-e6ad7654e370.png]]

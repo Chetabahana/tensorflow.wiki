@@ -436,7 +436,7 @@ Nah akhirnya ketemu. Jadi HBox sebenarnya dia ini bukan kode melainkan output da
 HBox(children=(FloatProgress(value=1.0, bar_style='info', max=1.0), HTML(value='')))</code> 
 ```
 
-Tak heran jika saya juga puyeng karena sang penulisnya tidak menjadikannya masalah. Saya maklum karena dia yang penting dapat output dari program yang dia buat.
+Tak heran jika dia ini samar karena sang penulisnya tidak menjadikannya masalah. Saya maklum karena dia yang penting dapat output dari program yang dia buat.
 
 [[<img src=https://user-images.githubusercontent.com/36441664/126883048-43e5279d-a385-465c-a7f9-8129113c5861.png>|https://medium.com/@hafizhan.aliady/membuat-klasifikasi-gambar-images-menggunakan-keras-tensorflow-tf-keras-dan-python-53f7ae953cea#ccaa]]
 
@@ -468,11 +468,20 @@ $ conda.bat activate tf250
 (tf250)$ conda deactivate
 $ exit
 ```
+
+Berikut penampakan di layar
+
 [[https://user-images.githubusercontent.com/36441664/126473888-af9db8cf-8d65-4a6b-be90-4a6fd329614a.png]]
+
+Kiata tunggu setiap perintah selesai diproses.
+
 [[https://user-images.githubusercontent.com/36441664/126477063-45949577-cb7b-458b-8bc0-aec28f5b5ac4.png]]
+
+Waktunya cukup lama kira² lebih satu (1) jam semuanya bisa terinstal
+
 [[https://user-images.githubusercontent.com/36441664/126616400-4088dcf9-46dc-4130-8439-af57a12d7d21.png]]
 
-Namun hasilnya masih juga error.
+Namun hasilnya masih juga error. Disini kita harus sabar.
 
 [[https://user-images.githubusercontent.com/36441664/126882937-61e3c760-4640-4f58-9599-1c7cb82921da.png]]
 
@@ -769,7 +778,6 @@ model.compile(optimizer='adam',
 
 
 model.summary()
-
 ```
 
 [[https://user-images.githubusercontent.com/36441664/126849813-2e18dce3-c0e3-4a3a-b4df-436285d7a984.png]]

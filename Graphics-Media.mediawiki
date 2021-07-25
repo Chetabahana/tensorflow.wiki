@@ -1227,7 +1227,7 @@ Tidak seperti ''[[Trend Analysis]]'' disini epoch nya berlangsung cukup lama, in
 
 [[https://user-images.githubusercontent.com/36441664/126899489-fb806333-d693-468a-8887-462551637903.png]]
 
-Komputer saya Compute Capabilitynya 1.1, dia selesai dalam waktu kurang lebih satu (1) jam per epoch. Bila ingin iterasi yang lebih tinggi maka bisa sampai dua (2) jam lebih.
+Komputer saya Compute Capabilitynya 1.1, dia selesai dalam waktu kurang lebih satu (1) jam per epoch. Bila ingin akurasi yang lebih tinggi maka bisa sampai dua (2) jam lebih.
 
 [[https://user-images.githubusercontent.com/36441664/126899010-45b22876-a3ac-432d-9e39-45aeaa8c63d5.png]]
 

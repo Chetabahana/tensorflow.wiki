@@ -1489,7 +1489,7 @@ Jika Ok maka hasilnya adalah seperti gambar di bawah. Variabel y merupakan nilai
 
 Namun kesimpulannya program secepat dan secanggih apapun semua itu hanya membantu. Yang jauh lebih penting adalah justru setelannya benar apa belum.
 
-Dan juga apa yang mau kita buat dengannya.
+Dan tentunya juga apa yang mau kita buat dengannya.
 
 
 Sekian.

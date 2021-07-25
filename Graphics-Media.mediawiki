@@ -14,21 +14,40 @@
 #Model Evaluation
 #Create Predict Function.
 
+Berikut halaman muka dari sang penulis:
+
 [[<img src=https://user-images.githubusercontent.com/36441664/125981482-16fb7f9a-30a8-47f5-b759-3f57d15af113.png>|https://medium.com/@hafizhan.aliady/membuat-klasifikasi-gambar-images-menggunakan-keras-tensorflow-tf-keras-dan-python-53f7ae953cea]]
+
+Kodenya bisa didownload di Github, bisa langsung klik gambar di bawah ini:
 
 [[<img src=https://user-images.githubusercontent.com/36441664/126069289-12f51f54-3bf2-439f-8974-ca53b2f2b169.png>|https://github.com/afif2100/image-clasifier-tf-keras]]
 
+Jika belum punya akun GitHub bisa download fike zip di tombol yang warna hijau.
+
 ===Pola===
 
+Jika sudah punya akun bisa kita fork, jadi kodenya masuk ke akun kita:
+
 [[<img src=https://user-images.githubusercontent.com/36441664/126069677-669cda30-64a8-4ff4-8ca5-beea4cd93f40.png>|https://github.com/chetabahana/image-clasifier-tf-keras]]
+
+Setelah itu bisa didownload pakai GitHub Dekstop.
+
 [[<img src=https://user-images.githubusercontent.com/36441664/126070060-d5a24fc7-5fbf-42cc-b5c0-926eb327ad2b.png>|https://desktop.github.com/]]
+
+Cara downloadnya seperti yang ditunjukkan pada gambar di bawah ini:
+
 [[https://user-images.githubusercontent.com/36441664/126069974-0b0e0451-02e4-4642-bf51-a3c10eb5e6b2.png]]
+
+Setelah didownload maka kita bebas mengedit dan upload balik ke akun kita tadi.
+
 [[https://user-images.githubusercontent.com/36441664/126242679-e5872fa0-7b2b-43e0-b51d-15fa01dec98d.png]]
 
 ====Basis====
 
 * [[Classify Flower Images Using Machine Learning & Python|https://randerson112358.medium.com/classify-flower-images-using-machine-learning-python-549c98173ca4]]
 * [[Flower Classification using Transfer Learning and CNN (Step-by-Step)|https://blog.jovian.ai/flower-classification-using-transfer-learning-and-cnn-step-by-step-e16c7966305e]]
+
+Untuk menjalanjan kode kita perlu download data berupa kunpulan gambar² bunga karena ini tidak ada di kodenya.
 
 ```
 └── flowers

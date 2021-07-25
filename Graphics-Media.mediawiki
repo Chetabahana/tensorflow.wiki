@@ -146,7 +146,7 @@ Di beberapa bagian lain juga error.
 
 [[https://user-images.githubusercontent.com/36441664/126643313-1df2bb68-e07e-42b9-a0a0-839e17f05a06.png]]
 
-Untungnya di menunya kita bisa download halaman dengan kode python. Lumayan bisa kita pakai daripada ketik ulang.
+Untungnya di menunya kita bisa download halaman dengan kode python. Lumayan bisa kita pakai daripada ketik ulang atau copas baris perbaris.
 
 [[https://user-images.githubusercontent.com/36441664/126856329-2c64e6fb-41e6-4cb1-ad56-7ff2ccb8890e.png]]
 

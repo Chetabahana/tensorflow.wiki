@@ -5,7 +5,9 @@ __TOC__
 
 * [[Membuat klasifikasi gambar(images), Menggunakan Keras-Tensorflow (tf.keras) di Python|https://medium.com/@hafizhan.aliady/membuat-klasifikasi-gambar-images-menggunakan-keras-tensorflow-tf-keras-dan-python-53f7ae953cea]]
 
-Kita akan gunakan kode cara membuat klasifikasi gambar(images) dengan Keras-Tensorflow (tf.keras) di Python. Berikut ini daftar tema tentang '''klasifikasi grafik''' menggunakan perangkat dari tensorflow yang saya salin dari ''[[sumber halaman|https://medium.com/@hafizhan.aliady/membuat-klasifikasi-gambar-images-menggunakan-keras-tensorflow-tf-keras-dan-python-53f7ae953cea]]'' sang penulis:<br><br>
+Kita akan gunakan kode cara membuat klasifikasi gambar(images) dengan Keras-Tensorflow (tf.keras) di Python.
+
+Berikut ini daftar tema tentang '''klasifikasi grafik''' menggunakan perangkat dari tensorflow yang saya salin dari ''[[sumber halaman|https://medium.com/@hafizhan.aliady/membuat-klasifikasi-gambar-images-menggunakan-keras-tensorflow-tf-keras-dan-python-53f7ae953cea]]'' sang penulis:<br><br>
 
 #Image classification, apa itu ?
 #Apa yang perlu disiapkan untuk membuat sebuah image classifier ?

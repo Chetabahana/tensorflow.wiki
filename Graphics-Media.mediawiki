@@ -1225,7 +1225,7 @@ Bisa keluar epochnya. Jadi walaupun ada warning soal [[Graphic MLIR Optimization
 
 Tidak seperti ''[[Trend Analysis]]'' disini epoch nya berlangsung cukup lama, ini karena yang diiterasi adalah kalkulasi grafik atau gambar jadi akan bergantung ke kecepatan VGA nya.
 
-[[https://user-images.githubusercontent.com/36441664/126856480-504c1a09-c779-472a-84b8-07a7c19d5047.png]]
+[[https://user-images.githubusercontent.com/36441664/126899489-fb806333-d693-468a-8887-462551637903.png]]
 
 Komputer saya Compute Capabilitynya 1.1, dia selesai dalam waktu kurang lebih satu (1) jam per epoch. Bila ingin iterasi yang lebih tinggi maka bisa sampai dua (2) jam lebih.
 
@@ -1235,7 +1235,7 @@ Bila kita gunakan VGA yang tinggi tentu akan lebih cepat lagi seperti yang ditun
 
 [[https://user-images.githubusercontent.com/36441664/126898625-3f3e2cf0-4142-4b14-89f4-0c514ffb41de.gif]]
 
-Tak heran jika Google membutuhkan komputer super cepat dalam operasinya. Bisa jadi spek tertinggi disewakan di Google Cloud adalah sebenarnya bekas yang sudah jauh terbelakang.
+Tak heran jika Google membutuhkan komputer super cepat dalam operasi epoch nya. Bisa jadi spek tertinggi disewakan di Google Cloud adalah sebenarnya bekas yang sudah jauh terbelakang.
 
 ====Updating====
 

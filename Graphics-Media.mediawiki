@@ -432,13 +432,13 @@ Jadi seperti itu kira² cara cari solusi. Jika beruntung kita bisa dapat solusi 
 
 ===Logics===
 
-Nah akhirnya ketemu. Jadi HBox sebenarnya dia ini bukan kode melainkan error output dari Google Colab.
+Nah akhirnya ketemu. Jadi HBox sebenarnya dia ini bukan kode melainkan output dari Google Colab yang harusnya berupa progress bar namun tidak berjalan dengan semestinya.
 
 ```py
 HBox(children=(FloatProgress(value=1.0, bar_style='info', max=1.0), HTML(value='')))</code> 
 ```
 
-Tak heran jika saya juga puyeng karena sang penulisnya tidak menjadikannya masalah. Saya maklum karena dia yang penting dapat output.
+Tak heran jika saya juga puyeng karena sang penulisnya tidak menjadikannya masalah. Saya maklum karena dia yang penting dapat output dari program yang dia buat.
 
 [[<img src=https://user-images.githubusercontent.com/36441664/126883048-43e5279d-a385-465c-a7f9-8129113c5861.png>|https://medium.com/@hafizhan.aliady/membuat-klasifikasi-gambar-images-menggunakan-keras-tensorflow-tf-keras-dan-python-53f7ae953cea#ccaa]]
 

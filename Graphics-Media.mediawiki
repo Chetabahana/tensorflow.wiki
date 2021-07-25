@@ -1388,13 +1388,7 @@ Namun ini ternyata berupa bug saja, jadi bisa kita abaikan.
 
 [[<img src=https://user-images.githubusercontent.com/36441664/126895793-6021167e-adba-4ee4-9d6a-0196747e3918.png>|https://www.gitmemory.com/issue/keras-team/autokeras/1557/836062532]]
 
-Berikutbya kita bahas babak ketiga atau terakhir.
-
-===Delivery===
-
-Model h5 itu alur algoritmanya sangat panjang. kita dapat lihat dengan membuka file '''model.png'''
-
-[[<img src=https://user-images.githubusercontent.com/36441664/126858509-fb223539-5960-4c0b-98d5-8033fa936cb9.png>|https://user-images.githubusercontent.com/36441664/126858509-fb223539-5960-4c0b-98d5-8033fa936cb9.png]]
+Model h5 itu alur algoritmanya sangat panjang. kita dapat lihat dengan klik file '''[[model.png|https://user-images.githubusercontent.com/36441664/126858509-fb223539-5960-4c0b-98d5-8033fa936cb9.png]]'''
 
 Model pertama merupakan model.h5yang tanpa optimizer dan model2.h5 adalah model dengan optimizer didalamnya.
 
@@ -1402,10 +1396,9 @@ Model pertama merupakan model.h5yang tanpa optimizer dan model2.h5 adalah model 
 
 [[https://user-images.githubusercontent.com/36441664/126858711-83038835-ecef-4d28-b2d5-99a1b6fef439.png]]
 
-====Branching====
+Berikutbya kita bahas babak ketiga atau terakhir.
 
-* [[ValueError: Unknown layer: FixedDropout|https://github.com/qubvel/efficientnet/issues/137]]
-* [[[KERAS] Error Valueerror: unknown activity function:Unknown layer:FixedDropout|https://www.programmersought.com/article/20188879218/]]
+===Delivery===
 
 Setelah melakukan proses training, selanjutnya adalah melakukan save pada model. Untuk kode lengkapnya saya salin seperti berikut ini:
 
@@ -1467,20 +1460,25 @@ Letak persis kodenya ada di bagian halaman ini:
 
 [[<img src=https://user-images.githubusercontent.com/36441664/126068377-0d6539a9-dada-4fc1-bb59-104fe6cd54dc.jpeg>|https://gist.github.com/afif2100/b34681b70ca171d69e8f5b9d0d8178be#file-3-predict-function-ipynb]]
 
-Nerikut ini cara untuk menjalankannya.
+Berikut ini cara untuk menjalankannya.
 
-====Manuscript====
+====Branching====
 
-* [[Registering the custom object|https://www.tensorflow.org/guide/keras/save_and_serialize#registering_the_custom_object]]
-* [[Build your First Image Classification Model in just 10 Minutes!|https://www.analyticsvidhya.com/blog/2019/01/build-image-classification-model-10-minutes/]]
+* [[ValueError: Unknown layer: FixedDropout|https://github.com/qubvel/efficientnet/issues/137]]
+* [[[KERAS] Error Valueerror: unknown activity function:Unknown layer:FixedDropout|https://www.programmersought.com/article/20188879218/]]
 
-Siaini kita akan melakukan prediksi terhadap sebuah gambar. Kita ambil contoh gambar berikut:
+Disini kita akan melakukan prediksi terhadap sebuah gambar. Kita ambil contoh gambar berikut:
 
 <br>[[https://user-images.githubusercontent.com/36441664/126858898-457a7a7a-9d55-45db-8a4d-7c86bc03d25e.jpg]]
 
 Gambar ini kita masukkan kedalam foldernya dan diber nama: '''contoh_prediksi.jpg'''
 
 [[https://user-images.githubusercontent.com/36441664/126879450-e74f6f9f-7e11-47bb-9f6b-7185a9749461.png]]
+
+====Manuscript====
+
+* [[Registering the custom object|https://www.tensorflow.org/guide/keras/save_and_serialize#registering_the_custom_object]]
+* [[Build your First Image Classification Model in just 10 Minutes!|https://www.analyticsvidhya.com/blog/2019/01/build-image-classification-model-10-minutes/]]
 
 Hasilnya ada dua (2) kemungkinan. Jika model.h5 nya bermasalah maka outputnya juga berantakan seperti ini:
 

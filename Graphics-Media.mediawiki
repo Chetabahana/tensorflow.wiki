@@ -339,7 +339,7 @@ Berikut penampakan dari errornya:
 
 [[https://user-images.githubusercontent.com/36441664/126422042-62daceae-5cc9-41f5-9bf5-329f7bbb7821.png]]
 
-Jadi ini masalahnya di [[tqdm|https://pypi.org/project/tqdm/]] salah satu modul dari python. Lucunya dia berasal dari bahasa Arab ''taqaddum'' yang artinya '''progress'''.
+Jadi ini masalahnya di [[tqdm|https://pypi.org/project/tqdm/]] salah satu modul dari python. Lucunya dia berasal dari bahasa Arab '''taqaddum''' yang artinya ''progress''.
 
 ====Outline====
 

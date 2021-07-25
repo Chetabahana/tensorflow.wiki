@@ -146,11 +146,13 @@ Di beberapa bagian lain juga error.
 
 [[https://user-images.githubusercontent.com/36441664/126643313-1df2bb68-e07e-42b9-a0a0-839e17f05a06.png]]
 
+Kalau saya sudah lemas lihat error macam begini. Minimal mestinya awal² gak error. Biasanya kalau di awal sudah error maka berikutnya tambah ribet lagi solusinya.
+
+[[https://user-images.githubusercontent.com/36441664/126856329-2c64e6fb-41e6-4cb1-ad56-7ff2ccb8890e.png]] 
+
 Untungnya di menunya kita bisa download halaman dengan kode python. Lumayan bisa kita pakai daripada ketik ulang atau copas baris perbaris.
 
-[[https://user-images.githubusercontent.com/36441664/126856329-2c64e6fb-41e6-4cb1-ad56-7ff2ccb8890e.png]]
-
-Beikut kita coba lagi di pycharm seperti yang dibahas contoh sebelumnya.
+Jadi kita balik lagi di '''pycharm''' sebgai pilihan terakhir.
 
 ====Profile====
 
@@ -205,7 +207,7 @@ dtype: int64
 print(df.head())
 ```
 
-Kode ini diambil dariyang paling awal (Lihat di bagian di bawah ini):
+Kode ini diambil dari yang paling awal (Lihat di bagian di bawah ini):
 
 [[https://user-images.githubusercontent.com/36441664/126068007-5947e484-bad4-4987-b082-ae046c094250.png]]
 

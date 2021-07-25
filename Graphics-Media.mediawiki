@@ -1231,7 +1231,7 @@ Komputer saya Compute Capabilitynya 1.1, dia selesai dalam waktu kurang lebih sa
 
 [[https://user-images.githubusercontent.com/36441664/126899010-45b22876-a3ac-432d-9e39-45aeaa8c63d5.png]]
 
-Bila kita gunakan VGA yang tinggi tentu akan lebih cepat lagi seperti yang ditunjukkan di halaman sumber dengan menggunakan Google Colab:
+Bila kita gunakan spek yang tinggi tentu akan lebih cepat lagi seperti yang ditunjukkan di halaman sumber dengan menggunakan Google Colab:
 
 [[https://user-images.githubusercontent.com/36441664/126898625-3f3e2cf0-4142-4b14-89f4-0c514ffb41de.gif]]
 

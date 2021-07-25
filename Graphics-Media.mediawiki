@@ -1188,7 +1188,7 @@ Berikutbya kita bahas babak ketiga atau terakhir.
 
 ====Updating====
 
-[[https://user-images.githubusercontent.com/36441664/126858509-fb223539-5960-4c0b-98d5-8033fa936cb9.png]]
+[[<img src=https://user-images.githubusercontent.com/36441664/126858509-fb223539-5960-4c0b-98d5-8033fa936cb9.png>|https://user-images.githubusercontent.com/36441664/126858509-fb223539-5960-4c0b-98d5-8033fa936cb9.png]]
 
 ===Delivery===
 

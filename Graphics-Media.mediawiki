@@ -158,9 +158,9 @@ Beikut kita coba lagi di pycharm seperti yang dibahas contoh sebelumnya.
 
 Sebelum kita jalankan pycharm kita simak dahulu apa saja yang harus kita persiapkan.
 
-[[https://user-images.githubusercontent.com/36441664/126428105-451461b6-9216-40a2-9f9c-9dd166a0fa0d.png]]
+<br>[[https://user-images.githubusercontent.com/36441664/126428105-451461b6-9216-40a2-9f9c-9dd166a0fa0d.png]]
 
-Dari ulasan² sebelumnya pillow ini belum kita gunakan. Karena itu kita coba install.
+Dari ulasan² sebelumnya '''pillow''' ini belum kita gunakan. Karena itu kita coba install.
 
 [[https://user-images.githubusercontent.com/36441664/126429604-5c842c6f-4dc9-4d99-9bed-e0540d46b654.png]]
 
@@ -205,7 +205,7 @@ dtype: int64
 print(df.head())
 ```
 
-Kode ini diambil daro babak ke-1 di halaman sang penulis:
+Kode ini diambil dariyang paling awal (Lihat di bagian di bawah ini):
 
 [[https://user-images.githubusercontent.com/36441664/126068007-5947e484-bad4-4987-b082-ae046c094250.png]]
 
@@ -281,11 +281,13 @@ Kode ini juga selamat tanpa error:
 
 [[https://user-images.githubusercontent.com/36441664/126419877-371fbd9e-2750-4827-8362-ad5746aafe85.png]]
 
+Nah di kode berikutnya baru masalah kita muncul.
+
 ====Theory====
 
-* [[Python: Progress Bar with tqdm - YouTube|https://www.youtube.com/watch?v=qVHM3ly-Amg]]
+* [[Python: Progress Bar with tqdm - YouTube|https://www.youtube.com/watch?v=qVHM3ly]]
 
-Nah di kode ino baru masalahnya muncul:
+Berikut kode yang saya maksud:
 
 ```py
 # menghapus folder dataset jika diperlukan
@@ -319,7 +321,7 @@ for index, row in tq(df_all.iterrows()):
 HBox(children=(FloatProgress(value=1.0, bar_style='info', max=1.0), HTML(value='')))
 ```
 
-Kode ini letaknyandi bagian yang dibawah ini:
+Kode ini letaknya di bagian ini:
 
 [[https://user-images.githubusercontent.com/36441664/126422522-53a6aaf2-ba7a-4d81-ba4f-d689ad59867f.png]]
 

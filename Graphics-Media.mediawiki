@@ -1237,15 +1237,27 @@ Grafik ini kita skrinshot kemudian kita tutup. Maka akan muncul grafik berikutny
 Setelah grafiknya kita tutup maka python akan menyimpan '''model.h5'''
 
 [[https://user-images.githubusercontent.com/36441664/126858008-146c9a24-58bb-43e4-8458-b38f5bab8b73.png]]
-[[https://user-images.githubusercontent.com/36441664/126858711-83038835-ecef-4d28-b2d5-99a1b6fef439.png]]
-
-Model pertama merupakan model.h5yang tanpa optimizer dan model2.h5 adalah model dengan optimizer didalamnya. 
-
 ===Delivery===
 
 Dan itu hasilnya sangat panjang. kita dapat membuka filenya dengan nama file '''model.png'''
 
 [[<img src=https://user-images.githubusercontent.com/36441664/126858509-fb223539-5960-4c0b-98d5-8033fa936cb9.png>|https://user-images.githubusercontent.com/36441664/126858509-fb223539-5960-4c0b-98d5-8033fa936cb9.png]]
+
+Model pertama merupakan model.h5yang tanpa optimizer dan model2.h5 adalah model dengan optimizer didalamnya.
+
+[[https://user-images.githubusercontent.com/36441664/126858711-83038835-ecef-4d28-b2d5-99a1b6fef439.png]]
+
+Pdda proses ini muncul pesan warning seperti berikut:
+
+```py
+Saving Model At model\medium_project\model.h5...
+C:\Users\Chetabahana\AppData\Local\Packages\anaconda3\envs\tf250\lib\site-packages\tensorflow\python\keras\utils\generic_utils.py:494: CustomMaskWarning: Custom mask layers require a config and must override get_config. When loading, the custom mask layer must be passed to the custom_objects argument.
+  warnings.warn('Custom mask layers require a config and must override '
+```
+
+Namun ini ternyata berupa bug saja, jadi bisa kita abaikan.
+
+[[<img src=https://user-images.githubusercontent.com/36441664/126895793-6021167e-adba-4ee4-9d6a-0196747e3918.png>|https://www.gitmemory.com/issue/keras-team/autokeras/1557/836062532]]
 
 Berikutbya kita bahas babak ketiga atau terakhir.
 

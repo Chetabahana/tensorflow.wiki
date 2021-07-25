@@ -1,4 +1,4 @@
-Pada sesi ini kita akan bahas tentang peran tensorflow dalam lingkup '''Graphics Media'''. Disini kita batasi sampai cara menjankan kodenya saja. Detil dari algoritmanya akan dibahas tersendiri di bagian lain.
+Pada sesi ini kita akan bahas tensorflow dalam lingkup '''Graphics Media'''. Kita batasi sampai cara menjankan kodenya saja. Detil dari algoritmanya akan dibahas tersendiri di bagian lain.
 
 __TOC__
 
@@ -1212,9 +1212,11 @@ print('Accuracy on test data: {:.4f} \nLoss on test data: {:.4f}'.format(acc,los
 
 ====Package====
 
+Disini sekali lagi conda menjadi penyelamat. 
+
 [[https://user-images.githubusercontent.com/36441664/126854966-7cc09154-8008-4f37-8acc-0263ac05a53e.png]]
 
-Disini sekali lagi conda menjadi penyelamat. Bisa keluar epochnya. Jadi walaupun ada warning soal [[Graphic MLIR Optimization|https://stackoverflow.com/questions/63886762/tensorflow-none-of-the-mlir-optimization-passes-are-enabled-registered-1]] tapi minimal kita tahu setelan python nya sudah benar.
+Bisa keluar epochnya. Jadi walaupun ada warning soal [[Graphic MLIR Optimization|https://stackoverflow.com/questions/63886762/tensorflow-none-of-the-mlir-optimization-passes-are-enabled-registered-1]] tapi minimal kita tahu setelan python nya sudah benar.
 
 [[https://user-images.githubusercontent.com/36441664/126856636-cfc58c43-9d5f-4f23-b941-12bbd9fa9b74.png]]
 

@@ -1344,7 +1344,7 @@ print( labels[np.argmax(y)], np.max(y) )
 
 Selanjutnya adalah melakukan prediksi terhadap sebuah gambar. Kita ambil contoh gambar berikut:
 
-[[https://user-images.githubusercontent.com/36441664/126858898-457a7a7a-9d55-45db-8a4d-7c86bc03d25e.jpg]]
+<br>[[https://user-images.githubusercontent.com/36441664/126858898-457a7a7a-9d55-45db-8a4d-7c86bc03d25e.jpg]]
 
 Gambar ini kita masukkan kedalam foldernya dan diber nama: '''contoh_prediksi.jpg'''
 
@@ -1358,7 +1358,7 @@ Jika Ok maka hasilnya adalah seperti gambar di bawah. Variabel y merupakan nilai
 
 [[https://user-images.githubusercontent.com/36441664/126879453-580deb87-0bb7-4c82-8c88-b2a40c88fef1.png]]
 
-Kemudian kita mencari nilai ter-besarnya, yaitu pada kolom ke 4 yang merupakan kelas tulip berdasarkan label yang sudah di definisikan di atas. dan dengan nilai probabilitas ~0.98-.
+Namun kesimpulannya program secepat dan secanggih apapun semua itu hanya membantu. Yang jauh lebih penting adalah justru setelannya.
 
 
 Sekian.

@@ -2,7 +2,7 @@
 
 * [[Membuat klasifikasi gambar(images), Menggunakan Keras-Tensorflow (tf.keras) di Python|https://medium.com/@hafizhan.aliady/membuat-klasifikasi-gambar-images-menggunakan-keras-tensorflow-tf-keras-dan-python-53f7ae953cea]]
 
-Berikut ini daftar tema tentang klasifikasi grafik menggunakan perangkat dari tensorflow yang saya salin dari sumber halaman sang penulis:<br><br>
+Berikut ini daftar tema tentang '''klasifikasi grafik''' menggunakan perangkat dari tensorflow yang saya salin dari sumber halaman sang penulis:<br><br>
 
 #Image classification, apa itu ?
 #Apa yang perlu disiapkan untuk membuat sebuah image classifier ?
@@ -32,7 +32,7 @@ Jika sudah punya akun bisa kita fork, jadi kodenya masuk ke akun kita:
 
 [[<img src=https://user-images.githubusercontent.com/36441664/126069677-669cda30-64a8-4ff4-8ca5-beea4cd93f40.png>|https://github.com/chetabahana/image-clasifier-tf-keras]]
 
-Setelah itu bisa didownload pakai GitHub Dekstop.
+Setelah itu bisa didownload pakai '''GitHub Dekstop'''.
 
 [[<img src=https://user-images.githubusercontent.com/36441664/126070060-d5a24fc7-5fbf-42cc-b5c0-926eb327ad2b.png>|https://desktop.github.com/]]
 
@@ -66,7 +66,7 @@ Untuk menjalanjan kode kita perlu download data berupa kunpulan gambar² bunga k
         └── tulip
 ```
 
-Disini kita perlu download datanya di Kaggle (klik gambar di bawah):
+Disini kita perlu download datanya di '''Kaggle''' (klik gambar di bawah):
 
 <br>[[<img src=https://user-images.githubusercontent.com/36441664/126306542-b28210c4-555d-4f95-a771-f344b2dc8820.png>|https://www.kaggle.com/alxmamaev/flowers-recognition/data]]
 

@@ -1180,7 +1180,7 @@ Grafik ini kita skrinshot kemudian kita tutup. Maka akan muncul grafik berikutny
 
 [[https://user-images.githubusercontent.com/36441664/126857860-ec7f55e6-93f9-445c-8479-863d6a6c8940.png]]
 
-Setelah grafiknya kita tutup maka python akan menyimpan model.
+Setelah grafiknya kita tutup maka python akan menyimpan '''model.h5'''
 
 [[https://user-images.githubusercontent.com/36441664/126858008-146c9a24-58bb-43e4-8458-b38f5bab8b73.png]]
 
@@ -1188,15 +1188,21 @@ Berikutbya kita bahas babak ketiga atau terakhir.
 
 ====Updating====
 
+Dan itu hasilnya sangat panjang. kita dapat membuka filenya dengan nama file '''model.png'''
+
 [[<img src=https://user-images.githubusercontent.com/36441664/126858509-fb223539-5960-4c0b-98d5-8033fa936cb9.png>|https://user-images.githubusercontent.com/36441664/126858509-fb223539-5960-4c0b-98d5-8033fa936cb9.png]]
 
 ===Delivery===
+
+Model pertama merupakan model.h5yang tanpa optimizer dan model2.h5 adalah model dengan optimizer didalamnya. 
 
 [[https://user-images.githubusercontent.com/36441664/126858711-83038835-ecef-4d28-b2d5-99a1b6fef439.png]]
 
 ====Branching====
 
 * [[Build your First Image Classification Model in just 10 Minutes!|https://www.analyticsvidhya.com/blog/2019/01/build-image-classification-model-10-minutes/]]
+
+Setelah melakukan proses training, selanjutnya adalah melakukan save pada model. Untuk kode lengkapnya saya salin seperti berikut ini:
 
 ```py
 # Defiine params and lib

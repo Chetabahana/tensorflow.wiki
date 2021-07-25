@@ -1247,21 +1247,9 @@ Grafik ini kita skrinshot jika perlu, kemudian kita tutup. Maka akan muncul graf
 
 [[https://user-images.githubusercontent.com/36441664/126857860-ec7f55e6-93f9-445c-8479-863d6a6c8940.png]]
 
-Setelah grafiknya kita tutup maka python akan menyimpan '''model.h5'''
+Setelah grafiknya kita tutup maka python akan menyimpan '''model.h5'''. Model h5 ini adalah kuncinya. Dia ini yang jadi penentu hasil di babak selanjutnya. Jika speknya lelet spt komputer saya maka kualitas h5 nya juga ala kadarnya.
 
 [[https://user-images.githubusercontent.com/36441664/126858008-146c9a24-58bb-43e4-8458-b38f5bab8b73.png]]
-
-Model h5 ini adalah kuncinya. Jika speknya lelet spt komputer saya maka kualitas h5 nya juga ala kadarnya.
-
-===Delivery===
-
-Dan itu hasilnya sangat panjang. kita dapat membuka filenya dengan nama file '''model.png'''
-
-[[<img src=https://user-images.githubusercontent.com/36441664/126858509-fb223539-5960-4c0b-98d5-8033fa936cb9.png>|https://user-images.githubusercontent.com/36441664/126858509-fb223539-5960-4c0b-98d5-8033fa936cb9.png]]
-
-Model pertama merupakan model.h5yang tanpa optimizer dan model2.h5 adalah model dengan optimizer didalamnya.
-
-[[https://user-images.githubusercontent.com/36441664/126858711-83038835-ecef-4d28-b2d5-99a1b6fef439.png]]
 
 Pdda proses ini muncul pesan warning seperti berikut:
 
@@ -1277,7 +1265,18 @@ Namun ini ternyata berupa bug saja, jadi bisa kita abaikan.
 
 Berikutbya kita bahas babak ketiga atau terakhir.
 
+===Delivery===
+
+Model h5 itu alur algoritmanya sangat panjang. kita dapat lihat dengan membuka file '''model.png'''
+
+[[<img src=https://user-images.githubusercontent.com/36441664/126858509-fb223539-5960-4c0b-98d5-8033fa936cb9.png>|https://user-images.githubusercontent.com/36441664/126858509-fb223539-5960-4c0b-98d5-8033fa936cb9.png]]
+
+Model pertama merupakan model.h5yang tanpa optimizer dan model2.h5 adalah model dengan optimizer didalamnya.
+
+[[https://user-images.githubusercontent.com/36441664/126858711-83038835-ecef-4d28-b2d5-99a1b6fef439.png]]
+
 ====Branching====
+
 * [[ValueError: Unknown layer: FixedDropout|https://github.com/qubvel/efficientnet/issues/137]]
 * [[[KERAS] Error Valueerror: unknown activity function:Unknown layer:FixedDropout|https://www.programmersought.com/article/20188879218/]]
 

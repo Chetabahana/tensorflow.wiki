@@ -938,6 +938,7 @@ $ exit
 ===Template===
 
 * [[You must install pydot and graphviz for `pydotprint` to work|https://stackoverflow.com/questions/47605558/importerror-failed-to-import-pydot-you-must-install-pydot-and-graphviz-for-py]]
+* [[Layers with arguments in `__init__` must override `get_config`|https://stackoverflow.com/questions/58678836/notimplementederror-layers-with-arguments-in-init-must-override-get-conf]]
 
 Berdasarkan pencaharian online maka dua (baris) cmd ini bisa jadi solusi:
 

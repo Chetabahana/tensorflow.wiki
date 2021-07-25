@@ -348,7 +348,7 @@ Jadi ini masalahnya di [[tqdm|https://pypi.org/project/tqdm/]] salah satu modul 
 
 Dari pesan errornya ternyata modul tqdm ini belum ada terpasang.
 
-[[https://user-images.githubusercontent.com/36441664/126423886-d2767813-1833-4ae2-9c22-4e626c69c4c5.png]]
+<br>[[https://user-images.githubusercontent.com/36441664/126423886-d2767813-1833-4ae2-9c22-4e626c69c4c5.png]]
 
 Maka kita pasang di pycharm nya:
 
@@ -375,7 +375,7 @@ Jadi masalahnya ternyata gak simpel. Kita akan bahas lebih detil. Berikut saya c
 
 Cara termudah tentu kita cari di Google. kita bisa langsung klik kanan kalimat errornya terus pilih ''Search with Google'':
 
-[[https://user-images.githubusercontent.com/36441664/126426767-183b2228-bf5a-46c8-8056-13b27c64988b.png]]
+<br>[[https://user-images.githubusercontent.com/36441664/126426767-183b2228-bf5a-46c8-8056-13b27c64988b.png]]
 
 Kita cari halaman yang ada kalimat paling mirip dengan kalimat errornya:
 
@@ -401,7 +401,7 @@ FileNotFoundError: [Errno 2] No such file or directory: 'dataset/train\\daisy\\d
 Process finished with exit code 1
 ```
 
-Kelihatannya disini errornya lain lagi. Kali ini menyinggung si daisy.
+Kelihatannya disini errornya lain lagi. Kali ini menyinggung si '''daisy'''.
 
 [[https://user-images.githubusercontent.com/36441664/126433560-5ef6da96-8561-402e-ab84-f7ceda1a1553.png]]
 
@@ -413,7 +413,7 @@ Nah disini ketahuan salahnya dimana, ini sudah tinggal pengalaman yang membantu:
 
 [[https://user-images.githubusercontent.com/36441664/126880918-a2ac5c48-d4d5-4996-8d3e-b39aecb3c761.png]]
 
-Setelah soal daisy muncul lagi error lain. Kali ino soal '''HBox'''.
+Setelah soal daisy muncul lagi error lain. Kali ini soal '''HBox'''.
 
 [[https://user-images.githubusercontent.com/36441664/126438208-773d62b9-8417-44ad-858e-854b5d882cfd.png]]
 
@@ -436,7 +436,7 @@ Nah akhirnya ketemu. Jadi HBox sebenarnya dia ini bukan kode melainkan output da
 HBox(children=(FloatProgress(value=1.0, bar_style='info', max=1.0), HTML(value='')))</code> 
 ```
 
-Tak heran jika dia ini samar karena sang penulisnya tidak menjadikannya masalah. Saya maklum karena dia yang penting dapat output dari program yang dia buat.
+Pantas saja jika dia ini samar karena sang penulisnya tidak menjadikannya masalah. Saya maklum karena dia yang penting dapat output dari program yang dia buat.
 
 [[<img src=https://user-images.githubusercontent.com/36441664/126883048-43e5279d-a385-465c-a7f9-8129113c5861.png>|https://medium.com/@hafizhan.aliady/membuat-klasifikasi-gambar-images-menggunakan-keras-tensorflow-tf-keras-dan-python-53f7ae953cea#ccaa]]
 
@@ -444,7 +444,7 @@ Jika kode ini dihilangkan maka pesan errornya hilang namun hasilnya janggal..
 
 [[https://user-images.githubusercontent.com/36441664/126658038-1e463077-e748-4291-bd3d-af5d2e772ef0.png]]
 
-Dan ternyata memang masalah ini sulit dipecahkan. Berikut kita bantu carikan solusinya.
+Dan ternyata memang masalah ini sulit dipecahkan. Susahnya cari solusi progress bar ini karena memang orang lain juga seperti penulis ini. Membiarkannya seperti itu.
 
 ====Umum====
 

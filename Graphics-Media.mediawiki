@@ -1264,7 +1264,7 @@ Namun ini ternyata berupa bug saja, jadi bisa kita abaikan.
 Berikutbya kita bahas babak ketiga atau terakhir.
 
 ====Branching====
-
+* [[ValueError: Unknown layer: FixedDropout|https://github.com/qubvel/efficientnet/issues/137]]
 * [[[KERAS] Error Valueerror: unknown activity function:Unknown layer:FixedDropout|https://www.programmersought.com/article/20188879218/]]
 
 Setelah melakukan proses training, selanjutnya adalah melakukan save pada model. Untuk kode lengkapnya saya salin seperti berikut ini:

@@ -121,7 +121,7 @@ Ternyata di awal sudah error juga.
 
 [[https://user-images.githubusercontent.com/36441664/126643327-22484de2-cc71-4bca-8736-f489333be6ac.png]]
 
-Di beberpa bagian lain juga error.
+Di beberapa bagian lain juga error.
 
 [[https://user-images.githubusercontent.com/36441664/126643313-1df2bb68-e07e-42b9-a0a0-839e17f05a06.png]]
 
@@ -129,7 +129,7 @@ Untungnya di menunya kita bisa download halaman dengan kode python. Lumayan bisa
 
 [[https://user-images.githubusercontent.com/36441664/126856329-2c64e6fb-41e6-4cb1-ad56-7ff2ccb8890e.png]]
 
-Beikut kita coba lagi di pycharm seperto contoh sebelumnya.
+Beikut kita coba lagi di pycharm seperti yang dibahas contoh sebelumnya.
 
 ====Profile====
 

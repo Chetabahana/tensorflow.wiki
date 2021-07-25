@@ -2,6 +2,8 @@
 
 * [[Membuat klasifikasi gambar(images), Menggunakan Keras-Tensorflow (tf.keras) di Python|https://medium.com/@hafizhan.aliady/membuat-klasifikasi-gambar-images-menggunakan-keras-tensorflow-tf-keras-dan-python-53f7ae953cea]]
 
+Berikut ini daftar tema tentang klasifikasi grafik dari halaman sang penulis:
+
 #Image classification, apa itu ?
 #Apa yang perlu disiapkan untuk membuat sebuah image classifier ?
 #Mempersiapkan dataset
@@ -14,9 +16,9 @@
 #Model Evaluation
 #Create Predict Function.
 
-Berikut halaman muka dari sang penulis:
+Dibawah ini gambar skrinshot halaman muka dari sang penulis:
 
-[[<img src=https://user-images.githubusercontent.com/36441664/125981482-16fb7f9a-30a8-47f5-b759-3f57d15af113.png>|https://medium.com/@hafizhan.aliady/membuat-klasifikasi-gambar-images-menggunakan-keras-tensorflow-tf-keras-dan-python-53f7ae953cea]]
+<br>[[<img src=https://user-images.githubusercontent.com/36441664/125981482-16fb7f9a-30a8-47f5-b759-3f57d15af113.png>|https://medium.com/@hafizhan.aliady/membuat-klasifikasi-gambar-images-menggunakan-keras-tensorflow-tf-keras-dan-python-53f7ae953cea]]
 
 Kodenya bisa didownload di Github, bisa langsung klik gambar di bawah ini:
 

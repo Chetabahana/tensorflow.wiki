@@ -66,9 +66,9 @@ Untuk menjalanjan kode kita perlu download data berupa kunpulan gambar² bunga k
         └── tulip
 ```
 
-Disini kita perlu download datanya di Kaggle.
+Disini kita perlu download datanya di Kaggle (klik gambar di bawah):
 
-[[<img src=https://user-images.githubusercontent.com/36441664/126306542-b28210c4-555d-4f95-a771-f344b2dc8820.png>|https://www.kaggle.com/alxmamaev/flowers-recognition/data]]
+<br>[[<img src=https://user-images.githubusercontent.com/36441664/126306542-b28210c4-555d-4f95-a771-f344b2dc8820.png>|https://www.kaggle.com/alxmamaev/flowers-recognition/data]]
 
 Disini kita perlu daftar akun.
 

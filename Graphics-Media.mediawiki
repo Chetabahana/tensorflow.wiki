@@ -1,4 +1,4 @@
-Pada sesi ini kita akan bahas tensorflow dalam lingkup '''Graphics Media'''. Kita batasi sampai cara menjankan kodenya saja. Detil dari algoritmanya akan dibahas tersendiri di bagian lain.
+Pada sesi ini kita akan bahas tensorflow dalam lingkup '''Graphics Media'''. Kita batasi sampai cara menjalankan kodenya saja. Detil dari algoritmanya akan dibahas tersendiri di bagian lain.
 
 __TOC__
 

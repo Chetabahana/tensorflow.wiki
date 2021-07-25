@@ -1471,6 +1471,7 @@ Nerikut ini cara untuk menjalankannya.
 
 ====Manuscript====
 
+* [[Registering the custom object|https://www.tensorflow.org/guide/keras/save_and_serialize#registering_the_custom_object]]
 * [[Build your First Image Classification Model in just 10 Minutes!|https://www.analyticsvidhya.com/blog/2019/01/build-image-classification-model-10-minutes/]]
 
 Siaini kita akan melakukan prediksi terhadap sebuah gambar. Kita ambil contoh gambar berikut:

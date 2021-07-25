@@ -1238,6 +1238,7 @@ Grafik ini kita skrinshot kemudian kita tutup. Maka akan muncul grafik berikutny
 Setelah grafiknya kita tutup maka python akan menyimpan '''model.h5'''
 
 [[https://user-images.githubusercontent.com/36441664/126858008-146c9a24-58bb-43e4-8458-b38f5bab8b73.png]]
+
 ===Delivery===
 
 Dan itu hasilnya sangat panjang. kita dapat membuka filenya dengan nama file '''model.png'''
@@ -1264,7 +1265,7 @@ Berikutbya kita bahas babak ketiga atau terakhir.
 
 ====Branching====
 
-* [[Build your First Image Classification Model in just 10 Minutes!|https://www.analyticsvidhya.com/blog/2019/01/build-image-classification-model-10-minutes/]]
+* [[[KERAS] Error Valueerror: unknown activity function:Unknown layer:FixedDropout|https://www.programmersought.com/article/20188879218/]]
 
 Setelah melakukan proses training, selanjutnya adalah melakukan save pada model. Untuk kode lengkapnya saya salin seperti berikut ini:
 
@@ -1326,6 +1327,7 @@ print( labels[np.argmax(y)], np.max(y) )
 [[<img src=https://user-images.githubusercontent.com/36441664/126068377-0d6539a9-dada-4fc1-bb59-104fe6cd54dc.jpeg>|https://gist.github.com/afif2100/b34681b70ca171d69e8f5b9d0d8178be#file-3-predict-function-ipynb]]
 
 ====Manuscript====
+* [[Build your First Image Classification Model in just 10 Minutes!|https://www.analyticsvidhya.com/blog/2019/01/build-image-classification-model-10-minutes/]]
 
 Selanjutnya adalah melakukan prediksi terhadap sebuah gambar. Kita ambil contoh gambar berikut:
 

@@ -1212,6 +1212,7 @@ print('Accuracy on test data: {:.4f} \nLoss on test data: {:.4f}'.format(acc,los
 ```
 
 ====Package====
+* [[Image classification via fine-tuning with EfficientNet|https://colab.research.google.com/github/keras-team/keras-io/blob/master/examples/vision/ipynb/image_classification_efficientnet_fine_tuning.ipynb#scrollTo=-jrObaiihPxN]]
 
 Disini sekali lagi conda menjadi penyelamat. 
 

@@ -1213,6 +1213,7 @@ print('Accuracy on test data: {:.4f} \nLoss on test data: {:.4f}'.format(acc,los
 
 ====Package====
 * [[Image classification via fine-tuning with EfficientNet|https://colab.research.google.com/github/keras-team/keras-io/blob/master/examples/vision/ipynb/image_classification_efficientnet_fine_tuning.ipynb#scrollTo=-jrObaiihPxN]]
+* [[None of the MLIR optimization passes are enabled|https://flutterq.com/tensorflow-none-of-the-mlir-optimization-passes-are-enabled-registered-1/]]
 
 Disini sekali lagi conda menjadi penyelamat. 
 

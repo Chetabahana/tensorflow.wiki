@@ -1487,7 +1487,9 @@ Jika Ok maka hasilnya adalah seperti gambar di bawah. Variabel y merupakan nilai
 
 [[https://user-images.githubusercontent.com/36441664/126879453-580deb87-0bb7-4c82-8c88-b2a40c88fef1.png]]
 
-Namun kesimpulannya program secepat dan secanggih apapun semua itu hanya membantu. Yang jauh lebih penting adalah justru setelannya benar apa belum dan juga apa yang mau kita buat dengannya.
+Namun kesimpulannya program secepat dan secanggih apapun semua itu hanya membantu. Yang jauh lebih penting adalah justru setelannya benar apa belum.
+
+Dan juga apa yang mau kita buat dengannya.
 
 
 Sekian.

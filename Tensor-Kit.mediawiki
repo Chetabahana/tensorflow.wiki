@@ -100,9 +100,13 @@ pids
 .ipython/
 .jupyter/
 .spyder-py3/
-
 ```
+
+Skema dari akun Windows ini identik dengan '''/home/user''' pada sist Linux. Kita akan membuatnya saling berinteraksi.
+
 [[<img src=https://user-images.githubusercontent.com/36441664/122887398-0ee85280-d36b-11eb-9044-fc660ad90fdb.png>|https://www.minitool.com/news/fix-windows-10-quick-access-not-working.html]]
+
+Sekarang ini Windows dan Linix terintegrasi via WSL sehingga kita tak perlu lagi dual boot. 
 
 ===Form===
 

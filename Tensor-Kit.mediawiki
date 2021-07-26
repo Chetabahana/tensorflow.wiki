@@ -172,7 +172,9 @@ Yang jadi pertanyaan adalah mengapa Google mau²nya bikin aplikasi tentang jarin
 
 [[<img width=600 src=https://user-images.githubusercontent.com/36441664/127009059-bec28c1b-6f93-4588-a5fd-9c7aa6f06fc4.png>|https://en.wikipedia.org/wiki/Artificial_neural_network]]
 
-Dengan demikian '''kit''' disini adalah algoritma atau buah hasil suatu pemikiran yang akan kita jadikan jaringan di dalam satu atau banyak images. 
+Dengan demikian '''kit''' disini adalah algoritma atau buah hasil suatu pembelajaran (learning) yang akan kita jadikan jaringan di dalam satu atau banyak images. 
+
+[[https://upload.wikimedia.org/wikipedia/commons/2/23/Fig-y_Part_of_ML_as_subfield_of_AI_or_AI_as_subfield_of_ML.jpg]]
 
 Dalam projek ini kita ambil ISO Image dari Windows Setup yang sekarang ini dapat di download secara gratis.
 

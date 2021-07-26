@@ -17,7 +17,7 @@ Baik Windows maupun GitHub interface ini lebih dikenal dengan istilah ''Dekstop'
 
 [[https://user-images.githubusercontent.com/36441664/122398822-746fc400-cfa4-11eb-853d-5a1a66f1d92e.png]]
 
-Untuk projek ini sendiri interface nya ada pada bagian Mapping di ''[[Side Bar|https://docs.github.com/en/communities/documenting-your-project-with-wikis/creating-a-footer-or-sidebar-for-your-wiki#creating-a-sidebar]]''. Bika Anda mobile ada di bawah halaman yang Anda baca sedangkan jika pakai pc di sebelah kanan atas.
+Untuk projek ini sendiri interface nya ada di ''[[Side Bar|https://docs.github.com/en/communities/documenting-your-project-with-wikis/creating-a-footer-or-sidebar-for-your-wiki#creating-a-sidebar]]'' pada bagian '''Mapping'''. Bika Anda mobile ada di bawah halaman yang Anda baca sedangkan jika pakai pc di sebelah kanan atas.
 
 ====Basis====
 

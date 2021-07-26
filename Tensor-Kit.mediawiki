@@ -118,7 +118,7 @@ Dengan sistem Jekyll ini maka setiap file csv yang kita masukan kedalam folder d
 
 [[https://user-images.githubusercontent.com/36441664/122414867-a76c8480-cfb1-11eb-9199-9ed9a88f654a.png]]
 
-Dengan demikian pada gilirannya akun kita di Windows adalah juga akun di GitHub. Dari keduanya kita dapat konversikan sistem kita di komputer ke dunia internet via tensorflow.
+Dengan demikian pada gilirannya akun kita di Windows adalah juga akun di GitHub. Dari keduanya kita dapat konversikan model yang kita bangun di komputer ke dunia internet via tensorflow.
 
 ====Shape====
 ====Profile====

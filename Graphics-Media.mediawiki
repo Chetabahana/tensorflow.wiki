@@ -1417,6 +1417,8 @@ Model pertama merupakan '''model.h5''' yang tanpa optimizer dan '''model2.h5''' 
 Berikutbya kita bahas babak ketiga atau terakhir.
 
 ===Delivery===
+* [[Registering the custom object|https://www.tensorflow.org/guide/keras/save_and_serialize#registering_the_custom_object]]
+* [[Layers with arguments in `__init__` must override `get_config`|https://stackoverflow.com/questions/58678836/notimplementederror-layers-with-arguments-in-init-must-override-get-conf]]
 
 Setelah melakukan proses training, selanjutnya adalah melakukan save pada model. Untuk kode lengkapnya saya salin seperti berikut ini:
 
@@ -1495,7 +1497,6 @@ Gambar ini kita masukkan kedalam foldernya dan diber nama: '''contoh_prediksi.jp
 
 ====Manuscript====
 
-* [[Registering the custom object|https://www.tensorflow.org/guide/keras/save_and_serialize#registering_the_custom_object]]
 * [[Build your First Image Classification Model in just 10 Minutes!|https://www.analyticsvidhya.com/blog/2019/01/build-image-classification-model-10-minutes/]]
 
 Hasilnya ada dua (2) kemungkinan. Jika model.h5 nya bermasalah maka outputnya juga berantakan seperti ini:

@@ -19,10 +19,10 @@ Kita akan bahas mulai dari yang dekat² dulu yaitu interfacenya.
 
 ===Pola===
 
-Betikuta adalah definisi Tensorflow di Wikipedia:
+Betikuta adalah definisi Tensorflow di ''[[Wikipedia|https://id.m.wikipedia.org/wiki/TensorFlow]]'':
 
 <blockquote>
-TensorFlow adalah pustaka perangkat lunak sumber terbuka dan gratis untuk pemelajaran mesin. Pustaka ini dapat digunakan untuk berbagai keperluan tetapi memiliki fokus khusus pada pelatihan dan inferensi jaringan saraf dalam (Deep neural networks).
+'''TensorFlow''' adalah pustaka perangkat lunak sumber terbuka dan gratis untuk pemelajaran mesin. Pustaka ini dapat digunakan untuk berbagai keperluan tetapi memiliki fokus khusus pada pelatihan dan inferensi jaringan saraf dalam (Deep neural networks).
 </blockquote>
 
 Dia ini pengembangannya mengambil tempat di GitHub. Sistem apapun selalu akan mempunyai interface yang mengantarkan kita masuk kedalamnya. Interface pada sistem yang akan kita bahas mengadopsi sistem interface dari GitHub.

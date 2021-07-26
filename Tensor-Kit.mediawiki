@@ -1,3 +1,7 @@
+Pada sesi ini kita bahas fungsi tensorflow dan keras dalam membangun tensor kit di komputer dan komponen apa saja yang akan kita masukan kedalamnya.
+
+__TOC__
+
 ==Skema==
 
 [[<img src=https://user-images.githubusercontent.com/36441664/121994292-38373a80-cdcf-11eb-97d8-c991abe34af3.png>|https://www.quora.com/What-is-the-most-efficient-way-to-learn-TensorFlow]]

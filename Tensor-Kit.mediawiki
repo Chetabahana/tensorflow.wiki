@@ -17,7 +17,7 @@ Baik Windows maupun GitHub interface ini lebih dikenal dengan istilah ''Dekstop'
 
 [[https://user-images.githubusercontent.com/36441664/122398822-746fc400-cfa4-11eb-853d-5a1a66f1d92e.png]]
 
-Pada projek ini interface nya ada di ''Side Bar''. Jika Anda mobile letaknya di bawah halaman yang Anda baca sedangkan jika pakai pc dia ada di sebelah kanan atas.
+Untuk projek ini sendiri interface nya ada di ''Side Bar''. Jika Anda mobile letaknya di bawah halaman yang Anda baca sedangkan jika pakai pc dia ada di sebelah kanan atas.
 
 ====Basis====
 

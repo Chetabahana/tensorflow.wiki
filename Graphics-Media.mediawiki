@@ -1153,7 +1153,10 @@ Model pertama merupakan '''model.h5''' yang tanpa optimizer dan '''model2.h5''' 
 
 ====Updating====
 
-Saya salin seluruh kode python untuk babak kedua ini:<br><br>
+* [[Registering the custom object|https://www.tensorflow.org/guide/keras/save_and_serialize#registering_the_custom_object]]
+* [[Layers with arguments in `__init__` must override `get_config`|https://stackoverflow.com/questions/58678836/notimplementederror-layers-with-arguments-in-init-must-override-get-conf]]
+
+Berikut ini saya salin seluruh kode python untuk babak kedua ini:<br><br>
 
 ```py
 import tensorflow as tf
@@ -1414,12 +1417,9 @@ loss, acc = model.evaluate(test_data,steps=len(test_generator),verbose=0)
 print('Accuracy on test data: {:.4f} \nLoss on test data: {:.4f}'.format(acc,loss),'\n')    
 ```
 
-
 Berikutbya kita bahas babak ketiga atau terakhir.
 
 ===Delivery===
-* [[Registering the custom object|https://www.tensorflow.org/guide/keras/save_and_serialize#registering_the_custom_object]]
-* [[Layers with arguments in `__init__` must override `get_config`|https://stackoverflow.com/questions/58678836/notimplementederror-layers-with-arguments-in-init-must-override-get-conf]]
 
 Setelah melakukan proses training, selanjutnya adalah melakukan save pada model. Untuk kode lengkapnya saya salin seperti berikut ini:
 

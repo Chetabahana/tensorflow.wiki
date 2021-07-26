@@ -38,7 +38,9 @@ Konfigurasi ini akan kita jadikan ''[[model|https://machinelearningmastery.com/s
 
 [[Cloud-Hubs#skema|<img src=https://user-images.githubusercontent.com/36441664/126891094-707b46b2-beef-4196-8395-a505f9653bac.png>]]
 
-Dengan model ini kita dapat simulasikan dan pelajari registry dari Windows sampai kedalaman tak berbatas ('''deep learnings''') tanpa kawatir tentang batas atau size limit dari filenya.
+Tensorflow mengadopsi sistem ''keras'' sebagai sistem operasi utama jadi dia itu seperti halnya drive '''C:\''' jika kita padankan dengan komputer berbasis Windows.
+
+Dengan siatem ini kita dapat pelajari registry dari Windows untuk kita simulasikan ('''keraskan''') sampai kedalaman tak berbatas ('''deep learnings''') tanpa kawatir tentang batas atau size limit.
 
 ====Frame====
 
@@ -135,8 +137,6 @@ Prinsipnya struktur akun di Windows ini kita dekati dengan struktur akun di GitH
 Dengan sistem Jekyll ini maka setiap file csv yang kita masukan kedalam folder data akan secara otomatis dikonversikan kedalam json dan kemudian dapat diakses via GitHub API.
 
 [[https://user-images.githubusercontent.com/36441664/122414867-a76c8480-cfb1-11eb-9199-9ed9a88f654a.png]]
-
-Tensorflow mengadopsi sistem keras sebagai sistem operasi utama jadi dia itu seperti halnya drive '''C:\''' jika kita padankan dengan komputer berbasis Windows.
 
 Dengan demikian pada gilirannya akun kita di Windows adalah juga akun di GitHub. Dari keduanya kita dapat ''[[Developed-Intelligence#system|konversikan]]'' model yang kita bangun di komputer ke [[Dunia Internet|https://github.com/chetabahana/chetabahana.github.io/wiki/Dunia-Internet]] via tensorflow.
 

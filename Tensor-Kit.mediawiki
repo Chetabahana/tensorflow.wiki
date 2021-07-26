@@ -4,6 +4,8 @@ __TOC__
 
 ==Skema==
 
+Sebelum masuk ke detil terlebih dahulu akan saya coba uraikan apa yang dimaksud dengan ''Tensor-Kit'' supaya kita sebahasa dan setanah air.
+
 [[<img src=https://user-images.githubusercontent.com/36441664/121994292-38373a80-cdcf-11eb-97d8-c991abe34af3.png>|https://www.quora.com/What-is-the-most-efficient-way-to-learn-TensorFlow]]
 [[https://user-images.githubusercontent.com/36441664/122400692-265bc000-cfa6-11eb-8037-1ae51b58ded2.png]]
 

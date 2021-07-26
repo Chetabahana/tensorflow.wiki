@@ -18,8 +18,6 @@ Di Windows interface ini lebih dikenal dengan istilah ''Dekstop''. Dari perjalan
 
 [[https://user-images.githubusercontent.com/36441664/122398822-746fc400-cfa4-11eb-853d-5a1a66f1d92e.png]]
 
-Tensorflow mengadopsi sistem keras sebagai sistem operasi utama jadi dia itu seperti halnya drive '''C:\''' jika kita padankan dengan komputer berbasis Windows.
-
 ====Basis====
 
 * [[How to Save and Load Your Keras Deep Learning Model|https://machinelearningmastery.com/save-load-keras-deep-learning-models/]]
@@ -137,6 +135,8 @@ Prinsipnya struktur akun di Windows ini kita dekati dengan struktur akun di GitH
 Dengan sistem Jekyll ini maka setiap file csv yang kita masukan kedalam folder data akan secara otomatis dikonversikan kedalam json dan kemudian dapat diakses via GitHub API.
 
 [[https://user-images.githubusercontent.com/36441664/122414867-a76c8480-cfb1-11eb-9199-9ed9a88f654a.png]]
+
+Tensorflow mengadopsi sistem keras sebagai sistem operasi utama jadi dia itu seperti halnya drive '''C:\''' jika kita padankan dengan komputer berbasis Windows.
 
 Dengan demikian pada gilirannya akun kita di Windows adalah juga akun di GitHub. Dari keduanya kita dapat ''[[Developed-Intelligence#system|konversikan]]'' model yang kita bangun di komputer ke [[Dunia Internet|https://github.com/chetabahana/chetabahana.github.io/wiki/Dunia-Internet]] via tensorflow.
 

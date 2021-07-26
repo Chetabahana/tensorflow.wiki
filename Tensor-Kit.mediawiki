@@ -1,4 +1,4 @@
-Pada sesi ini kita bahas fungsi tensorflow dan keras dalam membangun '''tensor kit''' di komputer dan komponen apa saja yang akan kita ''keraskan'' didalamnya.
+Pada sesi ini kita bahas fungsi tensorflow dan keras dalam membangun '''tensor kit''' di komputer dan komponen apa saja yang akan kita ''keras-kan'' didalamnya.
 
 __TOC__
 

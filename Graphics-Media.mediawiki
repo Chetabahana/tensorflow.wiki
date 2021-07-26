@@ -132,6 +132,8 @@ Karena itu kita coba opsi lain.
 
 ====Shape====
 
+* [[Change Interpreter in Jupyter notebook|https://stackoverflow.com/a/58784932/4058484]]
+
 Di halaman tertulis jika pakai lokal juga bisa.
 
 [[https://user-images.githubusercontent.com/36441664/126644121-231955b0-034b-461e-a376-084417ef3f67.png]]

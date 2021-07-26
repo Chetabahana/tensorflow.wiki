@@ -1122,11 +1122,6 @@ Setelah grafiknya kita tutup maka python akan menyimpan '''model.h5'''. Model h5
 
 [[https://user-images.githubusercontent.com/36441664/126858008-146c9a24-58bb-43e4-8458-b38f5bab8b73.png]]
 
-====Package====
-
-* [[Image classification via fine-tuning with EfficientNet|https://colab.research.google.com/github/keras-team/keras-io/blob/master/examples/vision/ipynb/image_classification_efficientnet_fine_tuning.ipynb#scrollTo=-jrObaiihPxN]]
-* [[None of the MLIR optimization passes are enabled|https://flutterq.com/tensorflow-none-of-the-mlir-optimization-passes-are-enabled-registered-1/]]
-
 Model h5 itu alur algoritmanya sangat panjang. kita dapat lihat dengan klik file '''[[model.png|https://user-images.githubusercontent.com/36441664/126858509-fb223539-5960-4c0b-98d5-8033fa936cb9.png]]'''
 
 [[https://user-images.githubusercontent.com/36441664/126858711-83038835-ecef-4d28-b2d5-99a1b6fef439.png]]
@@ -1134,6 +1129,11 @@ Model h5 itu alur algoritmanya sangat panjang. kita dapat lihat dengan klik file
 Model pertama merupakan '''model.h5''' yang tanpa optimizer dan '''model2.h5''' adalah model dengan optimizer didalamnya.
 
 [[https://user-images.githubusercontent.com/36441664/126907242-0bb39fc0-3efb-406a-b0cd-83db20510c1e.png]]
+
+====Package====
+
+* [[Image classification via fine-tuning with EfficientNet|https://colab.research.google.com/github/keras-team/keras-io/blob/master/examples/vision/ipynb/image_classification_efficientnet_fine_tuning.ipynb#scrollTo=-jrObaiihPxN]]
+* [[None of the MLIR optimization passes are enabled|https://flutterq.com/tensorflow-none-of-the-mlir-optimization-passes-are-enabled-registered-1/]]
 
 Pdda proses ini muncul pesan warning seperti berikut:
 

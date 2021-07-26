@@ -193,8 +193,7 @@ Pada sisa halaman ini akan saya uraikan apa saja fungsi dari masing² interface.
 
 ==Konsep==
 
-
-
+[[https://user-images.githubusercontent.com/36441664/127050459-9f514ee2-b480-4f21-b9db-ee5a13333257.png]]
 
 ===Logics===
 ====Umum====
@@ -213,10 +212,17 @@ fatal: Unable to process path assets/_feeds/skema/diagram/flowchart/boot.md
 * enable Windows Developer mode to bypass UAC requirement Search > For developer settings > Dev mode
 ```
 [[https://user-images.githubusercontent.com/36441664/127050196-e5ed990c-4488-441a-9245-897e608ac860.png]]
-[[https://user-images.githubusercontent.com/36441664/127050459-9f514ee2-b480-4f21-b9db-ee5a13333257.png]]
+
 ===System===
+
+[[https://user-images.githubusercontent.com/36441664/127051675-a276281a-62b0-454c-b295-22c1dce44392.png]]
+[[https://user-images.githubusercontent.com/36441664/127051667-5972d642-586f-4fe3-8223-c68eac3aa8b1.png]]
 ====Filosofi====
+[[]]
+[[]]
 ====Analogi====
+[[]]
+[[]]
 ===Pattern===
 ====Outlook====
 ====Scheme====

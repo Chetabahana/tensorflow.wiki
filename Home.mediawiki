@@ -7,9 +7,9 @@ __TOC__
 * [[Install TensorFlow 2|https://www.tensorflow.org/install]]
 * [[GPU Software requirements|https://www.tensorflow.org/install/gpu#software_requirements]]
 
-Pertama² kita tinjau dahulu apa itu tensorflow.
+Pertama² kita tinjau dahulu apa itu tensorflow. Kata tensorflow ini ternyata sudah menjadi definisi di Wikipedia, jadi sama halnya dengan pengembangnya yaitu Google maka kata ini sudah dikunci disitu.
 
-Berikut adalah definisi Tensorflow di ''[[Wikipedia|https://id.m.wikipedia.org/wiki/TensorFlow]]'':
+<br>Berikut adalah definisi dari Tensorflow di ''[[Wikipedia|https://id.m.wikipedia.org/wiki/TensorFlow]]'':
 
 <blockquote>
 * TensorFlow adalah pustaka perangkat lunak sumber terbuka dan gratis untuk pemelajaran mesin. Pustaka ini dapat digunakan untuk berbagai keperluan tetapi memiliki fokus khusus pada '''pelatihan dan inferensi jaringan saraf dalam (Deep neural networks)'''.

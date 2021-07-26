@@ -40,7 +40,7 @@ Konfigurasi ini akan kita jadikan ''[[model|https://machinelearningmastery.com/s
 
 Tensorflow mengadopsi sistem ''keras'' sebagai sistem operasi utama jadi dia itu seperti halnya drive '''C:\''' jika kita padankan dengan komputer berbasis Windows.
 
-Dengan siatem ini kita dapat pelajari registry dari Windows untuk kita simulasikan ('''keraskan''') sampai kedalaman tak berbatas ('''deep learnings''') tanpa kawatir tentang batas atau deep limit.
+Dengan siatem ini kita dapat pelajari registry dari Windows untuk kita simulasikan (''keras-kan'') sampai kedalaman tak berbatas ('''deep learnings''') tanpa kawatir tentang batas atau deep limit.
 
 ====Frame====
 

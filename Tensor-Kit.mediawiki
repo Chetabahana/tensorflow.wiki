@@ -23,6 +23,9 @@ Sistem yang akan dibangun ini mengambil filosopi banyaknya bulan dalam satu tahu
 Salah satu keistimewaan formasi ini adalah maka mau digeser seperti apapun mereka akan selalu mengisi penuh. Tidak ada tempat yang dibiarkan kosong.
 
 [[https://user-images.githubusercontent.com/36441664/126632738-9bd2c24b-7a79-4f65-be10-0f787e8df317.png]]
+
+Formasi ini mungkin Anda lihat bisa beda² isinya disesuaikan dengan topik yang sedang dibahas. Namun jumlah total atau secara kumplitnya akan sama.
+
 [[https://user-images.githubusercontent.com/36441664/126632752-0f8cde81-d5eb-4d47-8096-77697163fc0c.png]]
 
 Konfigurasi ini akan kita jadikan ''[[model|https://machinelearningmastery.com/save-load-keras-deep-learning-models/]]'' yang dapat dioperasikan dengan tensorflow.keras. Format dari model ini bisa menggunakan json dan yaml.

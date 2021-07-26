@@ -1110,13 +1110,6 @@ Bila kita gunakan spek yang tinggi tentu akan lebih cepat lagi seperti yang ditu
 
 [[https://user-images.githubusercontent.com/36441664/126898625-3f3e2cf0-4142-4b14-89f4-0c514ffb41de.gif]]
 
-Tak heran jika Google membutuhkan komputer super cepat dalam operasi epoch nya. Bisa jadi spek tertinggi yang disewakan Google Cloud adalah sebenarnya bekas yang sudah jauh terbelakang.
-
-====Package====
-
-* [[Image classification via fine-tuning with EfficientNet|https://colab.research.google.com/github/keras-team/keras-io/blob/master/examples/vision/ipynb/image_classification_efficientnet_fine_tuning.ipynb#scrollTo=-jrObaiihPxN]]
-* [[None of the MLIR optimization passes are enabled|https://flutterq.com/tensorflow-none-of-the-mlir-optimization-passes-are-enabled-registered-1/]]
-
 Disini epoch akan berlangsung dua (2) kali. Begitu selesai yang kedua muncul grafik.
 
 [[https://user-images.githubusercontent.com/36441664/126857429-45588198-fe94-473f-9fd8-5c59a533cf2e.png]]
@@ -1125,9 +1118,22 @@ Grafik ini kita skrinshot jika perlu, kemudian kita tutup. Maka akan muncul graf
 
 [[https://user-images.githubusercontent.com/36441664/126857860-ec7f55e6-93f9-445c-8479-863d6a6c8940.png]]
 
-Setelah grafiknya kita tutup maka python akan menyimpan '''model.h5'''. Model h5 ini adalah kuncinya. Dia ini yang jadi penentu hasil di babak selanjutnya. Jika speknya lelet spt komputer saya maka kualitas h5 nya juga ala kadarnya.
+Setelah grafiknya kita tutup maka python akan menyimpan '''model.h5'''. Model h5 ini adalah kuncinya. Dia ini yang jadi penentu hasil di babak selanjutnya.
 
 [[https://user-images.githubusercontent.com/36441664/126858008-146c9a24-58bb-43e4-8458-b38f5bab8b73.png]]
+
+====Package====
+
+* [[Image classification via fine-tuning with EfficientNet|https://colab.research.google.com/github/keras-team/keras-io/blob/master/examples/vision/ipynb/image_classification_efficientnet_fine_tuning.ipynb#scrollTo=-jrObaiihPxN]]
+* [[None of the MLIR optimization passes are enabled|https://flutterq.com/tensorflow-none-of-the-mlir-optimization-passes-are-enabled-registered-1/]]
+
+Model h5 itu alur algoritmanya sangat panjang. kita dapat lihat dengan klik file '''[[model.png|https://user-images.githubusercontent.com/36441664/126858509-fb223539-5960-4c0b-98d5-8033fa936cb9.png]]'''
+
+[[https://user-images.githubusercontent.com/36441664/126858711-83038835-ecef-4d28-b2d5-99a1b6fef439.png]]
+
+Model pertama merupakan '''model.h5''' yang tanpa optimizer dan '''model2.h5''' adalah model dengan optimizer didalamnya.
+
+[[https://user-images.githubusercontent.com/36441664/126907242-0bb39fc0-3efb-406a-b0cd-83db20510c1e.png]]
 
 Pdda proses ini muncul pesan warning seperti berikut:
 
@@ -1142,14 +1148,6 @@ When loading, the custom mask layer must be passed to the custom_objects argumen
 Namun ini ternyata berupa bug saja, jadi bisa kita abaikan.
 
 [[<img src=https://user-images.githubusercontent.com/36441664/126895793-6021167e-adba-4ee4-9d6a-0196747e3918.png>|https://www.gitmemory.com/issue/keras-team/autokeras/1557/836062532]]
-
-Model h5 itu alur algoritmanya sangat panjang. kita dapat lihat dengan klik file '''[[model.png|https://user-images.githubusercontent.com/36441664/126858509-fb223539-5960-4c0b-98d5-8033fa936cb9.png]]'''
-
-[[https://user-images.githubusercontent.com/36441664/126858711-83038835-ecef-4d28-b2d5-99a1b6fef439.png]]
-
-Model pertama merupakan '''model.h5''' yang tanpa optimizer dan '''model2.h5''' adalah model dengan optimizer didalamnya.
-
-[[https://user-images.githubusercontent.com/36441664/126907242-0bb39fc0-3efb-406a-b0cd-83db20510c1e.png]]
 
 ====Updating====
 

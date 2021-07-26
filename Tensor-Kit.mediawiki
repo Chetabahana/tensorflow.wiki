@@ -48,6 +48,9 @@ Konfigurasi ini akan kita jadikan ''[[model|https://machinelearningmastery.com/s
 
 [[Cloud-Hubs#skema|<img src=https://user-images.githubusercontent.com/36441664/126891094-707b46b2-beef-4196-8395-a505f9653bac.png>]]
 
+Formasinya mungkin Anda lihat bisa beda² isinya disesuaikan dengan topik yang sedang dibahas. Namun jumlah total atau secara kumplitnya akan sama.
+
+===Form===
 Tensorflow mengadopsi sistem ''[[keras|https://keras.io/about/]]'' sebagai sistem operasi utama jadi dia itu seperti halnya drive '''C:\''' jika kita padankan dengan komputer berbasis Windows.
 
 [[<img src=https://user-images.githubusercontent.com/36441664/127012129-71a45745-92dd-4c41-a1bd-7d2d43b3427a.png>|https://keras.io/about/]]
@@ -58,7 +61,7 @@ Tensorflow mengadopsi sistem ''[[keras|https://keras.io/about/]]'' sebagai siste
 
 Dengan sistem ini kita dapat pelajari registry dari Windows untuk bisa kita simulasikan (''keras-kan'') sampai kedalaman tak berbatas (''[[deep learnings]]'') tanpa kawatir tentang batas atau deep limit.
 
-===Form===
+====Shape====
 
 * [[Windows 10 News|https://thewincentral.com/windows-10-gets-modern-storage-spaces-settings-diskusage-tool-news-and-interests-on-the-taskbar-and-more-with-dev-build-21286/]]
 * [[How to Fix Windows 10 Quick Access Not Working?|https://www.minitool.com/news/fix-windows-10-quick-access-not-working.html]]
@@ -144,7 +147,7 @@ Skema dari akun Windows identik dengan '''/home/user''' pada sistem Linux. Sekar
 
 Berikut akan diuraikan bagaiamana cara kita akan membuat akun pada dua (2) sistem ini saling diintegrasikan sehingga merupakan satu (1) unik akun yang sama.
 
-====Shape====
+====Profile====
 
 Prinsipnya struktur akun di Windows ini kita dekati dengan struktur akun di GitHub. Akun di GitHub terkorelasi dengan sistem Jekyll/Liquid.
 
@@ -160,7 +163,7 @@ Dengan demikian pada gilirannya akun kita di Windows adalah juga akun di GitHub.
 
 Model inilah yang saya maksud dengan '''Tensor-Kit'''. Jadi simpelnya kata Tensor-Kit ini kita anggap saja adalah merupakan singkatan dari kalimat: ''Tensorflow please keras it..''.😅
 
-====Profile====
+===Node===
 
 Tensorflow mengandung kata '''flow'''. Artinya adalah aliran. Dari [[Home#Skema|definisinya]] di Wikipedia maka yang dimaksud aliran disini adalah aliran dalam jaringan syaraf.
 
@@ -178,11 +181,8 @@ Dalam projek ini kita ambil ISO Image dari Windows Setup yang sekarang ini dapat
 
 [[https://user-images.githubusercontent.com/36441664/123896165-39e62e00-d98b-11eb-8c42-7f1c83faf94a.png]]
 
-Formasinya mungkin Anda lihat bisa beda² isinya disesuaikan dengan topik yang sedang dibahas. Namun jumlah total atau secara kumplitnya akan sama.
-
 [[https://user-images.githubusercontent.com/36441664/123420859-4a428580-d5e6-11eb-827d-4c7363404ffd.png]]
 
-===Node===
 
 ====Theory====
 ====Outline====

@@ -204,6 +204,8 @@ fatal: Unable to process path assets/_feeds/skema/diagram/flowchart/boot.md
 ```
 [[https://user-images.githubusercontent.com/36441664/127050159-7adb7fc8-4f68-43c3-8ef1-c1477322b914.png]]
 ====Khusus====
+
+* [[[[git bash symbolic links on windows|https://github.community/t/git-bash-symbolic-links-on-windows/522]]
 * [[Enable symbolic links for Git on Windows 10|https://gist.github.com/chetabahana/709c16c890f065a7f2a607afe8e1b584]]
 
 ```md

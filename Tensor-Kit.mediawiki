@@ -17,13 +17,13 @@ Di Windows interface ini lebih dikenal dengan istilah ''Dekstop''. Dari perjalan
 
 [[https://user-images.githubusercontent.com/36441664/122398822-746fc400-cfa4-11eb-853d-5a1a66f1d92e.png]]
 
-Pada projek ini interface nya ada di ''Side Bar''. Jika Anda mobile letaknya di bawah halaman yang Anda baca sedangjan jika pakai pc ada di sebelah kanan. Jika dihitung jumlah itemnya duabelas (12).
+Pada projek ini interface nya ada di ''Side Bar''. Jika Anda mobile letaknya di bawah halaman yang Anda baca sedangjan jika pakai pc ada di sebelah kanan.
 
 ====Basis====
 
 * [[How to Save and Load Your Keras Deep Learning Model|https://machinelearningmastery.com/save-load-keras-deep-learning-models/]]
 
-Sistem yang akan dibangun ini mengambil filosopi banyaknya bulan dalam satu tahun. Dimana mau sistem barat, timur, arab, cina, jawa, sunda dll semua sama.
+Sistem yang akan dibangun ini mengambil filosopi banyaknya bulan dalam satu tahun. Dimana mau sistem barat, timur, arab, cina, jawa, sunda dll semua sama yaitu duabelas (12).
 
 <br>[[https://user-images.githubusercontent.com/36441664/126632746-73c3bd1a-375a-4725-8688-373be48a88a0.png]]
 

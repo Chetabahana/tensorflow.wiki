@@ -27,7 +27,7 @@ Interface yang akan dibangun ini mengambil filosopi banyaknya bulan dalam satu t
 
 <br>[[https://user-images.githubusercontent.com/36441664/126632746-73c3bd1a-375a-4725-8688-373be48a88a0.png]]
 
-Salah satu keistimewaan formasi ini adalah maka mau digeser seperti apapun mereka akan selalu mengisi penuh. Tidak ada tempat yang dibiarkan kosong.
+Salah satu keistimewaan formasi ini adalah mau digeser seperti apapun maka mereka akan selalu mengisi penuh. Tidak ada tempat yang dibiarkan kosong.
 
 [[https://user-images.githubusercontent.com/36441664/126632738-9bd2c24b-7a79-4f65-be10-0f787e8df317.png]]
 

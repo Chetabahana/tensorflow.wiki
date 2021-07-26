@@ -12,7 +12,7 @@ Tidak dapat diragukan bahwa Tensorflow merupakan aplikasi yang sudah teruji bany
 
 [[https://user-images.githubusercontent.com/36441664/122400692-265bc000-cfa6-11eb-8037-1ae51b58ded2.png]]
 
-Yang menjadi tema adalah bagaimana cara kita memanfaatkannya. Sangat disayangkan bila cara atau pemikiran orang² kelas dunia begini tidak kita pelajari.
+Yang menjadi tema adalah bagaimana cara kita memanfaatkannya. Sangat disayangkan bila cara atau hasil dari pemikiran orang² kelas dunia begini tidak kita pelajari.
 
 ===Pola===
 

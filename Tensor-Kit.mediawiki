@@ -172,11 +172,15 @@ Yang jadi pertanyaan adalah mengapa Google mau²nya bikin aplikasi tentang jarin
 
 [[<img width=600 src=https://user-images.githubusercontent.com/36441664/127009059-bec28c1b-6f93-4588-a5fd-9c7aa6f06fc4.png>|https://en.wikipedia.org/wiki/Artificial_neural_network]]
 
-Dengan demikian '''kit''' disini adalah algoritma atau buah hasil suatu pemikiran yang akan kita jadikan jaringan di dalam satu atau banyak images. Dalam projek ini kita ambil Windows.
+Dengan demikian '''kit''' disini adalah algoritma atau buah hasil suatu pemikiran yang akan kita jadikan jaringan di dalam satu atau banyak images. 
+
+Dalam projek ini kita ambil ISO Image dari Windows Setup yang sekarang ini dapat di download secara gratis.
+
+[[https://user-images.githubusercontent.com/36441664/123896165-39e62e00-d98b-11eb-8c42-7f1c83faf94a.png]]
+
+Formasinya mungkin Anda lihat bisa beda² isinya disesuaikan dengan topik yang sedang dibahas. Namun jumlah total atau secara kumplitnya akan sama.
 
 [[https://user-images.githubusercontent.com/36441664/123420859-4a428580-d5e6-11eb-827d-4c7363404ffd.png]]
-
-Formasi ini mungkin Anda lihat bisa beda² isinya disesuaikan dengan topik yang sedang dibahas. Namun jumlah total atau secara kumplitnya akan sama.
 
 ===Node===
 

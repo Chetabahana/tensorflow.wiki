@@ -20,7 +20,7 @@ Konfigurasi ini akan kita jadikan ''[[model|https://machinelearningmastery.com/s
 
 [[Cloud-Hubs#skema|<img src=https://user-images.githubusercontent.com/36441664/126891094-707b46b2-beef-4196-8395-a505f9653bac.png>]]
 
-Dengan model ini kita dapat simulasikan dan pelajari registry dari Windows sampai kedalaman tak berbatas ('''deep lernings''') tanpa kawatir tentang size dari filenya.
+Dengan model ini kita dapat simulasikan dan pelajari registry dari Windows sampai kedalaman tak berbatas ('''deep learnings''') tanpa kawatir tentang size dari filenya.
 
 Berikut akan saya uraikan bagaimana menerapkan model ini ke dalam struktur json.
 

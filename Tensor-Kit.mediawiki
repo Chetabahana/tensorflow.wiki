@@ -17,7 +17,7 @@ Baik Windows maupun GitHub interface ini lebih dikenal dengan istilah ''Dekstop'
 
 [[https://user-images.githubusercontent.com/36441664/122398822-746fc400-cfa4-11eb-853d-5a1a66f1d92e.png]]
 
-Untuk projek ini sendiri interface nya ada di ''[[Side Bar|https://docs.github.com/en/communities/documenting-your-project-with-wikis/creating-a-footer-or-sidebar-for-your-wiki#creating-a-sidebar]]''. Jika Anda mobile letaknya di bawah halaman yang Anda baca sedangkan jika pakai pc dia ada di sebelah kanan atas.
+Untuk projek ini sendiri interface nya ada saya taruh pada bagian Mapping di ''[[Side Bar|https://docs.github.com/en/communities/documenting-your-project-with-wikis/creating-a-footer-or-sidebar-for-your-wiki#creating-a-sidebar]]''. Jika Anda mobile letaknya di bawah halaman yang Anda baca sedangkan jika pakai pc dia ada di sebelah kanan atas.
 
 ====Basis====
 
@@ -39,7 +39,7 @@ Konfigurasi ini akan kita jadikan ''[[model|https://machinelearningmastery.com/s
 
 [[Cloud-Hubs#skema|<img src=https://user-images.githubusercontent.com/36441664/126891094-707b46b2-beef-4196-8395-a505f9653bac.png>]]
 
-Dengan siatem ini kita dapat pelajari registry dari Windows untuk kita simulasikan (''keras-kan'') sampai kedalaman tak berbatas ('''deep learnings''') tanpa kawatir tentang batas atau deep limit.
+Dengan sistem ini kita dapat pelajari registry dari Windows untuk kita simulasikan (''keras-kan'') sampai kedalaman tak berbatas ('''deep learnings''') tanpa kawatir tentang batas atau deep limit.
 
 ====Frame====
 

@@ -126,21 +126,35 @@ Sayangnya di Google Colab belum apa2 hasil outputnya sudah error.
 
 [[https://user-images.githubusercontent.com/36441664/126628664-431895e5-bf49-4f42-a042-a3c580e62d44.png]]
 
-Biasanya kalau di awal sudah error maka berikutnya tambah ribet lagi mikirin solusinya. 
-
-Karena itu kita coba opsi lain.
-
-====Shape====
-
-* [[Change Interpreter in Jupyter notebook|https://stackoverflow.com/a/58784932/4058484]]
-
-Di halaman tertulis jika pakai lokal juga bisa.
+Di halaman tertulis jika pakai lokal juga bisa. 
 
 [[https://user-images.githubusercontent.com/36441664/126644121-231955b0-034b-461e-a376-084417ef3f67.png]]
 
 Karena filenya notebook kita coba '''Jupyter Notebook''' bawaan instal dari ''[[Home#Realisasi|Anaconda]]''.
 
 [[https://user-images.githubusercontent.com/36441664/126643294-aa456d91-77a4-4576-8691-3c4f2b03d8c4.png]]
+
+Karena itu kita coba opsi ini.
+
+====Shape====
+
+* [[Change Interpreter in Jupyter notebook|https://stackoverflow.com/a/58784932/4058484]]
+* [[Execute Python script within Jupyter notebook using a specific virtualenv|https://stackoverflow.com/questions/33496350/execute-python-script-within-jupyter-notebook-using-a-specific-virtualenv?rq=1]]
+
+Kita aktikan dengan perintah cmd ini:
+
+```dos
+$ conda info --envs
+$ conda.bat activate tf250
+(tf250)$ conda install ipykernel
+(tf250)$ python -m ipykernel install --user --name tf250 --display-name "Python 3.9 (tf250)"
+(tf250)$ conda deactivate
+$ exit
+```
+
+Berikut tangkapan layarnya:
+
+[[https://user-images.githubusercontent.com/36441664/126919234-73961ded-9516-4d35-955c-8ab6f7665122.png]]
 
 Tampilannya persis seperti kita masuk website karena dijalankan di localhost:
 

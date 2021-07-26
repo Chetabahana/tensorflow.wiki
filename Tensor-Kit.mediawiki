@@ -106,8 +106,7 @@ Skema dari akun Windows ini identik dengan '''/home/user''' pada sist Linux. Sek
 
 [[<img src=https://user-images.githubusercontent.com/36441664/122887398-0ee85280-d36b-11eb-9044-fc660ad90fdb.png>|https://www.minitool.com/news/fix-windows-10-quick-access-not-working.html]]
 
-Kita akan membuatnya saling berinteraksi.
-
+Berikut akan diuraikan bagaiamana cara kita akan membuat akun pada dua (2) sistem ini saling diintegrasikan sehingga merupakan satu (1) unik akun yang sama.
 
 ===Form===
 

@@ -192,6 +192,22 @@ Dalam projek ini kita ambil ISO Image dari Windows Setup yang sekarang ini dapat
 Pada sisa halaman ini akan saya uraikan apa saja fungsi dari masing² interface. Saya akan jelaskan sampai titik dimana kita akan menempatkan ''[[python]]'' sebagai interface yang pertama.
 
 ==Konsep==
+
+* [[Enable symbolic links for Git on Windows 10|https://gist.github.com/chetabahana/709c16c890f065a7f2a607afe8e1b584]]
+
+
+
+```md
+error: 'assets/_feeds/skema/diagram/flowchart/boot.md' is beyond a symbolic link
+fatal: Unable to process path assets/_feeds/skema/diagram/flowchart/boot.md
+```
+
+
+```md
+* during installation, set config to enabled
+* edit policy, add your user on Local Comp Policy > Computer Configuration > Windows Settings > Security Settings > Local Policies > User Rights * Assignment > Create symbolic links
+* enable Windows Developer mode to bypass UAC requirement Search > For developer settings > Dev mode
+```
 ===Logics===
 ====Umum====
 ====Khusus====

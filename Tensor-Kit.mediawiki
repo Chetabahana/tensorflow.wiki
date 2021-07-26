@@ -16,9 +16,9 @@ __TOC__
 
 * [[How to Save and Load Your Keras Deep Learning Model|https://machinelearningmastery.com/save-load-keras-deep-learning-models/]]
 
-Sistem yang akan dibangun ini mengambil filosopi banyaknya bulan dalam satu tahun. Dimana setiap penanggalan mau sistem barat, timur, jawa, sunda dll semua sama yaitu duabelas (12).
+Sistem yang akan dibangun ini mengambil filosopi banyaknya bulan dalam satu tahun. Dimana mau sistem barat, timur, cina, jawa, sunda dll semua sama yaitu duabelas (12).
 
-[[https://user-images.githubusercontent.com/36441664/126632746-73c3bd1a-375a-4725-8688-373be48a88a0.png]]
+<br>[[https://user-images.githubusercontent.com/36441664/126632746-73c3bd1a-375a-4725-8688-373be48a88a0.png]]
 
 Salah satu keistimewaan formasi ini adalah maka mau digeser seperti apapun mereka akan selalu mengisi penuh. Tidak ada tempat yang dibiarkan kosong.
 

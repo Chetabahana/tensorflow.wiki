@@ -9,10 +9,16 @@ __TOC__
 
 ===Pola===
 
+
+Sistem apapun selalu akan mempunyai interface yang mengantarkan kita untuk masuk kedalamnya. Interface pada sistem yang akan kita bangun akan mengadopsi sistem interface dari GitHub.
+
 [[https://user-images.githubusercontent.com/36441664/122399781-4fc81c00-cfa5-11eb-9b6b-468f6c4bc1dc.png]]
+
+Di Windows interface ini lebih dikenal dengan istilah ''Dekstop''. Dari perjalanan setiap versi Windows akan selalu mengedepankan fitur barunya di Dekstop ini.
+
 [[https://user-images.githubusercontent.com/36441664/122398822-746fc400-cfa4-11eb-853d-5a1a66f1d92e.png]]
 
-Tensorflow mengadopsi sistem keras sebagi sistem utama jadi dia itu seperti halnya drive '''C:\''' jika kita padankan dengan komputer berbasis Windows.
+Tensorflow mengadopsi sistem keras sebagai sistem operasi utama jadi dia itu seperti halnya drive '''C:\''' jika kita padankan dengan komputer berbasis Windows.
 
 ====Basis====
 

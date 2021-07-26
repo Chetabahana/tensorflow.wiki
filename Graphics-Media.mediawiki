@@ -1094,10 +1094,64 @@ Berdasarkan pencaharian online maka dua (baris) cmd ini bisa jadi solusi:
 
 Berikutnya kita lanjut ke pycharm lagi.
 
+Nah keluar epochnya. Jadi walaupun ada warning soal [[Graphic MLIR Optimization|https://stackoverflow.com/questions/63886762/tensorflow-none-of-the-mlir-optimization-passes-are-enabled-registered-1]] tapi minimal kita tahu setelan python nya sudah benar.
+
+[[https://user-images.githubusercontent.com/36441664/126856636-cfc58c43-9d5f-4f23-b941-12bbd9fa9b74.png]]
+
+Tidak seperti ''[[Trend Analysis]]'' disini epoch nya berlangsung cukup lama, ini karena yang diiterasi adalah kalkulasi grafik atau gambar jadi akan bergantung ke kecepatan VGA nya.
+
+[[https://user-images.githubusercontent.com/36441664/126899489-fb806333-d693-468a-8887-462551637903.png]]
+
+Komputer saya Compute Capabilitynya 1.1, dia selesai dalam waktu kurang lebih satu (1) jam per epoch. Bila ingin akurasi yang lebih tinggi maka bisa sampai dua (2) jam lebih.
+
+[[https://user-images.githubusercontent.com/36441664/126899010-45b22876-a3ac-432d-9e39-45aeaa8c63d5.png]]
+
+Bila kita gunakan spek yang tinggi tentu akan lebih cepat lagi seperti yang ditunjukkan di halaman sumber dengan menggunakan Google Colab:
+
+[[https://user-images.githubusercontent.com/36441664/126898625-3f3e2cf0-4142-4b14-89f4-0c514ffb41de.gif]]
+
+Tak heran jika Google membutuhkan komputer super cepat dalam operasi epoch nya. Bisa jadi spek tertinggi yang disewakan Google Cloud adalah sebenarnya bekas yang sudah jauh terbelakang.
+
 ====Package====
 
 * [[Image classification via fine-tuning with EfficientNet|https://colab.research.google.com/github/keras-team/keras-io/blob/master/examples/vision/ipynb/image_classification_efficientnet_fine_tuning.ipynb#scrollTo=-jrObaiihPxN]]
 * [[None of the MLIR optimization passes are enabled|https://flutterq.com/tensorflow-none-of-the-mlir-optimization-passes-are-enabled-registered-1/]]
+
+Disini epoch akan berlangsung dua (2) kali. Begitu selesai yang kedua muncul grafik.
+
+[[https://user-images.githubusercontent.com/36441664/126857429-45588198-fe94-473f-9fd8-5c59a533cf2e.png]]
+
+Grafik ini kita skrinshot jika perlu, kemudian kita tutup. Maka akan muncul grafik berikutnya.
+
+[[https://user-images.githubusercontent.com/36441664/126857860-ec7f55e6-93f9-445c-8479-863d6a6c8940.png]]
+
+Setelah grafiknya kita tutup maka python akan menyimpan '''model.h5'''. Model h5 ini adalah kuncinya. Dia ini yang jadi penentu hasil di babak selanjutnya. Jika speknya lelet spt komputer saya maka kualitas h5 nya juga ala kadarnya.
+
+[[https://user-images.githubusercontent.com/36441664/126858008-146c9a24-58bb-43e4-8458-b38f5bab8b73.png]]
+
+Pdda proses ini muncul pesan warning seperti berikut:
+
+```py
+Saving Model At model\medium_project\model.h5...
+C:\Users\Chetabahana\AppData\Local\Packages\anaconda3\envs\tf250\lib\site-packages\tensorflow\python\keras\utils\generic_utils.py:494:
+CustomMaskWarning: Custom mask layers require a config and must override get_config.
+When loading, the custom mask layer must be passed to the custom_objects argument.
+  warnings.warn('Custom mask layers require a config and must override get_config')
+```
+
+Namun ini ternyata berupa bug saja, jadi bisa kita abaikan.
+
+[[<img src=https://user-images.githubusercontent.com/36441664/126895793-6021167e-adba-4ee4-9d6a-0196747e3918.png>|https://www.gitmemory.com/issue/keras-team/autokeras/1557/836062532]]
+
+Model h5 itu alur algoritmanya sangat panjang. kita dapat lihat dengan klik file '''[[model.png|https://user-images.githubusercontent.com/36441664/126858509-fb223539-5960-4c0b-98d5-8033fa936cb9.png]]'''
+
+[[https://user-images.githubusercontent.com/36441664/126858711-83038835-ecef-4d28-b2d5-99a1b6fef439.png]]
+
+Model pertama merupakan '''model.h5''' yang tanpa optimizer dan '''model2.h5''' adalah model dengan optimizer didalamnya.
+
+[[https://user-images.githubusercontent.com/36441664/126907242-0bb39fc0-3efb-406a-b0cd-83db20510c1e.png]]
+
+====Updating====
 
 Saya salin seluruh kode python untuk babak kedua ini:<br><br>
 
@@ -1360,59 +1414,6 @@ loss, acc = model.evaluate(test_data,steps=len(test_generator),verbose=0)
 print('Accuracy on test data: {:.4f} \nLoss on test data: {:.4f}'.format(acc,loss),'\n')    
 ```
 
-Nah keluar epochnya. Jadi walaupun ada warning soal [[Graphic MLIR Optimization|https://stackoverflow.com/questions/63886762/tensorflow-none-of-the-mlir-optimization-passes-are-enabled-registered-1]] tapi minimal kita tahu setelan python nya sudah benar.
-
-[[https://user-images.githubusercontent.com/36441664/126856636-cfc58c43-9d5f-4f23-b941-12bbd9fa9b74.png]]
-
-Tidak seperti ''[[Trend Analysis]]'' disini epoch nya berlangsung cukup lama, ini karena yang diiterasi adalah kalkulasi grafik atau gambar jadi akan bergantung ke kecepatan VGA nya.
-
-[[https://user-images.githubusercontent.com/36441664/126899489-fb806333-d693-468a-8887-462551637903.png]]
-
-Komputer saya Compute Capabilitynya 1.1, dia selesai dalam waktu kurang lebih satu (1) jam per epoch. Bila ingin akurasi yang lebih tinggi maka bisa sampai dua (2) jam lebih.
-
-[[https://user-images.githubusercontent.com/36441664/126899010-45b22876-a3ac-432d-9e39-45aeaa8c63d5.png]]
-
-Bila kita gunakan spek yang tinggi tentu akan lebih cepat lagi seperti yang ditunjukkan di halaman sumber dengan menggunakan Google Colab:
-
-[[https://user-images.githubusercontent.com/36441664/126898625-3f3e2cf0-4142-4b14-89f4-0c514ffb41de.gif]]
-
-Tak heran jika Google membutuhkan komputer super cepat dalam operasi epoch nya. Bisa jadi spek tertinggi yang disewakan Google Cloud adalah sebenarnya bekas yang sudah jauh terbelakang.
-
-====Updating====
-
-Disini epoch akan berlangsung dua (2) kali. Begitu selesai yang kedua muncul grafik.
-
-[[https://user-images.githubusercontent.com/36441664/126857429-45588198-fe94-473f-9fd8-5c59a533cf2e.png]]
-
-Grafik ini kita skrinshot jika perlu, kemudian kita tutup. Maka akan muncul grafik berikutnya.
-
-[[https://user-images.githubusercontent.com/36441664/126857860-ec7f55e6-93f9-445c-8479-863d6a6c8940.png]]
-
-Setelah grafiknya kita tutup maka python akan menyimpan '''model.h5'''. Model h5 ini adalah kuncinya. Dia ini yang jadi penentu hasil di babak selanjutnya. Jika speknya lelet spt komputer saya maka kualitas h5 nya juga ala kadarnya.
-
-[[https://user-images.githubusercontent.com/36441664/126858008-146c9a24-58bb-43e4-8458-b38f5bab8b73.png]]
-
-Pdda proses ini muncul pesan warning seperti berikut:
-
-```py
-Saving Model At model\medium_project\model.h5...
-C:\Users\Chetabahana\AppData\Local\Packages\anaconda3\envs\tf250\lib\site-packages\tensorflow\python\keras\utils\generic_utils.py:494:
-CustomMaskWarning: Custom mask layers require a config and must override get_config.
-When loading, the custom mask layer must be passed to the custom_objects argument.
-  warnings.warn('Custom mask layers require a config and must override get_config')
-```
-
-Namun ini ternyata berupa bug saja, jadi bisa kita abaikan.
-
-[[<img src=https://user-images.githubusercontent.com/36441664/126895793-6021167e-adba-4ee4-9d6a-0196747e3918.png>|https://www.gitmemory.com/issue/keras-team/autokeras/1557/836062532]]
-
-Model h5 itu alur algoritmanya sangat panjang. kita dapat lihat dengan klik file '''[[model.png|https://user-images.githubusercontent.com/36441664/126858509-fb223539-5960-4c0b-98d5-8033fa936cb9.png]]'''
-
-[[https://user-images.githubusercontent.com/36441664/126858711-83038835-ecef-4d28-b2d5-99a1b6fef439.png]]
-
-Model pertama merupakan '''model.h5''' yang tanpa optimizer dan '''model2.h5''' adalah model dengan optimizer didalamnya.
-
-[[https://user-images.githubusercontent.com/36441664/126907242-0bb39fc0-3efb-406a-b0cd-83db20510c1e.png]]
 
 Berikutbya kita bahas babak ketiga atau terakhir.
 

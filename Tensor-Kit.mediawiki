@@ -27,7 +27,7 @@ Dengan model ini kita dapat simulasikan dan pelajari registry dari Windows sampa
 * [[Windows 10 News|https://thewincentral.com/windows-10-gets-modern-storage-spaces-settings-diskusage-tool-news-and-interests-on-the-taskbar-and-more-with-dev-build-21286/]]
 * [[How to Fix Windows 10 Quick Access Not Working?|https://www.minitool.com/news/fix-windows-10-quick-access-not-working.html]]
 
-Berikut akan saya uraikan bagaimana menerapkan model ini ke dalam struktur json.
+Berikut akan saya uraikan bagaimana menerapkan model ini ke dalam struktur json. Kita akan mulai dari fungsi file '''.gitignore''' seperti contoh berikut:<br><br>
 
 ```git
 # Default

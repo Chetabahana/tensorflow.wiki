@@ -137,7 +137,9 @@ Dengan sistem Jekyll ini maka setiap file csv yang kita masukan kedalam folder d
 
 [[https://user-images.githubusercontent.com/36441664/122414867-a76c8480-cfb1-11eb-9199-9ed9a88f654a.png]]
 
-Dengan demikian pada gilirannya akun kita di Windows adalah juga akun di GitHub. Dari keduanya kita dapat ''[[Developed-Intelligence#system|konversikan]]'' model yang kita bangun di komputer ke [[Dunia Internet|https://github.com/chetabahana/chetabahana.github.io/wiki/Dunia-Internet]] via tensorflow.
+Dengan demikian pada gilirannya akun kita di Windows adalah juga akun di GitHub. Dari keduanya kita dapat ''keras-kan'' model yang kita bangun di komputer ke [[Dunia Internet|https://github.com/chetabahana/chetabahana.github.io/wiki/Dunia-Internet]] via tensorflow.
+
+[[Developed-Intelligence#system|<img src=https://user-images.githubusercontent.com/36441664/123424569-377e7f80-d5eb-11eb-9c85-1f5d72f14eed.png>]]
 
 Model inilah yang saya maksud dengan '''Tensor-Kit'''.
 

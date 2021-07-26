@@ -18,6 +18,8 @@ Di Windows interface ini lebih dikenal dengan istilah ''Dekstop''. Dari perjalan
 
 [[https://user-images.githubusercontent.com/36441664/122398822-746fc400-cfa4-11eb-853d-5a1a66f1d92e.png]]
 
+Formasi ini mungkin Anda lihat bisa beda² isinya disesuaikan dengan topik yang sedang dibahas. Namun jumlah total atau secara kumplitnya akan sama.
+
 ====Basis====
 
 * [[How to Save and Load Your Keras Deep Learning Model|https://machinelearningmastery.com/save-load-keras-deep-learning-models/]]
@@ -30,11 +32,9 @@ Salah satu keistimewaan formasi ini adalah maka mau digeser seperti apapun merek
 
 [[https://user-images.githubusercontent.com/36441664/126632738-9bd2c24b-7a79-4f65-be10-0f787e8df317.png]]
 
-Formasi ini mungkin Anda lihat bisa beda² isinya disesuaikan dengan topik yang sedang dibahas. Namun jumlah total atau secara kumplitnya akan sama.
+Tensorflow mengadopsi sistem ''keras'' sebagai sistem operasi utama jadi dia itu seperti halnya drive '''C:\''' jika kita padankan dengan komputer berbasis Windows.
 
 [[https://user-images.githubusercontent.com/36441664/126632752-0f8cde81-d5eb-4d47-8096-77697163fc0c.png]]
-
-Tensorflow mengadopsi sistem ''keras'' sebagai sistem operasi utama jadi dia itu seperti halnya drive '''C:\''' jika kita padankan dengan komputer berbasis Windows.
 
 [[Cloud-Hubs#skema|<img src=https://user-images.githubusercontent.com/36441664/126891094-707b46b2-beef-4196-8395-a505f9653bac.png>]]
 

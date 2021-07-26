@@ -1,6 +1,8 @@
 ==Skema==
 
 * [[Human Activity Recognition using CNN in Keras|https://github.com/Shahnawax/HAR-CNN-Keras]]
+* [[How to Save and Load Your Keras Deep Learning Model|https://machinelearningmastery.com/save-load-keras-deep-learning-models/]]
+
 
 ===Pola===
 

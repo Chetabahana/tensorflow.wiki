@@ -1,5 +1,7 @@
 ==Skema==
-* [[Machine Learning Buat yang Ngerasa Bodo|https://piyut-dyoni.medium.com/machine-learning-buat-yang-ngerasa-bodo-e37bc5b26d9d]]
+
+* [[Human Activity Recognition using CNN in Keras|https://github.com/Shahnawax/HAR-CNN-Keras]]
+
 
 ===Pola===
 

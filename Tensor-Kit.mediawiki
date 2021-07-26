@@ -157,6 +157,10 @@ Model inilah yang saya maksud dengan '''Tensor-Kit'''. Jadi simpelnya kata Tenso
 
 Tensorflow mengandung kata '''flow'''. Artinya adalah aliran. Dari [[Home#Skema|definisinya]] di Wikipedia maka yang dimaksud aliran disini adalah aliran dalam jaringan syaraf.
 
+[[<img width=400 src=https://upload.wikimedia.org/wikipedia/commons/4/44/Neuron3.png>|https://en.wikipedia.org/wiki/Machine_learning]]
+
+[[<img src=https://upload.wikimedia.org/wikipedia/commons/thumb/0/00/Multi-Layer_Neural_Network-Vector-Blank.svg/1280px-Multi-Layer_Neural_Network-Vector-Blank.svg.png>|https://en.wikipedia.org/wiki/Artificial_neural_network]]
+
 Dengan demikian '''kit''' disini adalah algoritma atau buah hasil suatu pemikiran yang akan kita jadikan jaringan di dalam satu atau banyak images. Dalam projek ini kita ambil Windows.
 
 [[https://user-images.githubusercontent.com/36441664/123420859-4a428580-d5e6-11eb-827d-4c7363404ffd.png]]

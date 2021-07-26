@@ -19,6 +19,8 @@ Kita akan bahas mulai dari yang dekat² dulu yaitu interfacenya.
 
 ===Pola===
 
+Tensorflow ini pengembangannya mengambil tempat di GitHub.
+
 Sistem apapun selalu akan mempunyai interface yang mengantarkan kita masuk kedalamnya. Interface pada sistem yang akan kita bahas mengadopsi sistem interface dari GitHub.
 
 [[https://user-images.githubusercontent.com/36441664/122399781-4fc81c00-cfa5-11eb-9b6b-468f6c4bc1dc.png]]

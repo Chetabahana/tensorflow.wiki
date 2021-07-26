@@ -161,7 +161,7 @@ Tensorflow mengandung kata '''flow'''. Artinya adalah aliran. Dari [[Home#Skema|
 
 Yang jadi pertanyaan adalah mengapa Google mau²nya bikin aplikasi tentang jaringan syaraf. Kan itu bidang kedokteran. Jadi yang dimaksud syaraf disini adalah flow nya bukan anatominya.
 
-[[<img src=https://upload.wikimedia.org/wikipedia/commons/thumb/0/00/Multi-Layer_Neural_Network-Vector-Blank.svg/1280px-Multi-Layer_Neural_Network-Vector-Blank.svg.png>|https://en.wikipedia.org/wiki/Artificial_neural_network]]
+[[<img width=600 src=https://user-images.githubusercontent.com/36441664/127009059-bec28c1b-6f93-4588-a5fd-9c7aa6f06fc4.png>|https://en.wikipedia.org/wiki/Artificial_neural_network]]
 
 Dengan demikian '''kit''' disini adalah algoritma atau buah hasil suatu pemikiran yang akan kita jadikan jaringan di dalam satu atau banyak images. Dalam projek ini kita ambil Windows.
 

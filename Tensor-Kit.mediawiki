@@ -155,7 +155,7 @@ Model inilah yang saya maksud dengan '''Tensor-Kit'''. Jadi simpelnya kata Tenso
 
 ====Shape====
 
-Berikutnya saya uraikan apa saja fungsi dari masing² interface. Saya akan jelaskan sampai kita perlu menempatkan ''[[python]]'' sebagai interface pertama.
+Pada halaman ini akan saya uraikan apa saja fungsi dari masing² interface. Saya akan jelaskan sampai titik dimana kita akan menempatkan ''[[python]]'' sebagai interface yang pertama.
 
 ====Profile====
 

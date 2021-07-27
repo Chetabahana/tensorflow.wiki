@@ -185,7 +185,7 @@ Kebijaksanaan ini teejadi karena sejak Windows 10 saat ini terbuka buat setiap p
 Microsoft launched Windows Insider for developers, enterprise testers and the "technically able" to test new developer features on pre-release software & builds, not given publicly released, to gather low level diagnostics feedback in order to identify, investigate, mitigate & improve the Windows 10 OS, with the help, support and guidance of the Insider program Participants, in direct communication with Microsoft Engineers via a proprietary communication & diagnostic channel.
 </blockquote>
 
-Dengan program ini kita dapat pelajari registry dari Windows untuk bisa kita ''keras-kan'' sampai kedalaman tak berbatas (''[[deep learnings]]'') tanpa kawatir tentang batas atau deep limit.
+Dengan program ini kita dapat pelajari registry dari Windows untuk bisa kita ''keras-kan'' sampai kedalaman tak berbatas (''[[deep learnings]]'') tanpa kawatir tentang ijin batas atau deep limit.
 
 [[https://user-images.githubusercontent.com/36441664/123420859-4a428580-d5e6-11eb-827d-4c7363404ffd.png]]
 

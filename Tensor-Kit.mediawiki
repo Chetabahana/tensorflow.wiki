@@ -45,7 +45,7 @@ Formasinya mungkin Anda lihat bisa beda² isinya disesuaikan dengan topik yang s
 
 [[https://user-images.githubusercontent.com/36441664/126632752-0f8cde81-d5eb-4d47-8096-77697163fc0c.png]]
 
-Konfigurasi ini akan kita jadikan ''[[model|https://machinelearningmastery.com/save-load-keras-deep-learning-models/]]'' yang dapat dioperasikan dengan tensorflow.keras. Format dari model ini bisa menggunakan json dan yaml.
+Konfigurasi ini akan kita jadikan ''[[model|https://machinelearningmastery.com/save-load-keras-deep-learning-models/]]'' yang dapat dioperasikan dengan tensorflow.keras. Format dari model ini bisa menggunakan dua (2) macam yaitu ''[[format json|https://chetabahana.github.io/feed.json]]'' dan ''[[format yaml|https://chetabahana.github.io/feed.xml]]''.
 
 [[Cloud-Hubs#skema|<img src=https://user-images.githubusercontent.com/36441664/126891094-707b46b2-beef-4196-8395-a505f9653bac.png>]]
 
@@ -209,7 +209,7 @@ Pada sisa halaman ini akan saya uraikan apa saja fungsi dari masing² interface.
 
 ==Konsep==
 
-* [[Symbolic Links||https://github.community/t/git-bash-symbolic-links-on-windows/522]]
+* [[Symbolic Links|https://github.community/t/git-bash-symbolic-links-on-windows/522]]
 
 [[https://user-images.githubusercontent.com/36441664/127050459-9f514ee2-b480-4f21-b9db-ee5a13333257.png]]
 

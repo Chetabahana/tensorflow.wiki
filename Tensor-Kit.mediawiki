@@ -131,21 +131,23 @@ pids
 .spyder-py3/
 ```
 
-Skema dari akun Windows identik dengan '''/home/user''' pada sistem Linux. Sekarang ini Windows dan Linux terintegrasi via WSL sehingga kita tak perlu lagi dual boot.
-
-[[<img src=https://user-images.githubusercontent.com/36441664/122887398-0ee85280-d36b-11eb-9044-fc660ad90fdb.png>|https://www.minitool.com/news/fix-windows-10-quick-access-not-working.html]]
-
-Berikut akan diuraikan bagaiamana cara kita akan membuat akun pada dua (2) sistem ini saling diintegrasikan sehingga merupakan satu (1) unik akun yang sama.
-
-===Form===
-
 Prinsipnya struktur akun di Windows ini kita dekati dengan struktur akun di GitHub. Akun di GitHub terkorelasi dengan sistem Jekyll/Liquid.
 
-[[https://user-images.githubusercontent.com/36441664/122392753-5e5f0500-cf9e-11eb-9f97-828e7b3b63c8.png]]
+[[https://user-images.githubusercontent.com/36441664/122414867-a76c8480-cfb1-11eb-9199-9ed9a88f654a.png]]
 
 Dengan sistem Jekyll ini maka setiap file csv yang kita masukan kedalam folder data akan secara otomatis dikonversikan kedalam json dan kemudian dapat diakses via GitHub API.
 
-[[https://user-images.githubusercontent.com/36441664/122414867-a76c8480-cfb1-11eb-9199-9ed9a88f654a.png]]
+[[<img src=https://user-images.githubusercontent.com/36441664/122887398-0ee85280-d36b-11eb-9044-fc660ad90fdb.png>|https://www.minitool.com/news/fix-windows-10-quick-access-not-working.html]]
+
+===Form===
+
+Skema dari akun Windows identik dengan '''/home/user''' pada sistem Linux. Sekarang ini Windows dan Linux terintegrasi via WSL sehingga kita tak perlu lagi dual boot.
+
+[[https://chetabahana.github.io/images/docker/orchestra.png]]
+
+Kita akan membuat akun pada dua (2) sistem ini saling diintegrasikan sehingga merupakan satu (1) unik akun yang sama.
+
+[[https://user-images.githubusercontent.com/36441664/122392753-5e5f0500-cf9e-11eb-9f97-828e7b3b63c8.png]]
 
 Berikutnya saya akan jelaskan hubungan semua yang saya uraikan di atas dengan tensorflow. Mudah²an akan jadi jelas kemana semua ini nyambungnya.
 
@@ -212,7 +214,6 @@ Model inilah yang saya maksud dengan '''Tensor-Kit'''. Jadi simpelnya kata Tenso
 [[python|<img src=https://user-images.githubusercontent.com/36441664/123180342-50851480-d4b5-11eb-803c-680746ebb902.png>]]
 [[https://user-images.githubusercontent.com/36441664/122709428-6feb2a00-d288-11eb-8bfb-833b6ddbef93.png]]
 ====Outline====
-[[https://chetabahana.github.io/images/docker/orchestra.png]]
 [[https://user-images.githubusercontent.com/36441664/125708871-db9523c3-8d32-4423-976f-59a9c56a146d.png]]
 [[https://user-images.githubusercontent.com/36441664/125709187-fb1e2e1e-a7e9-44cc-887b-80ec0a046cb9.png]]
 

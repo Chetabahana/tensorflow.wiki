@@ -19,11 +19,11 @@ Kita akan bahas mulai dari yang dekat² dulu yaitu interfacenya.
 
 ===Pola===
 
-Dia ini pengembangannya mengambil tempat di GitHub. Sistem apapun selalu akan mempunyai interface yang mengantarkan kita masuk kedalamnya.
+Dia ini pengembangannya mengambil tempat di GitHub. Sistem apapun selalu akan mempunyai interface yang mengantarkan kita masuk kedalamnya. Di GitHub istilahnya ''Dekstop''.
 
 [[https://user-images.githubusercontent.com/36441664/122399781-4fc81c00-cfa5-11eb-9b6b-468f6c4bc1dc.png]]
 
-Baik Windows maupun GitHub interface ini lebih dikenal dengan istilah ''Dekstop''. Dari perjalanan pada setiap versinya Windows akan selalu mengedepankan fitur barunya di Dekstop ini.
+Demikian juga di Windows interface ini lebih dikenal dengan istilah yang sama. Dari perjalanan pada setiap versinya Windows akan selalu mengedepankan fitur barunya di Dekstop ini.
 
 [[https://user-images.githubusercontent.com/36441664/122398822-746fc400-cfa4-11eb-853d-5a1a66f1d92e.png]]
 

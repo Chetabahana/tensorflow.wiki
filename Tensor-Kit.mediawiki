@@ -44,7 +44,7 @@ Hal ini dimungkinkan karena Tensorflow mengadopsi sistem ''[[Keras|https://keras
 '''Keras''' is a deep learning API written in Python, running on top of the machine learning platform TensorFlow. It was developed with a focus on enabling fast experimentation. Being able to go from idea to result as fast as possible is key to doing good research.
 </blockquote>
 
-Simpelnya ''Keras'' ini adalah suatu modul yang dapat mengkonversi aliran dari suatu algoritma yang kemudian model nya itu dikompile dan dibuat dalam bentuk image yang dapat dipahami oleh komputer. Ini yang saya maksud dengan ''keras-kan''.
+Simpelnya ''Keras'' ini adalah suatu modul yang dapat mengkonversi aliran dari suatu algoritma dan kemudian model nya itu dikompile dan dibuat dalam bentuk image yang dapat dipahami oleh komputer. Ini yang saya maksud dengan ''keras-kan''.
 
 ====Basis====
 

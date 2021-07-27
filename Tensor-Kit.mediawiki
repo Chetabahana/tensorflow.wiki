@@ -200,13 +200,13 @@ Dengan demikian pada gilirannya akun kita di Windows adalah juga akun di GitHub.
 Model inilah yang saya maksud dengan '''Tensor-Kit'''. Jadi simpelnya kata Tensor-Kit ini kita anggap saja adalah merupakan singkatan dari kalimat: ''Tensorflow please keras it..''.😅
 
 ===Node===
-[[python|<img src=https://user-images.githubusercontent.com/36441664/123180342-50851480-d4b5-11eb-803c-680746ebb902.png>]]
-
 [[https://chetabahana.github.io/images/docker/orchestra.png]]
+[[https://chetabahana.github.io/images/docker/symphony.png]]
+
 ====Theory====
 
+[[python|<img src=https://user-images.githubusercontent.com/36441664/123180342-50851480-d4b5-11eb-803c-680746ebb902.png>]]
 [[https://user-images.githubusercontent.com/36441664/122709428-6feb2a00-d288-11eb-8bfb-833b6ddbef93.png]]
-[[https://chetabahana.github.io/images/docker/symphony.png]]
 
 ====Outline====
 

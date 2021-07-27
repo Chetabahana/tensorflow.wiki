@@ -96,7 +96,9 @@ Salah satu keistimewaan formasi ini adalah flexibel digeser dimana dalam kondisi
 
 [[https://user-images.githubusercontent.com/36441664/126632738-9bd2c24b-7a79-4f65-be10-0f787e8df317.png]]
 
-Pengecualiannya adalah memang kita sengaja memaksakan untuk mendapatkan tempat kosong. Nah darinya itu akan ada ketidakstabilan yang arahnya cenderung ingin kembali ke kondisi normal. Kecenderungan seperti ini yang dimaksud dengan tensor.
+Pengecualiannya adalah memang kita sengaja memaksakan untuk mendapatkan tempat kosong. Nah darinya itu akan ada ketidakstabilan yang arahnya cenderung ingin kembali ke kondisi normal.
+
+Kecenderungan seperti ini yang dimaksud dengan tensor.
 
 <blockquote>
 Dalam matematika, '''[[tensor|https://id.wikipedia.org/wiki/Tensor]]''' adalah objek aljabar yang menggambarkan sebuah hubungan (multilinear) di antara sehimpunan objek aljabar yang berhubungan dengan sebuah ruang vektor. Objek yang bisa dipetakan oleh tensor di antaranya vektor (yang biasanya, tapi tidak selalu, digambarkan sebagai anak panah dengan panjang dan arah tertentu) dan skalar (yang merupakan bilangan biasa seperti bilangan real), dan, bahkan tensor lainnya.

@@ -153,7 +153,9 @@ Tensorflow mengandung kata '''flow'''. Artinya adalah aliran. Dari [[Home#Skema|
 
 [[<img width=400 src=https://upload.wikimedia.org/wikipedia/commons/4/44/Neuron3.png>|https://en.wikipedia.org/wiki/Machine_learning]]
 
-Yang jadi pertanyaan adalah mengapa Google mau²nya bikin aplikasi tentang jaringan syaraf. Seperti kurang kerjaan saja kan itu bidang kedokteran. Jadi yang dimaksud syaraf disini adalah flow nya bukan anatominya.
+Yang jadi pertanyaan adalah mengapa Google mau²nya bikin aplikasi tentang jaringan syaraf. Seperti kurang kerjaan saja kan itu bidang kedokteran.
+
+Jadi yang dimaksud syaraf disini adalah flow nya bukan anatominya.
 
 [[<img width=600 src=https://user-images.githubusercontent.com/36441664/127009059-bec28c1b-6f93-4588-a5fd-9c7aa6f06fc4.png>|https://en.wikipedia.org/wiki/Artificial_neural_network]]
 

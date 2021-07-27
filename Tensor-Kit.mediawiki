@@ -49,7 +49,7 @@ Konfigurasi ini akan kita jadikan ''[[model|https://machinelearningmastery.com/s
 
 [[Cloud-Hubs#skema|<img src=https://user-images.githubusercontent.com/36441664/126891094-707b46b2-beef-4196-8395-a505f9653bac.png>]]
 
-Interface pada sistem yang akan kita bahas mengadopsi sistem interface dari GitHub.
+Interface pada sistem yang akan kita bahas mengadopsi sistem interface dari GitHub. Berikit saya akan uraikan algoritma sederhanannya.
 
 ====Frame====
 
@@ -147,6 +147,8 @@ Dengan sistem Jekyll ini maka setiap file csv yang kita masukan kedalam folder d
 
 [[https://user-images.githubusercontent.com/36441664/122414867-a76c8480-cfb1-11eb-9199-9ed9a88f654a.png]]
 
+Berikutnya saya akan jelaskan hubungan semua yang saya uraikan di atas dengan tensorflow. Mudah²an akan jadi jelas kemana semua ini nyambungnya.
+
 ====Shape====
 
 Tensorflow mengandung kata '''flow'''. Artinya adalah aliran. Dari [[Home#Skema|definisinya]] di Wikipedia maka yang dimaksud aliran disini adalah aliran dalam jaringan syaraf.
@@ -155,7 +157,7 @@ Tensorflow mengandung kata '''flow'''. Artinya adalah aliran. Dari [[Home#Skema|
 
 Yang jadi pertanyaan adalah mengapa Google mau²nya bikin aplikasi tentang jaringan syaraf. Seperti kurang kerjaan saja kan itu bidang kedokteran.
 
-Jadi yang dimaksud syaraf disini adalah flow nya bukan anatominya.
+Jadi yang dimaksud syaraf disini adalah flow nya bukan anatominya. Dan flow itu adalah aliran dari algoritma. Sedangkan Google memang kerjaannya itu gak jauh dari algoritma.
 
 [[<img width=600 src=https://user-images.githubusercontent.com/36441664/127009059-bec28c1b-6f93-4588-a5fd-9c7aa6f06fc4.png>|https://en.wikipedia.org/wiki/Artificial_neural_network]]
 

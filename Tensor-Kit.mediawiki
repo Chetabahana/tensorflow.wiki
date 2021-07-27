@@ -34,7 +34,7 @@ Dan flow nya itu adalah aliran dari algoritma. Sedangkan Google memang kerjaanny
 
 Dengan demikian '''kit''' disini adalah algoritma atau buah hasil suatu pembelajaran (learning) yang akan kita jadikan jaringan di dalam satu atau banyak images. 
 
-[[https://upload.wikimedia.org/wikipedia/commons/2/23/Fig-y_Part_of_ML_as_subfield_of_AI_or_AI_as_subfield_of_ML.jpg]]
+[[<img src=https://upload.wikimedia.org/wikipedia/commons/2/23/Fig-y_Part_of_ML_as_subfield_of_AI_or_AI_as_subfield_of_ML.jpg>|https://en.wikipedia.org/wiki/Artificial_intelligence]]
 
 Hal ini dimungkinkan karena Tensorflow mengadopsi sistem ''[[Keras|https://www.tensorflow.org/guide/keras/save_and_serialize]]'' sebagai sistem operasi utama jadi dia itu seperti halnya drive '''C:\''' jika kita padankan dengan komputer berbasis Windows.
 

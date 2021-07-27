@@ -207,7 +207,7 @@ Model inilah yang saya maksud dengan '''Tensor-Kit'''. Jadi simpelnya kata Tenso
 
 [[python|<img src=https://user-images.githubusercontent.com/36441664/123180342-50851480-d4b5-11eb-803c-680746ebb902.png>]]
 [[https://user-images.githubusercontent.com/36441664/122709428-6feb2a00-d288-11eb-8bfb-833b6ddbef93.png]]
-
+[[https://user-images.githubusercontent.com/36441664/125873831-87c0d036-a991-482b-8693-0699260cad9d.png]]
 ====Outline====
 [[https://user-images.githubusercontent.com/36441664/125708871-db9523c3-8d32-4423-976f-59a9c56a146d.png]]
 [[https://user-images.githubusercontent.com/36441664/125709187-fb1e2e1e-a7e9-44cc-887b-80ec0a046cb9.png]]

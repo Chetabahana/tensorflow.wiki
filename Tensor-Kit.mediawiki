@@ -165,7 +165,7 @@ Dengan demikian '''kit''' disini adalah algoritma atau buah hasil suatu pembelaj
 
 [[https://upload.wikimedia.org/wikipedia/commons/2/23/Fig-y_Part_of_ML_as_subfield_of_AI_or_AI_as_subfield_of_ML.jpg]]
 
-Hal ini dimungkinkan karena Tensorflow mengadopsi sistem ''[[keras|https://keras.io/about/]]'' sebagai sistem operasi utama jadi dia itu seperti halnya drive '''C:\''' jika kita padankan dengan komputer berbasis Windows.
+Hal ini dimungkinkan karena Tensorflow mengadopsi sistem ''[[Keras|https://keras.io/about/]]'' sebagai sistem operasi utama jadi dia itu seperti halnya drive '''C:\''' jika kita padankan dengan komputer berbasis Windows.
 
 [[<img src=https://user-images.githubusercontent.com/36441664/127012129-71a45745-92dd-4c41-a1bd-7d2d43b3427a.png>|https://keras.io/about/]]
 
@@ -181,7 +181,7 @@ Dalam projek ini image yang akan kita ambil ini gak jauh². Kita ambil ISO Image
 
 [[https://user-images.githubusercontent.com/36441664/123896165-39e62e00-d98b-11eb-8c42-7f1c83faf94a.png]]
 
-Kebijaksanaan ini teejadi karena sejak Windows 10 saat ini terbuka buat setiap pengembang untuk bergabung via [[Windows Insider Program|https://en.wikipedia.org/wiki/Windows_Insider]].
+Kebijaksanaan ini terjadi karena sejak Windows 10 saat ini terbuka buat setiap pengembang untuk bergabung via [[Windows Insider Program|https://en.wikipedia.org/wiki/Windows_Insider]].
 
 <blockquote>
 Microsoft launched Windows Insider for developers, enterprise testers and the "technically able" to test new developer features on pre-release software & builds, not given publicly released, to gather low level diagnostics feedback in order to identify, investigate, mitigate & improve the Windows 10 OS, with the help, support and guidance of the Insider program Participants, in direct communication with Microsoft Engineers via a proprietary communication & diagnostic channel.

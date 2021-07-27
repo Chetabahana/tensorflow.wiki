@@ -53,20 +53,6 @@ Interface pada sistem yang akan kita bahas mengadopsi sistem interface dari GitH
 
 ====Frame====
 
-===Form===
-
-Tensorflow mengadopsi sistem ''[[keras|https://keras.io/about/]]'' sebagai sistem operasi utama jadi dia itu seperti halnya drive '''C:\''' jika kita padankan dengan komputer berbasis Windows.
-
-[[<img src=https://user-images.githubusercontent.com/36441664/127012129-71a45745-92dd-4c41-a1bd-7d2d43b3427a.png>|https://keras.io/about/]]
-
-<blockquote>
-'''Keras''' is a deep learning API written in Python, running on top of the machine learning platform TensorFlow. It was developed with a focus on enabling fast experimentation. Being able to go from idea to result as fast as possible is key to doing good research.
-</blockquote>
-
-Dengan sistem ini kita dapat pelajari registry dari Windows untuk bisa kita simulasikan (''keras-kan'') sampai kedalaman tak berbatas (''[[deep learnings]]'') tanpa kawatir tentang batas atau deep limit.
-
-====Shape====
-
 * [[Windows 10 News|https://thewincentral.com/windows-10-gets-modern-storage-spaces-settings-diskusage-tool-news-and-interests-on-the-taskbar-and-more-with-dev-build-21286/]]
 * [[How to Fix Windows 10 Quick Access Not Working?|https://www.minitool.com/news/fix-windows-10-quick-access-not-working.html]]
 
@@ -150,6 +136,20 @@ Skema dari akun Windows identik dengan '''/home/user''' pada sistem Linux. Sekar
 [[<img src=https://user-images.githubusercontent.com/36441664/122887398-0ee85280-d36b-11eb-9044-fc660ad90fdb.png>|https://www.minitool.com/news/fix-windows-10-quick-access-not-working.html]]
 
 Berikut akan diuraikan bagaiamana cara kita akan membuat akun pada dua (2) sistem ini saling diintegrasikan sehingga merupakan satu (1) unik akun yang sama.
+
+===Form===
+
+Tensorflow mengadopsi sistem ''[[keras|https://keras.io/about/]]'' sebagai sistem operasi utama jadi dia itu seperti halnya drive '''C:\''' jika kita padankan dengan komputer berbasis Windows.
+
+[[<img src=https://user-images.githubusercontent.com/36441664/127012129-71a45745-92dd-4c41-a1bd-7d2d43b3427a.png>|https://keras.io/about/]]
+
+<blockquote>
+'''Keras''' is a deep learning API written in Python, running on top of the machine learning platform TensorFlow. It was developed with a focus on enabling fast experimentation. Being able to go from idea to result as fast as possible is key to doing good research.
+</blockquote>
+
+Dengan sistem ini kita dapat pelajari registry dari Windows untuk bisa kita simulasikan (''keras-kan'') sampai kedalaman tak berbatas (''[[deep learnings]]'') tanpa kawatir tentang batas atau deep limit.
+
+====Shape====
 
 ====Profile====
 

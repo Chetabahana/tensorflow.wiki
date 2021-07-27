@@ -81,6 +81,9 @@ Demikian juga di Windows interface ini lebih dikenal dengan istilah yang sama. D
 Untuk projek ini sendiri interface nya ada di ''[[Side Bar|https://docs.github.com/en/communities/documenting-your-project-with-wikis/creating-a-footer-or-sidebar-for-your-wiki#creating-a-sidebar]]'' pada bagian '''Mapping'''. Bila Anda mobile ada di bawah halaman yang Anda baca sedangkan jika pakai pc di sebelah kanan atas.
 
 [[<img src=https://user-images.githubusercontent.com/36441664/90973443-4e2bf400-e54c-11ea-9f8b-de0981890297.png>|https://github.com/chetabahana/chetabahana.github.io/wiki/Program]]
+
+Interface pada sistem yang akan kita bahas mengadopsi sistem interface dari GitHub. Berikut saya akan uraikan algoritma sederhanannya.
+
 ===Form===
 
 * [[How to Save and Load Your Keras Deep Learning Model|https://machinelearningmastery.com/save-load-keras-deep-learning-models/]]
@@ -100,8 +103,6 @@ Formasinya mungkin Anda lihat bisa beda² isinya disesuaikan dengan topik yang s
 Konfigurasi ini akan kita jadikan ''[[model|https://machinelearningmastery.com/save-load-keras-deep-learning-models/]]'' yang dapat dioperasikan dengan tensorflow.keras. Model ini bisa menggunakan dua (2) macam format yaitu ''[[format json|https://chetabahana.github.io/feed.json]]'' dan ''[[format yaml|https://chetabahana.github.io/feed.xml]]''.
 
 [[Cloud-Hubs#skema|<img src=https://user-images.githubusercontent.com/36441664/126891094-707b46b2-beef-4196-8395-a505f9653bac.png>]]
-
-Interface pada sistem yang akan kita bahas mengadopsi sistem interface dari GitHub. Berikut saya akan uraikan algoritma sederhanannya.
 
 ====Shape====
 
@@ -257,7 +258,6 @@ fatal: Unable to process path assets/_feeds/skema/diagram/flowchart/boot.md
 [[https://user-images.githubusercontent.com/36441664/127143053-c13c2a4c-a50f-4d09-9dbc-5dac9b190a5b.png]]
 
 ====Filosofi====
-
 ====Analogi====
 
 ===Pattern===

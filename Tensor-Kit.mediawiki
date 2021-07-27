@@ -226,7 +226,6 @@ Pada sisa halaman ini akan saya uraikan apa saja fungsi dari masing² interface.
 [[https://user-images.githubusercontent.com/36441664/127050459-9f514ee2-b480-4f21-b9db-ee5a13333257.png]]
 
 ===Logics===
-====Umum====
 
 ```md
 error: 'assets/_feeds/skema/diagram/flowchart/boot.md' is beyond a symbolic link
@@ -234,7 +233,7 @@ fatal: Unable to process path assets/_feeds/skema/diagram/flowchart/boot.md
 ```
 [[https://user-images.githubusercontent.com/36441664/127050159-7adb7fc8-4f68-43c3-8ef1-c1477322b914.png]]
 
-====Khusus====
+====Umum====
 
 * [[git bash symbolic links on windows|https://github.community/t/git-bash-symbolic-links-on-windows/522]]
 * [[Enable symbolic links for Git on Windows 10|https://gist.github.com/chetabahana/709c16c890f065a7f2a607afe8e1b584]]
@@ -246,16 +245,18 @@ fatal: Unable to process path assets/_feeds/skema/diagram/flowchart/boot.md
 ```
 [[https://user-images.githubusercontent.com/36441664/127050196-e5ed990c-4488-441a-9245-897e608ac860.png]]
 
-===System===
+====Khusus====
 
 [[https://user-images.githubusercontent.com/36441664/127051675-a276281a-62b0-454c-b295-22c1dce44392.png]]
 [[https://user-images.githubusercontent.com/36441664/127051667-5972d642-586f-4fe3-8223-c68eac3aa8b1.png]]
 
+===System===
+
+[[https://user-images.githubusercontent.com/36441664/127143060-fa394520-af7d-4313-961c-87d30ff2ce93.png]]
+[[https://user-images.githubusercontent.com/36441664/127143053-c13c2a4c-a50f-4d09-9dbc-5dac9b190a5b.png]]
+
 ====Filosofi====
 ====Analogi====
-[[]]
-[[]]
-
 ===Pattern===
 ====Outlook====
 ====Scheme====

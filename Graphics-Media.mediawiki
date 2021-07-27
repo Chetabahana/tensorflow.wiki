@@ -1478,6 +1478,7 @@ Letak persis kodenya ada di bagian halaman ini:
 
 [[<img src=https://user-images.githubusercontent.com/36441664/126068377-0d6539a9-dada-4fc1-bb59-104fe6cd54dc.jpeg>|https://gist.github.com/afif2100/b34681b70ca171d69e8f5b9d0d8178be#file-3-predict-function-ipynb]]
 
+Kode ini tidak ada masalah sepanjang ''model.h5'' yang disimpan sudah benar.<br>
 Berikut ini cara untuk menjalankannya.
 
 ====Branching====
@@ -1493,11 +1494,13 @@ Gambar ini kita masukkan kedalam foldernya dan diber nama: '''contoh_prediksi.jp
 
 [[https://user-images.githubusercontent.com/36441664/126879450-e74f6f9f-7e11-47bb-9f6b-7185a9749461.png]]
 
+Hasilnya ada dua (2) kemungkinan. 
+
 ====Manuscript====
 
 * [[Build your First Image Classification Model in just 10 Minutes!|https://www.analyticsvidhya.com/blog/2019/01/build-image-classification-model-10-minutes/]]
 
-Hasilnya ada dua (2) kemungkinan. Jika model.h5 nya bermasalah maka outputnya juga berantakan seperti ini:
+Jika model.h5 nya bermasalah maka outputnya juga berantakan seperti ini:
 
 <br>[[https://user-images.githubusercontent.com/36441664/126897491-58da51ec-3ed7-4a7a-8970-26341c216ed3.png]]
 

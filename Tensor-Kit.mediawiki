@@ -14,9 +14,6 @@ Tidak dapat diragukan bahwa Tensorflow merupakan aplikasi yang sudah teruji bany
 
 Yang menjadi tema adalah bagaimana cara kita memanfaatkannya. Sangat disayangkan bila cara atau hasil dari pemikiran orang² kelas dunia begini tidak kita pelajari.
 
-
-Kita akan bahas mulai dari yang dekat² dulu yaitu interfacenya.
-
 ===Pola===
 
 Tensorflow mengandung kata '''flow'''. Artinya adalah aliran. Dari [[Home#Skema|definisinya]] di Wikipedia maka yang dimaksud aliran disini adalah aliran dalam jaringan syaraf.
@@ -72,6 +69,9 @@ Dengan demikian pada gilirannya akun kita di Windows adalah juga akun di GitHub.
 Model inilah yang saya maksud dengan '''Tensor-Kit'''. Jadi simpelnya kata Tensor-Kit ini kita anggap saja adalah merupakan singkatan dari kalimat: ''Tensorflow please keras it..''.😅
 
 ====Frame====
+
+
+Kita akan bahas mulai dari yang dekat² dulu yaitu interfacenya.
 
 Dia ini pengembangannya mengambil tempat di GitHub. Sistem apapun selalu akan mempunyai interface yang mengantarkan kita masuk kedalamnya. Di GitHub istilahnya ''Dekstop''.
 

@@ -165,15 +165,15 @@ Dalam projek ini kita ambil ISO Image dari Windows Setup yang sekarang ini dapat
 
 [[https://user-images.githubusercontent.com/36441664/123896165-39e62e00-d98b-11eb-8c42-7f1c83faf94a.png]]
 
-====Profile====
-
 Sejak Windows 10 saat ini terbuka buat setiap pengembang untuk bergabung via [[Windows Insider|https://en.wikipedia.org/wiki/Windows_Insider]].
 
-[[https://user-images.githubusercontent.com/36441664/123420859-4a428580-d5e6-11eb-827d-4c7363404ffd.png]]
+====Profile====
 
 Dengan sistem ini kita dapat pelajari registry dari Windows untuk bisa kita simulasikan (''keras-kan'') sampai kedalaman tak berbatas (''[[deep learnings]]'') tanpa kawatir tentang batas atau deep limit.
 
-Tensorflow mengadopsi sistem ''[[keras|https://keras.io/about/]]'' sebagai sistem operasi utama jadi dia itu seperti halnya drive '''C:\''' jika kita padankan dengan komputer berbasis Windows.
+[[https://user-images.githubusercontent.com/36441664/123420859-4a428580-d5e6-11eb-827d-4c7363404ffd.png]]
+
+Hal ini dimungkinkan karena Tensorflow mengadopsi sistem ''[[keras|https://keras.io/about/]]'' sebagai sistem operasi utama jadi dia itu seperti halnya drive '''C:\''' jika kita padankan dengan komputer berbasis Windows.
 
 [[<img src=https://user-images.githubusercontent.com/36441664/127012129-71a45745-92dd-4c41-a1bd-7d2d43b3427a.png>|https://keras.io/about/]]
 

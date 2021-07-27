@@ -161,18 +161,6 @@ Dengan demikian '''kit''' disini adalah algoritma atau buah hasil suatu pembelaj
 
 [[https://upload.wikimedia.org/wikipedia/commons/2/23/Fig-y_Part_of_ML_as_subfield_of_AI_or_AI_as_subfield_of_ML.jpg]]
 
-Dalam projek ini kita ambil ISO Image dari Windows Setup yang sekarang ini dapat di download secara gratis dengan kecepatan yang tidak dibatasi.
-
-[[https://user-images.githubusercontent.com/36441664/123896165-39e62e00-d98b-11eb-8c42-7f1c83faf94a.png]]
-
-Kebijaksanaan ini teejadi karena sejak Windows 10 saat ini terbuka buat setiap pengembang untuk bergabung via [[Windows Insider Program|https://en.wikipedia.org/wiki/Windows_Insider]].
-
-====Profile====
-
-Dengan program ini kita dapat pelajari registry dari Windows untuk bisa kita simulasikan (''keras-kan'') sampai kedalaman tak berbatas (''[[deep learnings]]'') tanpa kawatir tentang batas atau deep limit.
-
-[[https://user-images.githubusercontent.com/36441664/123420859-4a428580-d5e6-11eb-827d-4c7363404ffd.png]]
-
 Hal ini dimungkinkan karena Tensorflow mengadopsi sistem ''[[keras|https://keras.io/about/]]'' sebagai sistem operasi utama jadi dia itu seperti halnya drive '''C:\''' jika kita padankan dengan komputer berbasis Windows.
 
 [[<img src=https://user-images.githubusercontent.com/36441664/127012129-71a45745-92dd-4c41-a1bd-7d2d43b3427a.png>|https://keras.io/about/]]
@@ -180,6 +168,18 @@ Hal ini dimungkinkan karena Tensorflow mengadopsi sistem ''[[keras|https://keras
 <blockquote>
 '''Keras''' is a deep learning API written in Python, running on top of the machine learning platform TensorFlow. It was developed with a focus on enabling fast experimentation. Being able to go from idea to result as fast as possible is key to doing good research.
 </blockquote>
+
+====Profile====
+
+Dalam projek ini kita ambil ISO Image dari Windows Setup yang sekarang ini dapat di download secara gratis dengan kecepatan yang tidak dibatasi.
+
+[[https://user-images.githubusercontent.com/36441664/123896165-39e62e00-d98b-11eb-8c42-7f1c83faf94a.png]]
+
+Kebijaksanaan ini teejadi karena sejak Windows 10 saat ini terbuka buat setiap pengembang untuk bergabung via [[Windows Insider Program|https://en.wikipedia.org/wiki/Windows_Insider]].
+
+Dengan program ini kita dapat pelajari registry dari Windows untuk bisa kita simulasikan (''keras-kan'') sampai kedalaman tak berbatas (''[[deep learnings]]'') tanpa kawatir tentang batas atau deep limit.
+
+[[https://user-images.githubusercontent.com/36441664/123420859-4a428580-d5e6-11eb-827d-4c7363404ffd.png]]
 
 Dengan demikian pada gilirannya akun kita di Windows adalah juga akun di GitHub. Dari keduanya kita dapat ''keras-kan'' model yang kita bangun di komputer ke [[Dunia Internet|https://github.com/chetabahana/chetabahana.github.io/wiki/Dunia-Internet]] via tensorflow.
 

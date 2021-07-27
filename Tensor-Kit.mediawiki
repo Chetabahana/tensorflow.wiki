@@ -139,6 +139,8 @@ Berikut akan diuraikan bagaiamana cara kita akan membuat akun pada dua (2) siste
 
 ===Form===
 
+====Shape====
+
 Tensorflow mengadopsi sistem ''[[keras|https://keras.io/about/]]'' sebagai sistem operasi utama jadi dia itu seperti halnya drive '''C:\''' jika kita padankan dengan komputer berbasis Windows.
 
 [[<img src=https://user-images.githubusercontent.com/36441664/127012129-71a45745-92dd-4c41-a1bd-7d2d43b3427a.png>|https://keras.io/about/]]
@@ -148,8 +150,6 @@ Tensorflow mengadopsi sistem ''[[keras|https://keras.io/about/]]'' sebagai siste
 </blockquote>
 
 Dengan sistem ini kita dapat pelajari registry dari Windows untuk bisa kita simulasikan (''keras-kan'') sampai kedalaman tak berbatas (''[[deep learnings]]'') tanpa kawatir tentang batas atau deep limit.
-
-====Shape====
 
 ====Profile====
 

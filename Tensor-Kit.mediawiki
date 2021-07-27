@@ -36,7 +36,7 @@ Dengan demikian '''kit''' disini adalah algoritma atau buah hasil suatu pembelaj
 
 [[https://upload.wikimedia.org/wikipedia/commons/2/23/Fig-y_Part_of_ML_as_subfield_of_AI_or_AI_as_subfield_of_ML.jpg]]
 
-Hal ini dimungkinkan karena Tensorflow mengadopsi sistem ''[[Keras|https://www.tensorflow.org/guide/keras/sequential_model]]'' sebagai sistem operasi utama jadi dia itu seperti halnya drive '''C:\''' jika kita padankan dengan komputer berbasis Windows.
+Hal ini dimungkinkan karena Tensorflow mengadopsi sistem ''[[Keras|https://www.tensorflow.org/guide/keras/save_and_serialize]]'' sebagai sistem operasi utama jadi dia itu seperti halnya drive '''C:\''' jika kita padankan dengan komputer berbasis Windows.
 
 [[<img src=https://user-images.githubusercontent.com/36441664/127012129-71a45745-92dd-4c41-a1bd-7d2d43b3427a.png>|https://keras.io/about/]]
 

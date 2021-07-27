@@ -28,7 +28,7 @@ Jadi yang dimaksud jaringan syaraf disini adalah flow jaringan nya bukan anatomi
 
 [[<img width=600 src=https://user-images.githubusercontent.com/36441664/127009059-bec28c1b-6f93-4588-a5fd-9c7aa6f06fc4.png>|https://en.wikipedia.org/wiki/Machine_learning]]
 
-Dan flow nya itu adalah aliran dari algoritma. Sedangkan Google memang kerjaannya itu gak jauh dari algoritma.
+Dan flow nya itu adalah aliran dari algoritma.<br>Sedangkan Google memang kerjaannya itu gak jauh dari algoritma.
 
 [[<img width=600 src=https://upload.wikimedia.org/wikipedia/commons/5/58/Two-layer_feedforward_artificial_neural_network.png>|https://en.wikipedia.org/wiki/Artificial_neural_network]]
 

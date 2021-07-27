@@ -149,6 +149,24 @@ Dengan sistem Jekyll ini maka setiap file csv yang kita masukan kedalam folder d
 
 ====Shape====
 
+Tensorflow mengandung kata '''flow'''. Artinya adalah aliran. Dari [[Home#Skema|definisinya]] di Wikipedia maka yang dimaksud aliran disini adalah aliran dalam jaringan syaraf.
+
+[[<img width=400 src=https://upload.wikimedia.org/wikipedia/commons/4/44/Neuron3.png>|https://en.wikipedia.org/wiki/Machine_learning]]
+
+Yang jadi pertanyaan adalah mengapa Google mau²nya bikin aplikasi tentang jaringan syaraf. Kan itu bidang kedokteran. Jadi yang dimaksud syaraf disini adalah flow nya bukan anatominya.
+
+[[<img width=600 src=https://user-images.githubusercontent.com/36441664/127009059-bec28c1b-6f93-4588-a5fd-9c7aa6f06fc4.png>|https://en.wikipedia.org/wiki/Artificial_neural_network]]
+
+Dengan demikian '''kit''' disini adalah algoritma atau buah hasil suatu pembelajaran (learning) yang akan kita jadikan jaringan di dalam satu atau banyak images. 
+
+[[https://upload.wikimedia.org/wikipedia/commons/2/23/Fig-y_Part_of_ML_as_subfield_of_AI_or_AI_as_subfield_of_ML.jpg]]
+
+Dalam projek ini kita ambil ISO Image dari Windows Setup yang sekarang ini dapat di download secara gratis. Sejak Windows 10 saat ini terbuka buat setiap pengembang untuk bergabung via [[Windows Insider|https://en.wikipedia.org/wiki/Windows_Insider]].
+
+[[https://user-images.githubusercontent.com/36441664/123896165-39e62e00-d98b-11eb-8c42-7f1c83faf94a.png]]
+
+[[https://user-images.githubusercontent.com/36441664/123420859-4a428580-d5e6-11eb-827d-4c7363404ffd.png]]
+
 Tensorflow mengadopsi sistem ''[[keras|https://keras.io/about/]]'' sebagai sistem operasi utama jadi dia itu seperti halnya drive '''C:\''' jika kita padankan dengan komputer berbasis Windows.
 
 [[<img src=https://user-images.githubusercontent.com/36441664/127012129-71a45745-92dd-4c41-a1bd-7d2d43b3427a.png>|https://keras.io/about/]]
@@ -170,25 +188,6 @@ Model inilah yang saya maksud dengan '''Tensor-Kit'''. Jadi simpelnya kata Tenso
 Pada sisa halaman ini akan saya uraikan apa saja fungsi dari masing² interface. Saya akan jelaskan sampai titik dimana kita akan menempatkan ''[[python]]'' sebagai interface yang pertama.
 
 ===Node===
-
-Tensorflow mengandung kata '''flow'''. Artinya adalah aliran. Dari [[Home#Skema|definisinya]] di Wikipedia maka yang dimaksud aliran disini adalah aliran dalam jaringan syaraf.
-
-[[<img width=400 src=https://upload.wikimedia.org/wikipedia/commons/4/44/Neuron3.png>|https://en.wikipedia.org/wiki/Machine_learning]]
-
-Yang jadi pertanyaan adalah mengapa Google mau²nya bikin aplikasi tentang jaringan syaraf. Kan itu bidang kedokteran. Jadi yang dimaksud syaraf disini adalah flow nya bukan anatominya.
-
-[[<img width=600 src=https://user-images.githubusercontent.com/36441664/127009059-bec28c1b-6f93-4588-a5fd-9c7aa6f06fc4.png>|https://en.wikipedia.org/wiki/Artificial_neural_network]]
-
-Dengan demikian '''kit''' disini adalah algoritma atau buah hasil suatu pembelajaran (learning) yang akan kita jadikan jaringan di dalam satu atau banyak images. 
-
-[[https://upload.wikimedia.org/wikipedia/commons/2/23/Fig-y_Part_of_ML_as_subfield_of_AI_or_AI_as_subfield_of_ML.jpg]]
-
-Dalam projek ini kita ambil ISO Image dari Windows Setup yang sekarang ini dapat di download secara gratis. Sejak Windows 10 saat ini terbuka buat setiap pengembang untuk bergabung via [[Windows Insider|https://en.wikipedia.org/wiki/Windows_Insider]].
-
-[[https://user-images.githubusercontent.com/36441664/123896165-39e62e00-d98b-11eb-8c42-7f1c83faf94a.png]]
-
-[[https://user-images.githubusercontent.com/36441664/123420859-4a428580-d5e6-11eb-827d-4c7363404ffd.png]]
-
 
 ====Theory====
 

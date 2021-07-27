@@ -8,7 +8,7 @@ Sebelum masuk detil terlebih dahulu akan saya coba uraikan apa yang saya maksudk
 
 [[<img src=https://user-images.githubusercontent.com/36441664/121994292-38373a80-cdcf-11eb-97d8-c991abe34af3.png>|https://www.quora.com/What-is-the-most-efficient-way-to-learn-TensorFlow]]
 
-Tidak dapat diragukan bahwa Tensorflow yang dikembangkan oleh ''[[Google Brain|https://en.wikipedia.org/wiki/Google_Brain]]'' ini merupakan aplikasi yang sudah teruji banyak diminati oleh para pengembang software di dunia ini.
+Tidak dapat dipungkiri bahwa Tensorflow yang dikembangkan oleh ''[[Google Brain|https://en.wikipedia.org/wiki/Google_Brain]]'' ini merupakan aplikasi yang sudah teruji banyak diminati oleh para pengembang software di dunia ini.
 
 [[https://user-images.githubusercontent.com/36441664/122400692-265bc000-cfa6-11eb-8037-1ae51b58ded2.png]]
 

@@ -32,7 +32,7 @@ Dan flow nya itu adalah aliran dari algoritma.<br>Sedangkan Google memang kerjaa
 
 [[<img width=600 src=https://upload.wikimedia.org/wikipedia/commons/5/58/Two-layer_feedforward_artificial_neural_network.png>|https://en.wikipedia.org/wiki/Artificial_neural_network]]
 
-Dengan demikian '''kit''' disini adalah algoritma atau buah hasil suatu pembelajaran (learning) yang akan kita jadikan jaringan di dalam satu atau banyak images. 
+Dengan demikian '''kit''' disini adalah algoritma atau buah hasil pembelajaran (learning) yang akan kita jadikan jaringan yang di satukan dalam suatu bentuk model. 
 
 [[<img src=https://upload.wikimedia.org/wikipedia/commons/2/23/Fig-y_Part_of_ML_as_subfield_of_AI_or_AI_as_subfield_of_ML.jpg>|https://en.wikipedia.org/wiki/Artificial_intelligence]]
 

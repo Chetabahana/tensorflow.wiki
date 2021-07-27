@@ -54,6 +54,7 @@ Interface pada sistem yang akan kita bahas mengadopsi sistem interface dari GitH
 ====Frame====
 
 ===Form===
+
 Tensorflow mengadopsi sistem ''[[keras|https://keras.io/about/]]'' sebagai sistem operasi utama jadi dia itu seperti halnya drive '''C:\''' jika kita padankan dengan komputer berbasis Windows.
 
 [[<img src=https://user-images.githubusercontent.com/36441664/127012129-71a45745-92dd-4c41-a1bd-7d2d43b3427a.png>|https://keras.io/about/]]
@@ -190,6 +191,7 @@ Dalam projek ini kita ambil ISO Image dari Windows Setup yang sekarang ini dapat
 
 
 ====Theory====
+
 ====Outline====
 
 [[python|<img src=https://user-images.githubusercontent.com/36441664/123180342-50851480-d4b5-11eb-803c-680746ebb902.png>]]
@@ -208,6 +210,7 @@ error: 'assets/_feeds/skema/diagram/flowchart/boot.md' is beyond a symbolic link
 fatal: Unable to process path assets/_feeds/skema/diagram/flowchart/boot.md
 ```
 [[https://user-images.githubusercontent.com/36441664/127050159-7adb7fc8-4f68-43c3-8ef1-c1477322b914.png]]
+
 ====Khusus====
 
 * [[git bash symbolic links on windows|https://github.community/t/git-bash-symbolic-links-on-windows/522]]
@@ -224,12 +227,15 @@ fatal: Unable to process path assets/_feeds/skema/diagram/flowchart/boot.md
 
 [[https://user-images.githubusercontent.com/36441664/127051675-a276281a-62b0-454c-b295-22c1dce44392.png]]
 [[https://user-images.githubusercontent.com/36441664/127051667-5972d642-586f-4fe3-8223-c68eac3aa8b1.png]]
+
 ====Filosofi====
 [[]]
 [[]]
+
 ====Analogi====
 [[]]
 [[]]
+
 ===Pattern===
 ====Outlook====
 ====Scheme====

@@ -161,7 +161,7 @@ Yang jadi pertanyaan adalah mengapa Google mau²nya bikin aplikasi tentang [[jar
 
 Jadi yang dimaksud syaraf disini adalah flow nya bukan anatominya. Dan flow itu adalah aliran dari algoritma. Sedangkan Google memang kerjaannya itu gak jauh dari algoritma.
 
-[[<img width=600 src=https://user-images.githubusercontent.com/36441664/127009059-bec28c1b-6f93-4588-a5fd-9c7aa6f06fc4.png>|https://en.wikipedia.org/wiki/Artificial_neural_network]]
+[[<img width=600 src=https://user-images.githubusercontent.com/36441664/127009059-bec28c1b-6f93-4588-a5fd-9c7aa6f06fc4.png>|https://en.wikipedia.org/wiki/Machine_learning]]
 
 Dengan demikian '''kit''' disini adalah algoritma atau buah hasil suatu pembelajaran (learning) yang akan kita jadikan jaringan di dalam satu atau banyak images. 
 

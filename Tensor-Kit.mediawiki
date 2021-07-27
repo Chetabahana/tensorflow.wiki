@@ -207,6 +207,9 @@ Pada sisa halaman ini akan saya uraikan apa saja fungsi dari masing² interface.
 
 ====Theory====
 
+[[https://chetabahana.github.io/images/docker/orchestra.png]]
+[[https://chetabahana.github.io/images/docker/symphony.png]]
+
 ====Outline====
 
 ==Konsep==
@@ -242,9 +245,6 @@ fatal: Unable to process path assets/_feeds/skema/diagram/flowchart/boot.md
 [[https://user-images.githubusercontent.com/36441664/127051667-5972d642-586f-4fe3-8223-c68eac3aa8b1.png]]
 
 ====Filosofi====
-[[]]
-[[]]
-
 ====Analogi====
 [[]]
 [[]]

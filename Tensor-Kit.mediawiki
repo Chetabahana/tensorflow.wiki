@@ -201,9 +201,9 @@ Model inilah yang saya maksud dengan '''Tensor-Kit'''. Jadi simpelnya kata Tenso
 
 ===Node===
 
+[[https://chetabahana.github.io/images/docker/orchestra.png]]
 ====Theory====
 
-[[https://chetabahana.github.io/images/docker/orchestra.png]]
 [[https://chetabahana.github.io/images/docker/symphony.png]]
 
 ====Outline====

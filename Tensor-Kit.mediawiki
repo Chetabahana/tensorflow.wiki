@@ -199,9 +199,11 @@ Model inilah yang saya maksud dengan '''Tensor-Kit'''. Jadi simpelnya kata Tenso
 
 ===Node===
 
-Pada sisa halaman ini akan saya uraikan apa saja fungsi dari masing² interface. Saya akan jelaskan sampai titik dimana kita akan menempatkan ''[[python]]'' sebagai interface yang pertama.
-
 [[python|<img src=https://user-images.githubusercontent.com/36441664/123180342-50851480-d4b5-11eb-803c-680746ebb902.png>]]
+
+[[https://user-images.githubusercontent.com/36441664/125709187-fb1e2e1e-a7e9-44cc-887b-80ec0a046cb9.png]]
+
+Pada sisa halaman ini akan saya uraikan apa saja fungsi dari masing² interface. Saya akan jelaskan sampai titik dimana kita akan menempatkan ''[[python|tensored python]]'' ini sebagai interface yang pertama.
 
 ====Theory====
 

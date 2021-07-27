@@ -936,9 +936,9 @@ Sejauh ini tak ada masalah yang signifikan, karena tidak ada pesan error lagi.
 
 ===Korelasi===
 
-Maslaahnya akan muncul di kode berikut:
+Masalahnya akan muncul di kode berikutnya:
 
-````py
+```py
 # ## Visualize The final model
 import tensorflow as tf
 
@@ -1016,7 +1016,6 @@ print('Accuracy on training data: {:.4f} \nLoss on training data: {:.4f}'.format
  
 loss, acc = model.evaluate(test_data,steps=len(test_generator),verbose=0)
 print('Accuracy on test data: {:.4f} \nLoss on test data: {:.4f}'.format(acc,loss),'\n')    
-
 ```
 
 Berikut penampakannya:
@@ -1035,11 +1034,11 @@ Namun ternyata ada warning oleh Windows.
 
 [[https://user-images.githubusercontent.com/36441664/126879714-966b0e39-be14-4120-9258-42af73d943d8.png]]
 
-Jadi kita tetap di pycahrm community. Apalagi sejauh ini masalah python nya bisa kita atasi satu persatu.
+Jadi kita tetap di '''pycharm community''' saja. Apalagi sejauh ini masalah python nya bisa kita atasi satu persatu.
 
 ====Grounds====
 
-Ini ersis seperti babak pertama maka di babak kedua pun masalahnya ada di ujung. Kali ini kasusnya adalah kita harus instal Visualisasi Grafik dari ''[[Graphviz|https://graphviz.org/about/]]''.
+Ini persis seperti babak pertama maka di babak kedua pun masalahnya ada di ujung. Kali ini kasusnya adalah kita harus instal Visualisasi Grafik dari ''[[Graphviz|https://graphviz.org/about/]]''.
 
 ```dos
 $ conda.bat activate tf250
@@ -1063,11 +1062,11 @@ Namun ketika dijalankan muncul error yang sama seperti sebelumnya.
 
 ====Diagram====
 
-Berikut ini saya masukan detil.dari modul yang error ini:
+Berikut ini saya masukan detil.dari modul graphviz yang error ini:
 
 [[<img src=https://user-images.githubusercontent.com/36441664/126853454-27825ceb-57ad-4fee-9fe4-741f28237101.png>|https://graphviz.gitlab.io/download/]]
 
-Instalasi nya di Wondows ternuata tidak mudah diikuti.
+Instalasi nya di Windows ternyata tidak mudah diikuti.
 
 [[<img src=https://user-images.githubusercontent.com/36441664/126853455-f672c5a9-ca9e-4d98-87e5-92db4efc725e.jpeg>|https://graphviz.gitlab.io/doc/winbuild.html]]
 
@@ -1417,12 +1416,12 @@ print('Accuracy on test data: {:.4f} \nLoss on test data: {:.4f}'.format(acc,los
 
 Berikutbya kita bahas babak ketiga atau terakhir.
 
-===Delivery===
+===Deluvery===
 
-Setelah melakukan proses training, selanjutnya adalah melakukan save pada model. Untuk kode lengkapnya saya salin seperti berikut ini:
+Selanjutnya adalah melakukan test prediksi berdasarkan pada model yang kita simpan yaitu ''model.h5''. Untuk kode lengkapnya saya salin seperti berikut ini:
 
 ```py
-# Defiine params and lib
+# Define params and lib
 import requests
 from io import BytesIO
 
@@ -1449,10 +1448,10 @@ def reshape(imgs_arr):
     return np.stack(imgs_arr, axis=0)
 
 
-# # Load models
+## Load models
 from tensorflow.keras.models import load_model
 
-# ada 2 cara load model, jika cara pertama berhasil maka bisa lasngusng di lanjutkan ke fungsi prediksi
+# ada 2 cara load model, jika cara pertama berhasil maka bisa langsung di lanjutkan ke fungsi prediksi
 MODEL_PATH = 'model/medium_project/model.h5'
 model = load_model(MODEL_PATH,compile=False)
 

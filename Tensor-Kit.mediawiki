@@ -19,17 +19,6 @@ Kita akan bahas mulai dari yang dekat² dulu yaitu interfacenya.
 
 ===Pola===
 
-Dia ini pengembangannya mengambil tempat di GitHub. Sistem apapun selalu akan mempunyai interface yang mengantarkan kita masuk kedalamnya. Di GitHub istilahnya ''Dekstop''.
-
-[[https://user-images.githubusercontent.com/36441664/122399781-4fc81c00-cfa5-11eb-9b6b-468f6c4bc1dc.png]]
-
-Demikian juga di Windows interface ini lebih dikenal dengan istilah yang sama. Dari perjalanan pada setiap versinya Windows akan selalu mengedepankan fitur barunya di Dekstop ini.
-
-[[https://user-images.githubusercontent.com/36441664/122398822-746fc400-cfa4-11eb-853d-5a1a66f1d92e.png]]
-
-Untuk projek ini sendiri interface nya ada di ''[[Side Bar|https://docs.github.com/en/communities/documenting-your-project-with-wikis/creating-a-footer-or-sidebar-for-your-wiki#creating-a-sidebar]]'' pada bagian '''Mapping'''. Bila Anda mobile ada di bawah halaman yang Anda baca sedangkan jika pakai pc di sebelah kanan atas.
-
-====Basis====
 Tensorflow mengandung kata '''flow'''. Artinya adalah aliran. Dari [[Home#Skema|definisinya]] di Wikipedia maka yang dimaksud aliran disini adalah aliran dalam jaringan syaraf.
 
 [[<img width=400 src=https://upload.wikimedia.org/wikipedia/commons/4/44/Neuron3.png>|https://en.wikipedia.org/wiki/Artificial_neural_network]]
@@ -60,7 +49,8 @@ Hal ini dimungkinkan karena Tensorflow mengadopsi sistem ''[[Keras|https://keras
 
 Simpelnya ''Keras'' ini adalah suatu modul yang dapat mengkonversi aliran dari suatu algoritma yang kemudian model nya itu dikompile dan dibuat dalam bentuk image yang dapat dipahami oleh komputer. Ini yang saya maksud dengan ''keras-kan''.
 
-====Frame====
+====Basis====
+
 Dalam projek ini model yang akan kita ambil ini gak jauh². Kita ambil ISO Image dari Windows Setup yang sekarang ini dapat di download secara gratis dengan kecepatan yang tidak dibatasi.
 
 [[https://user-images.githubusercontent.com/36441664/123896165-39e62e00-d98b-11eb-8c42-7f1c83faf94a.png]]
@@ -80,6 +70,18 @@ Dengan demikian pada gilirannya akun kita di Windows adalah juga akun di GitHub.
 [[Developed-Intelligence#system|<img src=https://user-images.githubusercontent.com/36441664/123424569-377e7f80-d5eb-11eb-9c85-1f5d72f14eed.png>]]
 
 Model inilah yang saya maksud dengan '''Tensor-Kit'''. Jadi simpelnya kata Tensor-Kit ini kita anggap saja adalah merupakan singkatan dari kalimat: ''Tensorflow please keras it..''.😅
+
+====Frame====
+
+Dia ini pengembangannya mengambil tempat di GitHub. Sistem apapun selalu akan mempunyai interface yang mengantarkan kita masuk kedalamnya. Di GitHub istilahnya ''Dekstop''.
+
+[[https://user-images.githubusercontent.com/36441664/122399781-4fc81c00-cfa5-11eb-9b6b-468f6c4bc1dc.png]]
+
+Demikian juga di Windows interface ini lebih dikenal dengan istilah yang sama. Dari perjalanan pada setiap versinya Windows akan selalu mengedepankan fitur barunya di Dekstop ini.
+
+[[https://user-images.githubusercontent.com/36441664/122398822-746fc400-cfa4-11eb-853d-5a1a66f1d92e.png]]
+
+Untuk projek ini sendiri interface nya ada di ''[[Side Bar|https://docs.github.com/en/communities/documenting-your-project-with-wikis/creating-a-footer-or-sidebar-for-your-wiki#creating-a-sidebar]]'' pada bagian '''Mapping'''. Bila Anda mobile ada di bawah halaman yang Anda baca sedangkan jika pakai pc di sebelah kanan atas.
 
 ===Form===
 
@@ -205,37 +207,33 @@ Berikutnya saya akan jelaskan hubungan semua yang saya uraikan di atas dengan te
 
 ===Node===
 
-====Theory====
-
-====Outline====
 [[https://user-images.githubusercontent.com/36441664/125712858-fd635048-1970-48f7-a063-758c9c99a3a7.png]]
 [[https://chetabahana.github.io/images/docker/symphony.png]]
-==Konsep==
+====Theory====
 
 [[https://user-images.githubusercontent.com/36441664/125873831-87c0d036-a991-482b-8693-0699260cad9d.png]]
 [[python|<img src=https://user-images.githubusercontent.com/36441664/123180342-50851480-d4b5-11eb-803c-680746ebb902.png>]]
 [[https://user-images.githubusercontent.com/36441664/122709428-6feb2a00-d288-11eb-8bfb-833b6ddbef93.png]]
-===Logics===
+====Outline====
 [[https://user-images.githubusercontent.com/36441664/125708871-db9523c3-8d32-4423-976f-59a9c56a146d.png]]
 [[https://user-images.githubusercontent.com/36441664/125709187-fb1e2e1e-a7e9-44cc-887b-80ec0a046cb9.png]]
 
 Pada sisa halaman ini akan saya uraikan apa saja fungsi dari masing² interface. Saya akan jelaskan sampai titik dimana kita akan menempatkan ''[[python|tensored python]]'' ini sebagai interface yang pertama.
 
-====Umum====
+==Konsep==
 
 * [[Symbolic Links|https://github.community/t/git-bash-symbolic-links-on-windows/522]]
 
 [[https://user-images.githubusercontent.com/36441664/127050459-9f514ee2-b480-4f21-b9db-ee5a13333257.png]]
 
-====Khusus====
-
+===Logics===
 ```md
 error: 'assets/_feeds/skema/diagram/flowchart/boot.md' is beyond a symbolic link
 fatal: Unable to process path assets/_feeds/skema/diagram/flowchart/boot.md
 ```
 [[https://user-images.githubusercontent.com/36441664/127050159-7adb7fc8-4f68-43c3-8ef1-c1477322b914.png]]
 
-===System===
+====Umum====
 
 * [[git bash symbolic links on windows|https://github.community/t/git-bash-symbolic-links-on-windows/522]]
 * [[Enable symbolic links for Git on Windows 10|https://gist.github.com/chetabahana/709c16c890f065a7f2a607afe8e1b584]]
@@ -247,15 +245,19 @@ fatal: Unable to process path assets/_feeds/skema/diagram/flowchart/boot.md
 ```
 [[https://user-images.githubusercontent.com/36441664/127050196-e5ed990c-4488-441a-9245-897e608ac860.png]]
 
-====Filosofi====
+====Khusus====
 
 [[https://user-images.githubusercontent.com/36441664/127051675-a276281a-62b0-454c-b295-22c1dce44392.png]]
 [[https://user-images.githubusercontent.com/36441664/127051667-5972d642-586f-4fe3-8223-c68eac3aa8b1.png]]
 
-====Analogi====
+===System===
 
 [[https://user-images.githubusercontent.com/36441664/127143060-fa394520-af7d-4313-961c-87d30ff2ce93.png]]
 [[https://user-images.githubusercontent.com/36441664/127143053-c13c2a4c-a50f-4d09-9dbc-5dac9b190a5b.png]]
+
+====Filosofi====
+
+====Analogi====
 
 ===Pattern===
 ====Outlook====

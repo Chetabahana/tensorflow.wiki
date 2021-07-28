@@ -312,8 +312,13 @@ Hardisk SATA yang lebih baru dari IDE belum tentu kuat diformat ulang. Saya meng
 [[https://user-images.githubusercontent.com/36441664/126252549-16895f3c-c855-4035-9c73-84808e51ac49.png]]
 
 ===Delivery===
+
+[[<ing src=https://user-images.githubusercontent.com/36441664/127257259-bf5a49ed-354e-4c7a-bc37-f8fac01b48ff.jpg>|https://www.windowscentral.com/how-use-sfc-scannow-command-fix-problems-windows-10?amp]]]]
+
 [[<img src=https://user-images.githubusercontent.com/36441664/126190299-41dbe952-a315-4b8c-a798-ff295b2017c3.png>|https://neosmart.net/wiki/error-loading-operating-system/]]
+
 ====Branching====
+
 * [[Empty bootsector (IMG, 512 Byte)|https://github.com/chetabahana/multiboot/files/6848189/bootsector.zip]]
 
 [[<img src=https://user-images.githubusercontent.com/36441664/126323193-24d5d3ba-a199-4693-a809-2aeb34cc1ce5.png>|https://www.alexpage.de/usb-image-tool/download/]]

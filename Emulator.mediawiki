@@ -324,6 +324,14 @@ Hardisk SATA yang lebih baru dari IDE belum tentu kuat diformat ulang. Saya meng
 
 * [[How to Fix Blank Icons in Win­dows 10 Desk­top Error|https://www.guidingtech.com/fix-blank-icons-windows-10/]]
 
+```dos
+cd cd %homepath%\AppData\Local\Microsoft\Windows\Explorer
+taskkill /f /im explorer.exe
+del iconchace* thumbcache*
+explorer.exe
+exit
+```
+
 [[<img src=https://user-images.githubusercontent.com/36441664/127261339-8ac10005-d603-4477-960a-05f8a0fe5087.png>|https://www.guidingtech.com/fix-blank-icons-windows-10/]]
 
 ====Manuscript====

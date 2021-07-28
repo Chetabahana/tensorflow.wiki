@@ -113,7 +113,7 @@ Lalu tempatkan hardisk utama yang akan jadi drive C:\ di yang pertama dan hardis
 
 [[Op System|<img src=https://user-images.githubusercontent.com/36441664/127351530-40f396a8-2ba1-48a2-9b39-89e68e199632.jpeg>]]
 
-Jika salah atur maka bisa gagal karena komputernya tidak mau proses. Jangan terjebak dengan warning yang di layar komputer tentang system hardisk atau USB segala macem yang lain.
+Jika salah atur maka bisa gagal karena komputernya tidak mau proses. Jangan terjebak dengan warning yang di layar komputer tentang sistem hardisk atau USB segala macem yang lain.
 
 [[https://user-images.githubusercontent.com/36441664/121504779-78cc3800-ca0c-11eb-8389-bf5f85642352.png]]
 

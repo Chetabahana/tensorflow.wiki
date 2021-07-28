@@ -111,7 +111,7 @@ Berikut saya jelaskan caranya.
 
 Hal yang terpenting untuk diingat adalah pengaturan urutan boot di BIOS. Lepaskan semuanya dahulu lalu tempatkan hardisk utama di pertama dan hardisk image di yang kedua baru USB nya.
 
-[[https://user-images.githubusercontent.com/36441664/127351530-40f396a8-2ba1-48a2-9b39-89e68e199632.jpeg]]
+[[Op System|<img src=https://user-images.githubusercontent.com/36441664/127351530-40f396a8-2ba1-48a2-9b39-89e68e199632.jpeg>]]
 
 Jika salah atur maka bisa gagal karena komputernya tidak mau proses. Jangan terjebak dengan apa yang disajikan di layar komputer tentang system hardisk atau USB segala macem yang lain.
 

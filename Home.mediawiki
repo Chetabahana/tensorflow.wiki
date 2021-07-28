@@ -103,9 +103,6 @@ Pengembalian system restore beresiko ada kemungkinan konflik dengan registry. Ut
 
 Cara pengulangan dengan System Image akan lebih mumpuni. Hardisk akan diformat ulang secara otomatis dan diisi dengan system yang persis sama dengan sebelumnya. 
 
-Jika menggunakan SSD waktunya singkat hanya sekitar 10 menit.<br>
-Berikut saya jelaskan caranya.
-
 [[https://user-images.githubusercontent.com/36441664/122631611-fec83d00-d0f6-11eb-84b6-47ac591ab340.png]]
 
 Cara buat image nya standar saja. Hal yang terpenting justeru adalah pengaturan urutan boot di BIOS saat pertama kali pemindahan. Anda sebaiknya lepaskan semuanya dahulu.
@@ -120,9 +117,11 @@ Jika salah atur maka bisa gagal karena komputernya tidak mau proses. Jangan terj
 
 [[https://user-images.githubusercontent.com/36441664/121504779-78cc3800-ca0c-11eb-8389-bf5f85642352.png]]
 
-Jika sudah berhasil maka setiap mau ulang sistem tidak perlu lepas² lagi, langsung saja boot ke USB. Selanjutnya 10 menit beres komputer balik ke posisi persis saat image nya dibuat.
+Jika sudah berhasil maka setiap mau ulang sistem tidak perlu lepas² lagi, langsung saja boot ke USB. Selanjutnya komputer akan restart dan balik ke posisi persis saat image nya dibuat.
 
 [[https://user-images.githubusercontent.com/36441664/121501573-8e8c2e00-ca09-11eb-9f0a-ecbd2b80eb54.png]]
+
+Jika menggunakan SSD maka prosenya singkat hanya sekitar 10 menit.
 
 ====Theory====
 

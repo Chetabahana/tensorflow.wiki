@@ -127,7 +127,7 @@ Selanjutnya komputer akan restart dan balik ke posisi persis saat image nya dibu
 
 Untuk SSD ke SSD maka ulang balik ini cukup singkat hanya sekitar 10 menit. Ini yang akan kita atur '''tombol reset''' ke kondisi load default dengan mengadopsi algoritma dari tensorflow.
 
-Kita ingin agar sekali tekan maka komputer masuk ''[[Emulator|sistem pemulihan]]'' seperti halnya tubuh manusia akan sembuh dari sakit jika semua organ berjalan normal sesuai kondisi defaultnya.
+Kita ingin agar dengan sekali tekan maka komputer masuk ''[[Emulator|sistem pemulihan]]'' seperti halnya tubuh manusia akan sembuh dari sakit jika semua organ berjalan normal sesuai kondisi defaultnya.
 
 ====Theory====
 

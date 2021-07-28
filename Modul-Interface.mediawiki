@@ -12,9 +12,9 @@ Terus terang bila saya baca petunjuk cara pemakaian dari Tensorflow cukup rumit 
 
 [[https://user-images.githubusercontent.com/36441664/121990359-d921f780-cdc7-11eb-9983-3070194b6be5.png]]
 
-Namun setiap pengetahuan itu biasanya ada intisari nya. Nah berdasarkan lingkupan dari interface nya maka Tensorflow ini terbagi menjadi '''empat (4) tipe domain''' seperti di atas ini.
+Namun setiap pengetahuan itu biasanya ada intisari nya. Nah berdasarkan lingkup dari interface nya maka Tensorflow ini terbagi menjadi '''empat (4) tipe domain''' seperti di atas ini.
 
-Dengan empat (4) tipe domain ini kita akan coba rangkum sesimpel mungkin.
+Dengan empat (4) tipe interface ini kita akan coba rangkum sesimpel mungkin.
 
 ===Pola===
 Empat (4) tipe ini bisa kita analogikan dengan perkembangan '''digital''' yang mula² hanya berbentuk teks atau angka² yang kemudian menjadi gambar, lalu dia bisa bergerak dan akhirnya bersuara.

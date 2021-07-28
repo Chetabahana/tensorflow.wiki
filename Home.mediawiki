@@ -121,11 +121,11 @@ Jika sudah berhasil maka setiap mau ulang sistem tidak perlu lepas² lagi, langs
 
 [[Emulator|<img src=https://user-images.githubusercontent.com/36441664/127362131-acc34452-1c82-4f66-843c-6f0847f8113c.jpeg>]]
 
-Selanjutnya komputer akan restart dan balik ke posisi persis saat image nya dibuat.
+Selanjutnya komputer akan restart dan balik ke posisi persis saat image nya dibuat. Jika ada lebih dari satu hardisk maka Windows akan otomatis proteksi salah satunya yang bukan C:\.
 
 [[https://user-images.githubusercontent.com/36441664/121501573-8e8c2e00-ca09-11eb-9f0a-ecbd2b80eb54.png]]
 
-Jika menggunakan SSD ke SSD maka prosesnya cukup singkat hanya sekitar 10 menit. Ini yang akan kita atur algoritmanya dengan tensorflow.
+Jika menggunakan SSD ke SSD maka prosesnya ulang balik ini cukup singkat hanya sekitar 10 menit. Ini yang akan kita atur algoritmanya dengan menggunakan tensorflow.
 
 ====Theory====
 

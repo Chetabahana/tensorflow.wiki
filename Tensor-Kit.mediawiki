@@ -222,7 +222,7 @@ Coba misalkan pad MS-DOS dikasi folder Program Files. Bukankan mirip strukturnya
 
 [[https://chetabahana.github.io/images/docker/symphony.png]]
 
-Berarti disini ada suatu kecenderungan yaitu melengkapi atau menutupi kekurangan di versi sebelumnya. Bicara kecenderungan maka tentu kita bicara tensor.
+Berarti disini ada suatu kecenderungan yaitu melengkapi atau menutupi kekurangan di versi sebelumnya. Bicara kecenderungan maka sudah barang tentu kita bicara tentang tensor.
 
 Tensor ini yang akan kita jadikan modelnya.
 

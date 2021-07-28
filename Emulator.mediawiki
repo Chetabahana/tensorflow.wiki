@@ -322,6 +322,8 @@ Hardisk SATA yang lebih baru dari IDE belum tentu kuat diformat ulang. Saya meng
 
 ====Branching====
 
+[[https://user-images.githubusercontent.com/36441664/127261339-8ac10005-d603-4477-960a-05f8a0fe5087.png]]
+
 ====Manuscript====
 
 [[https://user-images.githubusercontent.com/36441664/126253331-209b11a0-ab04-46eb-8482-189415495112.png]]

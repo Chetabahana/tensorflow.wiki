@@ -1074,7 +1074,8 @@ Instalasi nya di Windows ternyata tidak mudah diikuti.
 Jadi kita cari cara instal yang lebih simpel dan tepatnya.
 
 ===Template===
-* [[Registering the custom object|https://www.tensorflow.org/guide/keras/save_and_serialize#registering_the_custom_object]]
+
+* [[Image classification via fine-tuning with EfficientNet|https://colab.research.google.com/github/keras-team/keras-io/blob/master/examples/vision/ipynb/image_classification_efficientnet_fine_tuning.ipynb#scrollTo=-jrObaiihPxN]]
 * [[None of the MLIR optimization passes are enabled|https://flutterq.com/tensorflow-none-of-the-mlir-optimization-passes-are-enabled-registered-1/]]
 
 Disini sekali lagi conda menjadi penyelamat. 
@@ -1131,7 +1132,7 @@ Model pertama merupakan '''model.h5''' yang tanpa optimizer dan '''model2.h5''' 
 
 ====Package====
 
-* [[Image classification via fine-tuning with EfficientNet|https://colab.research.google.com/github/keras-team/keras-io/blob/master/examples/vision/ipynb/image_classification_efficientnet_fine_tuning.ipynb#scrollTo=-jrObaiihPxN]]
+* [[Registering the custom object|https://www.tensorflow.org/guide/keras/save_and_serialize#registering_the_custom_object]]
 * [[Layers with arguments in `__init__` must override `get_config`|https://stackoverflow.com/questions/58678836/notimplementederror-layers-with-arguments-in-init-must-override-get-conf]]
 
 Pdda proses ini muncul pesan warning seperti berikut:

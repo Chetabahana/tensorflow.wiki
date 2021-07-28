@@ -125,7 +125,9 @@ Selanjutnya komputer akan restart dan balik ke posisi persis saat image nya dibu
 
 [[https://user-images.githubusercontent.com/36441664/121501573-8e8c2e00-ca09-11eb-9f0a-ecbd2b80eb54.png]]
 
-Untuk SSD ke SSD maka ulang balik ini cukup singkat hanya sekitar 10 menit. Ini yang akan kita atur saat komputer start kondisi ''[[Emulator|load default]]'' dengan mengadopsi algoritma dari tensorflow.
+Untuk SSD ke SSD maka ulang balik ini cukup singkat hanya sekitar 10 menit. Ini yang akan kita atur saat komputer start kondisi load default dengan mengadopsi algoritma dari tensorflow.
+
+Kita ingin agar load default menjadi ''[[Emulator|sistem pemulihan]]'' seperti halnya tubuh manusia akan sembuh dari sakit jika semua organ berjalan normal sesuai kondisi defaultnya.
 
 ====Theory====
 

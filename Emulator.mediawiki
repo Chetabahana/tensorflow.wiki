@@ -300,28 +300,32 @@ Hardisk SATA yang lebih baru dari IDE belum tentu kuat diformat ulang. Saya meng
 [[https://user-images.githubusercontent.com/36441664/126121521-13b1664d-7529-49d6-8038-e01e8629238f.png]]
 
 ====Package====
+
 [[https://user-images.githubusercontent.com/36441664/126164321-d2c60b9d-775f-4272-babe-a36088dba53a.jpg]]
 [[https://user-images.githubusercontent.com/36441664/126164327-02f97ddf-e658-4baa-8476-0c183698c9ba.jpg]]
 [[https://user-images.githubusercontent.com/36441664/126164319-290fe53c-da3a-4f96-83f6-ba5459de7725.jpg]]
 [[https://user-images.githubusercontent.com/36441664/126164337-bda9f798-41ef-4c03-aeda-1d7f347f5fa4.jpg]]
 [[https://user-images.githubusercontent.com/36441664/126164298-3b088254-f95d-46d9-8aaa-185407a79776.jpg]]
 
-====Updating====
 [[https://user-images.githubusercontent.com/36441664/126165247-81b973d4-7d74-4a92-9067-1ec51728cb45.png]]
-[[https://user-images.githubusercontent.com/36441664/126253331-209b11a0-ab04-46eb-8482-189415495112.png]]
-[[https://user-images.githubusercontent.com/36441664/126252549-16895f3c-c855-4035-9c73-84808e51ac49.png]]
-
-===Delivery===
+====Updating====
 
 [[<img src=https://user-images.githubusercontent.com/36441664/126190299-41dbe952-a315-4b8c-a798-ff295b2017c3.png>|https://neosmart.net/wiki/error-loading-operating-system/]]
 
 [[<img src=https://user-images.githubusercontent.com/36441664/127257259-bf5a49ed-354e-4c7a-bc37-f8fac01b48ff.jpg>|https://www.windowscentral.com/how-use-sfc-scannow-command-fix-problems-windows-10?amp]]
 
-====Branching====
+===Delivery===
 
 * [[Empty bootsector (IMG, 512 Byte)|https://github.com/chetabahana/multiboot/files/6848189/bootsector.zip]]
 
 [[<img src=https://user-images.githubusercontent.com/36441664/126323193-24d5d3ba-a199-4693-a809-2aeb34cc1ce5.png>|https://www.alexpage.de/usb-image-tool/download/]]
+
+====Branching====
+
 ====Manuscript====
+
+[[https://user-images.githubusercontent.com/36441664/126253331-209b11a0-ab04-46eb-8482-189415495112.png]]
+[[https://user-images.githubusercontent.com/36441664/126252549-16895f3c-c855-4035-9c73-84808e51ac49.png]]
+
 ==''Referensi''==
 

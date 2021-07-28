@@ -313,7 +313,7 @@ Hardisk SATA yang lebih baru dari IDE belum tentu kuat diformat ulang. Saya meng
 
 ===Delivery===
 
-[[<ing src=https://user-images.githubusercontent.com/36441664/127257259-bf5a49ed-354e-4c7a-bc37-f8fac01b48ff.jpg>|https://www.windowscentral.com/how-use-sfc-scannow-command-fix-problems-windows-10?amp]]]]
+[[<img src=https://user-images.githubusercontent.com/36441664/127257259-bf5a49ed-354e-4c7a-bc37-f8fac01b48ff.jpg>|https://www.windowscentral.com/how-use-sfc-scannow-command-fix-problems-windows-10?amp]]
 
 [[<img src=https://user-images.githubusercontent.com/36441664/126190299-41dbe952-a315-4b8c-a798-ff295b2017c3.png>|https://neosmart.net/wiki/error-loading-operating-system/]]
 

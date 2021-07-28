@@ -120,7 +120,7 @@ Jika salah atur maka bisa gagal karena komputernya tidak mau proses. Jangan terj
 
 [[https://user-images.githubusercontent.com/36441664/121504779-78cc3800-ca0c-11eb-8389-bf5f85642352.png]]
 
-Jika sudah berhasil maka setiap mau ulang skstem tidak perlu lepas² lagi, langsung saja boot ke USB, selanjutnya 10 menit beres komputer balik ke posisi saat image disimpan.
+Jika sudah berhasil maka setiap mau ulang skstem tidak perlu lepas² lagi, langsung saja boot ke USB, selanjutnya 10 menit beres komputer balik ke posisi saat image nya dibuat.
 
 [[https://user-images.githubusercontent.com/36441664/121501573-8e8c2e00-ca09-11eb-9f0a-ecbd2b80eb54.png]]
 

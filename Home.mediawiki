@@ -125,7 +125,7 @@ Selanjutnya komputer akan restart dan balik ke posisi persis saat image nya dibu
 
 [[https://user-images.githubusercontent.com/36441664/121501573-8e8c2e00-ca09-11eb-9f0a-ecbd2b80eb54.png]]
 
-Jika menggunakan SSD ke SSD maka prosesnya cukup singkat hanya sekitar 10 menit. Ini akan yang kita atur algoritmanya dengan tensorflow.
+Jika menggunakan SSD ke SSD maka prosesnya cukup singkat hanya sekitar 10 menit. Ini yang akan kita atur algoritmanya dengan tensorflow.
 
 ====Theory====
 

@@ -8,7 +8,7 @@ Sebenarnya tensorflow itu umumnya bicara tentang '''matematik atau aljabar'''. C
 
 <br>[[<img src=https://user-images.githubusercontent.com/36441664/121994675-e9d66b80-cdcf-11eb-8214-39e78f506c97.png>|https://www.quora.com/What-is-the-most-efficient-way-to-learn-TensorFlow]]
 
-Terus terang bila saya baca petunjuk cara pemakaian dari Tensorflow cukuo rumit sampai kepala saya mumet. Ini memang bukan konsumsi yang renyah buat kebanyakan orang kita.
+Terus terang bila saya baca petunjuk cara pemakaian dari Tensorflow cukup rumit sampai kepala saya mumet. Ini memang bukan konsumsi yang renyah buat kebanyakan orang kita.
 
 [[https://user-images.githubusercontent.com/36441664/121990359-d921f780-cdc7-11eb-9983-3070194b6be5.png]]
 

@@ -218,7 +218,7 @@ Kita akan bahas mulai dari yang dekat² dulu yaitu struktur dari file Windows di
 
 [[https://user-images.githubusercontent.com/36441664/125712858-fd635048-1970-48f7-a063-758c9c99a3a7.png]]
 
-Coba misalkan pad MS-DOS dikasi folder Program Files. Bukankan mirip strukturnya dengan Windows-XP? Kita bisa coba hal yang sama pada Windows-XP juga akan mirip Windows-10.
+Coba misalkan pada MS-DOS kita beri folder Program Files. Bukankan mirip strukturnya dengan Windows-XP? Kita bisa coba hal yang sama pada Windows-XP juga akan mirip Windows-10.
 
 [[https://chetabahana.github.io/images/docker/symphony.png]]
 

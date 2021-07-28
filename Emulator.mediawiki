@@ -1,5 +1,5 @@
 
-Pada sesi ini kita akan bahas bagaimana kita mensimulasi floppy agar dapat menampung algoritma kecerdasan. Ini akan kita lakukan via emulator dan floppy driver.
+Pada sesi ini kita akan bahas bagaimana kita mensimulasi satu (1) floppy agar dapat menampung algoritma kecerdasan. Ini akan kita lakukan via emulator dan floppy driver.
 
 __TOC__
 

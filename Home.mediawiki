@@ -108,11 +108,11 @@ Berikut saya jelaskan caranya.
 
 [[https://user-images.githubusercontent.com/36441664/122631611-fec83d00-d0f6-11eb-84b6-47ac591ab340.png]]
 
-Cara buat image iti standar saja. Hal yang terpenting justeru adalah pengaturan urutan boot di BIOS saat pertama kali pemindahan. Anda sebaiknya lepaskan semuanya dahulu.
+Cara buat image nya standar saja. Hal yang terpenting justeru adalah pengaturan urutan boot di BIOS saat pertama kali pemindahan. Anda sebaiknya lepaskan semuanya dahulu.
 
 [[https://user-images.githubusercontent.com/36441664/123530596-7533f300-d726-11eb-8a41-5b3671273b34.png]]
 
-Tempatkan hardisk utama yang akan jadi drive C:\ di yang pertama dan hardisk image di yang kedua baru USB nya. Kemudian boot langsung ke USB via tombol F9 saat komputer dinyalakan.
+Lalu taruh hardisk utama yang akan jadi drive C:\ di yang pertama dan hardisk image di yang kedua baru USB nya. Kemudian boot langsung ke USB via tombol F9 saat komputer dinyalakan.
 
 [[Op System|<img src=https://user-images.githubusercontent.com/36441664/127351530-40f396a8-2ba1-48a2-9b39-89e68e199632.jpeg>]]
 

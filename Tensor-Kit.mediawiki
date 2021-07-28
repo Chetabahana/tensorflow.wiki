@@ -80,7 +80,7 @@ Demikian juga di Windows interface ini lebih dikenal dengan istilah yang sama. D
 
 Untuk projek ini sendiri interface nya ada di ''[[Side Bar|https://docs.github.com/en/communities/documenting-your-project-with-wikis/creating-a-footer-or-sidebar-for-your-wiki#creating-a-sidebar]]'' pada bagian '''Mapping'''. Bila Anda mobile ada di bawah halaman yang Anda baca sedangkan jika pakai pc di sebelah kanan atas.
 
-[[<img src=https://user-images.githubusercontent.com/36441664/90973443-4e2bf400-e54c-11ea-9f8b-de0981890297.png>|https://github.com/chetabahana/chetabahana.github.io/wiki/Program]]
+[[<img src=https://user-images.githubusercontent.com/36441664/90973443-4e2bf400-e54c-11ea-9f8b-de0981890297.png>|https://github.com/chetabahana/chetabahana.github.io/wiki]]
 
 Interface pada sistem yang akan kita bahas mengadopsi sistem interface dari GitHub. Berikut saya akan uraikan algoritma sederhanannya.
 
@@ -231,7 +231,9 @@ Tensor ini yang akan kita jadikan modelnya.
 [[https://user-images.githubusercontent.com/36441664/125873831-87c0d036-a991-482b-8693-0699260cad9d.png]]
 [[python|<img src=https://user-images.githubusercontent.com/36441664/123180342-50851480-d4b5-11eb-803c-680746ebb902.png>]]
 [[https://user-images.githubusercontent.com/36441664/122709428-6feb2a00-d288-11eb-8bfb-833b6ddbef93.png]]
+
 ====Outline====
+
 [[https://user-images.githubusercontent.com/36441664/125708871-db9523c3-8d32-4423-976f-59a9c56a146d.png]]
 [[https://user-images.githubusercontent.com/36441664/125709187-fb1e2e1e-a7e9-44cc-887b-80ec0a046cb9.png]]
 
@@ -244,6 +246,7 @@ Pada sisa halaman ini akan saya uraikan apa saja fungsi dari masing² interface.
 [[https://user-images.githubusercontent.com/36441664/127050459-9f514ee2-b480-4f21-b9db-ee5a13333257.png]]
 
 ===Logics===
+
 ```md
 error: 'assets/_feeds/skema/diagram/flowchart/boot.md' is beyond a symbolic link
 fatal: Unable to process path assets/_feeds/skema/diagram/flowchart/boot.md

@@ -1,3 +1,5 @@
+Pada sesi ini kita bahas tensorflow dalam kaitannya dengan '''Modul Interface''' untuk menyetel dataset dan data train utamanya Modul Numpy dan Keras.
+
 ==Skema==
 
 * [[How to Use Google Colab for Deep Learning – Complete Tutorial|https://neptune.ai/blog/how-to-use-google-colab-for-deep-learning-complete-tutorial]]

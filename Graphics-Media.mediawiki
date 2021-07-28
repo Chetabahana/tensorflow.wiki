@@ -1061,6 +1061,7 @@ Namun ketika dijalankan muncul error yang sama seperti sebelumnya.
 [[https://user-images.githubusercontent.com/36441664/126854007-b0904c24-1398-4796-b767-8ccc7e446f0d.png]]
 
 ====Diagram====
+* [[You must install pydot and graphviz for `pydotprint` to work|https://stackoverflow.com/questions/47605558/importerror-failed-to-import-pydot-you-must-install-pydot-and-graphviz-for-py]]
 
 Berikut ini saya masukan detil.dari modul graphviz yang error ini:
 
@@ -1073,8 +1074,7 @@ Instalasi nya di Windows ternyata tidak mudah diikuti.
 Jadi kita cari cara instal yang lebih simpel dan tepatnya.
 
 ===Template===
-
-* [[You must install pydot and graphviz for `pydotprint` to work|https://stackoverflow.com/questions/47605558/importerror-failed-to-import-pydot-you-must-install-pydot-and-graphviz-for-py]]
+* [[Registering the custom object|https://www.tensorflow.org/guide/keras/save_and_serialize#registering_the_custom_object]]
 * [[None of the MLIR optimization passes are enabled|https://flutterq.com/tensorflow-none-of-the-mlir-optimization-passes-are-enabled-registered-1/]]
 
 Disini sekali lagi conda menjadi penyelamat. 
@@ -1150,7 +1150,6 @@ Namun ini ternyata berupa bug saja, jadi bisa kita abaikan.
 
 ====Updating====
 
-* [[Registering the custom object|https://www.tensorflow.org/guide/keras/save_and_serialize#registering_the_custom_object]]
 * [[Layers with arguments in `__init__` must override `get_config`|https://stackoverflow.com/questions/58678836/notimplementederror-layers-with-arguments-in-init-must-override-get-conf]]
 
 Berikut ini saya salin seluruh kode python untuk babak kedua ini:<br><br>

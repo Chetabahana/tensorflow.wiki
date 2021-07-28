@@ -113,9 +113,12 @@ Hal yang terpenting adalah pengaturan urutan boot di BIOS saat pertama kali pemi
 
 [[Op System|<img src=https://user-images.githubusercontent.com/36441664/127351530-40f396a8-2ba1-48a2-9b39-89e68e199632.jpeg>]]
 
-Jika salah atur maka bisa gagal karena komputernya tidak mau proses. Jangan terjebak dengan warning yang di layar komputer tentang system hardisk atau USB segala macem yang lain. Jika sudah berhasil maka setiap mau ulang system image tidak perlu lepas² lagi, langsung saja boot ke USB, selanjutnya 10 menit beres.
+Jika salah atur maka bisa gagal karena komputernya tidak mau proses. Jangan terjebak dengan warning yang di layar komputer tentang system hardisk atau USB segala macem yang lain.
 
 [[https://user-images.githubusercontent.com/36441664/121504779-78cc3800-ca0c-11eb-8389-bf5f85642352.png]]
+
+Jika sudah berhasil maka setiap mau ulang skstem tidak perlu lepas² lagi, langsung saja boot ke USB, selanjutnya 10 menit beres komputer balik ke posisi saat image disimpan.
+
 [[https://user-images.githubusercontent.com/36441664/121501573-8e8c2e00-ca09-11eb-9f0a-ecbd2b80eb54.png]]
 
 ====Theory====

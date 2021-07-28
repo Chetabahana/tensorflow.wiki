@@ -322,7 +322,9 @@ Hardisk SATA yang lebih baru dari IDE belum tentu kuat diformat ulang. Saya meng
 
 ====Branching====
 
-[[https://user-images.githubusercontent.com/36441664/127261339-8ac10005-d603-4477-960a-05f8a0fe5087.png]]
+* [[How to Fix Blank Icons in Win­dows 10 Desk­top Error|https://www.guidingtech.com/fix-blank-icons-windows-10/]]
+
+[[<img src=https://user-images.githubusercontent.com/36441664/127261339-8ac10005-d603-4477-960a-05f8a0fe5087.png>|https://www.guidingtech.com/fix-blank-icons-windows-10/]]
 
 ====Manuscript====
 

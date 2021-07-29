@@ -22,7 +22,7 @@ Yang menjadi tema adalah bagaimana kita bisa memanfaatkannya. Sangat disayangkan
 
 Tensorflow mengandung kata '''flow'''. Artinya adalah aliran. Dari [[Home#Skema|definisinya]] di Wikipedia maka yang dimaksud aliran disini adalah aliran dalam jaringan syaraf.
 
-[[<img width=400 src=https://upload.wikimedia.org/wikipedia/commons/4/44/Neuron3.png>|https://en.wikipedia.org/wiki/Artificial_neural_network]]
+<br>[[<img width=400 src=https://upload.wikimedia.org/wikipedia/commons/4/44/Neuron3.png>|https://en.wikipedia.org/wiki/Artificial_neural_network]]
 
 Yang jadi pertanyaan adalah mengapa Google mau²nya bikin aplikasi tentang [[jaringan syaraf|https://id.wikipedia.org/wiki/Jaringan_saraf]]. Seperti kurang kerjaan saja kan itu bidang kedokteran.
 

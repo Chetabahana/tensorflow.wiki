@@ -16,6 +16,9 @@ Yang menjadi tema adalah bagaimana kita bisa memanfaatkannya. Sangat disayangkan
 
 ===Pola===
 
+* [[Apa keunggulan dari Tensorflow jika dibandingkan dengan Keras?
+|https://id.quora.com/Apa-keunggulan-dari-Tensorflow-jika-dibandingkan-dengan-Keras]]
+
 Tensorflow mengandung kata '''flow'''. Artinya adalah aliran. Dari [[Home#Skema|definisinya]] di Wikipedia maka yang dimaksud aliran disini adalah aliran dalam jaringan syaraf.
 
 [[<img width=400 src=https://upload.wikimedia.org/wikipedia/commons/4/44/Neuron3.png>|https://en.wikipedia.org/wiki/Artificial_neural_network]]

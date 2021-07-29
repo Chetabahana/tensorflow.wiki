@@ -246,9 +246,9 @@ Kita akan lakukan hal yang sama untuk sistem komputer berbasis Linux. Demikian j
 Keras allows users to [[productize deep models|https://en.wikipedia.org/wiki/Comparison_of_deep-learning_software]] on smartphones ('''iOS and Android'''), on the web, or on the '''Java Virtual Machine'''. It also allows use of distributed training of deep-learning models on clusters of Graphics processing units (GPU) and tensor processing units (TPU). [[Wikipedia|https://en.wikipedia.org/wiki/Keras]]
 </blockquote>
 
-[[python|<img src=https://user-images.githubusercontent.com/36441664/123180342-50851480-d4b5-11eb-803c-680746ebb902.png>]]
-
 Seperti halnya tensorflow maka di eksperimen ini kita juga akan ambil '''python''' sebagai bahasa program atau intrepreter utama. Diikuti bahasa² lainnya sejauh diperlukan.
+
+[[python|<img src=https://user-images.githubusercontent.com/36441664/123180342-50851480-d4b5-11eb-803c-680746ebb902.png>]]
 
 [[https://user-images.githubusercontent.com/36441664/122709428-6feb2a00-d288-11eb-8bfb-833b6ddbef93.png]]
 

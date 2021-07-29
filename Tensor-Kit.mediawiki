@@ -244,7 +244,7 @@ Seperti halnya tensorflow maka di eksperimen ini kita juga akan ambil '''python'
 
 [[https://user-images.githubusercontent.com/36441664/122709428-6feb2a00-d288-11eb-8bfb-833b6ddbef93.png]]
 
-Salah satu kelebihan python adalah bisa dioperasikan dalam environments yang bersifat portable dengan versi berlainan sehingga flexible dengan '''docker'''. Kita bisa pindahkan foldernya suka² kita.
+Salah satu kelebihan python adalah bisa dioperasikan dalam environments yang bersifat portable dengan versi berlainan dan flexible dengan '''[[Docker Builds|docker]]'''. Kita bisa pindahkan foldernya suka² kita.
 
 ====Outline====
 

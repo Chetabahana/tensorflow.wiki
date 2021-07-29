@@ -232,13 +232,15 @@ Coba misalkan pada MS-DOS kita beri folder Program Files. Bukankah mirip struktu
 
 Berarti disini ada suatu kecenderungan yaitu untuk melengkapi atau menutupi kekurangan di versi sebelumnya. Bicara kecenderungan maka sudah barang tentu kita bicara tentang tensor.
 
-[[https://user-images.githubusercontent.com/36441664/127490700-d70dced0-a240-4778-abce-e300d5b455e8.png]]
-
 Tensor ini yang akan kita jadikan modelnya.
 
 ====Theory====
 
-Nantinya MS-DOS yang masuk ke floppy disket bukan file aslinya melainkan versi yang sudah di ''keras-kan''. Hal yang sama akan kita berlakukan sampai Windows versi terakhir.
+Nantinya MS-DOS yang masuk ke floppy disket bukan file aslinya melainkan versi yang sudah di ''keras-kan''.
+
+[[https://user-images.githubusercontent.com/36441664/127490700-d70dced0-a240-4778-abce-e300d5b455e8.png]]
+
+Hal yang sama akan kita berlakukan sampai Windows versi terakhir.
 
 [[https://user-images.githubusercontent.com/36441664/125873831-87c0d036-a991-482b-8693-0699260cad9d.png]]
 

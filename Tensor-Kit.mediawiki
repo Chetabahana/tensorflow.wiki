@@ -218,7 +218,7 @@ Kita akan bahas mulai dari yang dekat² dulu yaitu struktur dari file Windows di
 
 [[https://user-images.githubusercontent.com/36441664/124936487-cc906800-e030-11eb-81f9-66a93185ada6.png]]
 
-Apa jaman now begini Anda masih bisa buka disket? Sejak Windows 10 hal ini bukan yang mudah. Berikut tangkapan layar antara file MS-DOS, Windows-XP dan Windows-10.
+Apa jaman now begini Anda masih bisa buka disket? Sejak Windows 10 ini bukan hal yang mudah. Berikut tangkapan layar antara file MS-DOS, Windows-XP dan Windows-10.
 
 [[https://user-images.githubusercontent.com/36441664/125712858-fd635048-1970-48f7-a063-758c9c99a3a7.png]]
 

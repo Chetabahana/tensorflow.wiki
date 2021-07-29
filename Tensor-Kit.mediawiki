@@ -240,6 +240,10 @@ Nantinya MS-DOS yang masuk ke floppy disket bukan file aslinya melainkan versi y
 
 Kita akan lakukan hal yang sama untuk sistem komputer berbasis Linux. Demikian juga sistem lain seperti Cygwin/X dan tak ketinggalan adalah Android untuk mewakili sistem mobile.
 
+<blockquote>
+Keras allows users to productize deep models on smartphones ('''iOS and Android'''), on the web, or on the '''Java Virtual Machine'''. It also allows use of distributed training of deep-learning models on clusters of Graphics processing units (GPU) and tensor processing units (TPU). [[Wikipedia|https://en.wikipedia.org/wiki/Keras]]
+</blockquote>
+
 [[python|<img src=https://user-images.githubusercontent.com/36441664/123180342-50851480-d4b5-11eb-803c-680746ebb902.png>]]
 
 Seperti halnya tensorflow maka di eksperimen ini kita juga akan ambil '''python''' sebagai bahasa program atau intrepreter utama. Diikuti bahasa² lainnya sejauh diperlukan.

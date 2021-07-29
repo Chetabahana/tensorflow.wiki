@@ -258,7 +258,7 @@ Folder python ini bisa menyerap banyak modul (unlimited) tanpa banyak perlu spac
 
 [[https://user-images.githubusercontent.com/36441664/126616400-4088dcf9-46dc-4130-8439-af57a12d7d21.png]]
 
-Nodejs ini juga bisa beranak dan bercucu dengan andalannya yaitu package.json.<br>Jadi boleh dikata kita sekali tarik maka semuanya kebawa.
+Nodejs ini juga bisa beranak dan bercucu dengan andalannya yaitu package.json.<br>Jadi boleh dikata kita sekali tarik jaring maka semuanya kebawa.
 
 ====Outline====
 

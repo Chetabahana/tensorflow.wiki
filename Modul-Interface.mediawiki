@@ -10,6 +10,8 @@ Sebenarnya tensorflow itu umumnya bicara tentang '''matematik atau aljabar'''. C
 
 Terus terang bila saya baca petunjuk cara pemakaian dari Tensorflow cukup rumit sampai otak di kepala saya mumet. Ini memang bukan konsumsi yang renyah buat kebanyakan orang kita.
 
+[[https://user-images.githubusercontent.com/36441664/83940402-172c2900-a80e-11ea-8508-f112780c1737.jpg]]
+
 Namun setiap pengetahuan itu biasanya ada intisari nya. Nah berdasarkan lingkup dari interface nya maka Tensorflow ini terbagi menjadi '''empat (4) tipe domain''' seperti ini.
 
 [[https://user-images.githubusercontent.com/36441664/121990359-d921f780-cdc7-11eb-9983-3070194b6be5.png]]

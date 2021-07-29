@@ -136,7 +136,8 @@ Kita ingin agar dengan sekali tekan maka komputer masuk ''[[Emulator|sistem pemu
 
 Yang saya tahu sampai saat ini tombol reset itu hanya berguna jika komputer ngehang. Tapi hasil akhirnya belum tentu dia pulih. Salah satu yang tersulit adalah memulihkan kondisi hardisk.
 
-[[https://user-images.githubusercontent.com/36441664/122639523-7e203580-d124-11eb-897a-d0d83b26ebbf.png]]
+<br>[[https://user-images.githubusercontent.com/36441664/122639523-7e203580-d124-11eb-897a-d0d83b26ebbf.png]]
+
 [[https://user-images.githubusercontent.com/36441664/122639388-bbd08e80-d123-11eb-9e17-fac966533355.png]]
 [[https://user-images.githubusercontent.com/36441664/122639387-ba9f6180-d123-11eb-8eb1-c0c2bbf41e4a.png]]
 [[https://user-images.githubusercontent.com/36441664/122639385-ba06cb00-d123-11eb-9283-ed2145f3e36b.png]]

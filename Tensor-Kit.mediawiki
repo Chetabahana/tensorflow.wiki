@@ -128,6 +128,8 @@ Formasi ini akan dilanjut dengan formasi komponen lain seperti CD, DVD dan tak k
 
 Drive A: ini hanya memuat satu (1) floppy. Sedangkan Drive B: digunakan Emulator sehingga saat booting bisa auto ke salah satu profile dari '''seribu (1000)''' floppy berdasarkan output tensorflow. Hasilnya kita sebar lagi mulai dari tiga (3) drive seperti yang dijelaskan di atas.
 
+[[Developed Intelligence|<img src=https://user-images.githubusercontent.com/36441664/123187010-84ffcd00-d4c3-11eb-8aad-6c40553b752b.png>]]
+
 Formasinya mungkin Anda lihat bisa beda² isinya disesuaikan dengan topik yang sedang dibahas. Namun jumlah total atau secara kumplitnya akan sama.
 
 ====Shape====

@@ -117,7 +117,7 @@ Jika salah atur maka bisa gagal karena komputernya tidak mau proses. Jangan terj
 
 [[https://user-images.githubusercontent.com/36441664/121504779-78cc3800-ca0c-11eb-8389-bf5f85642352.png]]
 
-Jika sudah berhasil maka setiap mau ulang sistem tidak perlu lepas² lagi, langsung saja boot ke USB. Ini juga bisa kita atur tanpa tombol F9, tinggal geser pakai keyboard.
+Jika sudah berhasil maka setiap mau ulang sistem tidak perlu lepas² lagi, langsung saja boot ke USB. Ini juga bisa kita atur tanpa tombol F9, tinggal geser pakai keyboard. Ini bisa kita atur menunya dengan Grub4dos yang aslinya itu dibuat untuk sistem Linux.
 
 [[Emulator|<img src=https://user-images.githubusercontent.com/36441664/127362131-acc34452-1c82-4f66-843c-6f0847f8113c.jpeg>]]
 

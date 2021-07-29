@@ -131,12 +131,14 @@ Untuk SSD ke SSD maka ulang balik ini cukup singkat hanya sekitar 10 menit. Ini 
 
 Kita ingin agar dengan sekali tekan maka komputer masuk ''[[Emulator|sistem pemulihan]]'' seperti halnya tubuh manusia pulih sembuh dari sakit jika semua organ berjalan normal sesuai kondisi defaultnya.
 
+Yang saya tahu sampai saat ini tombol reset berguna jika komputer ngehang<br>Tapi hasil akhirnya belum tentu dia pulih. 
+
 ====Theory====
 
 * [[EaseUS Partition Master|https://www.easeus.com/partition-manager/epm-free.htmll]]
 * [[AOMEI Partition Assistant Standard|https://www.aomeitech.com/pa/standard.html]]
 
-Yang saya tahu sampai saat ini tombol reset berguna jika komputer ngehang. Tapi hasil akhirnya belum tentu dia pulih. Yang tersulit adalah memulihkan sampai tensornya betul² normal.
+Dengan tensorflow kita simpan dataset yang menyimpan tensor komputer dalam kondisi default. Yang tersulit adalah memulihkan sampai tensornya betul² normal utamanya jika hardisk bermasalah.
 
 <br>[[https://user-images.githubusercontent.com/36441664/122639523-7e203580-d124-11eb-897a-d0d83b26ebbf.png]]
 

@@ -118,6 +118,14 @@ Konfigurasi ini akan kita jadikan ''[[model|https://machinelearningmastery.com/s
 
 [[Cloud-Hubs#skema|<img src=https://user-images.githubusercontent.com/36441664/126891094-707b46b2-beef-4196-8395-a505f9653bac.png>]]
 
+Dari dua (2) disket diambil profilenya kemudian disebar kedalam formasi json dari tiga (3) hardisk yaitu drive C:, D:, dan E: dimana drive pertama tentunya memuat C:\Windows.
+
+[[https://user-images.githubusercontent.com/36441664/127143060-fa394520-af7d-4313-961c-87d30ff2ce93.png]]
+
+Formasi ini akan dilanjut dengan formasi komponen lain seperti CD, DVD dan tak ketinggalan USB sehingga semua terwakili. Pada salah satu tempat diujung kita alokasikan tensorflow.
+
+[[https://user-images.githubusercontent.com/36441664/127143053-c13c2a4c-a50f-4d09-9dbc-5dac9b190a5b.png]]
+
 Formasinya mungkin Anda lihat bisa beda² isinya disesuaikan dengan topik yang sedang dibahas. Namun jumlah total atau secara kumplitnya akan sama.
 
 ====Shape====
@@ -314,9 +322,6 @@ fatal: Unable to process path assets/_feeds/skema/diagram/flowchart/boot.md
 [[https://user-images.githubusercontent.com/36441664/127434807-1ee48609-f18e-4c48-97c9-54a3d33afd88.png]]
 
 ===Pattern===
-
-[[https://user-images.githubusercontent.com/36441664/127143060-fa394520-af7d-4313-961c-87d30ff2ce93.png]]
-[[https://user-images.githubusercontent.com/36441664/127143053-c13c2a4c-a50f-4d09-9dbc-5dac9b190a5b.png]]
 
 ====Outlook====
 ====Scheme====

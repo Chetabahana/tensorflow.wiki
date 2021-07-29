@@ -127,6 +127,8 @@ Selanjutnya komputer akan restart dan balik ke posisi persis saat image nya dibu
 
 Untuk SSD ke SSD maka ulang balik ini cukup singkat hanya sekitar 10 menit. Ini yang akan kita atur via '''tombol reset''' ke kondisi load default mengadopsi algoritma tensorflow via ''[[tensor-kit]]''.
 
+[[Tensor Kit|<img src=https://github.com/chetabahana/tensorflow/wiki/Cloud-Hubs#skema>]]
+
 Kita ingin agar dengan sekali tekan maka komputer masuk ''[[Emulator|sistem pemulihan]]'' seperti halnya tubuh manusia pulih sembuh dari sakit jika semua organ berjalan normal sesuai kondisi defaultnya.
 
 ====Theory====

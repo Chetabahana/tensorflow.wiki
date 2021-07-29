@@ -256,7 +256,7 @@ Salah satu kelebihan python adalah bisa dioperasikan dalam environments yang ber
 
 [[https://user-images.githubusercontent.com/36441664/126616400-4088dcf9-46dc-4130-8439-af57a12d7d21.png]]
 
-Folder python ini bisa menyerap banyak modul (unlimited) tanpa banyak perlu space, termasuk juga ''[[nodejs|https://github.com/nodejs/node]]'', salah satu program yang dapat beroperasi dalam sistem yang berbasis javascript engine.
+Folder python ini bisa menyerap banyak modul (unlimited) tanpa banyak perlu space, termasuk juga ''[[nodejs|https://github.com/nodejs/node]]'', salah satu program yang beroperasi dalam sistem berbasis javascript engine yang juga bisa beranak dan bercucu dengan andalannya yaitu package.json.
 
 ====Outline====
 

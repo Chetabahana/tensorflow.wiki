@@ -12,7 +12,7 @@ Tidak dapat dipungkiri bahwa Tensorflow yang dikembangkan oleh ''[[Google Brain|
 
 [[https://user-images.githubusercontent.com/36441664/122400692-265bc000-cfa6-11eb-8037-1ae51b58ded2.png]]
 
-Dia menduduki [[tempat teratas|https://github.com/search?o=desc&q=python&s=stars&type=Repositories]] untuk program yang ditulis dalam python. Jauh diatas program yang sudah betengger lama seperti django, flask, pythorch, keras dll.
+Dia menduduki [[tempat teratas|https://github.com/search?o=desc&q=python&s=stars&type=Repositories]] untuk program yang ditulis dalam python. Jauh diatas program yang sudah betengger lama seperti django, flask, ansible, pythorch, keras dll.
 
 Yang menjadi tema adalah bagaimana kita bisa memanfaatkannya. Sangat disayangkan bila cara atau hasil dari pemikiran orang² kelas dunia begini tidak kita pelajari.
 

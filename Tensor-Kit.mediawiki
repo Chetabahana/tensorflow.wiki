@@ -248,7 +248,7 @@ Salah satu kelebihan python adalah bisa dioperasikan dalam environments yang ber
 
 ====Outline====
 
-Selain itu python juag flexible dengan sistem container yaitu '''[[Docker Builds|docker]]'''. Dengan keduanya bisa melakukan operasi secara virtual bahkan ''ghosting''.
+Selain itu python juag flexible dengan sistem container yaitu '''[[Docker Builds|docker]]'''. Dengan keduanya bisa melakukan operasi secara virtual bahkan ''ghosting'' atau hantu²an seperti hit and run.
 
 [[https://user-images.githubusercontent.com/36441664/125708871-db9523c3-8d32-4423-976f-59a9c56a146d.png]]
 

@@ -214,7 +214,7 @@ Berikutnya saya akan jelaskan hubungan semua yang saya uraikan di atas dengan te
 
 ===Node===
 
-Kita akan bahas mulai dari yang dekat² dulu yaitu struktur dari file Windows di komputer. Kita akan simak mulai dari MS-DOS versi awal yang muat dalam floppy disket.
+Kita akan bahas mulai dari yang dekat² dulu yaitu struktur dari file Windows di komputer. Kita akan simak mulai dari '''[[MS-DOS|https://github.com/microsoft/MS-DOS]]''' versi awal yang muat dalam floppy disket.
 
 [[https://user-images.githubusercontent.com/36441664/124936487-cc906800-e030-11eb-81f9-66a93185ada6.png]]
 

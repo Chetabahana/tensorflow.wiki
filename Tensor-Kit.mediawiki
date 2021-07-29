@@ -132,6 +132,8 @@ Drive A: ini hanya memuat satu (1) floppy. Sedangkan Drive B: digunakan Emulator
 
 Hasilnya kita sebar lagi mulai dari tiga (3) drive seperti yang dijelaskan di atas. Dalam uraian² formasi mungkin Anda lihat bisa beda² isinya disesuaikan dengan topik yang sedang dibahas.
 
+[[https://user-images.githubusercontent.com/36441664/72337420-20004f00-36f5-11ea-9478-e2f203f6e103.png]]
+
 Namun jumlah total atau secara kumplitnya akan sama yaitu duabelas (12) karena untuk kedua macam akun di GitHub kita dibatasi untuk dapat pin maksimum '''6 (enam)''' projek.
 
 ====Shape====

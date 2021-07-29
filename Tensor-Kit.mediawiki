@@ -250,13 +250,15 @@ Seperti halnya tensorflow maka di eksperimen ini kita juga akan ambil '''python'
 
 [[python|<img src=https://user-images.githubusercontent.com/36441664/123180342-50851480-d4b5-11eb-803c-680746ebb902.png>]]
 
+Salah satu kelebihan python adalah bisa dioperasikan dalam environments yang bersifat portable Karena sifat portabel ini maka dia bisa dipindah²kan foldernya suka² kita.
+
 [[https://user-images.githubusercontent.com/36441664/122709428-6feb2a00-d288-11eb-8bfb-833b6ddbef93.png]]
 
-Salah satu kelebihan python adalah bisa dioperasikan dalam environments yang bersifat portable Karena sifat portabel ini maka dia bisa dipindah²kan foldernya suka² kita.
+Folder python ini bisa menyerap banyak modul (unlimited) tanpa banyak perlu space, termasuk juga ''[[nodejs|https://github.com/nodejs/node]]'', salah satu program yang beroperasi dalam sistem berbasis javascript engine.
 
 [[https://user-images.githubusercontent.com/36441664/126616400-4088dcf9-46dc-4130-8439-af57a12d7d21.png]]
 
-Folder python ini bisa menyerap banyak modul (unlimited) tanpa banyak perlu space, termasuk juga ''[[nodejs|https://github.com/nodejs/node]]'', salah satu program yang beroperasi dalam sistem berbasis javascript engine yang juga bisa beranak dan bercucu dengan andalannya yaitu package.json.
+Nodejs ini juga bisa beranak dan bercucu dengan andalannya yaitu package.json.<br>Jadi boleh dikata kita sekali tarik maka semuanya kebawa.
 
 ====Outline====
 

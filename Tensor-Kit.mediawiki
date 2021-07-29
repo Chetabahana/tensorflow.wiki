@@ -236,20 +236,6 @@ Tensor ini yang akan kita jadikan modelnya.
 
 ====Theory====
 
-Nantinya MS-DOS yang masuk ke floppy disket bukan file aslinya melainkan versi yang sudah di ''keras-kan''. 
-
-[[https://user-images.githubusercontent.com/36441664/125873831-87c0d036-a991-482b-8693-0699260cad9d.png]]
-
-Hal yang sama akan kita berlakukan sampai Windows versi terakhir.
-
-[[https://user-images.githubusercontent.com/36441664/127490700-d70dced0-a240-4778-abce-e300d5b455e8.png]]
-
-Kita akan lakukan hal yang sama untuk sistem komputer berbasis Linux. Demikian juga sistem lain seperti Cygwin/X dan tak ketinggalan adalah Android untuk mewakili sistem mobile.
-
-<blockquote>
-Keras allows users to [[productize deep models|https://en.wikipedia.org/wiki/Comparison_of_deep-learning_software]] on smartphones ('''iOS and Android'''), on the web, or on the '''Java Virtual Machine'''. It also allows use of distributed training of deep-learning models on clusters of Graphics processing units (GPU) and tensor processing units (TPU). [[Wikipedia|https://en.wikipedia.org/wiki/Keras]]
-</blockquote>
-
 Seperti halnya tensorflow maka di eksperimen ini kita juga akan ambil '''python''' sebagai bahasa program atau intrepreter utama. Diikuti bahasa² lainnya sejauh diperlukan.
 
 [[python|<img src=https://user-images.githubusercontent.com/36441664/123180342-50851480-d4b5-11eb-803c-680746ebb902.png>]]
@@ -263,6 +249,20 @@ Folder python ini bisa menyerap banyak modul (unlimited) tanpa banyak perlu spac
 [[https://user-images.githubusercontent.com/36441664/126616400-4088dcf9-46dc-4130-8439-af57a12d7d21.png]]
 
 Nodejs ini juga bisa beranak dan bercucu dengan andalannya yaitu package.json.<br>Jadi boleh dikata kita sekali tarik jaring maka semuanya kebawa.
+
+Nantinya MS-DOS yang masuk ke floppy disket bukan file aslinya melainkan versi yang sudah di ''keras-kan''. 
+
+[[https://user-images.githubusercontent.com/36441664/125873831-87c0d036-a991-482b-8693-0699260cad9d.png]]
+
+Hal yang sama akan kita berlakukan sampai Windows versi terakhir.
+
+[[https://user-images.githubusercontent.com/36441664/127490700-d70dced0-a240-4778-abce-e300d5b455e8.png]]
+
+Kita akan lakukan hal yang sama untuk sistem komputer berbasis Linux. Demikian juga sistem lain seperti Cygwin/X dan tak ketinggalan adalah Android untuk mewakili sistem mobile.
+
+<blockquote>
+Keras allows users to [[productize deep models|https://en.wikipedia.org/wiki/Comparison_of_deep-learning_software]] on smartphones ('''iOS and Android'''), on the web, or on the '''Java Virtual Machine'''. It also allows use of distributed training of deep-learning models on clusters of Graphics processing units (GPU) and tensor processing units (TPU). [[Wikipedia|https://en.wikipedia.org/wiki/Keras]]
+</blockquote>
 
 ====Outline====
 

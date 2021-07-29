@@ -52,3 +52,4 @@ Empat (4) tipe ini bisa kita analogikan dengan perkembangan '''digital''' yang m
 ====Manuscript====
 ==''Referensi''==
 
+* [[Setup neural branches on flowchart diagram|https://github.com/chetabahana/chetabahana.github.io/pull/66]]

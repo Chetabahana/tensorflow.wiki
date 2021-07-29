@@ -136,7 +136,7 @@ Kita ingin agar dengan sekali tekan maka komputer masuk ''[[Emulator|sistem pemu
 * [[EaseUS Partition Master|https://www.easeus.com/partition-manager/epm-free.htmll]]
 * [[AOMEI Partition Assistant Standard|https://www.aomeitech.com/pa/standard.html]]
 
-Yang saya tahu sampai saat ini tombol reset itu hanya berguna jika komputer ngehang. Tapi hasil akhirnya belum tentu dia pulih. Salah satu yang tersulit adalah memulihkan kondisi hardisk.
+Yang saya tahu sampai saat ini tombol reset berguna jika komputer ngehang. Tapi hasil akhirnya belum tentu dia pulih. Salah satu yang tersulit adalah memulihkan sampai tensornya betul² normal.
 
 <br>[[https://user-images.githubusercontent.com/36441664/122639523-7e203580-d124-11eb-897a-d0d83b26ebbf.png]]
 

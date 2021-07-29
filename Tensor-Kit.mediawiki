@@ -307,9 +307,6 @@ fatal: Unable to process path assets/_feeds/skema/diagram/flowchart/boot.md
 
 ===System===
 
-[[https://user-images.githubusercontent.com/36441664/127143060-fa394520-af7d-4313-961c-87d30ff2ce93.png]]
-[[https://user-images.githubusercontent.com/36441664/127143053-c13c2a4c-a50f-4d09-9dbc-5dac9b190a5b.png]]
-
 ====Filosofi====
 
 [[https://user-images.githubusercontent.com/36441664/127487014-fc419b87-77dc-4ca4-ae0c-04050769ea93.png]]
@@ -321,6 +318,10 @@ fatal: Unable to process path assets/_feeds/skema/diagram/flowchart/boot.md
 [[https://user-images.githubusercontent.com/36441664/127434807-1ee48609-f18e-4c48-97c9-54a3d33afd88.png]]
 
 ===Pattern===
+
+[[https://user-images.githubusercontent.com/36441664/127143060-fa394520-af7d-4313-961c-87d30ff2ce93.png]]
+[[https://user-images.githubusercontent.com/36441664/127143053-c13c2a4c-a50f-4d09-9dbc-5dac9b190a5b.png]]
+
 ====Outlook====
 ====Scheme====
 

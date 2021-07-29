@@ -110,7 +110,7 @@ Kecenderungan seperti ini yang dimaksud dengan tensor.
 Dalam matematika, '''[[tensor|https://id.wikipedia.org/wiki/Tensor]]''' adalah objek aljabar yang menggambarkan sebuah hubungan (multilinear) di antara sehimpunan objek aljabar yang berhubungan dengan sebuah ruang vektor. Objek yang bisa dipetakan oleh tensor di antaranya vektor (yang biasanya, tapi tidak selalu, digambarkan sebagai anak panah dengan panjang dan arah tertentu) dan skalar (yang merupakan bilangan biasa seperti bilangan real), dan, bahkan tensor lainnya.
 </blockquote>
 
-Simpelnya tensor ini dipetakan (mapping) oleh dua (2) floppy drive A: dan B: masing² mewakili angka satu (1) dan dua (2). Jadi jika digit mereka digabung menjadi angka duabelas (12) tadi.
+Simpelnya tensor ini dipetakan (mapping) dari dua (2) floppy drive A: dan B: masing² mewakili angka '''satu (1)''' dan '''dua (2)'''. Jadi jika digit mereka digabung menjadi angka duabelas (12) tadi.
 
 [[https://user-images.githubusercontent.com/36441664/126632752-0f8cde81-d5eb-4d47-8096-77697163fc0c.png]]
 

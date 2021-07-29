@@ -252,11 +252,11 @@ Seperti halnya tensorflow maka di eksperimen ini kita juga akan ambil '''python'
 
 [[https://user-images.githubusercontent.com/36441664/122709428-6feb2a00-d288-11eb-8bfb-833b6ddbef93.png]]
 
-Salah satu kelebihan python adalah bisa dioperasikan dalam environments yang bersifat portable yang bisa menyerap banyak modul (unlimited) termasuk ''[[nodejs|https://github.com/nodejs/node]]'' yang ditulis dalam javascript.
+Salah satu kelebihan python adalah bisa dioperasikan dalam environments yang bersifat portable Karena sifat portabel ini maka dia bisa dipindah²kan foldernya suka² kita.
 
 [[https://user-images.githubusercontent.com/36441664/126616400-4088dcf9-46dc-4130-8439-af57a12d7d21.png]]
 
-Karena sifat portabel ini maka dia bisa dipindah²kan foldernya suka² kita.
+Folder python ini bisa menyerap banyak modul (unlimited) tanpa banyak perlu space, termasuk juga ''[[nodejs|https://github.com/nodejs/node]]'', salah satu program yang dapat beroperasi dalam sistem yang berbasis javascript engine.
 
 ====Outline====
 

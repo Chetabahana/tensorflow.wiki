@@ -365,9 +365,13 @@ Dengan demikian kita akan bisa ukur dan dapatkan dataset nya. MS-DOS yang masuk 
 
 ====Manuscript====
 
-Konsep tentang jaringan syaraf ini akan kita bahas [[Artificial Intelligence|lebih detil]] pada bagian² selanjutnya. Berikut juga dengan [[Developed Intelligence|tutorial dan praktek]] dari apa yang sudah diuraikan di halaman ini.
+Konsep tentang jaringan syaraf ini akan kita bahas [[Artificial Intelligence|lebih detil]] pada bagian² berikutnya. Kita akan rangkum dari tensorflow dan berbagai sumber² lain yang bisa kita dapat.
 
 [[https://user-images.githubusercontent.com/36441664/71421300-97b9fb80-26ac-11ea-9561-0e91e58ee922.png]]
+
+Seyelah itu agar lebih lengkap maka kita akan sambung dengan [[Developed Intelligence|tutorial dan praktek]] dari apa yang sudah diuraikan di halaman ini.
+
+[[https://user-images.githubusercontent.com/36441664/123183813-90032f00-d4bc-11eb-8419-22ed4fb182f6.png]]
 
 Namun perlu diketahui bahwa ilmu pengetahuan sampai saat ini masih berkisar di kulitnya saja, masih begitu banyak rahasia sistemnya yang belum terungkap secara pasti dan menyeluruh.
 

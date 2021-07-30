@@ -34,13 +34,13 @@ Jadi yang dimaksud jaringan syaraf disini adalah flow jaringan nya bukan anatomi
 
 [[<img width=600 src=https://user-images.githubusercontent.com/36441664/127009059-bec28c1b-6f93-4588-a5fd-9c7aa6f06fc4.png>|https://en.wikipedia.org/wiki/Machine_learning]]
 
-Dan flow nya itu adalah aliran dari algoritma.<br>Sedangkan Google memang kerjaannya itu gak jauh dari algoritma.
+Dan flow nya itu adalah aliran dari algoritma.<br>Sedangkan Google memang kerjaannya itu gak jauh² dari algoritma.
 
-[[<img width=600 src=https://upload.wikimedia.org/wikipedia/commons/5/58/Two-layer_feedforward_artificial_neural_network.png>|https://en.wikipedia.org/wiki/Artificial_neural_network]]
+[[<img src=https://upload.wikimedia.org/wikipedia/commons/2/23/Fig-y_Part_of_ML_as_subfield_of_AI_or_AI_as_subfield_of_ML.jpg>|https://en.wikipedia.org/wiki/Artificial_intelligence]]
 
 Dengan demikian '''kit''' disini adalah algoritma atau buah hasil pembelajaran (learning) yang akan kita jadikan jaringan untuk di satukan dalam suatu bentuk model. 
 
-[[<img src=https://upload.wikimedia.org/wikipedia/commons/2/23/Fig-y_Part_of_ML_as_subfield_of_AI_or_AI_as_subfield_of_ML.jpg>|https://en.wikipedia.org/wiki/Artificial_intelligence]]
+[[<img src=https://upload.wikimedia.org/wikipedia/commons/5/58/Two-layer_feedforward_artificial_neural_network.png>|https://en.wikipedia.org/wiki/Artificial_neural_network]]
 
 Hal ini dimungkinkan karena Tensorflow mengadopsi sistem ''[[Keras|https://www.tensorflow.org/guide/keras/save_and_serialize]]'' sebagai sistem operasi utama jadi dia itu seperti halnya drive '''C:\''' jika kita padankan dengan komputer berbasis Windows.
 

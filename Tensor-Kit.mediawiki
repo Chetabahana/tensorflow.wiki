@@ -339,12 +339,11 @@ fatal: Unable to process path assets/_feeds/skema/diagram/flowchart/boot.md
 ====Outlook====
 
 [[https://user-images.githubusercontent.com/36441664/127487014-fc419b87-77dc-4ca4-ae0c-04050769ea93.png]]
-[[https://user-images.githubusercontent.com/36441664/127488156-6e83f5ec-9bce-4aa3-b783-21ca9839d818.png]]
 [[https://user-images.githubusercontent.com/36441664/127487006-c464cbeb-acbf-4ef4-8e78-2679c5a77b93.png]]
 
 ====Scheme====
 
-[[https://user-images.githubusercontent.com/36441664/127706458-6471561b-d6b8-4bcb-9c6f-a12d31a1ed13.png]]
+[[https://user-images.githubusercontent.com/36441664/127488156-6e83f5ec-9bce-4aa3-b783-21ca9839d818.png]]
 [[https://user-images.githubusercontent.com/36441664/127706438-b68f00ef-d6ac-484a-9821-de82dcd32d17.png]]
 
 Ini adalah sedikit dari banyak trik dalam mengatur sarana dan prasarana yang bisa kita pasang di komputer. Kita batasi dulu sampai batas ini supaya tidak terlalu panjang ceritanya.

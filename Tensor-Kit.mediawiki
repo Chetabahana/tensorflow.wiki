@@ -122,7 +122,7 @@ Pada dua (2) drive A: dan B: kita ''keras-kan'' profile  akun lalu disebar dalam
 
 [[Cloud-Hubs#skema|<img src=https://user-images.githubusercontent.com/36441664/126891094-707b46b2-beef-4196-8395-a505f9653bac.png>]]
 
-Konfigurasi ini akan kita jadikan ''[[model|https://machinelearningmastery.com/save-load-keras-deep-learning-models/]]'' yang dapat dioperasikan dengan tensorflow.keras. Model ini bisa menggunakan dua (2) macam format yaitu ''[[format json|https://chetabahana.github.io/feed.json]]'' dan ''[[format yaml|https://chetabahana.github.io/feed.xml]]''.
+Konfigurasi ini akan kita jadikan ''[[model|https://machinelearningmastery.com/save-load-keras-deep-learning-models/]]'' yang dapat dioperasikan dengan tensorflow.keras. Model ini bisa menggunakan dua (2) macam format yaitu ''[[format json|https://chetabahana.github.io/feed.json]]'' dan ''[[format yaml|https://chetabahana.github.io/feeds.xml]]''.
 
 [[https://user-images.githubusercontent.com/36441664/127143060-fa394520-af7d-4313-961c-87d30ff2ce93.png]]
 

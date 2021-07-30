@@ -365,7 +365,7 @@ Dengan demikian kita akan bisa ukur dan dapatkan dataset nya. MS-DOS yang masuk 
 
 ====Manuscript====
 
-Konsep tentang jaringan syaraf ini akan kita bahas [[Artificial Intelligence|lebih detil]] pada bagian² berikutnya. Kita akan [[Modul Interface|rangkum]] dari dokumentasi tensorflow dan berbagai sumber² lain yang bisa kita dapat.
+Konsep tentang jaringan syaraf ini akan kita bahas [[Artificial Intelligence|lebih detil]] pada bagian² berikutnya. Kita akan [[Modul Interface|rangkum]] mulai dari dokumentasi tensorflow dan berbagai sumber² lain yang bisa kita dapat.
 
 [[https://user-images.githubusercontent.com/36441664/71421300-97b9fb80-26ac-11ea-9561-0e91e58ee922.png]]
 

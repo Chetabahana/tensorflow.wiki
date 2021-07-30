@@ -96,11 +96,11 @@ Interface pada sistem yang akan kita bahas mengadopsi sistem mapping dari dua (2
 
 Untuk kedua macam akun di GitHub dibatasi pin maksimum '''6 (enam)''' projek. Dalam uraian² formasi mungkin Anda lihat beda² isinya karena disesuaikan dengan topik yang sedang dibahas.
 
-[[https://user-images.githubusercontent.com/36441664/127580784-fe20d28b-faf2-4928-b0ca-19591778a76a.png]]
+<br>[[https://user-images.githubusercontent.com/36441664/127580784-fe20d28b-faf2-4928-b0ca-19591778a76a.png]]
 
 Namun jumlah total atau lengkapnya akan mengambil filosopi banyaknya bulan dalam satu tahun. Dimana mau sistem barat, timur, arab, cina, jawa, sunda dll semua sama yaitu '''duabelas (12)'''.
 
-<br>[[https://user-images.githubusercontent.com/36441664/126632746-73c3bd1a-375a-4725-8688-373be48a88a0.png]]
+[[https://user-images.githubusercontent.com/36441664/126632746-73c3bd1a-375a-4725-8688-373be48a88a0.png]]
 
 Salah satu keistimewaan formasi ini adalah flexibel digeser dimana dalam kondisi normal mereka cenderung selalu mengisi penuh sehingga tidak ada tempat yang dibiarkan kosong.
 

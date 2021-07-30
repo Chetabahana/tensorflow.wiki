@@ -130,7 +130,7 @@ Formasi ini akan dilanjut dengan formasi komponen lain seperti CD, DVD dan tak k
 
 [[https://user-images.githubusercontent.com/36441664/127143053-c13c2a4c-a50f-4d09-9dbc-5dac9b190a5b.png]]
 
-Drive A: ini hanya memuat satu (1) floppy. Sedangkan Drive B: digunakan Emulator sehingga saat booting bisa auto ke salah satu profile dari '''seribu (1000)''' floppy berdasarkan output tensorflow.
+Drive A: ini hanya memuat satu (1) floppy. Sedangkan Drive B: digunakan ''[[Emulator]]'' sehingga saat booting bisa auto ke salah satu profile dari '''seribu (1000)''' floppy berdasarkan output tensorflow.
 
 [[Developed Intelligence|<img src=https://user-images.githubusercontent.com/36441664/123187010-84ffcd00-d4c3-11eb-8aad-6c40553b752b.png>]]
 

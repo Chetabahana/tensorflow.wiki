@@ -242,7 +242,7 @@ Berikutnya saya akan jelaskan hubungan semua yang saya uraikan di atas dengan te
 
 Kita akan bahas mulai dari yang dekat² dulu yaitu struktur dari file Windows di komputer. Kita akan simak dan bereksperimen mulai dari sumber '''[[MS-DOS|https://github.com/microsoft/MS-DOS]]''' versi awal yang muat dalam floppy disket.
 
-[[https://user-images.githubusercontent.com/36441664/124936487-cc906800-e030-11eb-81f9-66a93185ada6.png]]
+[[<img src=https://user-images.githubusercontent.com/36441664/124936487-cc906800-e030-11eb-81f9-66a93185ada6.png>|https://support.microsoft.com/en-us/topic/floppy-disk-is-not-accessible-not-formatted-or-not-recognized-by-windows-17c4e169-ed8d-2d5a-aaf0-fd257b80ac3a]]
 
 Apa jaman now begini Anda masih bisa buka disket? Sejak Windows 10 ini bukan hal yang mudah. Berikut tangkapan layar antara file MS-DOS, Windows-XP dan Windows-10.
 

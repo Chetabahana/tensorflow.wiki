@@ -347,6 +347,10 @@ fatal: Unable to process path assets/_feeds/skema/diagram/flowchart/boot.md
 [[https://user-images.githubusercontent.com/36441664/127706458-6471561b-d6b8-4bcb-9c6f-a12d31a1ed13.png]]
 [[https://user-images.githubusercontent.com/36441664/127706438-b68f00ef-d6ac-484a-9821-de82dcd32d17.png]]
 
+Ini adalah sedikit dari banyak trik dalam mengatur sarana dan prasarana yang bisa kit pasang di komputer. Kita batasi dulu sampai batas ini supaya tidak terlalu panjang ceritanya.
+
+Berikutnya kita bahas bagaimana mempersiapkan mereka sebagai ''Tensor-Kit''.
+
 ==Realisasi==
 
 [[https://user-images.githubusercontent.com/36441664/88867844-d1517700-d238-11ea-8cc0-68b0480c500c.jpg]]

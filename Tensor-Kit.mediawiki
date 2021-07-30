@@ -136,6 +136,8 @@ Drive A: ini hanya memuat satu (1) floppy. Sedangkan Drive B: digunakan Emulator
 
 Profile yang dipilih ini diuji lagi dengan dataset yang kita simpan di Drive A: Jika cocok maka hasilnya kita sebar lagi mulai dari tiga (3) drive seperti yang dijelaskan di atas.
 
+Iterasinya bisa kita atur waktu komputernya idle. Jadi bisa kita tinggal tidur..
+
 ====Shape====
 
 * [[Windows 10 News|https://thewincentral.com/windows-10-gets-modern-storage-spaces-settings-diskusage-tool-news-and-interests-on-the-taskbar-and-more-with-dev-build-21286/]]

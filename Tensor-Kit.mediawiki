@@ -365,13 +365,13 @@ Dengan demikian kita akan bisa ukur dan dapatkan dataset nya. MS-DOS yang masuk 
 
 ====Manuscript====
 
+Ilmu pengetahuan manusia sampai saat ini masih berkisar di kulitnya saja, masih banyak rahasia temtang sistem didalamnya yang belum terungkap secara pasti dan menyeluruh.
+
 <blockquote>
 Sistem saraf merupakan '''jaringan paling rumit''' dan paling penting karena terdiri dari jutaan sel saraf (neuron) yang saling terhubung dan vital untuk perkembangan bahasa, pikiran dan ingatan. Satuan kerja utama dalam sistem saraf adalah neuron yang diikat oleh sel-sel glia. [[Wikipedia|https://id.m.wikipedia.org/wiki/Sistem_saraf]]
 </blockquote>
 
 [[<img src=https://upload.wikimedia.org/wikipedia/commons/thumb/5/5b/Nervous_system_diagram-en.svg/1080px-Nervous_system_diagram-en.svg.png>|https://id.m.wikipedia.org/wiki/Sistem_saraf]]
-
-Ilmu pengetahuan manusia sampai saat ini masih berkisar di kulitnya saja, masih banyak rahasia temtang sistem didalamnya yang belum terungkap secara pasti dan menyeluruh.
 
 Kesimpulannya project ini juga tidak ada target apa². Kita hanya ingin menyerap ilmu pengetahuan sejauh apa yang bisa kita dapat dari apa yang sudah dicapai.
 

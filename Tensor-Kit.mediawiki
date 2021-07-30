@@ -278,7 +278,7 @@ Selain itu python juga flexible dengan sistem container yaitu '''[[Docker Builds
 
 [[https://user-images.githubusercontent.com/36441664/125708871-db9523c3-8d32-4423-976f-59a9c56a146d.png]]
 
-Folder inilah yang nantinya akan jadi basis tensor. Kita akan bereksperimen sedemikian sehingga folder python ini merupakan interface sebagai pengamat ''[[grammar|https://chetabahana.github.io/bash/grammar.html]]'' di setiap sistem operasi.
+Folder inilah yang nantinya akan jadi basis tensor. Kita akan bereksperimen sedemikian sehingga dia ini bisa berlaku sebagai pengamat ''[[grammar|https://chetabahana.github.io/bash/grammar.html]]'' di setiap sistem operasi.
 
 [[https://user-images.githubusercontent.com/36441664/125709187-fb1e2e1e-a7e9-44cc-887b-80ec0a046cb9.png]]
 

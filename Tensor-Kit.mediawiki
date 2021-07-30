@@ -377,3 +377,4 @@ Kesimpulannya project ini juga tidak ada target apa². Kita hanya ingin menyerap
 
 ==''Referensi''==
 
+* [[Setup neural branches on flowchart diagram|https://github.com/chetabahana/chetabahana.github.io/pull/66]]

@@ -218,11 +218,11 @@ pids
 .spyder-py3/
 ```
 
-Prinsipnya struktur akun di Windows ini kita dekati dengan struktur akun di GitHub. Akun di GitHub terkorelasi dengan sistem ''[[Jekyll/Liquid|https://github.com/chetabahana/chetabahana.github.io/wiki/Jekyll-Liquid]].
+Prinsipnya struktur akun di Windows ini kita dekati dengan struktur akun di GitHub. Akun di GitHub terkorelasi dengan sistem ''[[Jekyll/Liquid|https://github.com/chetabahana/chetabahana.github.io/wiki/Jekyll-Liquid]]''.
 
 [[https://user-images.githubusercontent.com/36441664/122414867-a76c8480-cfb1-11eb-9199-9ed9a88f654a.png]]
 
-Dengan sistem Jekyll ini maka setiap file csv yang kita masukan kedalam folder data akan secara otomatis dikonversikan kedalam json dan kemudian dapat diakses via GitHub API.
+Dengan sistem Jekyll ini maka setiap ''[[file csv|https://en.wikipedia.org/wiki/Comma-separated_values]]'' yang kita masukan kedalam folder data akan secara otomatis dikonversikan kedalam json dan kemudian dapat diakses via ''[[GitHub API|https://github.com/chetabahana/chetabahana.github.io/wiki/GitHub-API]]''.
 
 [[<img src=https://user-images.githubusercontent.com/36441664/122887398-0ee85280-d36b-11eb-9044-fc660ad90fdb.png>|https://www.minitool.com/news/fix-windows-10-quick-access-not-working.html]]
 

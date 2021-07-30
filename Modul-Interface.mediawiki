@@ -56,7 +56,7 @@ Empat (4) tipe ini bisa kita analogikan dengan ''[[teknologi digital|https://git
 
 ====Manuscript====
 
-Agar lebih lengkap maka kita akan sambung dengan [[Developed Intelligence|tutorial dan praktek]] dari apa yang sudah diuraikan di halaman ini.
+Agar lebih lengkap maka kita akan bahas lebih lanjut dengan [[Developed Intelligence|tutorial dan praktek]] dari apa yang sudah diuraikan di halaman ini.
 
 [[https://user-images.githubusercontent.com/36441664/123183813-90032f00-d4bc-11eb-8419-22ed4fb182f6.png]]
 

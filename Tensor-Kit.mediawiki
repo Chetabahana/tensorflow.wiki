@@ -365,7 +365,7 @@ Dengan demikian kita akan bisa ukur dan dapatkan dataset nya. MS-DOS yang masuk 
 
 ====Manuscript====
 
-Konsep tentang jaringan syaraf ini akan kita bahas lebih detil pada bagian² selanjutnya. Berikut juga dengan praktek dari apa yang sudah diuraikan di halaman ini.
+Konsep tentang jaringan syaraf ini akan kita bahas [[Artificial Intelligence|lebih detil]] pada bagian² selanjutnya. Berikut juga dengan [[Developed Intelligence|tutorial dan praktek]] dari apa yang sudah diuraikan di halaman ini.
 
 [[https://user-images.githubusercontent.com/36441664/71421300-97b9fb80-26ac-11ea-9561-0e91e58ee922.png]]
 

@@ -369,7 +369,7 @@ Konsep tentang jaringan syaraf ini akan kita bahas [[Artificial Intelligence|leb
 
 [[https://user-images.githubusercontent.com/36441664/71421300-97b9fb80-26ac-11ea-9561-0e91e58ee922.png]]
 
-Ilmu pengetahuan manusia sampai saat ini masih berkisar di kulitnya saja, masih banyak rahasia temtang sistem didalamnya yang belum terungkap secara pasti dan menyeluruh.
+Namun perlu diketahui bahwa ilmu pengetahuan sampai saat ini masih berkisar di kulitnya saja, masih begitu banyak rahasia sistem yang belum terungkap secara pasti dan menyeluruh.
 
 <blockquote>
 Sistem saraf merupakan '''jaringan paling rumit''' dan paling penting karena terdiri dari jutaan sel saraf (neuron) yang saling terhubung dan vital untuk perkembangan bahasa, pikiran dan ingatan. Satuan kerja utama dalam sistem saraf adalah neuron yang diikat oleh sel-sel glia. [[Wikipedia|https://id.m.wikipedia.org/wiki/Sistem_saraf]]

@@ -218,7 +218,7 @@ pids
 .spyder-py3/
 ```
 
-Prinsipnya struktur akun di Windows ini kita dekati dengan struktur akun di GitHub. Akun di GitHub terkorelasi dengan sistem Jekyll/Liquid.
+Prinsipnya struktur akun di Windows ini kita dekati dengan struktur akun di GitHub. Akun di GitHub terkorelasi dengan sistem ''[[Jekyll/Liquid|https://github.com/chetabahana/chetabahana.github.io/wiki/Jekyll-Liquid]].
 
 [[https://user-images.githubusercontent.com/36441664/122414867-a76c8480-cfb1-11eb-9199-9ed9a88f654a.png]]
 

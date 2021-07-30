@@ -94,7 +94,7 @@ Interface pada sistem yang akan kita bahas mengadopsi sistem mapping dari dua (2
 
 * [[How to Save and Load Your Keras Deep Learning Model|https://machinelearningmastery.com/save-load-keras-deep-learning-models/]]
 
-Untuk kedua macam akun di GitHub ini dibatasi pin maksimum '''6 (enam)''' projek. Dalam uraian² formasi mungkin Anda lihat beda² isinya karena disesuaikan dengan topik yang sedang dibahas.
+Untuk kedua macam akun di GitHub ini kita dibatasi pin maksimum '''6 (enam)''' projek. Dalam uraian² Anda akan lihat beda² isinya karena disesuaikan dengan topik yang sedang dibahas.
 
 <br>[[https://user-images.githubusercontent.com/36441664/127580784-fe20d28b-faf2-4928-b0ca-19591778a76a.png]]
 

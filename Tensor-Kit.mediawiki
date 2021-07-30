@@ -338,6 +338,10 @@ fatal: Unable to process path assets/_feeds/skema/diagram/flowchart/boot.md
 
 ==Realisasi==
 
+[[https://user-images.githubusercontent.com/36441664/88867844-d1517700-d238-11ea-8cc0-68b0480c500c.jpg]]
+
+===Korelasi===
+
 Kita akan lakukan hal yang sama untuk sistem komputer berbasis Linux. Demikian juga sistem lain seperti Cygwin/X dan tak ketinggalan adalah Android untuk mewakili sistem mobile.
 
 [[https://user-images.githubusercontent.com/36441664/125873831-87c0d036-a991-482b-8693-0699260cad9d.png]]
@@ -350,7 +354,6 @@ Keras allows users to [[productize deep models|https://en.wikipedia.org/wiki/Com
 
 Dengan demikian kita akan bisa ukur dan dapatkan dataset nya. MS-DOS yang masuk ke floppy disket bukan file aslinya melainkan versi yang sudah di ''keras-kan''. 
 
-===Korelasi===
 ====Grounds====
 ====Diagram====
 ===Template===

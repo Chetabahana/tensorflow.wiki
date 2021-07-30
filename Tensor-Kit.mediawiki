@@ -94,7 +94,11 @@ Interface pada sistem yang akan kita bahas mengadopsi sistem mapping dari dua (2
 
 * [[How to Save and Load Your Keras Deep Learning Model|https://machinelearningmastery.com/save-load-keras-deep-learning-models/]]
 
-Interface yang akan dibangun ini mengambil filosopi banyaknya bulan dalam satu tahun. Dimana mau sistem barat, timur, arab, cina, jawa, sunda dll semua sama yaitu '''duabelas (12)'''.
+Untuk kedua macam akun di GitHub kita dibatasi untuk dapat pin maksimum '''6 (enam)''' projek. Dalam uraian² formasi mungkin Anda lihat bisa beda² isinya disesuaikan dengan topik yang sedang dibahas.
+
+[[https://user-images.githubusercontent.com/36441664/72337420-20004f00-36f5-11ea-9478-e2f203f6e103.png]]
+
+Namun jumlah total atau secara kumplitnya akan mengambil filosopi banyaknya bulan dalam satu tahun. Dimana mau sistem barat, timur, arab, cina, jawa, sunda dll semua sama yaitu '''duabelas (12)'''.
 
 <br>[[https://user-images.githubusercontent.com/36441664/126632746-73c3bd1a-375a-4725-8688-373be48a88a0.png]]
 
@@ -130,11 +134,7 @@ Drive A: ini hanya memuat satu (1) floppy. Sedangkan Drive B: digunakan Emulator
 
 [[Developed Intelligence|<img src=https://user-images.githubusercontent.com/36441664/123187010-84ffcd00-d4c3-11eb-8aad-6c40553b752b.png>]]
 
-Hasilnya kita sebar lagi mulai dari tiga (3) drive seperti yang dijelaskan di atas. Dalam uraian² formasi mungkin Anda lihat bisa beda² isinya disesuaikan dengan topik yang sedang dibahas.
-
-[[https://user-images.githubusercontent.com/36441664/72337420-20004f00-36f5-11ea-9478-e2f203f6e103.png]]
-
-Namun jumlah total atau secara kumplitnya akan sama yaitu duabelas (12) karena untuk kedua macam akun di GitHub kita dibatasi untuk dapat pin maksimum '''6 (enam)''' projek.
+Hasilnya kita sebar lagi mulai dari tiga (3) drive seperti yang dijelaskan di atas.
 
 ====Shape====
 

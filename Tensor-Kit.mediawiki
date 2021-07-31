@@ -364,7 +364,7 @@ Disini kita akan melakukannya dalam dua tingkat sehingga per tingkatnya adalah s
 
 ===Korelasi===
 
-Projek² di GitHub tentu berlainan jenis dan rupanya. Disini sekali lagi kita ''keras-kan'' sehingga apapun bentuknya maka karakternya itu muat dalam satu floppy 1.44MB.
+Projek² di GitHub tentu berlainan jenis dan rupanya. Disini sekali lagi kita ''keras-kan'' sehingga apapun bentuknya maka karakter dari tensornya itu muat dalam satu floppy 1.44MB.
 
 Berdasarkan karakter dalam floppy ini maka kita bisa lakukan penyortiran. Gambaran kasarnya 1,44MB itu muat sekitar 10.000 baris kalimat, jika kita bikin buku itu sekitar 500 lembar halaman.
 

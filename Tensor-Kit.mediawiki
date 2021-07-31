@@ -436,7 +436,7 @@ Karenanya yang jadi kunci disini adalah cara mengambil konsep algoritma dari ten
 
 [[Python#Umum|<img src=https://user-images.githubusercontent.com/36441664/122629639-c6216700-d0e8-11eb-999c-4b91a7d13fea.png>]]
 
-Gambar matrkks ini bisa mewakili sistem secara umum. Angka dua (2) dan tiga (3) mewakili jumlah floppy dan hardisk. Ini yang akan kita kembangkan mulai dari totalnya yaitu angka lima (5).
+Matriks di atas ini adalah gambaran sistem secara umum. Angka dua (2) dan tiga (3) mewakili jumlah floppy dan hardisk. Ini yang akan kita kembangkan mulai dari totalnya yaitu angka lima (5).
 
 [[https://user-images.githubusercontent.com/36441664/76159498-b1b79600-6153-11ea-91e4-bc312f9456ac.png]]
 

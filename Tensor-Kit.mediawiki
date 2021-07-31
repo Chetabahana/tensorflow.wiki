@@ -370,7 +370,7 @@ Berdasarkan karakter dalam floppy ini maka kita bisa lakukan penyortiran. Gambar
 
 Kalau novel itu umumnya sekitar 200 halaman maka 500 halaman itu akan seperti buku panduan mata kuliah di kampus² atau seperti kitab² agama.
 
-Jika profil projeknya lebih rumit maka kita bisa kompres lagi sehingga bisa muat 100.000 baris, jadi jika semua dicetak jadi 10 buku mata kuliah, muat untuk satu semester.
+Jika profil projeknya lebih rumit maka kita bisa kompres lagi sehingga bisa muat 100.000 baris, jadi jika semua dicetak akan ada 10 buku mata kuliah, muat untuk satu semester.
 
 Projek serumit apapun menurut saya bisa dipahami dalam satu semester.
 

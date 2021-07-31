@@ -436,6 +436,8 @@ Karenanya yang jadi kunci disini adalah cara mengambil konsep algoritma dari ten
 
 [[Python#Umum|<img src=https://user-images.githubusercontent.com/36441664/122629639-c6216700-d0e8-11eb-999c-4b91a7d13fea.png>]]
 
+[[https://user-images.githubusercontent.com/36441664/76159498-b1b79600-6153-11ea-91e4-bc312f9456ac.png]]
+
 Dengan demikian kita akan bisa ukur dan dapatkan dataset nya. MS-DOS yang masuk ke floppy disket bukan file aslinya melainkan versi yang sudah di ''keras-kan''. 
 
 [[https://user-images.githubusercontent.com/36441664/127490700-d70dced0-a240-4778-abce-e300d5b455e8.png]]

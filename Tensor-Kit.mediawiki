@@ -314,13 +314,22 @@ fatal: Unable to process path assets/_feeds/skema/diagram/flowchart/boot.md
 
 ===System===
 
+Berikut penampakan barang² yang saya pakai dalam melakukan uji tensorflow. Yang dibawah ini adalah USB yang dipasang di belakang komputer. Saya beli online yang murah² dari type terlaris.
+
 [[https://user-images.githubusercontent.com/36441664/126026268-8143367b-7f0d-43d9-af06-aa649fc704a0.png]]
+
+Yang ini adalah emulator yang biasa dipakai di organ. Typenya GOTEK dengan tiga (3) digit sehingga bisa auto select pilih irama lagu dari 000 s/d 999. Pas 1000.
+
 [[https://user-images.githubusercontent.com/36441664/125156916-34aa8f80-e192-11eb-87d7-cbc92dcf7ad3.jpg]]
+
+Jadi barang²nya tidak ada yang canggih atau mahal². Komputernya pun yang biasa saja. Asal bisa dipasang Windows 10 maka yang jadulpun jadi. Semua orang yang berminat bisa ikuti.
 
 ====Filosofi====
 
 [[https://user-images.githubusercontent.com/36441664/127487014-fc419b87-77dc-4ca4-ae0c-04050769ea93.png]]
+
 [[https://user-images.githubusercontent.com/36441664/127487006-c464cbeb-acbf-4ef4-8e78-2679c5a77b93.png]]
+
 [[https://user-images.githubusercontent.com/36441664/127488156-6e83f5ec-9bce-4aa3-b783-21ca9839d818.png]]
 
 ====Analogi====

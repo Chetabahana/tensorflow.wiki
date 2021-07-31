@@ -420,7 +420,7 @@ Dengan demikian kita akan bisa ukur dan dapatkan dataset nya. MS-DOS yang masuk 
 
 [[<img src=https://chetabahana.files.wordpress.com/2018/06/market-leader.png>|https://github.com/MarketLeader]]
 
-Agar ada study kasus internet maka dalam project ini saya ambil topik e-Commerce. Namun dia sebenarnya bukan untuk jadi real jualan. Dia ada karena dibutuhkan karakter tensornya.
+Agar ada study kasus internet maka dalam project ini saya ambil topik e-Commerce. Namun dia sebenarnya bukan untuk jadi retail jualan. Dia ada karena dibutuhkan karakter tensornya.
 
 [[https://user-images.githubusercontent.com/36441664/56132350-f1ade180-5fb3-11e9-9842-5325fd4a8cc6.png]]
 

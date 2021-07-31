@@ -426,7 +426,7 @@ Agar ada study kasus internet maka dalam project ini saya ambil topik e-Commerce
 
 [[https://user-images.githubusercontent.com/36441664/56132350-f1ade180-5fb3-11e9-9842-5325fd4a8cc6.png]]
 
-Namun dia sebenarnya bukan untuk jadi retail jualan. Dia ada karena dibutuhkan dalam tes karakter tensornya. Disini kita bisa ukur apa yang jadi trend dengan hasil penampakan layar.
+Namun dia sebenarnya bukan untuk jadi retail jualan. Dia ada karena dibutuhkan dalam tes sampel karakter tensornya. Disini kita bisa ukur apa yang jadi trend dengan hasil penampakan layar.
 
 [[https://user-images.githubusercontent.com/36441664/58239025-7f7aaa80-7d72-11e9-8951-ccd0fa1fca22.png]]
 

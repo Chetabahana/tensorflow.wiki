@@ -418,6 +418,8 @@ Dengan demikian kita akan bisa ukur dan dapatkan dataset nya. MS-DOS yang masuk 
 
 [[https://raw.githubusercontent.com/chetabahana/chetabahana.github.io/master/images/google/gcp_cheat_sheet.png]]
 
+[[https://user-images.githubusercontent.com/36441664/56132350-f1ade180-5fb3-11e9-9842-5325fd4a8cc6.png]]
+
 ====Manuscript====
 
 Konsep tentang '''jaringan syaraf''' ini akan kita bahas [[Artificial Intelligence|lebih detil]] pada bagian² berikutnya. Kita akan [[Modul Interface|rangkum]] mulai dari dokumentasi tensorflow dan berbagai sumber² lain yang bisa kita dapat.

@@ -444,7 +444,7 @@ Seperti sudah dijelaskan diatas, angka 5 pada sistem 12 menyebabkan kekosongan s
 
 [[<img src=https://user-images.githubusercontent.com/36441664/76159498-b1b79600-6153-11ea-91e4-bc312f9456ac.png>|https://github.com/chetabahana/chetabahana.github.io/wiki/Program]]
 
-Begitu penuh muncul angka 12. Dimana angka ini terdiri dari angka 1 dan 2 yang akan diwakili lagi oleh drive A: dan B: sehingga sistem balik dari 2 dan 3 ke angka lima (5). Begitu seterusnya.
+Begitu penuh muncul angka 12. Dimana angka ini terdiri dari angka 1 dan 2 yang akan diwakili lagi oleh drive A: dan B: sehingga sistem balik dari angka 2 dan 3 ke angka 5 dan 7. Begitu seterusnya.
 
 [[https://user-images.githubusercontent.com/36441664/127490700-d70dced0-a240-4778-abce-e300d5b455e8.png]]
 

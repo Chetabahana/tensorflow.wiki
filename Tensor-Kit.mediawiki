@@ -354,7 +354,9 @@ Berikutnya kita bahas bagaimana mempersiapkan mereka sebagai ''Tensor-Kit''.
 
 ==Realisasi==
 
-[[https://user-images.githubusercontent.com/36441664/88867844-d1517700-d238-11ea-8cc0-68b0480c500c.jpg]]
+Sekarang kita akan bahas korelasi antara tensor pada kompiter dengan GitHub yang sampai saat ini sudah menampung lebih dari 100 juta projek dari sekitar 50 juta akun pengguna.
+
+[[<img width=400 src=https://user-images.githubusercontent.com/36441664/88867844-d1517700-d238-11ea-8cc0-68b0480c500c.jpg>|https://en.m.wikipedia.org/wiki/GitHub]]
 
 ===Korelasi===
 

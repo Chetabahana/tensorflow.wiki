@@ -424,7 +424,7 @@ Agar ada study kasus internet maka dalam project ini saya ambil topik e-Commerce
 
 [[https://user-images.githubusercontent.com/36441664/56132350-f1ade180-5fb3-11e9-9842-5325fd4a8cc6.png]]
 
-Bahasan tentang internet ini sudah diluar skope bahasan tensorflow. Jadi tensorflow ini saya gunakan untuk mengantar akun user. Detilnya sendiri akan dibahas pada [[akun organisasi||https://github.com/MarketLeader]].
+Bahasan tentang internet ini sudah diluar skope bahasan tensorflow. Jadi tensorflow ini saya gunakan untuk mengantar akun user. Detilnya sendiri akan dibahas pada [[akun organisasi|https://github.com/MarketLeader]].
 
 ====Manuscript====
 

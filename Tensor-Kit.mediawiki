@@ -110,10 +110,9 @@ Pengecualiannya adalah memang kita sengaja memaksakan untuk mendapatkan tempat k
 
 [[https://user-images.githubusercontent.com/36441664/127727367-846cc7ed-1589-43bc-b60b-c8a87764da75.png]]
 
-Perhatikan bahwa tempat kosong ini diawali dengan jumlah lima (5) kolom, diikuti dengan tujuh (7). Anggap mereka ini urut satu (1) dan urut dua (2).
+Perhatikan bahwa tempat kosong ini diawali dengan jumlah lima (5) kolom, diikuti dengan tujuh (7). Nah dua angka ke-1 dan ke-2, yaitu 5 dan 7 ini kita jumlah adalah juga 12.
 
-Nah dua angka ke-1 dan ke-2, yaitu 5 dan 7 ini kita jumlah adalah juga 12.<br>
-Kecenderungan seperti ini yang saya maksud dengan ingin mengisi penuh.
+Algoritma seperti ini yang saya maksud dengan kecenderungan ingin mengisi penuh. Dalam dunia matematik kecenderungan seperti ini yang dimaksud dengan tensor.
 
 <blockquote>
 Dalam matematika, '''[[tensor|https://id.wikipedia.org/wiki/Tensor]]''' adalah objek aljabar yang menggambarkan sebuah hubungan (multilinear) di antara sehimpunan objek aljabar yang berhubungan dengan sebuah ruang vektor. Objek yang bisa dipetakan oleh tensor di antaranya vektor (yang biasanya, tapi tidak selalu, digambarkan sebagai anak panah dengan panjang dan arah tertentu) dan skalar (yang merupakan bilangan biasa seperti bilangan real), dan, bahkan tensor lainnya.

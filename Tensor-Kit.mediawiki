@@ -430,7 +430,7 @@ Namun dia sebenarnya bukan untuk jadi retail jualan. Dia ada karena dibutuhkan s
 
 [[<img src=https://user-images.githubusercontent.com/36441664/58239025-7f7aaa80-7d72-11e9-8951-ccd0fa1fca22.png>|https://github.com/MarketLeader/Toko-Chetabahana/releases]]
 
-Bahasan tentang tema internet ini sudah diluar skope bahasan tensorflow. Ini dibahas pada [[akun organisasi|https://github.com/MarketLeader]]. Jadi tensorflow ini saya gunakan untuk mengantar akun user kesana.
+Bahasan tentang tema internet ini sudah diluar skope bahasan tensorflow. Ini dibahas pada [[akun organisasi|https://github.com/MarketLeader]]. Jadi tensorflow ini saya gunakan untuk ''[[mengantar|https://github.com/chetabahana/tensorflow/wiki/Tensor-Kit#form]]'' akun user kesana.
 
 ====Manuscript====
 

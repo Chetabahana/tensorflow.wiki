@@ -428,6 +428,8 @@ Drive A: ini hanya memuat satu (1) floppy. Sedangkan Drive B: digunakan ''[[Emul
 
 Saat booting profile di Drive B: ini kita uji lagi secara menyeluruh via dataset yang kita simpan di Drive A: Jika cocok maka kita sebar lagi mulai dari tiga (3) drive seperti yang dijelaskan di atas.
 
+Dengan demikian kita akan bisa ukur dan dapatkan dataset nya. MS-DOS yang masuk ke floppy disket bukan file aslinya melainkan versi yang sudah di ''keras-kan''. 
+
 Untuk iterasinya bisa kita atur waktu komputernya idle.<br>Jadi bisa kita tinggal tidur..
 
 ====Updating====
@@ -447,8 +449,6 @@ Seperti sudah dijelaskan diatas, angka 5 pada sistem 12 menyebabkan kekosongan s
 Begitu penuh muncul angka 12. Dimana angka ini terdiri dari angka 1 dan 2 yang akan diwakili lagi oleh drive A: dan B: sehingga sistem balik dari angka 2 dan 3 ke angka 5 dan 7. Begitu seterusnya.
 
 [[https://user-images.githubusercontent.com/36441664/127490700-d70dced0-a240-4778-abce-e300d5b455e8.png]]
-
-Dengan demikian kita akan bisa ukur dan dapatkan dataset nya. MS-DOS yang masuk ke floppy disket bukan file aslinya melainkan versi yang sudah di ''keras-kan''. 
 
 ===Delivery===
 

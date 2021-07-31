@@ -380,6 +380,8 @@ Algoritma seperti ini yang saya maksud dengan kecenderungan ingin mengisi penuh.
 Dalam matematika, '''[[tensor|https://id.wikipedia.org/wiki/Tensor]]''' adalah objek aljabar yang menggambarkan sebuah hubungan (multilinear) di antara sehimpunan objek aljabar yang berhubungan dengan sebuah ruang vektor. Objek yang bisa dipetakan oleh tensor di antaranya vektor (yang biasanya, tapi tidak selalu, digambarkan sebagai anak panah dengan panjang dan arah tertentu) dan skalar (yang merupakan bilangan biasa seperti bilangan real), dan, bahkan tensor lainnya.
 </blockquote>
 
+===Template===
+
 Pada dua (2) drive A: dan B: kita ''keras-kan'' profile akun lalu dalam kondisi boot [[Tensor-Kit#Konsep|disebar]] ke '''tiga (3)''' hardisk utama yaitu drive C:, D:, dan E: dimana drive pertama tentunya memuat C:\Windows.
 
 [[Cloud-Hubs#skema|<img src=https://user-images.githubusercontent.com/36441664/126891094-707b46b2-beef-4196-8395-a505f9653bac.png>]]
@@ -392,6 +394,7 @@ Formasi ini akan dilanjut dengan formasi komponen lain seperti CD, DVD dan tak k
 
 [[https://user-images.githubusercontent.com/36441664/127143053-c13c2a4c-a50f-4d09-9dbc-5dac9b190a5b.png]]
 
+====Package====
 Drive A: ini hanya memuat satu (1) floppy. Sedangkan Drive B: digunakan ''[[Emulator]]'' sehingga bisa auto select ke salah satu profile dari '''seribu (1000)''' floppy berdasarkan output tensorflow.
 
 [[Developed Intelligence|<img src=https://user-images.githubusercontent.com/36441664/123187010-84ffcd00-d4c3-11eb-8aad-6c40553b752b.png>]]
@@ -400,7 +403,7 @@ Saat booting profile di Drive B: ini kita uji lagi secara menyeluruh via dataset
 
 Untuk iterasinya bisa kita atur waktu komputernya idle.<br>Jadi bisa kita tinggal tidur..
 
-===Template===
+====Updating====
 
 Karenanya yang jadi kunci disini adalah cara mengambil konsep algoritma dari tensor tiap projek. Karakter ini kita akan simulasikan dalam bentuk atau konfigurasi matriks aljabar.
 
@@ -410,8 +413,6 @@ Dengan demikian kita akan bisa ukur dan dapatkan dataset nya. MS-DOS yang masuk 
 
 [[https://user-images.githubusercontent.com/36441664/127490700-d70dced0-a240-4778-abce-e300d5b455e8.png]]
 
-====Package====
-====Updating====
 ===Delivery===
 
 [[https://user-images.githubusercontent.com/36441664/121989231-f6ee5d00-cdc5-11eb-9591-f486e7f96337.png]]

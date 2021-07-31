@@ -112,36 +112,6 @@ Pengecualiannya adalah memang kita sengaja memaksakan untuk mendapatkan tempat k
 
 Perhatikan bahwa tempat kosong ini diawali dengan jumlah lima (5) kolom, diikuti dengan tujuh (7). Nah dua angka ke-1 dan ke-2, yaitu '''5 dan 7''' ini kita jumlah adalah juga 12.
 
-Simpelnya tensor kedua akun kita petakan (mapping) di dua (2) floppy drive A: dan B: jadi masing² mewakili '''1 dan 2'''. Nah jika dua angka ini digabung terjadi lagi duabelas (12) tadi.
-
-[[https://user-images.githubusercontent.com/36441664/126632752-0f8cde81-d5eb-4d47-8096-77697163fc0c.png]]
-
-Algoritma seperti ini yang saya maksud dengan kecenderungan ingin mengisi penuh. Dalam dunia matematik kecenderungan dari sekumpulan objek seperti ini yang dimaksud dengan tensor.
-
-<blockquote>
-Dalam matematika, '''[[tensor|https://id.wikipedia.org/wiki/Tensor]]''' adalah objek aljabar yang menggambarkan sebuah hubungan (multilinear) di antara sehimpunan objek aljabar yang berhubungan dengan sebuah ruang vektor. Objek yang bisa dipetakan oleh tensor di antaranya vektor (yang biasanya, tapi tidak selalu, digambarkan sebagai anak panah dengan panjang dan arah tertentu) dan skalar (yang merupakan bilangan biasa seperti bilangan real), dan, bahkan tensor lainnya.
-</blockquote>
-
-Pada dua (2) drive A: dan B: kita ''keras-kan'' profile akun lalu dalam kondisi boot [[Tensor-Kit#Konsep|disebar]] ke '''tiga (3)''' hardisk utama yaitu drive C:, D:, dan E: dimana drive pertama tentunya memuat C:\Windows.
-
-[[Cloud-Hubs#skema|<img src=https://user-images.githubusercontent.com/36441664/126891094-707b46b2-beef-4196-8395-a505f9653bac.png>]]
-
-Konfigurasi ini akan kita jadikan ''[[model|https://machinelearningmastery.com/save-load-keras-deep-learning-models/]]'' yang dapat dioperasikan dengan tensorflow.keras. Model ini bisa menggunakan dua (2) macam format yaitu ''[[format json|https://chetabahana.github.io/feed.json]]'' dan ''[[format yaml|https://chetabahana.github.io/feeds.xml]]''.
-
-[[https://user-images.githubusercontent.com/36441664/127143060-fa394520-af7d-4313-961c-87d30ff2ce93.png]]
-
-Formasi ini akan dilanjut dengan formasi komponen lain seperti CD, DVD dan tak ketinggalan USB sehingga semua terwakili. Di salah satu ujung titik balik ke floppy kita ''[[alokasikan|https://cdn.jsdelivr.net/npm/@tensorflow/tfjs@2.0.0/dist/tf.min.js]]'' tensorflow.
-
-[[https://user-images.githubusercontent.com/36441664/127143053-c13c2a4c-a50f-4d09-9dbc-5dac9b190a5b.png]]
-
-Drive A: ini hanya memuat satu (1) floppy. Sedangkan Drive B: digunakan ''[[Emulator]]'' sehingga bisa auto select ke salah satu profile dari '''seribu (1000)''' floppy berdasarkan output tensorflow.
-
-[[Developed Intelligence|<img src=https://user-images.githubusercontent.com/36441664/123187010-84ffcd00-d4c3-11eb-8aad-6c40553b752b.png>]]
-
-Saat booting profile di Drive B: ini kita uji lagi secara menyeluruh via dataset yang kita simpan di Drive A: Jika cocok maka kita sebar lagi mulai dari tiga (3) drive seperti yang dijelaskan di atas.
-
-Untuk [[Tensor-Kit#realisasi|iterasi]] nya bisa kita atur waktu komputernya idle.<br>Jadi bisa kita tinggal tidur..
-
 ====Shape====
 
 * [[Windows 10 News|https://thewincentral.com/windows-10-gets-modern-storage-spaces-settings-diskusage-tool-news-and-interests-on-the-taskbar-and-more-with-dev-build-21286/]]
@@ -399,6 +369,36 @@ Kita akan lakukan hal yang sama untuk sistem komputer berbasis Linux. Demikian j
 Nah pengumpulan dataset ini yang akan menentukan arah tensor secara keseluruhan. Dimana dia akan sampai pada '''titik epoch''' jika kembali ke ''kondisi penuh'' seperti yang sudah diuraikan di awal.
 
 ====Diagram====
+
+Simpelnya tensor kedua akun kita petakan (mapping) di dua (2) floppy drive A: dan B: jadi masing² mewakili '''1 dan 2'''. Nah jika dua angka ini digabung terjadi lagi duabelas (12) tadi.
+
+[[https://user-images.githubusercontent.com/36441664/126632752-0f8cde81-d5eb-4d47-8096-77697163fc0c.png]]
+
+Algoritma seperti ini yang saya maksud dengan kecenderungan ingin mengisi penuh. Dalam dunia matematik kecenderungan dari sekumpulan objek seperti ini yang dimaksud dengan tensor.
+
+<blockquote>
+Dalam matematika, '''[[tensor|https://id.wikipedia.org/wiki/Tensor]]''' adalah objek aljabar yang menggambarkan sebuah hubungan (multilinear) di antara sehimpunan objek aljabar yang berhubungan dengan sebuah ruang vektor. Objek yang bisa dipetakan oleh tensor di antaranya vektor (yang biasanya, tapi tidak selalu, digambarkan sebagai anak panah dengan panjang dan arah tertentu) dan skalar (yang merupakan bilangan biasa seperti bilangan real), dan, bahkan tensor lainnya.
+</blockquote>
+
+Pada dua (2) drive A: dan B: kita ''keras-kan'' profile akun lalu dalam kondisi boot [[Tensor-Kit#Konsep|disebar]] ke '''tiga (3)''' hardisk utama yaitu drive C:, D:, dan E: dimana drive pertama tentunya memuat C:\Windows.
+
+[[Cloud-Hubs#skema|<img src=https://user-images.githubusercontent.com/36441664/126891094-707b46b2-beef-4196-8395-a505f9653bac.png>]]
+
+Konfigurasi ini akan kita jadikan ''[[model|https://machinelearningmastery.com/save-load-keras-deep-learning-models/]]'' yang dapat dioperasikan dengan tensorflow.keras. Model ini bisa menggunakan dua (2) macam format yaitu ''[[format json|https://chetabahana.github.io/feed.json]]'' dan ''[[format yaml|https://chetabahana.github.io/feeds.xml]]''.
+
+[[https://user-images.githubusercontent.com/36441664/127143060-fa394520-af7d-4313-961c-87d30ff2ce93.png]]
+
+Formasi ini akan dilanjut dengan formasi komponen lain seperti CD, DVD dan tak ketinggalan USB sehingga semua terwakili. Di salah satu ujung titik balik ke floppy kita ''[[alokasikan|https://cdn.jsdelivr.net/npm/@tensorflow/tfjs@2.0.0/dist/tf.min.js]]'' tensorflow.
+
+[[https://user-images.githubusercontent.com/36441664/127143053-c13c2a4c-a50f-4d09-9dbc-5dac9b190a5b.png]]
+
+Drive A: ini hanya memuat satu (1) floppy. Sedangkan Drive B: digunakan ''[[Emulator]]'' sehingga bisa auto select ke salah satu profile dari '''seribu (1000)''' floppy berdasarkan output tensorflow.
+
+[[Developed Intelligence|<img src=https://user-images.githubusercontent.com/36441664/123187010-84ffcd00-d4c3-11eb-8aad-6c40553b752b.png>]]
+
+Saat booting profile di Drive B: ini kita uji lagi secara menyeluruh via dataset yang kita simpan di Drive A: Jika cocok maka kita sebar lagi mulai dari tiga (3) drive seperti yang dijelaskan di atas.
+
+Untuk iterasinya bisa kita atur waktu komputernya idle.<br>Jadi bisa kita tinggal tidur..
 
 ===Template===
 

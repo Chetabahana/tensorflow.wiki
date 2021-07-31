@@ -400,7 +400,7 @@ Nah pengumpulan dataset ini yang akan menentukan arah tensor secara keseluruhan.
 
 ===Template===
 
-Karenanya yang jadi kunci disini adalah cara mengambil algoritma dari tensor setiap projek. Karakter ini kita akan simulasikan dalam bentuk atau konfigurasi matriks aljabar.
+Karenanya yang jadi kunci disini adalah cara mengambil konsep algoritma dari tensor setiap projek. Karakter ini kita akan simulasikan dalam bentuk atau konfigurasi matriks aljabar.
 
 [[Python#Umum|<img src=https://user-images.githubusercontent.com/36441664/122629639-c6216700-d0e8-11eb-999c-4b91a7d13fea.png>]]
 

@@ -428,7 +428,7 @@ Agar ada study kasus internet maka dalam project ini saya ambil topik e-Commerce
 
 Namun dia sebenarnya bukan untuk jadi retail jualan. Dia ada karena dibutuhkan saat tes sampel karakter tensornya. Disini kita bisa ukur apa yang jadi trend dengan hasil penampakan layar.
 
-[[https://user-images.githubusercontent.com/36441664/58239025-7f7aaa80-7d72-11e9-8951-ccd0fa1fca22.png]]
+[[<img src=https://user-images.githubusercontent.com/36441664/58239025-7f7aaa80-7d72-11e9-8951-ccd0fa1fca22.png>|https://github.com/MarketLeader/Toko-Chetabahana/releases]]
 
 Bahasan tentang tema internet ini sudah diluar skope bahasan tensorflow. Ini dibahas pada [[akun organisasi|https://github.com/MarketLeader]]. Jadi tensorflow ini saya gunakan untuk mengantar akun user kesana.
 

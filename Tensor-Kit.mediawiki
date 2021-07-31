@@ -434,9 +434,11 @@ Untuk iterasinya bisa kita atur waktu komputernya idle.<br>Jadi bisa kita tingga
 
 Karenanya yang jadi kunci disini adalah cara mengambil konsep algoritma dari tensor tiap projek. Karakter ini kita akan simulasikan dalam bentuk atau konfigurasi matriks aljabar.
 
-[[Python#Umum|<img src=https://user-images.githubusercontent.com/36441664/122629639-c6216700-d0e8-11eb-999c-4b91a7d13fea.png>]]
+[[https://user-images.githubusercontent.com/36441664/122629637-bdc92c00-d0e8-11eb-81e2-32245fe3e4da.png]]
 
 Matriks di atas ini adalah gambaran sistemnya secara umum. Angka dua (2) dan tiga (3) mewakili jumlah floppy dan hardisk. Ini yang akan kita kembangkan mulai dari totalnya yaitu angka lima (5).
+
+[[Python#Umum|<img src=https://user-images.githubusercontent.com/36441664/122629639-c6216700-d0e8-11eb-999c-4b91a7d13fea.png>]]
 
 Seperti sudah dijelaskan diatas, angka 5 pada sistem 12 menyebabkan kekosongan sehingga dia berpasangan dengan 7. Tensor mereka akan kita simulasikan dengan ''Sistem DNA'' yang secara default akan melakukan replikasi untuk mengisi kekosongan ini supaya penuh kembali.
 

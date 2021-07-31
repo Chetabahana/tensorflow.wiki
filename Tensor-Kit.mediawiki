@@ -314,6 +314,9 @@ fatal: Unable to process path assets/_feeds/skema/diagram/flowchart/boot.md
 
 ===System===
 
+[[https://user-images.githubusercontent.com/36441664/126026268-8143367b-7f0d-43d9-af06-aa649fc704a0.png]]
+[[https://user-images.githubusercontent.com/36441664/125156916-34aa8f80-e192-11eb-87d7-cbc92dcf7ad3.jpg]]
+
 ====Filosofi====
 
 [[https://user-images.githubusercontent.com/36441664/127487014-fc419b87-77dc-4ca4-ae0c-04050769ea93.png]]
@@ -355,7 +358,7 @@ Sekarang kita akan bahas korelasi antara tensor pada kompiter dengan GitHub yang
 
 Dari jumlah ini kita akan pilih sekitar 100 projek untuk kita alokasikan seperti tensorflow. Dengan demikian tingkat penyortirannya adalah satu per sejuta (1/1000000).
 
-Disini kita akan melakukannya dalam dua tingkat sehingga per tingkatnya adalah satu per seribu (1/1000) atau akar kuardrat dari satu per sejuta. Itu sebabnya kita perlu ''[[Emulator 1000|https://github.com/chetabahana/tensorflow/wiki/Tensor-Kit#form]]''.
+Disini kita akan melakukannya dalam dua tingkat sehingga per tingkatnya adalah satu per seribu (1/1000) atau akar kuardrat dari satu per sejuta. Itu sebabnya kita perlu ''[[Emulator 1000|https://github.com/chetabahana/tensorflow/wiki/Tensor-Kit#System]]''.
 
 Penyortiran di tingkat pertama kita lakukan berdasarkan ''[[Graphics-Media#skema|klasifikasi objek]]'' sedangkan pada tingkat kedua pada masing² projeknya. Jadi yang kita akan sortir itu kriterianya dulu baru objeknya.
 
@@ -418,6 +421,7 @@ Formasi ini akan dilanjut dengan formasi komponen lain seperti CD, DVD dan tak k
 [[https://user-images.githubusercontent.com/36441664/127143053-c13c2a4c-a50f-4d09-9dbc-5dac9b190a5b.png]]
 
 ====Package====
+
 Drive A: ini hanya memuat satu (1) floppy. Sedangkan Drive B: digunakan ''[[Emulator]]'' sehingga bisa auto select ke salah satu profile dari '''seribu (1000)''' floppy berdasarkan output tensorflow.
 
 [[Developed Intelligence|<img src=https://user-images.githubusercontent.com/36441664/123187010-84ffcd00-d4c3-11eb-8aad-6c40553b752b.png>]]

@@ -384,6 +384,8 @@ Nah untuk program seperti ini kita sih simpel, skip saja.
 
 Dengan demikian yang jadi kunci disini adalah cara mengambil karakter dari tensor setiap projek. Karakter ini kita akan simulasikan dalam bentuk atau konfigurasi matriks aljabar.
 
+[[https://user-images.githubusercontent.com/36441664/127490700-d70dced0-a240-4778-abce-e300d5b455e8.png]]
+
 Berdasarkan konsep tensor maka mereka kita kumpulkan dalam wadah data train, setiap ada yang cocok dengan tensor yang kita bangun di komputer maka kita setel dia sebagai dataset.
 
 Dataset ini yang kemudian kemudian kita uji lagi sewaktu booting. Kenapa diuji lagi dalam kondisi booting adalah agar lepas dari pengaruh tensor lain atau teman² bawaannya.
@@ -398,8 +400,6 @@ Nah pengumpulan dataset ini yang akan menentukan arah tensor secara keseluruhan.
 ===Template===
 
 Kita akan lakukan hal yang sama untuk sistem komputer berbasis Linux. Demikian juga sistem lain seperti Cygwin/X dan tak ketinggalan adalah Android untuk mewakili sistem mobile.
-
-[[https://user-images.githubusercontent.com/36441664/127490700-d70dced0-a240-4778-abce-e300d5b455e8.png]]
 
 Dengan demikian kita akan bisa ukur dan dapatkan dataset nya. MS-DOS yang masuk ke floppy disket bukan file aslinya melainkan versi yang sudah di ''keras-kan''. 
 

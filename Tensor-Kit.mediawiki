@@ -360,7 +360,7 @@ Sekarang kita akan bahas korelasi antara tensor pada kompiter dengan GitHub yang
 
 Dari jumlah ini kita akan pilih sekitar 100 projek untuk kita alokasikan seperti tensorflow. Dengan demikian tingkat penyortirannya adalah satu per sejuta (1/1000000).
 
-Disini kita akan melakukannya dalam dua tingkat sehingga per tingkat adalah satu per seribu (1/1000) atau akar kuardrat dari satu per sejuta itu sebabnya kita perlu ''[[Emulator 1000|https://github.com/chetabahana/tensorflow/wiki/Tensor-Kit#form]]''.
+Disini kita akan melakukannya dalam dua tingkat sehingga per tingkatnya adalah satu per seribu (1/1000) atau akar kuardrat dari satu per sejuta itu sebabnya kita perlu ''[[Emulator 1000|https://github.com/chetabahana/tensorflow/wiki/Tensor-Kit#form]]''.
 
 ===Korelasi===
 

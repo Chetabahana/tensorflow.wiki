@@ -388,6 +388,10 @@ Berdasarkan konsep tensor maka mereka kita kumpulkan dalam wadah data train, set
 
 Dataset ini yang kemudian kemudian kita uji lagi sewaktu booting. Kenapa diuji lagi dalam kondisi booting adalah agar lepas dari pengaruh tensor lain atau teman² bawaannya.
 
+Dengan demikian kita akan bisa ukur dan dapatkan dataset nya. MS-DOS yang masuk ke floppy disket bukan file aslinya melainkan versi yang sudah di ''keras-kan''. 
+
+Kita akan lakukan hal yang sama untuk sistem komputer berbasis Linux. Demikian juga sistem lain seperti Cygwin/X dan tak ketinggalan adalah Android untuk mewakili sistem mobile.
+
 [[https://user-images.githubusercontent.com/36441664/125873831-87c0d036-a991-482b-8693-0699260cad9d.png]]
 
 Nah pengumpulan dataset ini yang akan menentukan arah tensor secara keseluruhan. Dimana dia akan sampai pada '''titik epoch''' jika kembali ke ''kondisi penuh'' seperti yang sudah diuraikan di awal.
@@ -400,10 +404,6 @@ Dengan demikian yang jadi kunci disini adalah cara mengambil karakter dari tenso
 
 
 ===Template===
-
-Kita akan lakukan hal yang sama untuk sistem komputer berbasis Linux. Demikian juga sistem lain seperti Cygwin/X dan tak ketinggalan adalah Android untuk mewakili sistem mobile.
-
-Dengan demikian kita akan bisa ukur dan dapatkan dataset nya. MS-DOS yang masuk ke floppy disket bukan file aslinya melainkan versi yang sudah di ''keras-kan''. 
 
 ====Package====
 ====Updating====

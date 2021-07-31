@@ -112,15 +112,15 @@ Pengecualiannya adalah memang kita sengaja memaksakan untuk mendapatkan tempat k
 
 Perhatikan bahwa tempat kosong ini diawali dengan jumlah lima (5) kolom, diikuti dengan tujuh (7). Nah dua angka ke-1 dan ke-2, yaitu '''5 dan 7''' ini kita jumlah adalah juga 12.
 
+Simpelnya tensor kedua akun kita petakan (mapping) di dua (2) floppy drive A: dan B: jadi masing² mewakili '''1 dan 2'''. Nah jika dua angka ini digabung terjadi lagi duabelas (12) tadi.
+
+[[https://user-images.githubusercontent.com/36441664/126632752-0f8cde81-d5eb-4d47-8096-77697163fc0c.png]]
+
 Algoritma seperti ini yang saya maksud dengan kecenderungan ingin mengisi penuh. Dalam dunia matematik kecenderungan dari sekumpulan objek seperti ini yang dimaksud dengan tensor.
 
 <blockquote>
 Dalam matematika, '''[[tensor|https://id.wikipedia.org/wiki/Tensor]]''' adalah objek aljabar yang menggambarkan sebuah hubungan (multilinear) di antara sehimpunan objek aljabar yang berhubungan dengan sebuah ruang vektor. Objek yang bisa dipetakan oleh tensor di antaranya vektor (yang biasanya, tapi tidak selalu, digambarkan sebagai anak panah dengan panjang dan arah tertentu) dan skalar (yang merupakan bilangan biasa seperti bilangan real), dan, bahkan tensor lainnya.
 </blockquote>
-
-Simpelnya tensor kedua akun kita petakan (mapping) di dua (2) floppy drive A: dan B: jadi masing² mewakili '''1 dan 2'''. Nah jika dua angka ini digabung terjadi lagi duabelas (12) tadi.
-
-[[https://user-images.githubusercontent.com/36441664/126632752-0f8cde81-d5eb-4d47-8096-77697163fc0c.png]]
 
 Pada dua (2) drive A: dan B: kita ''keras-kan'' profile akun lalu dalam kondisi boot [[Tensor-Kit#Konsep|disebar]] ke '''tiga (3)''' hardisk utama yaitu drive C:, D:, dan E: dimana drive pertama tentunya memuat C:\Windows.
 

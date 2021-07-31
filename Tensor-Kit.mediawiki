@@ -438,11 +438,15 @@ Karenanya yang jadi kunci disini adalah cara mengambil konsep algoritma dari ten
 
 Matriks di atas ini adalah gambaran sistemnya secara umum. Angka dua (2) dan tiga (3) mewakili jumlah floppy dan hardisk. Ini yang akan kita kembangkan mulai dari totalnya yaitu angka lima (5).
 
+Seperti sudah dijelaskan diatas, angka 5 pada sistem 12 menyebabkan kekosongan sehingga dia berpasangan dengan 7. Tensor mereka akan kita simulasikan dengan ''Sistem DNA'' yang melakukan replikasi dalam rangka mengisi kekosongan ini supaya penuh kembali.
+
 [[<img src=https://user-images.githubusercontent.com/36441664/76159498-b1b79600-6153-11ea-91e4-bc312f9456ac.png>|https://github.com/chetabahana/chetabahana.github.io/wiki/Program]]
 
-Dengan demikian kita akan bisa ukur dan dapatkan dataset nya. MS-DOS yang masuk ke floppy disket bukan file aslinya melainkan versi yang sudah di ''keras-kan''. 
+Begitu penuh muncul angka 12. Dimana angka ini terdiri dari angka 1 dan 2 yang akan diwakili lagi oleh drive A: dan B: sehingga sistem balik lagi ke angka lima (5). Begitu seterusnya.
 
 [[https://user-images.githubusercontent.com/36441664/127490700-d70dced0-a240-4778-abce-e300d5b455e8.png]]
+
+Dengan demikian kita akan bisa ukur dan dapatkan dataset nya. MS-DOS yang masuk ke floppy disket bukan file aslinya melainkan versi yang sudah di ''keras-kan''. 
 
 ===Delivery===
 

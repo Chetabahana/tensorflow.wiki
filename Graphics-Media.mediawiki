@@ -472,7 +472,7 @@ Sebelum lanjut silahkan eksekusi perintah berikut di command prompt Wndows:
 ```dos
 $ conda info --envs
 $ conda.bat activate tf250
-(tf250)$ pip install --upgrade pip
+(tf250)$ python -m pip install --user --upgrade pip
 (tf250)$ pip install ipywidgets
 (tf250)$ jupyter nbextension enable --py widgetsnbextension
 (tf250)$ conda update -n base -c defaults conda

@@ -398,7 +398,7 @@ Nah pengumpulan dataset ini yang akan menentukan arah tensor secara keseluruhan.
 
 Karenanya yang jadi kunci disini adalah cara mengambil karakter dari tensor setiap projek. Karakter ini kita akan simulasikan dalam bentuk atau konfigurasi matriks aljabar.
 
-[[content://com.android.chrome.FileProvider/images/screenshot/16277108982911050094279.png]]
+[[Python#Umum|<img src=https://user-images.githubusercontent.com/36441664/122629639-c6216700-d0e8-11eb-999c-4b91a7d13fea.png>]]
 
 Dengan demikian kita akan bisa ukur dan dapatkan dataset nya. MS-DOS yang masuk ke floppy disket bukan file aslinya melainkan versi yang sudah di ''keras-kan''. 
 

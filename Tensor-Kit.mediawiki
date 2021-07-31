@@ -366,11 +366,13 @@ Disini kita akan melakukannya dalam dua tingkat sehingga per tingkatnya adalah s
 
 Projek² di GitHub tentu berlainan jenis dan rupanya. Disini sekali lagi kita ''keras-kan'' sehingga apapun bentuknya maka karakternya itu muat dalam satu floppy 1.44MB.
 
-Gambaran kasarnya 1,44MB itu muat sekitar 10.000 baris kalimat, jika kita bikin buku itu sekitar 500 lembar halaman, kalu novel itu umumnya sekitar 200 halaman maka 500 halaman itu akan seperti buku panduan mata kuliah di kampus² atau seperti kitab² agama.
+Berdasarkan karakter dalam floppy ini maka kita bisa lakukan penyortiran. Gambaran kasarnya 1,44MB itu muat sekitar 10.000 baris kalimat, jika kita bikin buku itu sekitar 500 lembar halaman.
 
-Jika profil projeknya lebih rumit maka kita bisa kompres lagi sehingga bisa muat 100.000 baris, jadi jika semua dikumpulkan ada 10 buku mata kuliah, muat untuk satu semester.
+Kalau novel itu umumnya sekitar 200 halaman maka 500 halaman itu akan seperti buku panduan mata kuliah di kampus² atau seperti kitab² agama.
 
-Semua itu bisa masuk dalam satu (1) floppy.
+Jika profil projeknya lebih rumit maka kita bisa kompres lagi sehingga bisa muat 100.000 baris, jadi jika semua dicetak jadi 10 buku mata kuliah, muat untuk satu semester.
+
+Projek serumit apapun menurut saya bisa dipahami dalam satu semester.
 
 ====Grounds====
 ====Diagram====

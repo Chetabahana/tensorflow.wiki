@@ -362,15 +362,21 @@ Dari jumlah ini kita akan pilih sekitar 100 projek untuk kita alokasikan seperti
 
 Disini kita akan melakukannya dalam dua tingkat sehingga per tingkatnya adalah satu per seribu (1/1000) atau akar kuardrat dari satu per sejuta itu sebabnya kita perlu ''[[Emulator 1000|https://github.com/chetabahana/tensorflow/wiki/Tensor-Kit#form]]''.
 
-Prijek² di GitHub tentu berlainan jenis dan rupanya. Disini sekali lagi kita ''keras-kan'' sehingga apapun bentuknya maka karakternya itu muat dalam satu floppy 1.44MB.
+===Korelasi===
+
+Projek² di GitHub tentu berlainan jenis dan rupanya. Disini sekali lagi kita ''keras-kan'' sehingga apapun bentuknya maka karakternya itu muat dalam satu floppy 1.44MB.
 
 Gambaran kasarnya 1,44MB itu muat sekitar 10.000 baris kalimat, jika kita bikin buku itu sekitar 500 lembar halaman, kalu novel itu umumnya sekitar 200 halaman maka 500 halaman itu akan seperti buku panduan mata kuliah di kampus² atau seperti kitab² agama.
 
-Jika profil projeknya lebih rumit maka kita bisa kompress lagi sehingga bisa muat 100.000 baris jika semua dikumpulkan ada 10 buku mata kuliah, muat untuk satu semester.
+Jika profil projeknya lebih rumit maka kita bisa kompres lagi sehingga bisa muat 100.000 baris, jadi jika semua dikumpulkan ada 10 buku mata kuliah, muat untuk satu semester.
 
 Semua itu bisa masuk dalam satu (1) floppy.
 
-===Korelasi===
+====Grounds====
+====Diagram====
+
+
+===Template===
 
 Kita akan lakukan hal yang sama untuk sistem komputer berbasis Linux. Demikian juga sistem lain seperti Cygwin/X dan tak ketinggalan adalah Android untuk mewakili sistem mobile.
 
@@ -384,9 +390,6 @@ Keras allows users to [[productize deep models|https://en.wikipedia.org/wiki/Com
 
 Dengan demikian kita akan bisa ukur dan dapatkan dataset nya. MS-DOS yang masuk ke floppy disket bukan file aslinya melainkan versi yang sudah di ''keras-kan''. 
 
-====Grounds====
-====Diagram====
-===Template===
 ====Package====
 ====Updating====
 ===Delivery===

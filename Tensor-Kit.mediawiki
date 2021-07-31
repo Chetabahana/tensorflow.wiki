@@ -376,7 +376,9 @@ Kalau novel itu umumnya sekitar 200 halaman maka 500 halaman itu akan seperti bu
 
 Jika profil projeknya lebih rumit maka kita bisa kompres lagi sehingga bisa muat 100.000 baris, jadi jika semua dicetak akan ada 10 buku mata kuliah, muat untuk satu semester.
 
-Projek serumit apapun menurut saya bisa dipahami dalam satu semester.
+Projek serumit apapun menurut saya bisa dipahami dalam satu semester. Jika tidak bisa maka ada dua kemungkinan. Entah projeknya yang ngaco atau otak kita yang gak nyampe.
+
+Nah untuk program seperti ini kita sih simpel, skip saja.
 
 ====Grounds====
 ====Diagram====

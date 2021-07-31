@@ -438,7 +438,7 @@ Karenanya yang jadi kunci disini adalah cara mengambil konsep algoritma dari ten
 
 Matriks di atas ini adalah gambaran sistemnya secara umum. Angka dua (2) dan tiga (3) mewakili jumlah floppy dan hardisk. Ini yang akan kita kembangkan mulai dari totalnya yaitu angka lima (5).
 
-[[<ing src=https://user-images.githubusercontent.com/36441664/76159498-b1b79600-6153-11ea-91e4-bc312f9456ac.png>|https://github.com/chetabahana/chetabahana.github.io/wiki/Program]]
+[[<img src=https://user-images.githubusercontent.com/36441664/76159498-b1b79600-6153-11ea-91e4-bc312f9456ac.png>|https://github.com/chetabahana/chetabahana.github.io/wiki/Program]]
 
 Dengan demikian kita akan bisa ukur dan dapatkan dataset nya. MS-DOS yang masuk ke floppy disket bukan file aslinya melainkan versi yang sudah di ''keras-kan''. 
 

@@ -367,7 +367,7 @@ Disini kita akan melakukannya dalam dua tingkat sehingga per tingkatnya adalah s
 Projek² di GitHub tentu berlainan jenis dan rupanya. Disini sekali lagi kita akan ''keras-kan'' sehingga apapun bentuknya maka karakter dari tensornya itu muat dalam satu floppy 1.44MB.
 
 <blockquote>
-Keras allows users to [[productize deep models|https://en.wikipedia.org/wiki/Comparison_of_deep-learning_software]] on smartphones ('''iOS and Android'''), on the web, or on the '''Java Virtual Machine'''. It also allows use of distributed training of deep-learning models on clusters of Graphics processing units (GPU) and tensor processing units (TPU). [[Wikipedia|https://en.wikipedia.org/wiki/Keras]]
+Keras allows users to productize deep models on smartphones ('''iOS and Android'''), on the web, or on the '''Java Virtual Machine'''. It also allows use of ''[[distributed training|https://en.wikipedia.org/wiki/Comparison_of_deep-learning_software]]'' of deep-learning models on clusters of Graphics processing units (GPU) and tensor processing units (TPU). [[Wikipedia|https://en.wikipedia.org/wiki/Keras]]
 </blockquote>
 
 Berdasarkan karakter dalam floppy ini maka kita bisa lakukan penyortiran. Gambaran kasarnya 1,44MB itu muat sekitar 10.000 baris kalimat, jika dibuat buku itu sekitar 500 lembar halaman.
@@ -400,7 +400,7 @@ Dengan demikian kita akan bisa ukur dan dapatkan dataset nya. MS-DOS yang masuk 
 
 ====Manuscript====
 
-Konsep tentang jaringan syaraf ini akan kita bahas [[Artificial Intelligence|lebih detil]] pada bagian² berikutnya. Kita akan [[Modul Interface|rangkum]] mulai dari dokumentasi tensorflow dan berbagai sumber² lain yang bisa kita dapat.
+Konsep tentang '''jaringan syaraf''' ini akan kita bahas [[Artificial Intelligence|lebih detil]] pada bagian² berikutnya. Kita akan [[Modul Interface|rangkum]] mulai dari dokumentasi tensorflow dan berbagai sumber² lain yang bisa kita dapat.
 
 [[https://user-images.githubusercontent.com/36441664/71421300-97b9fb80-26ac-11ea-9561-0e91e58ee922.png]]
 

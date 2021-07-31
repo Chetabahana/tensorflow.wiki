@@ -108,6 +108,8 @@ Salah satu keistimewaan formasi ini adalah flexibel digeser dimana dalam kondisi
 
 Pengecualiannya adalah memang kita sengaja memaksakan untuk mendapatkan tempat kosong. Nah darinya itu akan ada ketidakstabilan yang arahnya cenderung ingin kembali penuh.
 
+[[https://user-images.githubusercontent.com/36441664/127727367-846cc7ed-1589-43bc-b60b-c8a87764da75.png]]
+
 Kecenderungan seperti ini yang dimaksud dengan tensor.
 
 <blockquote>

@@ -382,11 +382,9 @@ Nah untuk program seperti ini kita sih simpel, skip saja.
 
 ====Grounds====
 
-Dengan demikian yang jadi kunci disini adalah cara mengambil karakter dari tensor setiap projek. Karakter ini kita akan simulasikan dalam bentuk atau konfigurasi matriks aljabar.
-
-[[https://user-images.githubusercontent.com/36441664/127490700-d70dced0-a240-4778-abce-e300d5b455e8.png]]
-
 Berdasarkan konsep tensor maka mereka kita kumpulkan dalam wadah data train, setiap ada yang cocok dengan tensor yang kita bangun di komputer maka kita setel dia sebagai dataset.
+
+[[https://user-images.githubusercontent.com/36441664/122620699-ceb07800-d0bd-11eb-9388-fe26f0d2f831.png]]
 
 Dataset ini yang kemudian kemudian kita uji lagi sewaktu booting. Kenapa diuji lagi dalam kondisi booting adalah agar lepas dari pengaruh tensor lain atau teman² bawaannya.
 
@@ -395,6 +393,10 @@ Dataset ini yang kemudian kemudian kita uji lagi sewaktu booting. Kenapa diuji l
 Nah pengumpulan dataset ini yang akan menentukan arah tensor secara keseluruhan. Dimana dia akan sampai pada '''titik epoch''' jika kembali ke ''kondisi penuh'' seperti yang sudah diuraikan di awal.
 
 ====Diagram====
+
+Dengan demikian yang jadi kunci disini adalah cara mengambil karakter dari tensor setiap projek. Karakter ini kita akan simulasikan dalam bentuk atau konfigurasi matriks aljabar.
+
+[[https://user-images.githubusercontent.com/36441664/127490700-d70dced0-a240-4778-abce-e300d5b455e8.png]]
 
 
 ===Template===

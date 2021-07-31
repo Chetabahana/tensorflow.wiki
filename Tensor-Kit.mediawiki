@@ -364,7 +364,7 @@ Disini kita akan melakukannya dalam dua tingkat sehingga per tingkatnya adalah s
 
 ===Korelasi===
 
-Projek² di GitHub tentu berlainan jenis dan rupanya. Disini sekali lagi kita ''keras-kan'' sehingga apapun bentuknya maka karakter dari tensornya itu muat dalam satu floppy 1.44MB.
+Projek² di GitHub tentu berlainan jenis dan rupanya. Disini sekali lagi kita akan ''keras-kan'' sehingga apapun bentuknya maka karakter dari tensornya itu muat dalam satu floppy 1.44MB.
 
 <blockquote>
 Keras allows users to [[productize deep models|https://en.wikipedia.org/wiki/Comparison_of_deep-learning_software]] on smartphones ('''iOS and Android'''), on the web, or on the '''Java Virtual Machine'''. It also allows use of distributed training of deep-learning models on clusters of Graphics processing units (GPU) and tensor processing units (TPU). [[Wikipedia|https://en.wikipedia.org/wiki/Keras]]

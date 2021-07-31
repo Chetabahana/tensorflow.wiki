@@ -396,6 +396,8 @@ Nah pengumpulan dataset ini yang akan menentukan arah tensor secara keseluruhan.
 
 ====Diagram====
 
+===Template===
+
 Karenanya yang jadi kunci disini adalah cara mengambil karakter dari tensor setiap projek. Karakter ini kita akan simulasikan dalam bentuk atau konfigurasi matriks aljabar.
 
 [[Python#Umum|<img src=https://user-images.githubusercontent.com/36441664/122629639-c6216700-d0e8-11eb-999c-4b91a7d13fea.png>]]
@@ -404,14 +406,12 @@ Dengan demikian kita akan bisa ukur dan dapatkan dataset nya. MS-DOS yang masuk 
 
 [[https://user-images.githubusercontent.com/36441664/127490700-d70dced0-a240-4778-abce-e300d5b455e8.png]]
 
-===Template===
-
-[[https://user-images.githubusercontent.com/36441664/121989231-f6ee5d00-cdc5-11eb-9591-f486e7f96337.png]]
-[[https://raw.githubusercontent.com/chetabahana/chetabahana.github.io/master/images/google/gcp_cheat_sheet.png]]
-
 ====Package====
 ====Updating====
 ===Delivery===
+
+[[https://user-images.githubusercontent.com/36441664/121989231-f6ee5d00-cdc5-11eb-9591-f486e7f96337.png]]
+[[https://raw.githubusercontent.com/chetabahana/chetabahana.github.io/master/images/google/gcp_cheat_sheet.png]]
 
 ====Branching====
 

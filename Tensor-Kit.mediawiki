@@ -384,7 +384,7 @@ Nah untuk program seperti ini kita sih simpel, skip saja.
 
 Dengan demikian yang jadi kunci disini adalah cara mengambil karakter dari tensor setiap projek. Karakter ini kita akan simulasikan dalam bentuk atau konfigurasi matriks aljabar.
 
-Betdasarkan konsep tensor maka mereka kita kumpulkan dalam wadah data train, kemudian setiap ada yang cocok dengan tensor yang kita bangun di komputer maka kita setel sebagai dataset.
+Betdasarkan konsep tensor maka mereka kita kumpulkan dalam wadah data train, kemudian setiap ada yang cocok dengan tensor yang kita bangun di komputer maka kita setel sebagai dataset. Dataset ini yang kemudian kemudian kita uji lagi sewaktu booting agar lepas dari pengaruh tensor lain.
 
 Nah pengumpulan dataset ini yang akan menentukan arah tensor secara keseluruhan. Dimana dia akan sampai pada '''titik epoch''' jika kembali ke ''kondisi penuh'' seperti yang sudah diuraikan di awal.
 

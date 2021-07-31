@@ -104,7 +104,7 @@ Namun jumlah total atau lengkapnya akan mengambil filosopi banyaknya bulan dalam
 
 Salah satu keistimewaan formasi ini adalah flexibel digeser dimana dalam kondisi normal mereka cenderung selalu mengisi penuh sehingga tidak ada tempat yang dibiarkan kosong.
 
-[[https://user-images.githubusercontent.com/36441664/126632738-9bd2c24b-7a79-4f65-be10-0f787e8df317.png]]
+[[https://user-images.githubusercontent.com/36441664/127735091-9248ce46-eab9-467c-90b0-323eff61d6bb.png]]
 
 Pengecualiannya adalah memang kita sengaja memaksakan untuk mendapatkan tempat kosong. Nah darinya itu akan ada ketidakstabilan yang arahnya cenderung ingin kembali penuh.
 

@@ -362,7 +362,7 @@ Dari jumlah ini kita akan pilih sekitar 100 projek untuk kita alokasikan seperti
 
 Disini kita akan melakukannya dalam dua tingkat sehingga per tingkatnya adalah satu per seribu (1/1000) atau akar kuardrat dari satu per sejuta. Itu sebabnya kita perlu ''[[Emulator 1000|https://github.com/chetabahana/tensorflow/wiki/Tensor-Kit#form]]''.
 
-Penyortiran di tingkat pertama kita lakukan berdasarkan ''[[Graphics Media|klasifikasi]]'' sedangkan pada tingkat kedua pada masing² projeknya. Jadi kita akan setel itu kriterianya dulu baru objeknya.
+Penyortiran di tingkat pertama kita lakukan berdasarkan ''[[Graphics Media|klasifikasi]]'' sedangkan pada tingkat kedua pada masing² projeknya. Jadi yang kita akan sortir itu kriterianya dulu baru objeknya.
 
 ===Korelasi===
 

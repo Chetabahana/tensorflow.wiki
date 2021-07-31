@@ -420,13 +420,13 @@ Formasi ini akan dilanjut dengan formasi komponen lain seperti CD, DVD dan tak k
 
 [[https://user-images.githubusercontent.com/36441664/127143053-c13c2a4c-a50f-4d09-9dbc-5dac9b190a5b.png]]
 
+Saat booting profile di Drive B: ini kita uji lagi secara menyeluruh via dataset yang kita simpan di Drive A: Jika cocok maka kita sebar lagi mulai dari tiga (3) drive seperti yang dijelaskan di atas.
+
 ====Package====
 
 Drive A: ini hanya memuat satu (1) floppy. Sedangkan Drive B: digunakan ''[[Emulator]]'' sehingga bisa auto select ke salah satu profile dari '''seribu (1000)''' floppy berdasarkan output tensorflow.
 
 [[Developed Intelligence|<img src=https://user-images.githubusercontent.com/36441664/123187010-84ffcd00-d4c3-11eb-8aad-6c40553b752b.png>]]
-
-Saat booting profile di Drive B: ini kita uji lagi secara menyeluruh via dataset yang kita simpan di Drive A: Jika cocok maka kita sebar lagi mulai dari tiga (3) drive seperti yang dijelaskan di atas.
 
 Dengan demikian kita akan bisa ukur dan dapatkan dataset nya. MS-DOS yang masuk ke floppy disket bukan file aslinya melainkan versi yang sudah di ''keras-kan''. 
 

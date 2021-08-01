@@ -493,9 +493,11 @@ Namun perlu diketahui bahwa ilmu pengetahuan sampai saat ini masih berkisar di k
 Sistem saraf merupakan '''jaringan paling rumit''' dan paling penting karena terdiri dari jutaan sel saraf (neuron) yang saling terhubung dan vital untuk perkembangan bahasa, pikiran dan ingatan. Satuan kerja utama dalam sistem saraf adalah neuron yang diikat oleh sel-sel glia. [[Wikipedia|https://id.m.wikipedia.org/wiki/Sistem_saraf]]
 </blockquote>
 
-Jadi kerumitan utamanya itu adalah sistem dari jutaan sel saraf (neuron) yang saling terhubung ini bekerja untuk perkembangan bahasa, pikiran dan ingatan dari sejak bayi sampai dewasa. Apakah mungkin kita dapat menyetel sistem jaringan di komputer sehingga dia bisa dewasa sendiri secara otomatis?
+Jadi kerumitan utamanya itu adalah sistem dari jutaan sel saraf (neuron) yang saling terhubung ini bekerja untuk perkembangan bahasa, pikiran dan ingatan dari sejak bayi sampai dewasa.
 
 [[<img src=https://upload.wikimedia.org/wikipedia/commons/thumb/5/5b/Nervous_system_diagram-en.svg/1080px-Nervous_system_diagram-en.svg.png>|https://id.m.wikipedia.org/wiki/Sistem_saraf]]
+
+Apakah mungkin kita dapat menyetel sistem jaringan di komputer sehingga dia bisa dewasa sendiri secara otomatis?
 
 Kesimpulannya project ini juga tidak ada target apa². Kita hanya ingin menyerap ilmu pengetahuan sejauh apa yang bisa kita dapat dari apa yang sudah dicapai.
 

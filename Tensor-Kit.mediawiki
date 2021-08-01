@@ -403,6 +403,10 @@ Begitu penuh muncul angka 12. Dimana angka ini terdiri dari angka 1 dan 2 yang a
 
 ====Diagram====
 
+Kesimpulannya kedua akun kita petakan (mapping) di dua (2) floppy drive A: dan B: jadi masing² mewakili '''1 dan 2'''. Nah jika dua angka ini digabung terjadi lagi tensor duabelas (12) tadi.
+
+[[https://user-images.githubusercontent.com/36441664/126632752-0f8cde81-d5eb-4d47-8096-77697163fc0c.png]]
+
 Algoritma seperti ini yang saya maksud dengan kecenderungan ingin mengisi penuh. Dalam dunia matematik kecenderungan dari sekumpulan objek seperti ini yang dimaksud dengan tensor.
 
 <blockquote>
@@ -413,11 +417,7 @@ Pada drive A: dan B: kita ''keras-kan'' tensor kedua akun lalu dalam kondisi boo
 
 [[Cloud-Hubs#skema|<img src=https://user-images.githubusercontent.com/36441664/126891094-707b46b2-beef-4196-8395-a505f9653bac.png>]]
 
-Kesimpulannya kedua akun kita petakan (mapping) di dua (2) floppy drive A: dan B: jadi masing² mewakili '''1 dan 2'''. Nah jika dua angka ini digabung terjadi lagi tensor duabelas (12) tadi.
-
-[[https://user-images.githubusercontent.com/36441664/126632752-0f8cde81-d5eb-4d47-8096-77697163fc0c.png]]
-
-Ini yang akan kita padankan dengan 6 (enam) pin project di GitHub untuk masing akun.
+Konfigurasi inilah yang kita padankan dengan 6 (enam) pin project di GitHub untuk masing akun.
 
 ===Template===
 

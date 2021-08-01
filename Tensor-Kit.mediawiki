@@ -481,25 +481,25 @@ Namun dia sebenarnya bukan untuk jadi retail jualan. Dia ada karena dibutuhkan s
 
 Bahasan tentang tema internet ini sudah diluar skope bahasan tensorflow. Ini dibahas pada [[akun organisasi|https://github.com/MarketLeader]]. Jadi tensorflow ini saya gunakan untuk ''[[mengantar|https://github.com/chetabahana/tensorflow/wiki/Tensor-Kit#form]]'' akun user kesana.
 
+Tema umum tentang ''[[Tensor-Kit|https://github.com/chetabahana/tensorflow/wiki/Tensor-Kit#table-of-contents]]'' ini akan kita bahas [[Artificial Intelligence|lebih detil]] pada bagian² berikutnya. Kita akan [[Modul Interface|rangkum]] mulai dari dokumentasi tensorflow dan berbagai sumber² lain yang bisa kita dapat.
+
 ====Manuscript====
 
 * [[King’s College London Accelerates Synthetic Brain 3D Image Creation Using Supercomputer|https://developer.nvidia.com/blog/kings-college-london-accelerates-synthetic-brain-3d-image-creation-using-ai-models-powered-by-cambridge-1-supercomputer/]]
 
-Tema umum tentang ''[[Tensor-Kit|https://github.com/chetabahana/tensorflow/wiki/Tensor-Kit#table-of-contents]]'' ini akan kita bahas [[Artificial Intelligence|lebih detil]] pada bagian² berikutnya. Kita akan [[Modul Interface|rangkum]] mulai dari dokumentasi tensorflow dan berbagai sumber² lain yang bisa kita dapat.
-
-[[https://user-images.githubusercontent.com/36441664/71421300-97b9fb80-26ac-11ea-9561-0e91e58ee922.png]]
-
 Namun perlu diketahui bahwa ilmu pengetahuan sampai saat ini masih berkisar di kulitnya saja, masih begitu banyak hal² rumit dari sistem jaringannya yang belum terungkap.
+
+[[https://user-images.githubusercontent.com/36441664/127759828-22898e31-8ee6-4e1f-8620-eaa2df8b2a18.jpg]]
+
+Jadi kerumitan utamanya itu adalah sistem dari jutaan sel saraf (neuron) yang saling terhubung ini bekerja untuk perkembangan bahasa, pikiran dan ingatan dari sejak bayi sampai dewasa.
 
 <blockquote>
 Sistem saraf merupakan '''jaringan paling rumit''' dan paling penting karena terdiri dari jutaan sel saraf (neuron) yang saling terhubung dan vital untuk perkembangan bahasa, pikiran dan ingatan. Satuan kerja utama dalam sistem saraf adalah neuron yang diikat oleh sel-sel glia. [[Wikipedia|https://id.m.wikipedia.org/wiki/Sistem_saraf]]
 </blockquote>
 
-Jadi kerumitan utamanya itu adalah sistem dari jutaan sel saraf (neuron) yang saling terhubung ini bekerja untuk perkembangan bahasa, pikiran dan ingatan dari sejak bayi sampai dewasa.
+Apakah mungkin ilmu pengetahuan sampai ke tingkat dimana kita dapat menyetel sistem jaringan di komputer atau di internet sehingga dia bisa dewasa sendiri secara otomatis?
 
 [[<img src=https://upload.wikimedia.org/wikipedia/commons/thumb/5/5b/Nervous_system_diagram-en.svg/1080px-Nervous_system_diagram-en.svg.png>|https://id.m.wikipedia.org/wiki/Sistem_saraf]]
-
-Apakah mungkin ilmu pengetahuan sampai ke tingkat dimana kita dapat menyetel sistem jaringan di komputer atau di internet sehingga dia bisa dewasa sendiri secara otomatis?
 
 Kesimpulannya project ini juga tidak ada target apa². Kita hanya ingin menyerap ilmu pengetahuan sejauh apa yang bisa kita dapat dari apa yang sudah dicapai.
 

@@ -428,7 +428,7 @@ Berdasarkan konsep tensor maka mereka kita kumpulkan dalam wadah data train, set
 
 [[https://user-images.githubusercontent.com/36441664/122620699-ceb07800-d0bd-11eb-9388-fe26f0d2f831.png]]
 
-Kita akan lakukan hal yang sama untuk sistem komputer berbasis Linux. Demikian juga sistem lain seperti Cygwin/X dan tak ketinggalan adalah Android untuk mewakili sistem mobile.
+Kita akan lakukan hal yang sama untuk sistem komputer berbasis Linux. Demikian juga sistem lain seperti Cygwin/X dan tak ketinggalan adalah [[Portable|Android]] untuk mewakili sistem mobile.
 
 <blockquote>
 Keras allows users to productize deep models on smartphones ('''iOS and Android'''), on the web, or on the '''Java Virtual Machine'''. It also allows use of ''[[distributed training|https://en.wikipedia.org/wiki/Comparison_of_deep-learning_software]]'' of deep-learning models on clusters of Graphics processing units (GPU) and tensor processing units (TPU). [[Wikipedia|https://en.wikipedia.org/wiki/Keras]]

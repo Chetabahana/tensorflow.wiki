@@ -408,7 +408,7 @@ Teristimewanya 2, 3, 5, 7 adalah empat (4) angka prima di bawah angka 10. Sedang
 
 ====Diagram====
 
-Mekanisme ini yang saya maksud dengan arah kecenderungan dimana dalam dunia matematik arah kecenderungan dari sekumpulan objek seperti ini yang disebut dengan tensor.
+Mekanisme ini yang saya maksud dengan arah kecenderungan. Dalam dunia matematik arah kecenderungan dari sekumpulan objek seperti ini yang dimaksud dengan istilah tensor.
 
 <blockquote>
 Dalam matematika, '''[[tensor|https://id.wikipedia.org/wiki/Tensor]]''' adalah objek aljabar yang menggambarkan sebuah hubungan (multilinear) di antara sehimpunan objek aljabar yang berhubungan dengan sebuah ruang vektor. Objek yang bisa dipetakan oleh tensor di antaranya vektor (yang biasanya, tapi tidak selalu, digambarkan sebagai anak panah dengan panjang dan arah tertentu) dan skalar (yang merupakan bilangan biasa seperti bilangan real), dan, bahkan tensor lainnya.

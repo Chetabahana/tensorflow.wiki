@@ -404,7 +404,7 @@ Begitu penuh muncul angka 12. Dimana angka ini terdiri dari angka 1 dan 2 yang a
 
 [[https://user-images.githubusercontent.com/36441664/81921151-5d71dc00-9604-11ea-8b91-6d3815f7096d.png]]
 
-Teristimewanya 2, 3, 5, 7 adalah empat (4) angka prima di bawah angka 10. Sedangkan angka 10 memuat dua angka yaitu '''1 dan 0''', satu²nya bahasa yang dimengerti komputer.
+Teristimewanya 2, 3, 5, 7 adalah empat (4) angka prima di bawah angka 10. Sedangkan angka 10 sendiri memuat dua angka yaitu '''1 dan 0'''. Satu²nya bahasa yang dimengerti komputer.
 
 ====Diagram====
 

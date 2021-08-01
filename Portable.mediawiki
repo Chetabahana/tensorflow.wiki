@@ -127,6 +127,8 @@ buildozer -v android debug
 
 ====Profile====
 
+* [[Android compilation fails with opencv|https://github.com/kivy/buildozer/issues/1144]]
+
 ```sh
   RAN: /usr/bin/mv Python-3.8.1 /mnt/c/users/Chetabahana/source/myapp/.buildozer/android/platform/build-armeabi-v7a/build/other_builds/hostpython3/desktop/hostpython3
 

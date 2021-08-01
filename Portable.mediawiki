@@ -74,7 +74,7 @@ NueralRandom = NueralRandom()
 NueralRandom.run()
 ```
 
-[[<img src=https://user-images.githubusercontent.com/36441664/127780754-cf67d8f3-4509-41a7-bc13-31f07bbf3ea6.png>|https://www.youtube.com/watch?v=6gNpSuE01qE&t=9m52s]]
+[[<img src=https://user-images.githubusercontent.com/36441664/127781483-99f87bdf-d588-4bb2-830d-d377aab60198.png>|https://www.youtube.com/watch?v=6gNpSuE01qE&t=9m52s]]
 
 ===Form===
 ====Shape====

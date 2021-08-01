@@ -157,6 +157,9 @@ __TOC__
 * [[PyCharm provides Docker support using the Docker plugin|https://www.jetbrains.com/help/pycharm/docker.html]]
 
 ===Korelasi===
+
+* [[Run Docker container from removable media|https://stackoverflow.com/questions/52082150/run-docker-container-from-removable-media]]
+
 ====Grounds====
 
 ====Diagram====

@@ -15,22 +15,22 @@ $ exit
 
 ```py
 import kivy
-from kivy.App import App
-from kivy.vix.Label import Label
+from kivy.app import App
+from kivy.uix.label import Label
 
 kivy.require('1.9.0')
 
 class NueralRandom(App):
 
     def build(self):
-	return Label(text="NueralRandom")
+        return Label(text="NueralRandom")
 
 NueralRandom = NueralRandom()
 NueralRandom.run()
 ```
 
 [[<img src=https://user-images.githubusercontent.com/36441664/127776197-6bb2c352-85f4-4047-a46e-f6a4b8ae7719.png>|https://www.youtube.com/watch?v=6gNpSuE01qE&t=4m19s]]
-[[]]
+[[https://user-images.githubusercontent.com/36441664/127777348-1ef5601c-3beb-4bc1-8e24-ae0d00f3e578.png]]
 
 ====Basis====
 ====Frame====

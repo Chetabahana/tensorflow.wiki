@@ -66,27 +66,27 @@ Selanjutnya kita buat file baru dengan nama: neuralrandom.kv dengan kode berikut
 ```py
 import kivy
 from kivy.app import App
-from kivy.uix.boxLayout import BoxLayout
+from kivy.uix.boxlayout import BoxLayout
 
-imporr random
+import random
 
 kivy.require('1.9.0')
 
 class MyRoot(BoxLayout):
 
     def __init__(self):
-        super(MyRoot, self).__init__(self)
+        super(MyRoot, self).__init__()
 
-    der generate_number(self):
+    def generate_number(self):
         self.random_label.text = str(random.randint(0, 1000))
 
-class NueralRandom(App):
+class NeuralRandom(App):
 
     def build(self):
-        return BoxLayout()
+        return MyRoot()
 
-NueralRandom = NueralRandom()
-NueralRandom.run()
+NeuralRandom = NeuralRandom()
+NeuralRandom.run()
 ```
 
 [[<img src=https://user-images.githubusercontent.com/36441664/127782376-da98654f-1634-4aa5-bdfb-95af24e0ec61.png>|https://www.youtube.com/watch?v=6gNpSuE01qE&t=21m10s]]

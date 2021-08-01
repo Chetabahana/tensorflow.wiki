@@ -38,19 +38,24 @@ NueralRandom.run()
 Selanjutnya kita buat file baru dengan nama: neuralrandom.kv dengan kode berikut:
 
 ```py
-<BoxLayout>
-    orientation: "vertical"
-    Label:
-        text: "NeuralRandom"
-        font_size: 66
-        colot: 0.92, 0.45, 0
-    Label:
-        text: "-"
-        font_size: 64
-    Button:
-        text: "Generate"
-        font_size: 52
-        size: 100,50
+<MyRoot>
+    random_label: random_label
+
+    BoxLayout:
+        orientation: "vertical"
+        Label:
+            text: "NeuralRandom"
+            font_size: 66
+            colot: 0.92, 0.45, 0, 1
+        Label:
+            id: random_label
+            text: "-"
+            font_size: 64
+        Button:
+            text: "Generate"
+            font_size: 52
+            size: 100,50
+            on_press: root.generate_number()
 ```
 
 [[<img src=https://user-images.githubusercontent.com/36441664/127782375-48ca4373-15dd-4cc9-bc6b-69679b7a893c.png>|https://www.youtube.com/watch?v=6gNpSuE01qE&t=21m50s]]
@@ -63,12 +68,22 @@ import kivy
 from kivy.app import App
 from kivy.uix.boxLayout import BoxLayout
 
+imporr random
+
 kivy.require('1.9.0')
 
-class NueralRandom(App):
+class MyRoot(BoxLayout):
 
-    def build(self):
-        return BoxLayout()
+    def __init__(self):
+        super(MyRoot, self).__init__(self)
+
+    der generate_number(self):
+        self.random_label.text = str(random.randint(0, 1000))
+
+class NeuralRandom(App)
+
+     def.build(self)
+          return BoxLayout()
 
 NueralRandom = NueralRandom()
 NueralRandom.run()

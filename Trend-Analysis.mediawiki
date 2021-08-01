@@ -1,4 +1,4 @@
-==Konsep==
+==Skema==
 
 * [[Stock Price Prediction Using Python & Machine Learning - Youtube|https://www.youtube.com/watch?v=QIUxPv5PJOY]]
 
@@ -26,7 +26,7 @@ You can use the following statements to calculate RMSE:
 
 [[<img src=https://user-images.githubusercontent.com/36441664/125736676-f2310106-8ac8-4f90-ab81-aa615f2d0367.png>|https://www.youtube.com/watch?v=QIUxPv5PJOY&t=3m55s]]
 
-===Logics===
+===Pola===
 
 Untuk hapus environtment gunakan <code>conda env remove -n ENV_NAME</code> seperti berikut:
 
@@ -43,7 +43,7 @@ $ exit
 
 [[https://user-images.githubusercontent.com/36441664/125569942-96b74188-ca7d-4d3d-a645-353b7113dafc.png]]
 
-====Umum====
+====Basis====
 
 [[https://user-images.githubusercontent.com/36441664/125572184-8ce8d56b-b93c-4d04-a500-f32f810c14f8.png]]
 [[https://user-images.githubusercontent.com/36441664/125570614-78a75519-533c-4937-9cbb-62a2015a9831.png]]
@@ -52,7 +52,7 @@ $ exit
 [[https://user-images.githubusercontent.com/36441664/125700137-e16d0f86-875b-4fe9-adab-3717e0b1d1ae.png]]
 [[https://user-images.githubusercontent.com/36441664/125571897-ab5276e0-f8ad-4f27-94ee-5eed19398623.png]]
 
-====Khusus====
+====Frame====
 
 [[https://user-images.githubusercontent.com/36441664/125616993-4dc0fea7-71ba-476f-acc7-2762b22df162.png]]
 [[https://user-images.githubusercontent.com/36441664/125580668-10b10d58-9a0d-4b81-936c-f159aad020a0.png]]
@@ -63,7 +63,7 @@ Bisa kita lihat bahwa modul tensorflow ini lumayan mengambil ruang / space. Maka
 
 [[https://user-images.githubusercontent.com/36441664/125579945-1b7f2ae8-ac2b-458c-8795-05ab48ce9859.png]]
 
-===System===
+===Form===
 
 ```py
 # Description: This program uses an artificial neural network called Long Short Term Memory (LSTM)
@@ -97,7 +97,7 @@ plt.show()
 
 [[https://user-images.githubusercontent.com/36441664/125754451-ca93773a-14df-40a4-a254-3fec6a1e64b5.png]]
 
-====Filosofi====
+====Shape====
 
 [[https://user-images.githubusercontent.com/36441664/125750852-9e67abf5-5c5f-422d-8d62-e6437d997090.png]]
 [[https://user-images.githubusercontent.com/36441664/125753905-36125fdf-4644-445b-bec8-b9b0142be8d3.png]]
@@ -105,7 +105,7 @@ plt.show()
 [[https://user-images.githubusercontent.com/36441664/125751924-8d1508b2-187a-4d24-9e3b-58d9e4dcd3e5.png]]
 [[https://user-images.githubusercontent.com/36441664/125756598-cfb2b2d5-585d-44b8-8bc7-ef94ad2d9e6c.png]]
 
-====Analogi====
+====Profile====
 
 * [[Yahoo returning: pandas_datareader._utils.RemoteDataError:|https://github.com/pydata/pandas-datareader/issues/170#issuecomment-873457302]]
 * [[HTTPSConnectionPool(host='finance.yahoo.com', port=443): Read timed out|https://stackoverflow.com/a/67011310/4058484]]
@@ -113,7 +113,7 @@ plt.show()
 [[<img src=https://user-images.githubusercontent.com/36441664/125782160-ba341a79-736e-430d-91d3-532c1a937ab7.png>|https://www.youtube.com/watch?v=QIUxPv5PJOY&t=4m58s]]
 [[https://user-images.githubusercontent.com/36441664/125772849-f082df50-e915-4520-b597-386600add606.png]]
 
-===Pattern===
+===Node===
 
 Jika Anda jalankan kode ini ada ada kemungkinan kita akan menjumpai pesan koneksi internet ke '''finance.yahoo.com''' mengalami timeout seperti tampak pada tangkapan layar berikut:
 
@@ -123,20 +123,20 @@ Ini terjadi karena koneksi internet yang kita gunakan lambat sehingga terjadi ti
 
 [[https://user-images.githubusercontent.com/36441664/125928346-30ff64e6-3a6c-429a-9728-f9cfb304b34a.png]]
 
-====Outlook====
+====Theory====
 
 * [[Python Pandas figsize not defined|https://stackoverflow.com/a/24845278/4058484]]
 
 [[https://user-images.githubusercontent.com/36441664/125804911-e2f440b2-dc64-481b-adff-973e9e9b4404.png]]
 [[<img src=https://user-images.githubusercontent.com/36441664/125804943-4a50bb2b-1938-443f-bcc8-a546520877c1.png>|https://www.youtube.com/watch?v=QIUxPv5PJOY&t=11m11s]]
 
-====Scheme====
+====Outline====
 
 [[https://user-images.githubusercontent.com/36441664/125809913-887ef6e9-61a1-43ff-b9e3-cde17cf4dccb.png]]
 [[https://user-images.githubusercontent.com/36441664/125810333-863bf2f8-d9c5-49c1-bbd2-c2ca62076f02.png]]
 [[<img src=https://user-images.githubusercontent.com/36441664/125789352-711cd958-6a3f-4312-b227-88a30393f4ac.png>|https://finance.yahoo.com/chart/AAPL#eyJpbnRlcnZhbCI6Im1vbnRoIiwicGVyaW9kaWNpdHkiOjEsInRpbWVVbml0IjpudWxsLCJjYW5kbGVXaWR0aCI6MTAuNDE2NjY2NjY2NjY2NjY2LCJmbGlwcGVkIjpmYWxzZSwidm9sdW1lVW5kZXJsYXkiOnRydWUsImFkaiI6dHJ1ZSwiY3Jvc3NoYWlyIjp0cnVlLCJjaGFydFR5cGUiOiJsaW5lIiwiZXh0ZW5kZWQiOmZhbHNlLCJtYXJrZXRTZXNzaW9ucyI6e30sImFnZ3JlZ2F0aW9uVHlwZSI6Im9obGMiLCJjaGFydFNjYWxlIjoibGluZWFyIiwic3R1ZGllcyI6eyLigIx2b2wgdW5kcuKAjCI6eyJ0eXBlIjoidm9sIHVuZHIiLCJpbnB1dHMiOnsiaWQiOiLigIx2b2wgdW5kcuKAjCIsImRpc3BsYXkiOiLigIx2b2wgdW5kcuKAjCJ9LCJvdXRwdXRzIjp7IlVwIFZvbHVtZSI6IiMwMGIwNjEiLCJEb3duIFZvbHVtZSI6IiNmZjMzM2EifSwicGFuZWwiOiJjaGFydCIsInBhcmFtZXRlcnMiOnsid2lkdGhGYWN0b3IiOjAuNDUsImNoYXJ0TmFtZSI6ImNoYXJ0In19fSwicGFuZWxzIjp7ImNoYXJ0Ijp7InBlcmNlbnQiOjEsImRpc3BsYXkiOiJBQVBMIiwiY2hhcnROYW1lIjoiY2hhcnQiLCJpbmRleCI6MCwieUF4aXMiOnsibmFtZSI6ImNoYXJ0IiwicG9zaXRpb24iOm51bGx9LCJ5YXhpc0xIUyI6W10sInlheGlzUkhTIjpbImNoYXJ0Iiwi4oCMdm9sIHVuZHLigIwiXX19LCJsaW5lV2lkdGgiOjIsInN0cmlwZWRCYWNrZ3JvdW5kIjp0cnVlLCJldmVudHMiOnRydWUsImNvbG9yIjoiIzAwODFmMiIsInN0cmlwZWRCYWNrZ3JvdWQiOnRydWUsImV2ZW50TWFwIjp7ImNvcnBvcmF0ZSI6eyJkaXZzIjp0cnVlLCJzcGxpdHMiOnRydWV9LCJzaWdEZXYiOnt9fSwicmFuZ2UiOnsiZHRMZWZ0IjoiMjAxMS0xMi0zMVQxNzowMDowMC4xNzlaIiwiZHRSaWdodCI6IjIwMTktMTItMTdUMTY6NTk6MDAuMTc5WiIsInBlcmlvZGljaXR5Ijp7ImludGVydmFsIjoibW9udGgiLCJwZXJpb2QiOjF9LCJwYWRkaW5nIjowfSwiY3VzdG9tUmFuZ2UiOnsic3RhcnQiOjEzMjU1MjM2MDAwMDAsImVuZCI6MTU3MjU0MTIwMDAwMH0sInN5bWJvbHMiOlt7InN5bWJvbCI6IkFBUEwiLCJzeW1ib2xPYmplY3QiOnsic3ltYm9sIjoiQUFQTCIsInF1b3RlVHlwZSI6IkVRVUlUWSIsImV4Y2hhbmdlVGltZVpvbmUiOiJBbWVyaWNhL05ld19Zb3JrIn0sInBlcmlvZGljaXR5IjoxLCJpbnRlcnZhbCI6Im1vbnRoIiwidGltZVVuaXQiOm51bGx9XX0-]]
 
-==Realisasi==
+==Konsep==
 
 ```py
 #Create a new dataframe with only the 'Close column'
@@ -152,7 +152,7 @@ print(training_data_len)
 
 [[https://user-images.githubusercontent.com/36441664/125945587-b03d50f4-a0a3-4c75-9de0-f7b619d8691b.png]]
 
-===Korelasi===
+===Logics===
 
 ```py
 #Scale the data
@@ -165,7 +165,7 @@ print(scaled_data)
 
 [[https://user-images.githubusercontent.com/36441664/125946400-85c5573f-77d3-4464-8b3b-60d500763fee.png]]
 
-====Grounds====
+====Umum====
 
 ```py
 #Create the training dataset
@@ -188,7 +188,7 @@ for i in range(60, len(train_data)):
 [[https://user-images.githubusercontent.com/36441664/125814143-41f74e7e-0845-4781-a57d-f877e44ffd8a.png]]
 [[https://user-images.githubusercontent.com/36441664/125949180-4eec2255-2920-4230-90a3-bb1419e061bf.png]]
 
-====Diagram====
+====Khusus====
 
 ```py
 #Convert the x_train and y_train to numpy arrays
@@ -202,7 +202,7 @@ print(x_train.shape)
 [[<img src=https://user-images.githubusercontent.com/36441664/125898279-455b599a-0118-466f-9626-732319a2261a.png>|https://www.youtube.com/watch?v=QIUxPv5PJOY&t=21m40s]]
 [[https://user-images.githubusercontent.com/36441664/125950219-edc9d2a4-7398-4674-b062-29a9dc4d31f8.png]]
 
-===Template===
+===System===
 
 ```py
 #Convert the x_train and y_train to numpy arrays
@@ -254,14 +254,14 @@ print(rmse)
 [[<img src=https://user-images.githubusercontent.com/36441664/125898293-0b58a0ca-42ba-420a-afb5-125d249e2488.png>|https://www.youtube.com/watch?v=QIUxPv5PJOY&t=25m57s]]
 [[<img src=https://user-images.githubusercontent.com/36441664/125898303-0de01e04-b150-470a-b45a-647f7a5e71de.png>|https://www.youtube.com/watch?v=QIUxPv5PJOY&t=25m44s]]
 
-====Package====
+====Filosofi====
 
 [[<img src=https://user-images.githubusercontent.com/36441664/125898340-cac56490-4fc4-4324-a9fc-1b0ee31d43f6.png>|https://www.youtube.com/watch?v=QIUxPv5PJOY&t=33m08s]]
 [[<img src=https://user-images.githubusercontent.com/36441664/125898366-967cca10-e8a8-49d1-bff8-5c0673fbdfc6.png>|https://www.youtube.com/watch?v=QIUxPv5PJOY&t=36m15s]]
 
 [[https://user-images.githubusercontent.com/36441664/125966221-d920289a-6372-401f-828e-ad7ea08bdbf7.png]]
 
-====Updating====
+====Analogi====
 
 ```py
 #Plot the data
@@ -299,7 +299,7 @@ See the caveats in the documentation: https://pandas.pydata.org/pandas-docs/stab
 
 Karena grafiknya valid maka kita bisa abaikan pesan ini. Berikut akan ditunjukan detil datanya.
 
-===Delivery===
+===Pattern===
 
 ```py
 #Show the valid and predicted price
@@ -308,7 +308,7 @@ print(valid)
 [[<img src=https://user-images.githubusercontent.com/36441664/125898414-8cb124c3-5fd3-4e28-8e3a-68f74189e444.png>|https://www.youtube.com/watch?v=QIUxPv5PJOY&t=41m34s]]
 [[https://user-images.githubusercontent.com/36441664/125974272-e87a4d42-4cde-4209-a667-07ceda6f5eec.png]]
 
-====Branching====
+====Outlook====
 
 ```py
 #Get the quote
@@ -344,7 +344,7 @@ print(apple_quote2['Close'])
 
 [[https://user-images.githubusercontent.com/36441664/125978620-0d3fa8a0-5ff2-40cf-8e35-299ea89ff573.png]]
 
-====Manuscript====
+====Scheme====
 
 ```py
 # Description: This program uses an artificial neural network called Long Short Term Memory (LSTM)
@@ -492,13 +492,14 @@ print(apple_quote2['Close'])
 
 [[<img src=https://user-images.githubusercontent.com/36441664/125898467-51d90203-2f0d-4f70-9e6f-f34be9aa3b0f.png>|https://www.youtube.com/watch?v=QIUxPv5PJOY&t=49m43s]]
 
-==Skema==
+==Realisasi==
 
 * [[Stock Market Clustering with Python - Youtube|https://youtu.be/PSIqZeLrQxo]]
 
 [[https://user-images.githubusercontent.com/36441664/122711023-aa09fb00-d28b-11eb-8a92-5f44f75faa82.jpg]]
 
-===Pola===
+===Korelasi===
+
 * [[plot is not defined - Stack Overflow|https://stackoverflow.com/questions/9532903/plot-is-not-defined]]
 
 ```py
@@ -600,26 +601,25 @@ print(f"Prediction: {prediction}")
 
 [[<img src=https://user-images.githubusercontent.com/36441664/122681816-5f06ce00-d220-11eb-97b3-c174ece628d3.png>|https://colab.research.google.com/drive/1r40Y8n83st1GhBBfT8QmqdMhEPUF-61D#scrollTo=Tce3stUlHN0L]]
 
-====Basis====
+====Grounds====
 
 [[https://user-images.githubusercontent.com/36441664/122673310-04f31200-d1fa-11eb-9906-bb40e210f2da.png]]
 
-====Frame====
 * [[No module named 'numpy.core'; 'numpy' is not a package|https://stackoverflow.com/a/65155403/4058484]]
 
 [[https://user-images.githubusercontent.com/36441664/122709226-0c60fc80-d288-11eb-982e-6a73e4c7c6cb.png]]
 [[https://user-images.githubusercontent.com/36441664/122685426-756b5480-d235-11eb-9697-4d57faad2ad9.png]]
 
-===Form===
+====Diagram====
 
 [[https://user-images.githubusercontent.com/36441664/125606431-d7868aaf-7659-43f7-a0aa-921ad1405c90.png]]
 [[https://user-images.githubusercontent.com/36441664/125606017-28622918-afd6-4716-a63d-325b8fef787c.png]]
 
-====Shape====
+===Template===
 
 [[<img src=https://user-images.githubusercontent.com/36441664/122686845-98016b80-d23d-11eb-9ef5-e4124b99a2df.png>|https://colab.research.google.com/drive/1r40Y8n83st1GhBBfT8QmqdMhEPUF-61D#scrollTo=Tce3stUlHN0L]]
 
-====Profile====
+====Package====
 
 ```dos
 $ conda info --envs
@@ -647,19 +647,19 @@ Jika muncul masalah dengan Microsoft Visual C++ v14.0 seperti dibawah ini maka s
 [[https://user-images.githubusercontent.com/36441664/125645705-b555fe77-4347-44b2-bf39-1e701b19cffa.png]]
 [[https://user-images.githubusercontent.com/36441664/125699867-cb9ca8af-17f1-4aab-9eb7-fc683ff5d0f2.png]]
 
-===Node===
+====Updating====
 
 [[https://user-images.githubusercontent.com/36441664/122757089-69c56f80-d2c1-11eb-9eb2-d01f43f57fff.png]]
 
-====Theory====
+===Delivery===
 
 [[https://user-images.githubusercontent.com/36441664/122708312-18e45580-d286-11eb-9f57-3569c2b8bb96.png]]
 
-====Outline====
+====Branching====
 
 [[https://user-images.githubusercontent.com/36441664/122685645-f119d100-d236-11eb-8a8d-f6febc829df6.png]]
 
 Sekian bahasan untuk topik ''[[Trend Analysis|https://github.com/chetabahana/tensorflow/wiki/Trend-Analysis#table-of-contents]]'' berikutnya kita akan bahas ''[[Graphics-Media#Skema|Graphics Media]]''.
 
+====Manuscript====
 ==''Referensi''==
-

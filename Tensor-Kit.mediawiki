@@ -489,7 +489,7 @@ Tema umum tentang ''[[Tensor-Kit|https://github.com/chetabahana/tensorflow/wiki/
 
 * [[King’s College London Accelerates Synthetic Brain 3D Image Creation Using Supercomputer|https://developer.nvidia.com/blog/kings-college-london-accelerates-synthetic-brain-3d-image-creation-using-ai-models-powered-by-cambridge-1-supercomputer/]]
 
-Namun perlu diketahui bahwa ilmu pengetahuan sampai saat ini masih berkisar di kulitnya saja, masih begitu banyak hal² rumit dari sistem jaringannya yang belum terungkap.
+Namun perlu diketahui bahwa ilmu pengetahuan sampai saat ini masih berkisar di kulitnya atau imagenya saja, masih begitu banyak hal² rumit dari sistem jaringannya yang belum terungkap.
 
 <br>[[<img src=https://user-images.githubusercontent.com/36441664/127759828-22898e31-8ee6-4e1f-8620-eaa2df8b2a18.jpg>|https://developer.nvidia.com/blog/kings-college-london-accelerates-synthetic-brain-3d-image-creation-using-ai-models-powered-by-cambridge-1-supercomputer/]]
 

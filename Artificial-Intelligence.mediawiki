@@ -1,5 +1,7 @@
 ==Skema==
 
+* [[AI vs ML vs DL vs Data Science - Youtube|https://youtu.be/k2P_pHQDlp0]]
+
 [[<img src=https://user-images.githubusercontent.com/36441664/122640446-d9a0f200-d129-11eb-8916-5f83d525e06b.png>|https://www.quora.com/What-is-the-most-efficient-way-to-learn-TensorFlow]]
 
 

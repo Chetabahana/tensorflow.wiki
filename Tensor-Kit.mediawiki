@@ -417,7 +417,7 @@ Pada drive A: dan B: kita ''keras-kan'' tensor kedua akun lalu dalam kondisi boo
 
 [[Cloud-Hubs#skema|<img src=https://user-images.githubusercontent.com/36441664/126891094-707b46b2-beef-4196-8395-a505f9653bac.png>]]
 
-Maka matriks dari angka dua (2) dan tiga (3) akan mewakili jumlah floppy dan hardisk. Konfigurasi inilah yang kita padankan dengan 6 (enam) pin project di GitHub untuk masing akun.
+Dari angka dua (2) dan tiga (3) ini kita buat matriksnya sehingga mewakili jumlah floppy dan hardisk. Konfigurasi inilah yang kita padankan dengan 6 (enam) pin project di GitHub untuk masing akun.
 
 ===Template===
 

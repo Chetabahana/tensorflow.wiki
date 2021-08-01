@@ -415,11 +415,11 @@ Algoritma seperti ini yang saya maksud dengan kecenderungan ingin mengisi penuh.
 Dalam matematika, '''[[tensor|https://id.wikipedia.org/wiki/Tensor]]''' adalah objek aljabar yang menggambarkan sebuah hubungan (multilinear) di antara sehimpunan objek aljabar yang berhubungan dengan sebuah ruang vektor. Objek yang bisa dipetakan oleh tensor di antaranya vektor (yang biasanya, tapi tidak selalu, digambarkan sebagai anak panah dengan panjang dan arah tertentu) dan skalar (yang merupakan bilangan biasa seperti bilangan real), dan, bahkan tensor lainnya.
 </blockquote>
 
-===Template===
-
-Pada dua (2) drive A: dan B: kita ''keras-kan'' profile akun lalu dalam kondisi boot [[Tensor-Kit#Konsep|disebar]] ke '''tiga (3)''' hardisk utama yaitu drive C:, D:, dan E: dimana drive pertama tentunya memuat C:\Windows.
+Pada drive A: dan B: kita ''keras-kan'' tensor kedua akun lalu dalam kondisi boot [[Tensor-Kit#Konsep|disebar]] ke '''tiga (3)''' hardisk utama yaitu drive C:, D:, dan E: dimana drive pertama tentunya memuat C:\Windows.
 
 [[Cloud-Hubs#skema|<img src=https://user-images.githubusercontent.com/36441664/126891094-707b46b2-beef-4196-8395-a505f9653bac.png>]]
+
+===Template===
 
 Konfigurasi ini akan kita jadikan ''[[model|https://machinelearningmastery.com/save-load-keras-deep-learning-models/]]'' yang dapat dioperasikan dengan tensorflow.keras. Model ini bisa menggunakan dua (2) macam format yaitu ''[[format json|https://chetabahana.github.io/feed.json]]'' dan ''[[format yaml|https://chetabahana.github.io/feeds.xml]]''.
 

@@ -481,7 +481,7 @@ Namun dia sebenarnya bukan untuk jadi retail jualan. Dia ada karena dibutuhkan s
 
 Bahasan tentang tema internet ini sudah diluar skope bahasan tensorflow. Ini dibahas pada [[akun organisasi|https://github.com/MarketLeader]]. Jadi tensorflow ini saya gunakan untuk ''[[mengantar|https://github.com/chetabahana/tensorflow/wiki/Tensor-Kit#form]]'' akun user kesana.
 
-[[https://user-images.githubusercontent.com/36441664/127759923-f26cdf15-aca6-4e09-b2ca-3cc740c8cf7f.jpg]]
+[[<img width=1240 src=https://user-images.githubusercontent.com/36441664/127759923-f26cdf15-aca6-4e09-b2ca-3cc740c8cf7f.jpg>|https://machinelearningmastery.com/save-load-keras-deep-learning-models/]]
 
 Tema umum tentang ''[[Tensor-Kit|https://github.com/chetabahana/tensorflow/wiki/Tensor-Kit#table-of-contents]]'' ini akan kita bahas [[Artificial Intelligence|lebih detil]] pada bagian² berikutnya. Kita akan [[Modul Interface|rangkum]] mulai dari dokumentasi tensorflow dan berbagai sumber² lain yang bisa kita dapat.
 

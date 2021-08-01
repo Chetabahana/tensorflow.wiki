@@ -2,8 +2,36 @@
 
 * [[Android App Development in Python wih Kivy - Youtube|https://youtu.be/6gNpSuE01qE]]
 
-[[<img src=https://user-images.githubusercontent.com/36441664/127776197-6bb2c352-85f4-4047-a46e-f6a4b8ae7719.png>|https://www.youtube.com/watch?v=6gNpSuE01qE&t=4m19s]]
+```dos
+$ conda.bat activate tf250
+(tf250)$ pip install kivy
+(tf250)$ conda deactivate
+$ exit
+```
+
+[[https://user-images.githubusercontent.com/36441664/127776679-24dfa8a1-6517-4831-9e15-aca0263ed4b0.png]]
+
 ===Pola===
+
+```py
+import kivy
+from kivy.App import App
+from kivy.vix.Label import Label
+
+kivy.require('1.9.0')
+
+class NueralRandom(App):
+
+    def build(self):
+	return Label(text="NueralRandom")
+
+NueralRandom = NueralRandom()
+NueralRandom.run()
+```
+
+[[<img src=https://user-images.githubusercontent.com/36441664/127776197-6bb2c352-85f4-4047-a46e-f6a4b8ae7719.png>|https://www.youtube.com/watch?v=6gNpSuE01qE&t=4m19s]]
+[[]]
+
 ====Basis====
 ====Frame====
 ===Form===

@@ -467,8 +467,6 @@ Begitu penuh muncul angka 12. Dimana angka ini terdiri dari angka 1 dan 2 yang a
 
 ====Branching====
 
-* [[King’s College London Accelerates Synthetic Brain 3D Image Creation Using Supercomputer|https://developer.nvidia.com/blog/kings-college-london-accelerates-synthetic-brain-3d-image-creation-using-ai-models-powered-by-cambridge-1-supercomputer/]]
-
 [[<img src=https://chetabahana.files.wordpress.com/2018/06/market-leader.png>|https://github.com/MarketLeader]]
 
 [[https://raw.githubusercontent.com/chetabahana/chetabahana.github.io/master/images/google/gcp_cheat_sheet.png]]
@@ -484,6 +482,8 @@ Namun dia sebenarnya bukan untuk jadi retail jualan. Dia ada karena dibutuhkan s
 Bahasan tentang tema internet ini sudah diluar skope bahasan tensorflow. Ini dibahas pada [[akun organisasi|https://github.com/MarketLeader]]. Jadi tensorflow ini saya gunakan untuk ''[[mengantar|https://github.com/chetabahana/tensorflow/wiki/Tensor-Kit#form]]'' akun user kesana.
 
 ====Manuscript====
+
+* [[King’s College London Accelerates Synthetic Brain 3D Image Creation Using Supercomputer|https://developer.nvidia.com/blog/kings-college-london-accelerates-synthetic-brain-3d-image-creation-using-ai-models-powered-by-cambridge-1-supercomputer/]]
 
 Tema umum tentang ''[[Tensor-Kit|https://github.com/chetabahana/tensorflow/wiki/Tensor-Kit#table-of-contents]]'' ini akan kita bahas [[Artificial Intelligence|lebih detil]] pada bagian² berikutnya. Kita akan [[Modul Interface|rangkum]] mulai dari dokumentasi tensorflow dan berbagai sumber² lain yang bisa kita dapat.
 

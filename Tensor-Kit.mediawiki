@@ -398,9 +398,13 @@ Matriks di atas ini adalah gambaran sistemnya secara umum. Angka baris dan kolom
 
 Seperti sudah dijelaskan diatas, angka 5 pada sistem 12 menyebabkan kekosongan sehingga dia berpasangan dengan 7. Tensor mereka akan kita simulasikan dengan ''Sistem DNA'' yang secara default akan melakukan replikasi untuk mengisi kekosongan ini supaya penuh kembali.
 
-[[<img src=https://user-images.githubusercontent.com/36441664/76159498-b1b79600-6153-11ea-91e4-bc312f9456ac.png>|https://github.com/chetabahana/chetabahana.github.io/wiki/Program]]
+[[<img width=600 src=https://user-images.githubusercontent.com/36441664/76159498-b1b79600-6153-11ea-91e4-bc312f9456ac.png>|https://github.com/chetabahana/chetabahana.github.io/wiki/Program]]
 
 Begitu penuh muncul angka 12. Dimana angka ini terdiri dari angka 1 dan 2 yang akan diwakili lagi oleh drive A: dan B: sehingga sistem balik dari angka 2 dan 3 ke angka 5 dan 7. Begitu seterusnya.
+
+[[https://user-images.githubusercontent.com/36441664/81921151-5d71dc00-9604-11ea-8b91-6d3815f7096d.png]]
+
+Teristimewanya 2, 3, 5, 7 adalah empat (4) angka prima di bawah angka 10. Sedangkan angka 10 memuat dua angka yaitu '''1 dan 0''', satu²nya bahasa yang dimengerti komputer.
 
 ====Diagram====
 

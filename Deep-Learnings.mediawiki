@@ -1,7 +1,7 @@
 ==Skema==
 
-* [[Keras Preprocessing|https://github.com/keras-team/keras-preprocessing]]
 * [[How to Save and Load Your Keras Deep Learning Model|https://machinelearningmastery.com/save-load-keras-deep-learning-models/]]
+* [[Keras Preprocessing: Utilities for working with image data, text data, and sequence data.|https://github.com/keras-team/keras-preprocessing]]
 
 ===Pola===
 ====Basis====

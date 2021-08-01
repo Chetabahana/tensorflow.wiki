@@ -39,7 +39,7 @@ Selanjutnya kita buat file baru dengan nama: neuralrandom.kv dengan kode berikut
 
 ```py
 <BoxLayout>
-    orientation: vertical
+    orientation: "vertical"
     Label:
         text: "NeuralRandom"
         font_size: 66
@@ -61,20 +61,20 @@ Selanjutnya kita buat file baru dengan nama: neuralrandom.kv dengan kode berikut
 ```py
 import kivy
 from kivy.app import App
-from kivy.uix.label import Label
+from kivy.uix.boxLayout import BoxLayout
 
 kivy.require('1.9.0')
 
 class NueralRandom(App):
 
     def build(self):
-        return Label(text="NueralRandom")
+        return BoxLayout()
 
 NueralRandom = NueralRandom()
 NueralRandom.run()
 ```
 
-[[<img src=https://user-images.githubusercontent.com/36441664/127780754-cf67d8f3-4509-41a7-bc13-31f07bbf3ea6.png>|https://www.youtube.com/watch?v=6gNpSuE01qE&t=9m06s]]
+[[<img src=https://user-images.githubusercontent.com/36441664/127780754-cf67d8f3-4509-41a7-bc13-31f07bbf3ea6.png>|https://www.youtube.com/watch?v=6gNpSuE01qE&t=9m52s]]
 
 ===Form===
 ====Shape====

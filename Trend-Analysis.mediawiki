@@ -1,170 +1,3 @@
-==Skema==
-
-* [[Stock Market Clustering with Python - Youtube|https://youtu.be/PSIqZeLrQxo]]
-
-[[https://user-images.githubusercontent.com/36441664/122711023-aa09fb00-d28b-11eb-8a92-5f44f75faa82.jpg]]
-
-===Pola===
-* [[plot is not defined - Stack Overflow|https://stackoverflow.com/questions/9532903/plot-is-not-defined]]
-
-```py
-import numpy as np
-import matplotlib.pyplot as plt
-import pandas as pd
-import pandas_datareader as web
-import datetime as dt
-
-from sklearn.preprocessing import MinMaxScaler
-from tensorflow.keras.models import Sequential
-from tensorflow.keras.layers import Dense, Dropout, LSTM
-
-#Load Data
-company = 'FB'
-
-start = dt.datetime(2012,1,1)
-end = dt.datetime(2020,1,1)
-
-data = web.DataReader(company, 'yahoo', start, end)
-
-#Prepare Data
-scaler = MinMaxScaler(feature_range=(0,1))
-scaled_data = scaler.fit_transform(data['Close'].values.reshape(-1,1))
-
-prediction_days = 60
-
-x_train = []
-y_train = []
-
-for x in range(prediction_days, len(scaled_data)):
-    x_train.append(scaled_data[x-prediction_days:x,0])
-    y_train.append(scaled_data[x, 0])
-
-x_train, y_train = np.array(x_train), np.array(y_train)
-x_train = np.reshape(x_train, (x_train.shape[0], x_train.shape[1], 1))
-
-#Build The Model
-model = Sequential()
-
-model.add(LSTM(units=50, return_sequences=True, input_shape=(x_train.shape[1], 1)))
-model.add(Dropout(0.2))
-model.add(LSTM(units=50, return_sequences=True))
-model.add(Dropout(0.2))
-model.add(LSTM(units=50))
-model.add(Dropout(0.2))
-model.add(Dense(units=1)) #Prediction of the next closing value
-
-model.compile(optimizer='adam', loss='mean_squared_error')
-model.fit(x_train, y_train, epochs=25, batch_size=32)
-
-'''  Test The Model Accuracy on Existing Data  '''
-
-#Load Test Data
-test_start = dt.datetime(2012,1,1)
-test_end = dt.datetime.now()
-
-test_data = web.DataReader(company, 'yahoo', test_start, test_end)
-actual_prices = test_data['Close'].values
-
-total_dataset = pd.concat((data['Close'], test_data['Close']), axis=0)
-
-#model_inputs=total_dataset[len(total_dataset)-len(test_data)-prediction_days:].values
-model_inputs = total_dataset[len(total_dataset) - len(test_data) - prediction_days:].values
-model_inputs = model_inputs.reshape(-1, 1)
-model_inputs = scaler.transform(model_inputs)
-
-#Make Prediction on Test Data
-
-x_test = []
-
-for x in range(prediction_days, len(model_inputs)):
-    x_test.append(model_inputs[x-prediction_days:x, 0])
-
-x_test = np.array(x_test)
-x_test = np.reshape(x_test, (x_test.shape[0], x_test.shape[1], 1))
-
-predicted_prices = model.predict(x_test)
-predicted_prices = scaler.inverse_transform(predicted_prices)
-
-# Plot The Test Predictions
-plt.plot(actual_prices, color="black", label=f"Actual {company} Price")
-plt.plot(predicted_prices, color="green", label=f"Predicted {company} Price")
-plt.title(f"{company} Share Price")
-plt.xlabel('Time')
-plt.ylabel(f"{company} Share Price")
-plt.legend()
-plt.show()
-
-# Predict Next Day
-real_data = [model_inputs[len(model_inputs) + 1 - prediction_days:len(model_inputs+1), 0]]
-real_data = np.array(real_data)
-real_data = np.reshape(real_data, (real_data.shape[0], real_data.shape[1],1))
-
-prediction = model.predict(real_data)
-prediction = scaler.inverse_transform(prediction)
-print(f"Prediction: {prediction}")
-```
-
-[[<img src=https://user-images.githubusercontent.com/36441664/122681816-5f06ce00-d220-11eb-97b3-c174ece628d3.png>|https://colab.research.google.com/drive/1r40Y8n83st1GhBBfT8QmqdMhEPUF-61D#scrollTo=Tce3stUlHN0L]]
-
-====Basis====
-
-[[https://user-images.githubusercontent.com/36441664/122673310-04f31200-d1fa-11eb-9906-bb40e210f2da.png]]
-
-====Frame====
-* [[No module named 'numpy.core'; 'numpy' is not a package|https://stackoverflow.com/a/65155403/4058484]]
-
-[[https://user-images.githubusercontent.com/36441664/122709226-0c60fc80-d288-11eb-982e-6a73e4c7c6cb.png]]
-[[https://user-images.githubusercontent.com/36441664/122685426-756b5480-d235-11eb-9697-4d57faad2ad9.png]]
-
-===Form===
-
-[[https://user-images.githubusercontent.com/36441664/125606431-d7868aaf-7659-43f7-a0aa-921ad1405c90.png]]
-[[https://user-images.githubusercontent.com/36441664/125606017-28622918-afd6-4716-a63d-325b8fef787c.png]]
-
-====Shape====
-
-[[<img src=https://user-images.githubusercontent.com/36441664/122686845-98016b80-d23d-11eb-9ef5-e4124b99a2df.png>|https://colab.research.google.com/drive/1r40Y8n83st1GhBBfT8QmqdMhEPUF-61D#scrollTo=Tce3stUlHN0L]]
-
-====Profile====
-
-```dos
-$ conda info --envs
-$ conda.bat activate tf250
-(tf250)$ conda update --all
-(tf250)$ pip install --upgrade pip
-(tf250)$ pip install wheel
-(tf250)$ pip uninstall numpy
-(tf250)$ conda install numpy=1.19.2
-(tf250)$ pip install pandas
-(tf250)$ pip install sklearn
-(tf250)$ pip install matplotlib
-(tf250)$ pip install pandas_datareader
-(tf250)$ pip install --default-timeout=100 tensorflow
-(tf250)$ conda deactivate
-$ exit
-```
-
-[[https://user-images.githubusercontent.com/36441664/122709428-6feb2a00-d288-11eb-8bfb-833b6ddbef93.png]]
-[[https://user-images.githubusercontent.com/36441664/122685418-6f757380-d235-11eb-90b0-e433749c81af.png]]
-
-Jika muncul masalah dengan Microsoft Visual C++ v14.0 seperti dibawah ini maka siapkan space kira 10GB silahkan lihat cara download dan instalnya di [[Visual-Studio#pola|Visual-Studio]].
-
-[[Visual-Studio#pola|<img src=https://user-images.githubusercontent.com/36441664/122678203-f44d9680-d20f-11eb-8adc-29f431275046.png>]]
-[[https://user-images.githubusercontent.com/36441664/125645705-b555fe77-4347-44b2-bf39-1e701b19cffa.png]]
-[[https://user-images.githubusercontent.com/36441664/125699867-cb9ca8af-17f1-4aab-9eb7-fc683ff5d0f2.png]]
-
-===Node===
-
-[[https://user-images.githubusercontent.com/36441664/122757089-69c56f80-d2c1-11eb-9eb2-d01f43f57fff.png]]
-
-====Theory====
-
-[[https://user-images.githubusercontent.com/36441664/122708312-18e45580-d286-11eb-9f57-3569c2b8bb96.png]]
-
-====Outline====
-
-[[https://user-images.githubusercontent.com/36441664/122685645-f119d100-d236-11eb-8a8d-f6febc829df6.png]]
-
 ==Konsep==
 
 * [[Stock Price Prediction Using Python & Machine Learning - Youtube|https://www.youtube.com/watch?v=QIUxPv5PJOY]]
@@ -658,6 +491,173 @@ print(apple_quote2['Close'])
 ```
 
 [[<img src=https://user-images.githubusercontent.com/36441664/125898467-51d90203-2f0d-4f70-9e6f-f34be9aa3b0f.png>|https://www.youtube.com/watch?v=QIUxPv5PJOY&t=49m43s]]
+
+==Skema==
+
+* [[Stock Market Clustering with Python - Youtube|https://youtu.be/PSIqZeLrQxo]]
+
+[[https://user-images.githubusercontent.com/36441664/122711023-aa09fb00-d28b-11eb-8a92-5f44f75faa82.jpg]]
+
+===Pola===
+* [[plot is not defined - Stack Overflow|https://stackoverflow.com/questions/9532903/plot-is-not-defined]]
+
+```py
+import numpy as np
+import matplotlib.pyplot as plt
+import pandas as pd
+import pandas_datareader as web
+import datetime as dt
+
+from sklearn.preprocessing import MinMaxScaler
+from tensorflow.keras.models import Sequential
+from tensorflow.keras.layers import Dense, Dropout, LSTM
+
+#Load Data
+company = 'FB'
+
+start = dt.datetime(2012,1,1)
+end = dt.datetime(2020,1,1)
+
+data = web.DataReader(company, 'yahoo', start, end)
+
+#Prepare Data
+scaler = MinMaxScaler(feature_range=(0,1))
+scaled_data = scaler.fit_transform(data['Close'].values.reshape(-1,1))
+
+prediction_days = 60
+
+x_train = []
+y_train = []
+
+for x in range(prediction_days, len(scaled_data)):
+    x_train.append(scaled_data[x-prediction_days:x,0])
+    y_train.append(scaled_data[x, 0])
+
+x_train, y_train = np.array(x_train), np.array(y_train)
+x_train = np.reshape(x_train, (x_train.shape[0], x_train.shape[1], 1))
+
+#Build The Model
+model = Sequential()
+
+model.add(LSTM(units=50, return_sequences=True, input_shape=(x_train.shape[1], 1)))
+model.add(Dropout(0.2))
+model.add(LSTM(units=50, return_sequences=True))
+model.add(Dropout(0.2))
+model.add(LSTM(units=50))
+model.add(Dropout(0.2))
+model.add(Dense(units=1)) #Prediction of the next closing value
+
+model.compile(optimizer='adam', loss='mean_squared_error')
+model.fit(x_train, y_train, epochs=25, batch_size=32)
+
+'''  Test The Model Accuracy on Existing Data  '''
+
+#Load Test Data
+test_start = dt.datetime(2012,1,1)
+test_end = dt.datetime.now()
+
+test_data = web.DataReader(company, 'yahoo', test_start, test_end)
+actual_prices = test_data['Close'].values
+
+total_dataset = pd.concat((data['Close'], test_data['Close']), axis=0)
+
+#model_inputs=total_dataset[len(total_dataset)-len(test_data)-prediction_days:].values
+model_inputs = total_dataset[len(total_dataset) - len(test_data) - prediction_days:].values
+model_inputs = model_inputs.reshape(-1, 1)
+model_inputs = scaler.transform(model_inputs)
+
+#Make Prediction on Test Data
+
+x_test = []
+
+for x in range(prediction_days, len(model_inputs)):
+    x_test.append(model_inputs[x-prediction_days:x, 0])
+
+x_test = np.array(x_test)
+x_test = np.reshape(x_test, (x_test.shape[0], x_test.shape[1], 1))
+
+predicted_prices = model.predict(x_test)
+predicted_prices = scaler.inverse_transform(predicted_prices)
+
+# Plot The Test Predictions
+plt.plot(actual_prices, color="black", label=f"Actual {company} Price")
+plt.plot(predicted_prices, color="green", label=f"Predicted {company} Price")
+plt.title(f"{company} Share Price")
+plt.xlabel('Time')
+plt.ylabel(f"{company} Share Price")
+plt.legend()
+plt.show()
+
+# Predict Next Day
+real_data = [model_inputs[len(model_inputs) + 1 - prediction_days:len(model_inputs+1), 0]]
+real_data = np.array(real_data)
+real_data = np.reshape(real_data, (real_data.shape[0], real_data.shape[1],1))
+
+prediction = model.predict(real_data)
+prediction = scaler.inverse_transform(prediction)
+print(f"Prediction: {prediction}")
+```
+
+[[<img src=https://user-images.githubusercontent.com/36441664/122681816-5f06ce00-d220-11eb-97b3-c174ece628d3.png>|https://colab.research.google.com/drive/1r40Y8n83st1GhBBfT8QmqdMhEPUF-61D#scrollTo=Tce3stUlHN0L]]
+
+====Basis====
+
+[[https://user-images.githubusercontent.com/36441664/122673310-04f31200-d1fa-11eb-9906-bb40e210f2da.png]]
+
+====Frame====
+* [[No module named 'numpy.core'; 'numpy' is not a package|https://stackoverflow.com/a/65155403/4058484]]
+
+[[https://user-images.githubusercontent.com/36441664/122709226-0c60fc80-d288-11eb-982e-6a73e4c7c6cb.png]]
+[[https://user-images.githubusercontent.com/36441664/122685426-756b5480-d235-11eb-9697-4d57faad2ad9.png]]
+
+===Form===
+
+[[https://user-images.githubusercontent.com/36441664/125606431-d7868aaf-7659-43f7-a0aa-921ad1405c90.png]]
+[[https://user-images.githubusercontent.com/36441664/125606017-28622918-afd6-4716-a63d-325b8fef787c.png]]
+
+====Shape====
+
+[[<img src=https://user-images.githubusercontent.com/36441664/122686845-98016b80-d23d-11eb-9ef5-e4124b99a2df.png>|https://colab.research.google.com/drive/1r40Y8n83st1GhBBfT8QmqdMhEPUF-61D#scrollTo=Tce3stUlHN0L]]
+
+====Profile====
+
+```dos
+$ conda info --envs
+$ conda.bat activate tf250
+(tf250)$ conda update --all
+(tf250)$ pip install --upgrade pip
+(tf250)$ pip install wheel
+(tf250)$ pip uninstall numpy
+(tf250)$ conda install numpy=1.19.2
+(tf250)$ pip install pandas
+(tf250)$ pip install sklearn
+(tf250)$ pip install matplotlib
+(tf250)$ pip install pandas_datareader
+(tf250)$ pip install --default-timeout=100 tensorflow
+(tf250)$ conda deactivate
+$ exit
+```
+
+[[https://user-images.githubusercontent.com/36441664/122709428-6feb2a00-d288-11eb-8bfb-833b6ddbef93.png]]
+[[https://user-images.githubusercontent.com/36441664/122685418-6f757380-d235-11eb-90b0-e433749c81af.png]]
+
+Jika muncul masalah dengan Microsoft Visual C++ v14.0 seperti dibawah ini maka siapkan space kira 10GB silahkan lihat cara download dan instalnya di [[Visual-Studio#pola|Visual-Studio]].
+
+[[Visual-Studio#pola|<img src=https://user-images.githubusercontent.com/36441664/122678203-f44d9680-d20f-11eb-8adc-29f431275046.png>]]
+[[https://user-images.githubusercontent.com/36441664/125645705-b555fe77-4347-44b2-bf39-1e701b19cffa.png]]
+[[https://user-images.githubusercontent.com/36441664/125699867-cb9ca8af-17f1-4aab-9eb7-fc683ff5d0f2.png]]
+
+===Node===
+
+[[https://user-images.githubusercontent.com/36441664/122757089-69c56f80-d2c1-11eb-9eb2-d01f43f57fff.png]]
+
+====Theory====
+
+[[https://user-images.githubusercontent.com/36441664/122708312-18e45580-d286-11eb-9f57-3569c2b8bb96.png]]
+
+====Outline====
+
+[[https://user-images.githubusercontent.com/36441664/122685645-f119d100-d236-11eb-8a8d-f6febc829df6.png]]
 
 Sekian bahasan untuk topik ''[[Trend Analysis|https://github.com/chetabahana/tensorflow/wiki/Trend-Analysis#table-of-contents]]'' berikutnya kita akan bahas ''[[Graphics-Media#Skema|Graphics Media]]''.
 

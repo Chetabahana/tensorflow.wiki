@@ -127,6 +127,13 @@ buildozer -v android debug
 
 ====Profile====
 
+```sh
+  RAN: /usr/bin/mv Python-3.8.1 /mnt/c/users/Chetabahana/source/myapp/.buildozer/android/platform/build-armeabi-v7a/build/other_builds/hostpython3/desktop/hostpython3
+
+  STDOUT:
+/usr/bin/mv: cannot move 'Python-3.8.1' to '/mnt/c/users/Chetabahana/source/myapp/.buildozer/android/platform/build-armeabi-v7a/build/other_builds/hostpython3/desktop/hostpython3': Permission denied
+```
+
 [[]]
 [[]]
 [[]]

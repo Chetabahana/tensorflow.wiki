@@ -3,6 +3,7 @@
 * [[Android App Development in Python wih Kivy - Youtube|https://youtu.be/6gNpSuE01qE]]
 
 ```dos
+$ conda info --envs
 $ conda.bat activate tf250
 (tf250)$ pip install kivy
 (tf250)$ conda deactivate

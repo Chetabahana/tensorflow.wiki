@@ -116,6 +116,7 @@ pip3 install --user --upgrade Cython==0.29.19 virtualenv  # the --user should be
 
 # add the following line at the end of your ~/.bashrc file
 echo 'export PATH=$PATH:~/.local/bin/' >> ~/.bashrc
+pip3 install --user --upgrade buildozer
 ```
 
 [[]]

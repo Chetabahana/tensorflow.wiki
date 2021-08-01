@@ -80,10 +80,10 @@ class MyRoot(BoxLayout):
     der generate_number(self):
         self.random_label.text = str(random.randint(0, 1000))
 
-class NeuralRandom(App)
+class NueralRandom(App):
 
-     def.build(self)
-          return BoxLayout()
+    def build(self):
+        return BoxLayout()
 
 NueralRandom = NueralRandom()
 NueralRandom.run()

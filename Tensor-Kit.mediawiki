@@ -353,11 +353,11 @@ Jadi barang²nya tidak ada yang canggih atau mahal². Komputernya pun yang biasa
 [[https://user-images.githubusercontent.com/36441664/127488156-6e83f5ec-9bce-4aa3-b783-21ca9839d818.png]]
 [[https://user-images.githubusercontent.com/36441664/127706438-b68f00ef-d6ac-484a-9821-de82dcd32d17.png]]
 
-Ini adalah sedikit dari banyak trik dalam mengatur sarana dan prasarana yang bisa kita pasang di komputer. Kita batasi dulu sampai batas ini supaya tidak terlalu panjang ceritanya.
+Yang saya uraikan ini adalah sedikit dari banyak trik dalam mengatur sarana dan prasarana yang bisa kita pasang di komputer. Prinsipnya kita persiapkan komputer untuk bisa sedefault mungkin.
 
 [[https://user-images.githubusercontent.com/36441664/127744122-8d7d96c9-9069-4a9e-b7d2-bca4d277d815.png]]
 
-Berikutnya kita bahas bagaimana mempersiapkan mereka sebagai ''Tensor-Kit''.
+Kita batasi dulu sampai batas ini supaya tidak terlalu panjang ceritanya. Berikutnya kita bahas bagaimana mempersiapkan mereka sebagai ''Tensor-Kit''.
 
 ==Realisasi==
 

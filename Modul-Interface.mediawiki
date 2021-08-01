@@ -22,7 +22,7 @@ Berangkat tipe interface ini kita akan coba rangkum sesimpel mungkin.
 
 Empat (4) tipe ini bisa kita analogikan dengan ''[[teknologi digital|https://github.com/chetabahana/chetabahana.github.io/wiki/Dunia-Internet#teknologi]]'' yang mula² hanya berbentuk teks atau angka² yang kemudian jadi gambar, lalu dia bisa bergerak dan akhirnya bersuara.
 
-[[<img src=https://user-images.githubusercontent.com/36441664/81921151-5d71dc00-9604-11ea-8b91-6d3815f7096d.png>|https://github.com/chetabahana/chetabahana.github.io/wiki/Dunia-Internet#teknologi]]
+[[Tensor-Kit#grounds|<img src=https://user-images.githubusercontent.com/36441664/81921151-5d71dc00-9604-11ea-8b91-6d3815f7096d.png>]]
 
 Jadi urutannya terbalik dengan teknologi analog yang berkembang mula² justeru suara dulu via radio am/fm baru kemudian suaranya itu bergambar dengan munculnya televisi.
 

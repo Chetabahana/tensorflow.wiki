@@ -387,6 +387,22 @@ Nah untuk program seperti ini kita sih simpel, skip saja.
 
 ====Grounds====
 
+Karenanya yang jadi kunci disini adalah cara mengambil konsep algoritma dari tensor tiap projek. Karakter ini kita akan simulasikan dalam bentuk atau konfigurasi matriks aljabar.
+
+[[https://user-images.githubusercontent.com/36441664/122629637-bdc92c00-d0e8-11eb-81e2-32245fe3e4da.png]]
+
+Matriks di atas ini adalah gambaran sistemnya secara umum. Angka dua (2) dan tiga (3) mewakili jumlah floppy dan hardisk. Ini yang akan kita kembangkan mulai dari totalnya yaitu angka lima (5).
+
+[[Python#Umum|<img src=https://user-images.githubusercontent.com/36441664/122629639-c6216700-d0e8-11eb-999c-4b91a7d13fea.png>]]
+
+Seperti sudah dijelaskan diatas, angka 5 pada sistem 12 menyebabkan kekosongan sehingga dia berpasangan dengan 7. Tensor mereka akan kita simulasikan dengan ''Sistem DNA'' yang secara default akan melakukan replikasi untuk mengisi kekosongan ini supaya penuh kembali.
+
+[[<img src=https://user-images.githubusercontent.com/36441664/76159498-b1b79600-6153-11ea-91e4-bc312f9456ac.png>|https://github.com/chetabahana/chetabahana.github.io/wiki/Program]]
+
+Begitu penuh muncul angka 12. Dimana angka ini terdiri dari angka 1 dan 2 yang akan diwakili lagi oleh drive A: dan B: sehingga sistem balik dari angka 2 dan 3 ke angka 5 dan 7. Begitu seterusnya.
+
+====Diagram====
+
 Berdasarkan konsep tensor maka mereka kita kumpulkan dalam wadah data train, setiap ada yang cocok dengan tensor yang kita bangun di komputer maka kita setel dia sebagai dataset.
 
 [[https://user-images.githubusercontent.com/36441664/122620699-ceb07800-d0bd-11eb-9388-fe26f0d2f831.png]]
@@ -403,7 +419,7 @@ Dataset ini yang kemudian kemudian kita uji lagi sewaktu booting. Kenapa diuji l
 
 Nah pengumpulan dataset ini yang akan menentukan arah tensor secara keseluruhan. Dimana dia akan sampai pada '''titik epoch''' jika kembali ke ''kondisi penuh'' seperti yang sudah diuraikan di awal.
 
-====Diagram====
+===Template===
 
 Simpelnya tensor kedua akun kita petakan (mapping) di dua (2) floppy drive A: dan B: jadi masing² mewakili '''1 dan 2'''. Nah jika dua angka ini digabung terjadi lagi duabelas (12) tadi.
 
@@ -419,7 +435,7 @@ Pada drive A: dan B: kita ''keras-kan'' tensor kedua akun lalu dalam kondisi boo
 
 [[Cloud-Hubs#skema|<img src=https://user-images.githubusercontent.com/36441664/126891094-707b46b2-beef-4196-8395-a505f9653bac.png>]]
 
-===Template===
+====Package====
 
 Konfigurasi ini akan kita jadikan ''[[model|https://machinelearningmastery.com/save-load-keras-deep-learning-models/]]'' yang dapat dioperasikan dengan tensorflow.keras. Model ini bisa menggunakan dua (2) macam format yaitu ''[[format json|https://chetabahana.github.io/feed.json]]'' dan ''[[format yaml|https://chetabahana.github.io/feeds.xml]]''.
 
@@ -431,7 +447,7 @@ Formasi ini akan dilanjut dengan formasi komponen lain seperti CD, DVD dan tak k
 
 Saat booting profile di Drive B: ini kita uji lagi secara menyeluruh via dataset yang kita simpan di Drive A: Jika cocok maka kita sebar lagi mulai dari tiga (3) drive seperti yang dijelaskan di atas.
 
-====Package====
+====Updating====
 
 Drive A: ini hanya memuat satu (1) floppy. Sedangkan Drive B: digunakan ''[[Emulator]]'' sehingga bisa auto select ke salah satu profile dari '''seribu (1000)''' floppy berdasarkan output tensorflow.
 
@@ -442,22 +458,6 @@ Dengan demikian kita akan bisa ukur dan dapatkan dataset nya. MS-DOS yang masuk 
 [[https://user-images.githubusercontent.com/36441664/127490700-d70dced0-a240-4778-abce-e300d5b455e8.png]]
 
 Untuk iterasinya bisa kita atur waktu komputernya idle.<br>Jadi bisa kita tinggal tidur..
-
-====Updating====
-
-Karenanya yang jadi kunci disini adalah cara mengambil konsep algoritma dari tensor tiap projek. Karakter ini kita akan simulasikan dalam bentuk atau konfigurasi matriks aljabar.
-
-[[https://user-images.githubusercontent.com/36441664/122629637-bdc92c00-d0e8-11eb-81e2-32245fe3e4da.png]]
-
-Matriks di atas ini adalah gambaran sistemnya secara umum. Angka dua (2) dan tiga (3) mewakili jumlah floppy dan hardisk. Ini yang akan kita kembangkan mulai dari totalnya yaitu angka lima (5).
-
-[[Python#Umum|<img src=https://user-images.githubusercontent.com/36441664/122629639-c6216700-d0e8-11eb-999c-4b91a7d13fea.png>]]
-
-Seperti sudah dijelaskan diatas, angka 5 pada sistem 12 menyebabkan kekosongan sehingga dia berpasangan dengan 7. Tensor mereka akan kita simulasikan dengan ''Sistem DNA'' yang secara default akan melakukan replikasi untuk mengisi kekosongan ini supaya penuh kembali.
-
-[[<img src=https://user-images.githubusercontent.com/36441664/76159498-b1b79600-6153-11ea-91e4-bc312f9456ac.png>|https://github.com/chetabahana/chetabahana.github.io/wiki/Program]]
-
-Begitu penuh muncul angka 12. Dimana angka ini terdiri dari angka 1 dan 2 yang akan diwakili lagi oleh drive A: dan B: sehingga sistem balik dari angka 2 dan 3 ke angka 5 dan 7. Begitu seterusnya.
 
 ===Delivery===
 

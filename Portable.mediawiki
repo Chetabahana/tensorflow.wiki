@@ -126,7 +126,7 @@ buildozer -v android debug
 
 [[https://user-images.githubusercontent.com/36441664/127786846-b8ef65b9-d405-499c-a1ea-0531e2f39f9a.png]]
 [[https://user-images.githubusercontent.com/36441664/127786841-71533c08-03b1-4196-b395-ad077cb5865f.png]]
-[[]]
+[[https://user-images.githubusercontent.com/36441664/127787167-16bb021a-aba5-4ea5-b93e-d91824c84571.png]]
 [[]]
 ===Node===
 

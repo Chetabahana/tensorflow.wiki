@@ -1,5 +1,6 @@
 ==Skema==
 
+* [[Generic Python packager for Android and iOS!|https://github.com/kivy/buildozer#buildozer]]
 * [[Android App Development in Python wih Kivy - Youtube|https://youtu.be/6gNpSuE01qE]]
 
 ```dos
@@ -11,6 +12,7 @@ $ exit
 ```
 
 [[https://user-images.githubusercontent.com/36441664/127776679-24dfa8a1-6517-4831-9e15-aca0263ed4b0.png]]
+[[<img src=https://user-images.githubusercontent.com/36441664/127784987-b0ba6185-6408-459a-8aea-9ac1b14c5bee.png>|https://github.com/kivy/buildozer#buildozer]]
 
 ===Pola===
 
@@ -99,9 +101,10 @@ NeuralRandom.run()
 
 ====Shape====
 
-[[https://user-images.githubusercontent.com/36441664/127784877-62633d31-9cd3-4d5c-b7de-68eeaa36177e.png]]
+* [[Welcome to Buildozer’s documentation!|https://buildozer.readthedocs.io/en/latest/]]
+
+[[<img src=https://user-images.githubusercontent.com/36441664/127784877-62633d31-9cd3-4d5c-b7de-68eeaa36177e.png>|https://buildozer.readthedocs.io/en/latest/]]]
 [[https://user-images.githubusercontent.com/36441664/127784872-d8374e71-030f-4960-9a44-b1e16aa97254.png]]
-[[]]
 [[]]
 
 ====Profile====

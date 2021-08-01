@@ -93,9 +93,17 @@ NeuralRandom.run()
 [[<img src=https://user-images.githubusercontent.com/36441664/127784327-bc596c8e-e10d-4514-9414-7c4e8333b970.png>|https://www.youtube.com/watch?v=6gNpSuE01qE&t=14m52s]]
 
 ===Form===
+
+[[https://user-images.githubusercontent.com/36441664/127784715-ad11b186-532e-48ce-9008-ccd9c0a54629.png]]
+[[https://user-images.githubusercontent.com/36441664/127784713-76ab1d8a-b423-4112-a0b4-974fa62daed6.png]]
+
 ====Shape====
 ====Profile====
 ===Node===
+
+[[https://user-images.githubusercontent.com/36441664/127784711-04edaa1a-4564-482d-8226-11c60531f787.png]]
+[[https://user-images.githubusercontent.com/36441664/127784709-e5af1e49-144f-46d1-a8ee-f3f9f37c34da.png]]
+
 ====Theory====
 ====Outline====
 

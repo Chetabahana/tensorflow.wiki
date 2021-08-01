@@ -2,6 +2,7 @@
 
 * [[Android App Development in Python wih Kivy - Youtube|https://youtu.be/6gNpSuE01qE]]
 
+[[<img src=https://user-images.githubusercontent.com/36441664/127776197-6bb2c352-85f4-4047-a46e-f6a4b8ae7719.png>|https://www.youtube.com/watch?v=6gNpSuE01qE&t=4m19s]]
 ===Pola===
 ====Basis====
 ====Frame====

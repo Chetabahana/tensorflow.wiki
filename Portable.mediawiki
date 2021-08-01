@@ -1,5 +1,7 @@
 ==Skema==
 
+* [[Android App Development in Python wih Kivy - Youtube|https://youtu.be/6gNpSuE01qE]]
+
 ===Pola===
 ====Basis====
 ====Frame====

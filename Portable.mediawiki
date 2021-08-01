@@ -11,8 +11,8 @@ $ conda.bat activate tf250
 $ exit
 ```
 
-[[https://user-images.githubusercontent.com/36441664/127776679-24dfa8a1-6517-4831-9e15-aca0263ed4b0.png]]
 [[<img src=https://user-images.githubusercontent.com/36441664/127784987-b0ba6185-6408-459a-8aea-9ac1b14c5bee.png>|https://github.com/kivy/buildozer#buildozer]]
+[[https://user-images.githubusercontent.com/36441664/127776679-24dfa8a1-6517-4831-9e15-aca0263ed4b0.png]]
 
 ===Pola===
 

@@ -1,5 +1,7 @@
 ==Skema==
 
+* [[Stock Market Clustering with Python - Youtube|https://youtu.be/PSIqZeLrQxo]]
+
 [[https://user-images.githubusercontent.com/36441664/122711023-aa09fb00-d28b-11eb-8a92-5f44f75faa82.jpg]]
 
 ===Pola===

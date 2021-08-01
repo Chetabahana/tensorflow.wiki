@@ -1,3 +1,7 @@
+Pada sesi ini kita akan bahas tensorflow dalam lingkup '''Trend Analysis'''. Kita batasi sampai cara menjalankan kodenya saja. Detil dari algoritmanya akan dibahas tersendiri di bagian lain.
+
+__TOC__
+
 ==Skema==
 
 * [[Stock Price Prediction Using Python & Machine Learning - Youtube|https://www.youtube.com/watch?v=QIUxPv5PJOY]]

@@ -421,6 +421,8 @@ Dari angka dua (2) floppy dan tiga (3) hardisk ini kita buat matriksnya sehingga
 
 ===Template===
 
+* [[Android App Development in Python wih Kivy - Youtube|https://youtu.be/6gNpSuE01qE]]
+
 Berdasarkan konsep tensor maka mereka kita kumpulkan dalam wadah data train, setiap ada yang cocok dengan tensor yang kita bangun di komputer maka kita setel dia sebagai dataset.
 
 [[https://user-images.githubusercontent.com/36441664/122620699-ceb07800-d0bd-11eb-9388-fe26f0d2f831.png]]

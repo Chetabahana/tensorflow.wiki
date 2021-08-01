@@ -1,5 +1,5 @@
 ==Skema==
-
+* [[Machine Learning for Beginners|https://github.com/microsoft/ML-For-Beginners?utm_campaign=explore-email&utm_medium=email&utm_source=newsletter&utm_term=monthly]]
 * [[Machine Learning Buat yang Ngerasa Bodo|https://piyut-dyoni.medium.com/machine-learning-buat-yang-ngerasa-bodo-e37bc5b26d9d]]
 
 

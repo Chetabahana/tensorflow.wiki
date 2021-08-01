@@ -46,7 +46,7 @@ Selanjutnya kita buat file baru dengan nama: neuralrandom.kv dengan kode berikut
         Label:
             text: "NeuralRandom"
             font_size: 66
-            colot: 0.92, 0.45, 0, 1
+            color: 0.92, 0.45, 0, 1
         Label:
             id: random_label
             text: "-"

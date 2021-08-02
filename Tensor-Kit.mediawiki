@@ -478,15 +478,19 @@ Untuk itu kita akan gabungkan sistem nya dengan ''[[Docker Builds|Docker]]'' seh
 
 [[https://user-images.githubusercontent.com/36441664/121773410-fc6d5c80-cba5-11eb-93c2-b4c8f597357b.png]]
 
-Hasil dari antara kedua sistem ini maka kita akan dapat sebarkan sistem yang ada di komputer ke internet via ''[[Cloud Hubs]]''. Berikut akan diuraikan sistemnya secara umum.
+Pertama² tentu kita harus sinkronisasikan antar akun user dan organisasi. Akun user memegang kendali di komputer sedangkan akun organisasi kita setel di internet.
+
+Berikut akan diuraikan sistemnya secara umum.
 
 ====Branching====
 
 * [[Good Content CAN get Organic Links|https://blog.majestic.com/case-studies/alliance-linking-part-2/|]]
 
-Pertama² tentu kita harus sinkronisasikan antar akun user dan organisasi. Akun user memegang kendali di komputer sedangkan akun organisasi kita setel di internet.
+Hasil dari antara kedua sistem ini maka kita akan dapat sebarkan sistem yang ada di komputer ke internet via ''[[Cloud Hubs]]''. Ini yang akan kita simulasikan terlebih dahulu di komputer.
 
 <br>[[<img src=https://chetabahana.files.wordpress.com/2018/06/market-leader.png>|https://github.com/MarketLeader]]
+
+Untuk sumber kode saya pilih GitHub dan image di Docker Hubs sedangkan untuk cloudnya maka dari sekian banyak Cloud Provider saya pilih Google Cloud Platform.
 
 [[https://raw.githubusercontent.com/chetabahana/chetabahana.github.io/master/images/google/gcp_cheat_sheet.png]]
 

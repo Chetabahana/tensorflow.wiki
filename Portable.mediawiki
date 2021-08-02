@@ -165,6 +165,8 @@ Berikut penampakan layarnya:
 
 [[https://user-images.githubusercontent.com/36441664/127787167-16bb021a-aba5-4ea5-b93e-d91824c84571.png]]
 
+Dari error ini nampak seperti linglung WSL nya.
+
 ===Node===
 
 * [[How to Create Hard and Symbolic Links in Linux|https://www.tecmint.com/create-hard-and-symbolic-links-in-linux/]]
@@ -510,6 +512,8 @@ warn_on_root = 1
 #
 #buildozer --profile demo android debug
 ```
+
+Jadi jika Anda temu masalah yang sama maka hapus dulu semua foldet yang namanya '''.buildozer'''baik itu di foldet project maupun di Linux nya.
 
 [[https://user-images.githubusercontent.com/36441664/127821267-4ae56c56-4b4b-4494-afb8-835dbdbd8035.png]]
 [[https://user-images.githubusercontent.com/36441664/127832090-f4574f46-803f-4d76-817b-b59f181606a6.png]]

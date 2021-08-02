@@ -513,7 +513,7 @@ warn_on_root = 1
 #buildozer --profile demo android debug
 ```
 
-Jadi jika Anda temu masalah yang sama maka hapus dulu semua folder yang namanya '''.buildozer''' dan '''bin''' baik itu di folder project maupun di Linux nya.
+Jadi jika Anda temu masalah yang sama maka hapus dulu semua folder yang namanya '''.buildozer''' baik itu di folder project maupun di Linux nya.
 
 [[https://user-images.githubusercontent.com/36441664/127821267-4ae56c56-4b4b-4494-afb8-835dbdbd8035.png]]
 

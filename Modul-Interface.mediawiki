@@ -38,9 +38,10 @@ Karakter ini kita sematkan tensornya pada format json pada project ini dimana im
 
 Dengan demikian simulasinya akan menempatkan text domain di awal (sebelah atas) sedangkan video dan audio pada bagian akhir (sebelah bawah).
 
+====Basis====
+
 Berikutnya kita akan simak lebih detil lagi, tentang apa saja yang jadi problem yang dibahas di tiap interface ini. Juga tentunya kenapa itu menjadi suatu problem dan bagaimana solusinya.
 
-====Basis====
 ====Frame====
 ===Form===
 ====Shape====

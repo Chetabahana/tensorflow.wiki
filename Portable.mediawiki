@@ -532,6 +532,8 @@ Instalasi di smartphone Android tidak serumit masalah compile nya. Berikut ini s
 
 [[https://user-images.githubusercontent.com/36441664/127842188-836fc794-9f1d-4180-93fb-55b064591dd9.gif]]
 
+Pemasangannya kita harus lewati blokir default dari smartphone. Jika penasaran bisa mencoba apk nya bisa download disini: [[myapp-0.1-armeabi-v7a-debug.apk|https://github.com/chetabahana/buildozer/blob/Chetabahana/tests/myapp/myapp-0.1-armeabi-v7a-debug.apk?raw=true]]. Namun sebaiknya buat sendiri supaya yakin itu file nya aman.
+
 ===Logics===
 ====Umum====
 ====Khusus====

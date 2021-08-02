@@ -118,6 +118,24 @@ buildozer init
 buildozer -v android debug
 ```
 
+Buildozer ini dapat diintal dengan cara berikut:
+
+```dos
+# via pip (latest stable, recommended)
+# if you use a virtualenv, don't use the `--user` option
+pip3 install --user buildozer
+
+# latest dev version
+# if you use a virtualenv, don't use the `--user` option
+pip3 install --user https://github.com/kivy/buildozer/archive/master.zip
+
+# git clone, for working on buildozer
+git clone https://github.com/kivy/buildozer
+cd buildozer
+python setup.py build
+pip3 install -e .
+```
+
 [[<img src=https://user-images.githubusercontent.com/36441664/127784877-62633d31-9cd3-4d5c-b7de-68eeaa36177e.png>|https://buildozer.readthedocs.io/en/latest/]]]
 [[https://user-images.githubusercontent.com/36441664/127784872-d8374e71-030f-4960-9a44-b1e16aa97254.png]]
 [[https://user-images.githubusercontent.com/36441664/127786849-7a7d93c3-fd96-4780-9975-57d8ea800c51.png]]
@@ -136,6 +154,8 @@ buildozer -v android debug
   STDOUT:
 /usr/bin/mv: cannot move 'Python-3.8.1' to '/mnt/c/users/Chetabahana/source/myapp/.buildozer/android/platform/build-armeabi-v7a/build/other_builds/hostpython3/desktop/hostpython3': Permission denied
 ```
+
+
 
 [[]]
 [[]]

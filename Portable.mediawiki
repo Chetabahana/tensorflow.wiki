@@ -119,8 +119,15 @@ buildozer init
 buildozer -v android debug
 ```
 
+Detilnya bisa disimak pada halaman berikut:
+
 [[<img src=https://user-images.githubusercontent.com/36441664/127784877-62633d31-9cd3-4d5c-b7de-68eeaa36177e.png>|https://buildozer.readthedocs.io/en/latest/]]
+
+Baris perintahnya ada di halaman ini:
+
 [[https://user-images.githubusercontent.com/36441664/127784872-d8374e71-030f-4960-9a44-b1e16aa97254.png]]
+
+Perintah ini kita jalankan di WSL:
 
 [[<img src=https://user-images.githubusercontent.com/36441664/127786849-7a7d93c3-fd96-4780-9975-57d8ea800c51.png>|https://github.com/chetabahana/tensorflow/wiki/Docker-Builds#profile]]
 

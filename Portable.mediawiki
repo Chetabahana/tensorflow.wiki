@@ -105,7 +105,7 @@ NeuralRandom.run()
 
 * [[Welcome to Buildozer’s documentation!|https://buildozer.readthedocs.io/en/latest/]]
 
-Buildozer ini tidak ada versi Windows nya jadi kita harus gunakan Linux via [[WSL|https://github.com/chetabahana/tensorflow/wiki/Docker-Builds#profile]]. Berikut baris perintahnya:
+Buildozer ini tidak ada versi Windows nya jadi kita harus gunakan Linux via [[WSL|https://github.com/chetabahana/tensorflow/wiki/Docker-Builds#profile]] yang sudah dibahas di bagian lain. Berikut baris perintahnya:
 
 ```sh
 sudo apt update
@@ -122,7 +122,7 @@ buildozer init
 buildozer -v android debug
 ```
 
-Buildozer ini dapat diinstal dengan tiga (3) cara berikut:
+Pada baris perintah di atas Buildozer ini diinstal via pip, dia bisa diisntal dengan tiga (3) cara berikut:
 
 ```dos
 # via pip (latest stable, recommended)

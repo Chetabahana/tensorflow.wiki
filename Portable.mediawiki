@@ -528,8 +528,7 @@ warn_on_root = 1
 
 ==Konsep==
 
-[[https://user-images.githubusercontent.com/36441664/127839885-ce114447-8365-4ddf-940c-b9b0d6bef271.png]]
-[[]]
+[[https://user-images.githubusercontent.com/36441664/127842188-836fc794-9f1d-4180-93fb-55b064591dd9.gif]]
 [[]]
 
 ===Logics===

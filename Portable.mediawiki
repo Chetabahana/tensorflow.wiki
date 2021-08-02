@@ -529,7 +529,7 @@ Ketika sudah masuk ke nano kita edit source_dir nya ubah valuenya dari '''.''' j
 
 ====Theory====
 
-Dengan demikian si folder '''.buildozer''' akan menetap duduk manis di Linux. Gak jalan² linglung kesana kemari. Yang jalan² ke windows hanya setelan kita saja di '''builder.spec'''.
+Dengan demikian si folder '''.buildozer''' akan menetap duduk manis di Linux. Gak jalan² linglung kesana kemari. Yang jalan² ke Windows hanya setelan kita saja di '''builder.spec'''.
 
 [[https://user-images.githubusercontent.com/36441664/127833584-33d6db02-0e12-4357-aed4-9d252a67f823.png]]
 

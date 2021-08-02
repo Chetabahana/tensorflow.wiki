@@ -144,8 +144,6 @@ Setelah itu kita jalankan proses kompile python ke '''apk''' sesuai petunjuk di 
 
 [[https://user-images.githubusercontent.com/36441664/127784713-76ab1d8a-b423-4112-a0b4-974fa62daed6.png]]
 
-[[https://user-images.githubusercontent.com/36441664/127821267-4ae56c56-4b4b-4494-afb8-835dbdbd8035.png]]
-
 Berikut saya uraikan detilnya.
 .
 ====Profile====
@@ -483,6 +481,9 @@ warn_on_root = 1
 #
 #buildozer --profile demo android debug
 ```
+
+[[https://user-images.githubusercontent.com/36441664/127821267-4ae56c56-4b4b-4494-afb8-835dbdbd8035.png]]
+
 ===Node===
 
 * [[Android compilation fails with opencv|https://github.com/kivy/buildozer/issues/1144]]

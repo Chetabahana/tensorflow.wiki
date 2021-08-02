@@ -98,7 +98,7 @@ NeuralRandom.run()
 
 Sumber kodenya ada di GitHub:
 
-[[<img src=https://user-images.githubusercontent.com/36441664/127784987-b0ba6185-6408-459a-8aea-9ac1b14c5bee.png>|https://github.com/kivy/buildozer#buildozer]]
+<br>[[<img src=https://user-images.githubusercontent.com/36441664/127784987-b0ba6185-6408-459a-8aea-9ac1b14c5bee.png>|https://github.com/kivy/buildozer#buildozer]]
 
 Detilnya bisa disimak pada halaman berikut:
 

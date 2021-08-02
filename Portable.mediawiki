@@ -113,7 +113,7 @@ pip3 install --user --upgrade buildozer
 echo 'export PATH=$PATH:~/.local/bin/' >> ~/.bashrc
 export PATH=$PATH:~/.local/bin/
 
-cd /mnt/c/users/Chetabahana/source
+cd $HOME
 buildozer init
 buildozer -v android debug
 ```

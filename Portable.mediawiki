@@ -553,7 +553,7 @@ Pemasangannya kita harus lewati blokir default dari smartphone. Jika penasaran m
 
 [[https://user-images.githubusercontent.com/36441664/127784711-04edaa1a-4564-482d-8226-11c60531f787.png]]
 
-Namun sebaiknya buat sendiri supaya yakin itu file nya aman.
+Namun sebaiknya buat sendiri supaya yakin itu file nya aman. Kan kalau berhasil nantinya kita bisa buat aplikasi Android sendiri ambil macem yang lain suka² kita.
 
 [[https://user-images.githubusercontent.com/36441664/127784709-e5af1e49-144f-46d1-a8ee-f3f9f37c34da.png]]
 

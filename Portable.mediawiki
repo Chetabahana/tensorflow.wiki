@@ -150,6 +150,8 @@ Berikut saya uraikan detilnya.
 
 * [[How to Create Hard and Symbolic Links in Linux|https://www.tecmint.com/create-hard-and-symbolic-links-in-linux/]]
 
+[[https://user-images.githubusercontent.com/36441664/127821267-4ae56c56-4b4b-4494-afb8-835dbdbd8035.png]]
+
 ===Node===
 
 * [[Android compilation fails with opencv|https://github.com/kivy/buildozer/issues/1144]]

@@ -508,23 +508,22 @@ warn_on_root = 1
 [[https://user-images.githubusercontent.com/36441664/127832090-f4574f46-803f-4d76-817b-b59f181606a6.png]]
 [[https://user-images.githubusercontent.com/36441664/127832101-b3849f5a-73ce-48f2-878f-743bbf6d98bb.png]]
 
-
 ====Theory====
 
-[[]]
+[[https://user-images.githubusercontent.com/36441664/127833584-33d6db02-0e12-4357-aed4-9d252a67f823.png]]
 [[]]
 [[]]
 
 ====Outline====
 
 [[]]
-[[]]
-[[]]
-[[]]
 [[https://user-images.githubusercontent.com/36441664/127784711-04edaa1a-4564-482d-8226-11c60531f787.png]]
 [[https://user-images.githubusercontent.com/36441664/127784709-e5af1e49-144f-46d1-a8ee-f3f9f37c34da.png]]
 
 ==Konsep==
+[[]]
+[[]]
+[[]]
 ===Logics===
 ====Umum====
 ====Khusus====

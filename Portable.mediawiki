@@ -537,7 +537,7 @@ Nah compile nya sendiri memang agak lama. Di komputer yang di Youtube dia bilang
 
 [[https://user-images.githubusercontent.com/36441664/127834419-80c25c33-e91b-4607-b8f1-6f4be8ff7850.png]]
 
-Karena folder ini ada di Linux maka kita copy ke '''myapp'''. Jadi otomatis akan muncul di folder projek di Windows. Fike apak ini yang kita kirim ke smartphone.
+Karena folder ini ada di Linux maka kita copy ke '''myapp'''. Jadi otomatis akan muncul di folder projek di Windows. Nah file apk ini yang kita kirim ke smartphone.
 
 [[https://user-images.githubusercontent.com/36441664/127834409-9b2eee4d-d7ea-4a90-9cca-5120a383053a.png]]
 

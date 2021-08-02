@@ -470,9 +470,11 @@ Untuk iterasinya bisa kita atur waktu komputernya idle.<br>Jadi bisa kita tingga
 
 ===Delivery===
 
+* [[Good Content CAN get Organic Links|https://blog.majestic.com/case-studies/alliance-linking-part-2/|]]
+
 Sistem iterasi ini akan menyangkut sistem penyebaran atau jaringan ikatan sel syaraf yang di ''keras-kan'' berdasarkan korelasi antara Drive A: dan B:
 
-[[https://user-images.githubusercontent.com/36441664/121989231-f6ee5d00-cdc5-11eb-9591-f486e7f96337.png]]
+<br>[[https://user-images.githubusercontent.com/36441664/121989231-f6ee5d00-cdc5-11eb-9591-f486e7f96337.png]]
 
 Untuk itu kita akan gabungkan sistem nya dengan ''[[Docker Builds|Docker]]'' sehingga bisa flexible ke semua sistem tanpa tergantung dari salah satu pun sistem operasi.
 
@@ -484,7 +486,7 @@ Berikut akan diuraikan sistemnya secara umum.
 
 ====Branching====
 
-* [[Good Content CAN get Organic Links|https://blog.majestic.com/case-studies/alliance-linking-part-2/|]]
+* [[Time to “Hello, World”: VMs vs. containers vs. PaaS vs. FaaS|https://cloud.google.com/blog/products/gcp/time-to-hello-world-vms-vs-containers-vs-paas-vs-faas?m=1]]
 
 Hasil dari antara kedua sistem ini maka kita akan dapat sebarkan sistem yang ada di komputer ke internet via ''[[Cloud Hubs]]''. Ini yang akan kita simulasikan terlebih dahulu di komputer.
 

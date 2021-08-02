@@ -470,7 +470,11 @@ Untuk iterasinya bisa kita atur waktu komputernya idle.<br>Jadi bisa kita tingga
 
 ===Delivery===
 
+Sistem iterasi ini akan menyangkut sistem penyebaran atau jaringan ikatan sel syaraf yang di ''keras-kan'' berdasarkan korelasi antara Drive A: dan B:
+
 [[https://user-images.githubusercontent.com/36441664/121989231-f6ee5d00-cdc5-11eb-9591-f486e7f96337.png]]
+
+Untuk itu kita akan gabungkan sistem nya dengan ''[[Docker Build|iDocker]]'' sehingga bisa flexible ke semua sistem tanpa tergantung dari salah satu pun sistem operasi.
 
 [[https://user-images.githubusercontent.com/36441664/121773410-fc6d5c80-cba5-11eb-93c2-b4c8f597357b.png]]
 

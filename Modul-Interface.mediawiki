@@ -28,6 +28,8 @@ Jadi urutannya terbalik dengan teknologi analog yang berkembang mula² justeru s
 
 [[https://user-images.githubusercontent.com/36441664/127143053-c13c2a4c-a50f-4d09-9dbc-5dac9b190a5b.png]]
 
+Dari jumlah problem domain kita bisa lihat bahwa image menduduki tempat teratas, sedangkan ketiga lainnya hampir sebanding. Karakter ini kita sematkan pada format json pada project ini dimana image akan menempati layar tersendiri (lihat sisi sebelah kanan).
+
 ====Basis====
 ====Frame====
 ===Form===

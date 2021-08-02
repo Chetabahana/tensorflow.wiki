@@ -11,7 +11,7 @@ $ conda.bat activate tf250
 $ exit
 ```
 
-[[<img src=https://user-images.githubusercontent.com/36441664/127784987-b0ba6185-6408-459a-8aea-9ac1b14c5bee.png>|https://github.com/kivy/buildozer#buildozer]]
+[[<img src=https://user-images.githubusercontent.com/36441664/127776197-6bb2c352-85f4-4047-a46e-f6a4b8ae7719.png>|https://www.youtube.com/watch?v=6gNpSuE01qE&t=4m19s]]
 
 ===Pola===
 
@@ -31,7 +31,6 @@ NueralRandom = NueralRandom()
 NueralRandom.run()
 ```
 
-[[<img src=https://user-images.githubusercontent.com/36441664/127776197-6bb2c352-85f4-4047-a46e-f6a4b8ae7719.png>|https://www.youtube.com/watch?v=6gNpSuE01qE&t=4m19s]]
 [[https://user-images.githubusercontent.com/36441664/127777348-1ef5601c-3beb-4bc1-8e24-ae0d00f3e578.png]]
 
 ====Basis====
@@ -151,6 +150,10 @@ python setup.py build
 pip3 install -e .
 ```
 
+Detilnya bisa dilihat di GitHub:
+
+
+[[<img src=https://user-images.githubusercontent.com/36441664/127784987-b0ba6185-6408-459a-8aea-9ac1b14c5bee.png>|https://github.com/kivy/buildozer#buildozer]]
 [[https://user-images.githubusercontent.com/36441664/127776679-24dfa8a1-6517-4831-9e15-aca0263ed4b0.png]]
 [[https://user-images.githubusercontent.com/36441664/127786846-b8ef65b9-d405-499c-a1ea-0531e2f39f9a.png]]
 [[https://user-images.githubusercontent.com/36441664/127786841-71533c08-03b1-4196-b395-ad077cb5865f.png]]

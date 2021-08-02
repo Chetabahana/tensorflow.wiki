@@ -100,7 +100,7 @@ Sumber kodenya ada di GitHub (klik gambarnya):
 
 <br>[[<img src=https://user-images.githubusercontent.com/36441664/127784987-b0ba6185-6408-459a-8aea-9ac1b14c5bee.png>|https://github.com/kivy/buildozer#buildozer]]
 
-Detil dan caranya bisa disimak pada halaman berikut:
+Detil dan caranya bisa disimak pada tautan berikut: '''[[buildozer.readthedocs.io|https://buildozer.readthedocs.io/]]'''
 
 [[<img src=https://user-images.githubusercontent.com/36441664/127784877-62633d31-9cd3-4d5c-b7de-68eeaa36177e.png>|https://buildozer.readthedocs.io/en/latest/]]
 
@@ -108,9 +108,11 @@ Baris perintahnya ada di halaman ''[[Installation|https://buildozer.readthedocs.
 
 [[<img src=https://user-images.githubusercontent.com/36441664/127784715-ad11b186-532e-48ce-9008-ccd9c0a54629.png>|https://www.youtube.com/watch?v=6gNpSuE01qE&t=17m20s]]
 
+Buildozer ini tidak ada versi Windows nya jadi kita harus gunakan Linux
+
 ====Shape====
 
-Buildozer ini tidak ada versi Windows nya jadi kita harus gunakan Linux via '''Windows Sybsystem Linux''' atau [[WSL|https://github.com/chetabahana/tensorflow/wiki/Docker-Builds#profile]] yang sudah dibahas. Berikut baris perintah untuk intalasinya:
+Di Windows kita bisa jalankan Linux via '''Windows Sybsystem Linux''' atau [[WSL|https://github.com/chetabahana/tensorflow/wiki/Docker-Builds#profile]] yang sudah dibahas. Berikut baris perintah untuk intalasi Buildozer:
 
 ```sh
 sudo apt update

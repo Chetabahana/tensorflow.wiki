@@ -132,7 +132,7 @@ Perintah ini kita jalankan di WSL:
 
 ====Profile====
 
-Pada baris perintah di atas Buildozer ini diinstal via pip, dia bisa diisntal dengan tiga (3) cara berikut:
+Pada baris perintah di atas Buildozer ini diinstal via pip.<br>Dia bisa diisntal dengan tiga (3) cara berikut:
 
 ```dos
 # via pip (latest stable, recommended)

@@ -26,9 +26,13 @@ Empat (4) tipe ini bisa kita analogikan dengan ''[[teknologi digital|https://git
 
 Jadi urutannya terbalik dengan teknologi analog yang berkembang mula² justeru suara dulu via radio am/fm baru kemudian suaranya itu bergambar dengan munculnya televisi.
 
-[[https://user-images.githubusercontent.com/36441664/127143053-c13c2a4c-a50f-4d09-9dbc-5dac9b190a5b.png]]
+Dari jumlah problem domain kita bisa lihat bahwa image menduduki tempat teratas, sedangkan ketiga lainnya hampir sebanding.
 
-Dari jumlah problem domain kita bisa lihat bahwa image menduduki tempat teratas, sedangkan ketiga lainnya hampir sebanding. Karakter ini kita sematkan pada format json pada project ini dimana image akan menempati layar tersendiri (lihat sisi sebelah kanan).
+[[https://user-images.githubusercontent.com/36441664/127891049-1842761e-7dc1-4cdf-a223-87f0b6302e65.png]]
+
+Karakter ini kita sematkan pada format json pada project ini dimana image akan menempati layar tersendiri (lihat sisi sebelah kanan).
+
+[[https://user-images.githubusercontent.com/36441664/127143053-c13c2a4c-a50f-4d09-9dbc-5dac9b190a5b.png]]
 
 ====Basis====
 ====Frame====

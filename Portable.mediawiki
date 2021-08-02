@@ -554,3 +554,4 @@ warn_on_root = 1
 ====Manuscript====
 ==''Referensi''==
 
+* [[Setup neural branches on flowchart diagram|https://github.com/chetabahana/chetabahana.github.io/pull/66]]

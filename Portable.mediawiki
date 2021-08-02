@@ -115,7 +115,6 @@ export PATH=$PATH:~/.local/bin/
 
 cd $HOME
 buildozer init
-buildozer -v android debug
 ```
 
 Detilnya bisa disimak pada halaman berikut:

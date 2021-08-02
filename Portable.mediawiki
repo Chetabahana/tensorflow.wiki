@@ -545,7 +545,7 @@ Kirimnya bebas bisa pakai kabel data, atau card reader. Kalu saya kirim ke smart
 
 ====Outline====
 
-Instalasi di smartphone Android tidak serumit masalah compile nya. Berikut ini saya animasikan penampakan layar pada Hp Jenis OPPO F1S (Android 5.1). Jadi bisa diikuti apa saja langkah²nya.
+Instalasi di smartphone Android tidak serumit masalah compile nya. Berikut ini saya animasikan penampakan layar pada Hp Jenis OPPO F1S (Android 5.1). Jadi bisa diikuti langkah²nya.
 
 [[https://user-images.githubusercontent.com/36441664/127842188-836fc794-9f1d-4180-93fb-55b064591dd9.gif]]
 

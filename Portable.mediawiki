@@ -12,7 +12,6 @@ $ exit
 ```
 
 [[<img src=https://user-images.githubusercontent.com/36441664/127784987-b0ba6185-6408-459a-8aea-9ac1b14c5bee.png>|https://github.com/kivy/buildozer#buildozer]]
-[[https://user-images.githubusercontent.com/36441664/127776679-24dfa8a1-6517-4831-9e15-aca0263ed4b0.png]]
 
 ===Pola===
 
@@ -99,17 +98,16 @@ NeuralRandom.run()
 [[https://user-images.githubusercontent.com/36441664/127784715-ad11b186-532e-48ce-9008-ccd9c0a54629.png]]
 [[https://user-images.githubusercontent.com/36441664/127784713-76ab1d8a-b423-4112-a0b4-974fa62daed6.png]]
 [[<img src=https://user-images.githubusercontent.com/36441664/127784877-62633d31-9cd3-4d5c-b7de-68eeaa36177e.png>|https://buildozer.readthedocs.io/en/latest/]]]
-[[https://user-images.githubusercontent.com/36441664/127784872-d8374e71-030f-4960-9a44-b1e16aa97254.png]]
-
-Buildozer ini tidak ada versi Windows nya jadi kita harus gunakan Linux via Windows Sybsystem Linix atau [[WSL|https://github.com/chetabahana/tensorflow/wiki/Docker-Builds#profile]] yang sudah dibahas di bagian lain.
-
-[[<img src=https://user-images.githubusercontent.com/36441664/127786849-7a7d93c3-fd96-4780-9975-57d8ea800c51.png>|https://github.com/chetabahana/tensorflow/wiki/Docker-Builds#profile]]
 
 ====Shape====
 
 * [[Welcome to Buildozer’s documentation!|https://buildozer.readthedocs.io/en/latest/]]
 
- Berikut baris perintahnya:
+Buildozer ini tidak ada versi Windows nya jadi kita harus gunakan Linux via Windows Sybsystem Linix atau [[WSL|https://github.com/chetabahana/tensorflow/wiki/Docker-Builds#profile]] yang sudah dibahas di bagian lain.
+
+[[<img src=https://user-images.githubusercontent.com/36441664/127786849-7a7d93c3-fd96-4780-9975-57d8ea800c51.png>|https://github.com/chetabahana/tensorflow/wiki/Docker-Builds#profile]]
+
+Berikut baris perintahnya:
 
 ```sh
 sudo apt update
@@ -125,6 +123,10 @@ cd /mnt/c/users/Chetabahana/source
 buildozer init
 buildozer -v android debug
 ```
+
+[[https://user-images.githubusercontent.com/36441664/127784872-d8374e71-030f-4960-9a44-b1e16aa97254.png]]
+
+====Profile====
 
 Pada baris perintah di atas Buildozer ini diinstal via pip, dia bisa diisntal dengan tiga (3) cara berikut:
 
@@ -143,12 +145,14 @@ cd buildozer
 python setup.py build
 pip3 install -e .
 ```
+[[https://user-images.githubusercontent.com/36441664/127776679-24dfa8a1-6517-4831-9e15-aca0263ed4b0.png]]
+
 
 [[https://user-images.githubusercontent.com/36441664/127786846-b8ef65b9-d405-499c-a1ea-0531e2f39f9a.png]]
 [[https://user-images.githubusercontent.com/36441664/127786841-71533c08-03b1-4196-b395-ad077cb5865f.png]]
 [[https://user-images.githubusercontent.com/36441664/127787167-16bb021a-aba5-4ea5-b93e-d91824c84571.png]]
 
-====Profile====
+===Node===
 
 * [[Android compilation fails with opencv|https://github.com/kivy/buildozer/issues/1144]]
 * [[Troubleshooting: python-for-android related errors|https://python-for-android.readthedocs.io/en/latest/troubleshooting/]]
@@ -160,25 +164,23 @@ pip3 install -e .
 /usr/bin/mv: cannot move 'Python-3.8.1' to '/mnt/c/users/Chetabahana/source/myapp/.buildozer/android/platform/build-armeabi-v7a/build/other_builds/hostpython3/desktop/hostpython3': Permission denied
 ```
 
+====Theory====
 
-
 [[]]
 [[]]
 [[]]
 [[]]
 [[]]
 
-===Node===
+====Outline====
 
+[[]]
+[[]]
+[[]]
+[[]]
 [[https://user-images.githubusercontent.com/36441664/127784711-04edaa1a-4564-482d-8226-11c60531f787.png]]
 [[https://user-images.githubusercontent.com/36441664/127784709-e5af1e49-144f-46d1-a8ee-f3f9f37c34da.png]]
 
-====Theory====
-[[]]
-[[]]
-[[]]
-[[]]
-====Outline====
 ==Konsep==
 ===Logics===
 ====Umum====

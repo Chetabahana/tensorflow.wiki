@@ -34,6 +34,8 @@ Karakter ini kita sematkan pada format json pada project ini dimana image akan m
 
 [[https://user-images.githubusercontent.com/36441664/127143053-c13c2a4c-a50f-4d09-9dbc-5dac9b190a5b.png]]
 
+Berikutnya kita akan simak lebih detil lagi, tentang apa saja yang jadi problem yang dibahas di tiap onterface ini. Juga tentunya kenapa itu menjadi suatu problem dan bagaimana solusinya.
+
 ====Basis====
 ====Frame====
 ===Form===

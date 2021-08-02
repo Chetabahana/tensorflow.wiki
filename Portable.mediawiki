@@ -525,7 +525,7 @@ Karena file buildozer.spec nya ada di Linux maka disini saya pakai editor bawaan
 
 [[https://user-images.githubusercontent.com/36441664/127832101-b3849f5a-73ce-48f2-878f-743bbf6d98bb.png]]
 
-Setelah selesai diedit kita tekan '''Control X''' lalu pilih yes.
+Ketika sudah masuk ke nano kita edit source_dir nya ubah valuenya dari '''.''' jadi '''myapp'''. Setelah selesai diedit kita tekan '''Control X''' lalu pilih yes untuk disimpan.
 
 ====Theory====
 

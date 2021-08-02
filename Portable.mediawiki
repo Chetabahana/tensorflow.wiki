@@ -156,7 +156,6 @@ Detilnya bisa dilihat di GitHub:
 [[<img src=https://user-images.githubusercontent.com/36441664/127784987-b0ba6185-6408-459a-8aea-9ac1b14c5bee.png>|https://github.com/kivy/buildozer#buildozer]]
 [[https://user-images.githubusercontent.com/36441664/127776679-24dfa8a1-6517-4831-9e15-aca0263ed4b0.png]]
 [[https://user-images.githubusercontent.com/36441664/127786846-b8ef65b9-d405-499c-a1ea-0531e2f39f9a.png]]
-[[https://user-images.githubusercontent.com/36441664/127786841-71533c08-03b1-4196-b395-ad077cb5865f.png]]
 
 ===Node===
 
@@ -170,7 +169,9 @@ Detilnya bisa dilihat di GitHub:
 /usr/bin/mv: cannot move 'Python-3.8.1' to '/mnt/c/users/Chetabahana/source/myapp/.buildozer/android/platform/build-armeabi-v7a/build/other_builds/hostpython3/desktop/hostpython3': Permission denied
 ```
 
+[[https://user-images.githubusercontent.com/36441664/127786841-71533c08-03b1-4196-b395-ad077cb5865f.png]]
 [[https://user-images.githubusercontent.com/36441664/127787167-16bb021a-aba5-4ea5-b93e-d91824c84571.png]]
+
 ====Theory====
 
 [[]]

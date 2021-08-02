@@ -505,10 +505,12 @@ warn_on_root = 1
 ```
 
 [[https://user-images.githubusercontent.com/36441664/127821267-4ae56c56-4b4b-4494-afb8-835dbdbd8035.png]]
+[[https://user-images.githubusercontent.com/36441664/127832090-f4574f46-803f-4d76-817b-b59f181606a6.png]]
+[[https://user-images.githubusercontent.com/36441664/127832101-b3849f5a-73ce-48f2-878f-743bbf6d98bb.png]]
+
+
 ====Theory====
 
-[[]]
-[[]]
 [[]]
 [[]]
 [[]]

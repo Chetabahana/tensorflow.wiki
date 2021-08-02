@@ -105,7 +105,7 @@ NeuralRandom.run()
 
 * [[Welcome to Buildozer’s documentation!|https://buildozer.readthedocs.io/en/latest/]]
 
-Berikut baris perintah di WSL:
+Buildozer ini tidak ada versi Windows nya jadi kita harus gunakan Linux via [[WSL|https://github.com/chetabahana/tensorflow/wiki/Docker-Builds#profile]]. Berikut baris perintahnya:
 
 ```sh
 sudo apt update

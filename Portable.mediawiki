@@ -167,6 +167,8 @@ cd $HOME
 buildozer init
 ```
 
+Nah di home directory akan muncul file yang namanya '''buildozer.spec'''. Ini yang harus kita ubah pada variabel '''source.dir = .''' menjadi '''source.dir = myapp'''.
+
 ```py
 [app]
 

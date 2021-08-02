@@ -112,7 +112,7 @@ Buildozer ini tidak ada versi Windows nya jadi kita harus gunakan Linux
 
 ====Shape====
 
-Di Windows kita bisa jalankan Linux via '''Windows Sybsystem Linux''' atau [[WSL|https://github.com/chetabahana/tensorflow/wiki/Docker-Builds#profile]].<br>WSL ini sudah kita bahas. Berikut baris perintah untuk intalasi Buildozer:
+Di Windows kita bisa jalankan Linux via '''Windows Sybsystem Linux''' atau [[WSL|https://github.com/chetabahana/tensorflow/wiki/Docker-Builds#profile]].<br>Cara instal WSL ini sudah kita bahas. Jadi kita langsung masuk ke cara intalasi Buildozer:
 
 ```sh
 sudo apt update

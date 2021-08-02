@@ -545,16 +545,21 @@ Kirimnya bebas bisa pakai kabel data, atau card reader. Kalu saya kirim ke smart
 
 ====Outline====
 
-[[https://user-images.githubusercontent.com/36441664/127784711-04edaa1a-4564-482d-8226-11c60531f787.png]]
-[[https://user-images.githubusercontent.com/36441664/127784709-e5af1e49-144f-46d1-a8ee-f3f9f37c34da.png]]
-
-==Konsep==
-
 Instalasi di smartphone Android tidak serumit masalah compile nya. Berikut ini saya animasikan penampakan layar pada Hp Jenis OPPO F1S (Android 5.1). Jadi bisa diikuti apa saja langkah²nya.
 
 [[https://user-images.githubusercontent.com/36441664/127842188-836fc794-9f1d-4180-93fb-55b064591dd9.gif]]
 
-Pemasangannya kita harus lewati blokir default dari smartphone. Jika penasaran mencoba, [[file apk|https://github.com/chetabahana/buildozer/tree/Chetabahana/tests/myapp]] nya bisa difork atau download disini [[myapp-0.1-armeabi-v7a-debug.apk|https://github.com/chetabahana/buildozer/blob/Chetabahana/tests/myapp/myapp-0.1-armeabi-v7a-debug.apk?raw=true]]. Namun sebaiknya buat sendiri supaya yakin itu file nya aman.
+Pemasangannya kita harus lewati blokir default dari smartphone. Jika penasaran mencoba, [[file apk|https://github.com/chetabahana/buildozer/tree/Chetabahana/tests/myapp]] nya bisa difork atau download disini [[myapp-0.1-armeabi-v7a-debug.apk|https://github.com/chetabahana/buildozer/blob/Chetabahana/tests/myapp/myapp-0.1-armeabi-v7a-debug.apk?raw=true]]. 
+
+[[https://user-images.githubusercontent.com/36441664/127784711-04edaa1a-4564-482d-8226-11c60531f787.png]]
+
+Namun sebaiknya buat sendiri supaya yakin itu file nya aman.
+
+[[https://user-images.githubusercontent.com/36441664/127784709-e5af1e49-144f-46d1-a8ee-f3f9f37c34da.png]]
+
+Nah setelah beres kita tos dulu sama mister yang di Youtube.<br>Jangan lupa subscribe dan bunyikan loncengnya.👍
+
+==Konsep==
 
 ===Logics===
 ====Umum====

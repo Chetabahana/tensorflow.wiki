@@ -36,6 +36,8 @@ Karakter ini kita sematkan tensornya pada format json pada project ini dimana im
 
 [[https://user-images.githubusercontent.com/36441664/127143053-c13c2a4c-a50f-4d09-9dbc-5dac9b190a5b.png]]
 
+Dengan demikian simulasinya akan menempatkan text domain di awal (sebelah atas) sedangkan video dan audio pada bagian akhir (sebelah bawah).
+
 Berikutnya kita akan simak lebih detil lagi, tentang apa saja yang jadi problem yang dibahas di tiap interface ini. Juga tentunya kenapa itu menjadi suatu problem dan bagaimana solusinya.
 
 ====Basis====

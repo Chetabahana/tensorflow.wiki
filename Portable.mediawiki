@@ -521,7 +521,7 @@ Setelah itu kita buat symbolik link seperti yang saya uraikan di atas. Nah disin
 
 [[https://user-images.githubusercontent.com/36441664/127832090-f4574f46-803f-4d76-817b-b59f181606a6.png]]
 
-Setelah itu kita edit file buildozer.spec nya, disini saya pakai editor bawaan Linux yang disebut nano, jadi perintahnya itu: '''nano buildozer.spec'''.
+Karena file buildozer.spec nya ada di Linux maka disini saya pakai editor bawaan Linux yang disebut nano, jadi perintahnya itu: '''nano buildozer.spec'''.
 
 [[https://user-images.githubusercontent.com/36441664/127832101-b3849f5a-73ce-48f2-878f-743bbf6d98bb.png]]
 

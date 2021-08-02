@@ -162,7 +162,7 @@ Berikut saya uraikan detilnya.
 
 * [[How to Create Hard and Symbolic Links in Linux|https://www.tecmint.com/create-hard-and-symbolic-links-in-linux/]]
 
-Sebagai solusinya saya pakai yang namanya ''[[Symbolic Links]]'' dari system Linux. Dengannya kita buat directory bayangan (symbolic): '''myapp''' di home directory.
+Sebagai solusinya saya pakai yang namanya ''[[Symbolic Links|https://www.tecmint.com/create-hard-and-symbolic-links-in-linux/]]'' dari system Linux. Dengannya kita buat directory bayangan (symbolic): '''myapp''' di home directory.
 
 ```
 cd $HOME

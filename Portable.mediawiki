@@ -136,7 +136,7 @@ Berikut adalah penampakan saat perintah dijalankan:
 
 Begitu selesai kita tutup dulu WSL nya.<br>Kemudian kita open lagi untuk periksa jika path dan folder. 
 
-[[https://user-images.githubusercontent.com/36441664/127812277-7f97bd46-d914-49f8-b0d2-df754a0302a7.png]]
+[[https://user-images.githubusercontent.com/36441664/127812953-15fba23e-a0cb-41b4-9ee6-aee125e1870a.png]]
 
 Setelah itu kita jalankan proses kompile python ke '''apk''' sesuai petunjuk di Youtube:
 

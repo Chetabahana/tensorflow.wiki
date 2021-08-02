@@ -496,7 +496,7 @@ Untuk sumber kode saya pilih GitHub dan image di Docker Hubs sedangkan untuk clo
 
 [[https://raw.githubusercontent.com/chetabahana/chetabahana.github.io/master/images/google/gcp_cheat_sheet.png]]
 
-Agar ada study kasus internet maka dalam project ini saya ambil topik e-Commerce. Salah satu projeknya saya pilih berdasarkan ranking teratas di GitHub yaitu Saleor.
+Agar ada study kasus internet maka dalam project ini saya ambil topik e-Commerce. Salah satu projeknya saya pilih berdasarkan ranking teratas di GitHub yaitu ''[[Saleor|https://github.com/MarketLeader/Tutorial-Buka-Toko/wiki/Apa-Itu-Saleor]]''.
 
 [[https://user-images.githubusercontent.com/36441664/56132350-f1ade180-5fb3-11e9-9842-5325fd4a8cc6.png]]
 

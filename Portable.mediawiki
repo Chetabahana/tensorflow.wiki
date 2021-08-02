@@ -96,6 +96,20 @@ NeuralRandom.run()
 
 * [[Welcome to Buildozer’s documentation!|https://buildozer.readthedocs.io/en/latest/]]
 
+Sumber kodenya ada di GitHub:
+
+[[<img src=https://user-images.githubusercontent.com/36441664/127784987-b0ba6185-6408-459a-8aea-9ac1b14c5bee.png>|https://github.com/kivy/buildozer#buildozer]]
+
+Detilnya bisa disimak pada halaman berikut:
+
+[[<img src=https://user-images.githubusercontent.com/36441664/127784877-62633d31-9cd3-4d5c-b7de-68eeaa36177e.png>|https://buildozer.readthedocs.io/en/latest/]]
+
+Baris perintahnya ada di halaman ini:
+
+[[https://user-images.githubusercontent.com/36441664/127784715-ad11b186-532e-48ce-9008-ccd9c0a54629.png]]
+
+====Shape====
+
 Buildozer ini tidak ada versi Windows nya jadi kita harus gunakan Linux via Windows Sybsystem Linix atau [[WSL|https://github.com/chetabahana/tensorflow/wiki/Docker-Builds#profile]] yang sudah dibahas di bagian lain. Berikut baris perintahnya:
 
 ```sh
@@ -111,20 +125,6 @@ export PATH=$PATH:~/.local/bin/
 cd $HOME
 buildozer init
 ```
-
-Sumber kodenya ada di GitHub:
-
-[[<img src=https://user-images.githubusercontent.com/36441664/127784987-b0ba6185-6408-459a-8aea-9ac1b14c5bee.png>|https://github.com/kivy/buildozer#buildozer]]
-
-Detilnya bisa disimak pada halaman berikut:
-
-[[<img src=https://user-images.githubusercontent.com/36441664/127784877-62633d31-9cd3-4d5c-b7de-68eeaa36177e.png>|https://buildozer.readthedocs.io/en/latest/]]
-
-Baris perintahnya ada di halaman ini:
-
-[[https://user-images.githubusercontent.com/36441664/127784715-ad11b186-532e-48ce-9008-ccd9c0a54629.png]]
-
-====Shape====
 
 Perintah ini kita jalankan di WSL.
 

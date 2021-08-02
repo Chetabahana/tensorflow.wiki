@@ -474,9 +474,11 @@ Sistem iterasi ini akan menyangkut sistem penyebaran atau jaringan ikatan sel sy
 
 [[https://user-images.githubusercontent.com/36441664/121989231-f6ee5d00-cdc5-11eb-9591-f486e7f96337.png]]
 
-Untuk itu kita akan gabungkan sistem nya dengan ''[[Docker Build|iDocker]]'' sehingga bisa flexible ke semua sistem tanpa tergantung dari salah satu pun sistem operasi.
+Untuk itu kita akan gabungkan sistem nya dengan ''[[Docker Builds|Docker]]'' sehingga bisa flexible ke semua sistem tanpa tergantung dari salah satu pun sistem operasi.
 
 [[https://user-images.githubusercontent.com/36441664/121773410-fc6d5c80-cba5-11eb-93c2-b4c8f597357b.png]]
+
+Hasil dari antara kedua sistem ini maka kita akan dapat sebarkan sistem yang ada di komputer ke internet via ''[[Cloud Hubs]]''. Berikut akan diuraikan sistemnya secara umum.
 
 ====Branching====
 

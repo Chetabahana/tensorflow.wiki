@@ -122,7 +122,7 @@ buildozer init
 buildozer -v android debug
 ```
 
-Buildozer ini dapat diintal dengan tiga (3) cara berikut:
+Buildozer ini dapat diinstal dengan tiga (3) cara berikut:
 
 ```dos
 # via pip (latest stable, recommended)

@@ -148,12 +148,16 @@ Berikut saya uraikan detilnya.
 * [[Android compilation fails with opencv|https://github.com/kivy/buildozer/issues/1144]]
 * [[Troubleshooting: python-for-android related errors|https://python-for-android.readthedocs.io/en/latest/troubleshooting/]]
 
+Namun jika diikuti akan timbul error seperti ini:
+
 ```sh
   RAN: /usr/bin/mv Python-3.8.1 /mnt/c/users/Chetabahana/source/myapp/.buildozer/android/platform/build-armeabi-v7a/build/other_builds/hostpython3/desktop/hostpython3
 
   STDOUT:
 /usr/bin/mv: cannot move 'Python-3.8.1' to '/mnt/c/users/Chetabahana/source/myapp/.buildozer/android/platform/build-armeabi-v7a/build/other_builds/hostpython3/desktop/hostpython3': Permission denied
 ```
+
+Berikut penampakannya:
 
 [[https://user-images.githubusercontent.com/36441664/127786841-71533c08-03b1-4196-b395-ad077cb5865f.png]]
 [[https://user-images.githubusercontent.com/36441664/127787167-16bb021a-aba5-4ea5-b93e-d91824c84571.png]]

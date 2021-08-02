@@ -120,6 +120,8 @@ buildozer init
 buildozer -v android debug
 ```
 
+[[https://user-images.githubusercontent.com/36441664/127784872-d8374e71-030f-4960-9a44-b1e16aa97254.png]]
+
 [[<img src=https://user-images.githubusercontent.com/36441664/127786849-7a7d93c3-fd96-4780-9975-57d8ea800c51.png>|https://github.com/chetabahana/tensorflow/wiki/Docker-Builds#profile]]
 
 ====Profile====
@@ -142,7 +144,6 @@ python setup.py build
 pip3 install -e .
 ```
 
-[[https://user-images.githubusercontent.com/36441664/127784872-d8374e71-030f-4960-9a44-b1e16aa97254.png]]
 [[https://user-images.githubusercontent.com/36441664/127776679-24dfa8a1-6517-4831-9e15-aca0263ed4b0.png]]
 [[https://user-images.githubusercontent.com/36441664/127786846-b8ef65b9-d405-499c-a1ea-0531e2f39f9a.png]]
 [[https://user-images.githubusercontent.com/36441664/127786841-71533c08-03b1-4196-b395-ad077cb5865f.png]]

@@ -123,16 +123,22 @@ Detilnya bisa disimak pada halaman berikut:
 Baris perintahnya ada di halaman ini:
 
 [[https://user-images.githubusercontent.com/36441664/127784715-ad11b186-532e-48ce-9008-ccd9c0a54629.png]]
-Perintah ini kita jalankan di WSL:
-
-[[https://user-images.githubusercontent.com/36441664/127784713-76ab1d8a-b423-4112-a0b4-974fa62daed6.png]]
 
 ====Shape====
 
-====Profile====
+Perintah ini kita jalankan di WSL.
 
 [[https://user-images.githubusercontent.com/36441664/127776679-24dfa8a1-6517-4831-9e15-aca0263ed4b0.png]]
+
+Berikut adalah penampakannya:
+
 [[https://user-images.githubusercontent.com/36441664/127786846-b8ef65b9-d405-499c-a1ea-0531e2f39f9a.png]]
+
+Setelah itu kita jalankan proses kompile sesuai petunjuk di Youtube:
+
+[[https://user-images.githubusercontent.com/36441664/127784713-76ab1d8a-b423-4112-a0b4-974fa62daed6.png]]
+
+====Profile====
 
 ===Node===
 

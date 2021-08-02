@@ -533,7 +533,7 @@ Dengan demikian si folder '''.buildozer''' akan menetap duduk manis di Linux. Ga
 
 [[https://user-images.githubusercontent.com/36441664/127833584-33d6db02-0e12-4357-aed4-9d252a67f823.png]]
 
-Nah compile nya sendiri memang agak lama. Di komputer yang di Youtube dia bilang sekitar ½ jam kalau di komputer saya itu kira sejam. Hasilnya akan ada file '''apk''' di folder '''bin'''.
+Nah compile nya sendiri memang agak lama. Di komputer mister yang di Youtube dia bilang sekitar ½ jam kalau di komputer saya itu kira sejam. Hasilnya akan ada file '''apk''' di folder '''bin'''.
 
 [[https://user-images.githubusercontent.com/36441664/127834419-80c25c33-e91b-4607-b8f1-6f4be8ff7850.png]]
 

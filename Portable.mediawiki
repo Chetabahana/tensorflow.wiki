@@ -1,6 +1,5 @@
 ==Skema==
 
-* [[Generic Python packager for Android and iOS!|https://github.com/kivy/buildozer#buildozer]]
 * [[Android App Development in Python wih Kivy - Youtube|https://youtu.be/6gNpSuE01qE]]
 
 ```dos
@@ -95,18 +94,19 @@ NeuralRandom.run()
 ===Form===
 
 * [[Welcome to Buildozer’s documentation!|https://buildozer.readthedocs.io/en/latest/]]
+* [[Generic Python packager for Android and iOS!|https://github.com/kivy/buildozer#buildozer]]
 
-Sumber kodenya ada di GitHub:
+Sumber kodenya ada di GitHub (klik gambarnya):
 
 <br>[[<img src=https://user-images.githubusercontent.com/36441664/127784987-b0ba6185-6408-459a-8aea-9ac1b14c5bee.png>|https://github.com/kivy/buildozer#buildozer]]
 
-Detilnya bisa disimak pada halaman berikut:
+Detil dan caranya bisa disimak pada halaman berikut:
 
 [[<img src=https://user-images.githubusercontent.com/36441664/127784877-62633d31-9cd3-4d5c-b7de-68eeaa36177e.png>|https://buildozer.readthedocs.io/en/latest/]]
 
-Baris perintahnya ada di halaman ini:
+Baris perintahnya ada di halaman ''[[Installation|https://buildozer.readthedocs.io/en/latest/installation.html]]'':
 
-[[https://user-images.githubusercontent.com/36441664/127784715-ad11b186-532e-48ce-9008-ccd9c0a54629.png]]
+[[<img src=https://user-images.githubusercontent.com/36441664/127784715-ad11b186-532e-48ce-9008-ccd9c0a54629.png>|https://www.youtube.com/watch?v=6gNpSuE01qE&t=17m20s]]
 
 ====Shape====
 

@@ -494,7 +494,7 @@ Hasil dari antara kedua sistem ini maka kita akan dapat sebarkan sistem yang ada
 
 Untuk sumber kode saya pilih GitHub dan image di Docker Hubs sedangkan untuk cloudnya maka dari sekian banyak Cloud Provider saya pilih Google Cloud Platform.
 
-[[https://raw.githubusercontent.com/chetabahana/chetabahana.github.io/master/images/google/gcp_cheat_sheet.png]]
+[[<img src=https://raw.githubusercontent.com/chetabahana/chetabahana.github.io/master/images/google/gcp_cheat_sheet.png>|https://github.com/MarketLeader/Tutorial-Buka-Toko/wiki#kenapa-google-cloud]]
 
 Agar ada study kasus internet maka dalam project ini saya ambil topik e-Commerce. Salah satu projeknya saya pilih berdasarkan ranking teratas di GitHub yaitu ''[[Saleor|https://github.com/MarketLeader/Tutorial-Buka-Toko/wiki/Apa-Itu-Saleor]]''.
 

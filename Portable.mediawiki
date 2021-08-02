@@ -528,8 +528,9 @@ warn_on_root = 1
 
 ==Konsep==
 
+Instalasi di smartphone tidak serumit masalah kompile. Berikut saya animasikan saja penampakan layarnya supaya tidak banyak gambar, jadi bisa diikuti apa saja langkah²nya.
+
 [[https://user-images.githubusercontent.com/36441664/127842188-836fc794-9f1d-4180-93fb-55b064591dd9.gif]]
-[[]]
 
 ===Logics===
 ====Umum====

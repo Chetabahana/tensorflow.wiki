@@ -2,6 +2,8 @@
 
 * [[Android App Development in Python wih Kivy - Youtube|https://youtu.be/6gNpSuE01qE]]
 
+Untuk membuat program Android ini kita akan gunakan modul '''kivy''':
+
 ```dos
 $ conda info --envs
 $ conda.bat activate tf250

@@ -17,7 +17,7 @@ $ conda.bat activate tf250
 $ exit
 ```
 
-Sebagai tes awal kita masukkan kode di file dengan nama '''main.py'''. Untuk lebih jelasnya bisa disimak tutorialnya di Youtube (klik gambarnya)::
+Sebagai tes awal kita masukkan kode di file dengan nama <code>main.py</code>. Untuk lebih jelasnya bisa disimak tutorialnya di Youtube (klik gambarnya)::
 
 [[<img src=https://user-images.githubusercontent.com/36441664/127776197-6bb2c352-85f4-4047-a46e-f6a4b8ae7719.png>|https://www.youtube.com/watch?v=6gNpSuE01qE&t=4m19s]]
 
@@ -118,7 +118,7 @@ Untuk lebih jelasnya bisa disimak di Youtube pada bagian ini (klik gambarnya)::
 
 [[<img src=https://user-images.githubusercontent.com/36441664/127782376-da98654f-1634-4aa5-bdfb-95af24e0ec61.png>|https://www.youtube.com/watch?v=6gNpSuE01qE&t=21m10s]]
 
-Kemudian kita jalankan lagi file main.py maka akan muncul seperti ini:
+Kemudian kita jalankan lagi file <code>main.py</code> maka akan muncul seperti ini:
 
 [[<img src=https://user-images.githubusercontent.com/36441664/127784327-bc596c8e-e10d-4514-9414-7c4e8333b970.png>|https://www.youtube.com/watch?v=6gNpSuE01qE&t=14m52s]]
 
@@ -141,11 +141,11 @@ Baris perintahnya ada di halaman ''[[Installation|https://buildozer.readthedocs.
 
 [[<img src=https://user-images.githubusercontent.com/36441664/127784715-ad11b186-532e-48ce-9008-ccd9c0a54629.png>|https://www.youtube.com/watch?v=6gNpSuE01qE&t=17m20s]]
 
-Buildozer ini tidak ada versi Windows nya jadi kita harus gunakan Linux
+''Buildozer'' ini tidak ada versi Windows nya jadi kita harus gunakan Linux
 
 ====Shape====
 
-Di Windows kita bisa jalankan Linux via ''[[Windows Subsystem Linux|https://en.wikipedia.org/wiki/Windows_Subsystem_for_Linux]]'' atau WSL.<br>Cara ''[[Instal WSL|https://github.com/chetabahana/tensorflow/wiki/Docker-Builds#profile]]'' ini sudah kita bahas. Jadi kita langsung masuk ke cara intalasi Buildozer:
+Di Windows kita bisa jalankan Linux via ''[[Windows Subsystem Linux|https://en.wikipedia.org/wiki/Windows_Subsystem_for_Linux]]'' atau WSL.<br>Cara ''[[Instal WSL|https://github.com/chetabahana/tensorflow/wiki/Docker-Builds#profile]]'' ini sudah kita bahas. Jadi kita langsung masuk ke cara intalasi ''Buildozer'':
 
 ```sh
 sudo apt update
@@ -190,7 +190,7 @@ Namun jika diikuti akan timbul error seperti ini:<br><br>
 /usr/bin/mv: cannot move 'Python-3.8.1' to '/mnt/c/users/Chetabahana/source/myapp/.buildozer/android/platform/build-armeabi-v7a/build/other_builds/hostpython3/desktop/hostpython3': Permission denied
 ```
 
-Error ini muncul saat python dikompile oleh Buildozer:
+Error ini muncul saat python dikompile oleh ''Buildozer'':
 
 [[https://user-images.githubusercontent.com/36441664/127786841-71533c08-03b1-4196-b395-ad077cb5865f.png]]
 
@@ -212,7 +212,7 @@ ln -s /mnt/c/users/Chetabahana/source/myapp myapp
 buildozer init
 ```
 
-Nah di home directory akan muncul file yang namanya '''buildozer.spec'''. Ini yang harus kita ubah pada variabel '''source.dir = .''' menjadi '''source.dir = myapp'''.
+Nah di home directory akan muncul file yang namanya '''buildozer.spec'''. Ini yang harus kita ubah pada variabel <code>source.dir = .'''</code> menjadi <code>source.dir = myapp</code>.
 
 ```py
 [app]
@@ -546,7 +546,7 @@ warn_on_root = 1
 #buildozer --profile demo android debug
 ```
 
-Jadi jika Anda temu masalah yang sama maka hapus dulu semua folder yang namanya '''.buildozer''' baik itu di folder project maupun di Linux nya.
+Jadi jika Anda temu masalah yang sama maka hapus dulu semua folder yang namanya <code>.buildozer</code> baik itu di folder project maupun di Linux nya.
 
 Perintah hapusnya di Linux bisa gunakan kode berikut (pilih salah satu): 
 
@@ -555,11 +555,11 @@ rm -rf ~/.buildozer
 rm -rf $HOME/.buildozer
 ```
 
-Setelah itu kita buat symbolik link seperti yang saya uraikan di atas. 
+Setelah itu kita buat <code>symbolik link</code> seperti yang saya uraikan di atas. 
 
 [[https://user-images.githubusercontent.com/36441664/127821267-4ae56c56-4b4b-4494-afb8-835dbdbd8035.png]]
 
-Nah disini artinya '''buildozer init''' akan tempatkan file <code>buildozer.spec</code> di directory kita di Linux: '''$HOME''' bukan di folder projeknya yang di Windows.
+Nah disini artinya <code>buildozer init</code> akan tempatkan file <code>buildozer.spec</code> di directory kita di Linux: '''$HOME''' bukan di folder projeknya yang di Windows.
 
 [[https://user-images.githubusercontent.com/36441664/127832090-f4574f46-803f-4d76-817b-b59f181606a6.png]]
 
@@ -570,7 +570,7 @@ nano ~/buildozer.spec
 nano $HOME/buildozer.spec
 ```
 
-Ketika sudah masuk ke nano kita edit ''' source.dir = .''' jadi ''' source.dir = myapp''': 
+Ketika sudah masuk ke nano kita edit <code>source.dir = .</code> jadi <code>source.dir = myapp</code>: 
 
 [[https://user-images.githubusercontent.com/36441664/127832101-b3849f5a-73ce-48f2-878f-743bbf6d98bb.png]]
 

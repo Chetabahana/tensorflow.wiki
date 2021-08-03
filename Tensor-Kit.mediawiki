@@ -508,10 +508,6 @@ Untuk itu kita akan gabungkan sistem nya dengan ''[[Docker Builds|Docker]]'' seh
 
 [[https://user-images.githubusercontent.com/36441664/121773410-fc6d5c80-cba5-11eb-93c2-b4c8f597357b.png]]
 
-Pertama² tentu kita harus sinkronisasikan antar akun user dan organisasi. Akun user memegang kendali di komputer sedangkan akun organisasi kita setel di internet.
-
-[[<img src=https://chetabahana.files.wordpress.com/2018/06/market-leader.png>|https://github.com/MarketLeader]]
-
 Berikut akan diuraikan sistemnya secara umum.
 
 ====Branching====
@@ -521,6 +517,10 @@ Berikut akan diuraikan sistemnya secara umum.
 Untuk sumber kode saya pilih GitHub dan image di Docker Hubs sedangkan untuk cloudnya maka dari sekian banyak Cloud Provider saya pilih Google Cloud Platform.
 
 <br>[[https://user-images.githubusercontent.com/36441664/128059040-d9fc2db6-1241-4a0b-89d2-18f0cb61b6e3.jpg]]
+
+Pertama² tentu kita harus sinkronisasikan antar akun user dan organisasi. Akun user memegang kendali di komputer sedangkan akun organisasi kita setel di internet.
+
+[[<img src=https://chetabahana.files.wordpress.com/2018/06/market-leader.png>|https://github.com/MarketLeader]]
 
 Hasil dari antara kedua sistem ini maka kita akan dapat sebarkan sistem yang ada di komputer ke internet via ''[[Cloud Hubs]]''. Ini yang akan kita simulasikan terlebih dahulu di komputer.
 

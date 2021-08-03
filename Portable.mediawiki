@@ -212,7 +212,7 @@ ln -s /mnt/c/users/Chetabahana/source/myapp myapp
 buildozer init
 ```
 
-Nah di home directory akan muncul file yang namanya '''buildozer.spec'''. Ini yang harus kita ubah pada variabel <code>source.dir = .'''</code> menjadi <code>source.dir = myapp</code>.
+Nah di home directory akan muncul file yang namanya '''buildozer.spec'''. Ini yang harus kita ubah pada variabel <code>source.dir = .</code> menjadi <code>source.dir = myapp</code>.
 
 ```py
 [app]
@@ -227,7 +227,7 @@ package.name = myapp
 package.domain = org.test
 
 # (str) Source code where the main.py live
-source.dir = .
+source.dir = .   # <<=== ini yang diedit
 
 # (list) Source files to include (let empty to include all the files)
 source.include_exts = py,png,jpg,kv,atlas

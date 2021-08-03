@@ -582,7 +582,7 @@ Dengan demikian si folder '''.buildozer''' akan menetap duduk manis di Linux. Ga
 
 [[https://user-images.githubusercontent.com/36441664/127833584-33d6db02-0e12-4357-aed4-9d252a67f823.png]]
 
-Nah compile nya sendiri memang lama. Mister yang di Youtube dia bilang sekitar ½ jam, kalau di komputer saya itu kira sejam. Hasil akhirnya akan ada file '''apk''' di folder '''$HOME/bin'''.
+Nah compile nya sendiri memang lama. ''Mister'' yang di Youtube dia bilang sekitar ½ jam, kalau di komputer saya itu kira sejam. Hasil akhirnya akan ada file '''apk''' di folder '''$HOME/bin'''.
 
 Karena folder ini ada di Linux maka kita copy ke '''myapp''' (pilih salah satu): 
 
@@ -616,7 +616,7 @@ Namun sebaiknya buat sendiri supaya yakin file nya itu aman. Kan kalau berhasil 
 
 [[<img src=https://user-images.githubusercontent.com/36441664/127784709-e5af1e49-144f-46d1-a8ee-f3f9f37c34da.png>|https://www.youtube.com/watch?v=6gNpSuE01qE&t=23m07s]]
 
-Nah setelah beres kita tos dulu sama mister yang di Youtube.<br>Jangan lupa subscribe dan bunyikan loncengnya.👍
+Nah setelah beres kita tos dulu sama ''Mister'' yang di Youtube.<br>Jangan lupa subscribe dan bunyikan loncengnya.👍
 
 ==Konsep==
 

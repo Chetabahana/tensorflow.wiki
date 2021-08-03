@@ -52,11 +52,11 @@ Yang jadi pertanyaan adalah mengapa Google mau²nya bikin aplikasi tentang [[jar
 
 [[<img src=https://upload.wikimedia.org/wikipedia/commons/thumb/7/73/Blausen_0672_NeuralTissue.png/600px-Blausen_0672_NeuralTissue.png>|https://id.wikipedia.org/wiki/Jaringan_saraf]]
 
-Jadi yang dimaksud jaringan syaraf disini adalah flow nya bukan anatominya. Dan flow nya itu adalah aliran dari algoritma. Sedangkan Google sendiri memang kerjaannya itu gak jauh² dari algoritma.
+Jadi yang dimaksud disini bukan anatominya melainkan aliran algoritma di jaringan syaraf nya. Sedangkan Google sendiri memang kerjaannya itu gak jauh² dari algoritma.
 
 [[<img width=600 src=https://user-images.githubusercontent.com/36441664/127009059-bec28c1b-6f93-4588-a5fd-9c7aa6f06fc4.png>|https://en.wikipedia.org/wiki/Machine_learning]]
 
-Aliran algoritma saling berhubungan secara multidimensi. Ini kemudian dibuat secara matematis kedalam bentuk array multidimensi. Array yang behubungan secara matematis ini yang dimaksud disini sebagai tensor.
+Aliran algoritma di jaringan syaraf itu saling berhubungan. Ini kemudian dibuat secara matematis kedalam bentuk array multidimensi. Array ini yang dimaksud disini sebagai tensor.
 
 <blockquote>
 '''[[Tensors|https://www.tensorflow.org/guide]]''' are multi-dimensional arrays with a uniform type (called a dtype). You can see all supported dtypes at tf.dtypes.DType.

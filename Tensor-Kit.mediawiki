@@ -327,7 +327,7 @@ Jadi barang²nya tidak ada yang canggih atau mahal². Komputernya pun yang biasa
 
 ====Filosofi====
 
-Hal yang penting untuk dicatat bahwa dalam membuat Tensor-Kit ini besar kemungkinannya timbul masalah kritis dikarenakan salah prosedur atau salah atur komponen berdasarjan speknya.
+Hal yang penting untuk dicatat bahwa dalam membuat Tensor-Kit ini besar kemungkinan timbul masalah kritis dikarenakan salah prosedur atau salah atur komponen berdasarjan speknya.
 
 [[https://user-images.githubusercontent.com/36441664/127487014-fc419b87-77dc-4ca4-ae0c-04050769ea93.png]]
 

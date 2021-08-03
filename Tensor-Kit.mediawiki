@@ -380,13 +380,13 @@ Dari jumlah ini kita akan pilih sekitar 100 projek untuk kita alokasikan seperti
 
 Disini kita akan melakukannya dalam dua tingkat sehingga per tingkatnya adalah satu per seribu (1/1000) atau akar kuardrat dari satu per sejuta. Itu sebabnya kita perlu ''[[Emulator 1000|https://github.com/chetabahana/tensorflow/wiki/Tensor-Kit#System]]''.
 
-[[https://user-images.githubusercontent.com/36441664/128025898-187ba576-795f-4578-af71-ff02a8b682b1.png]]
-
 Penyortiran di tingkat pertama kita lakukan berdasarkan ''[[Graphics-Media#skema|klasifikasi objek]]'' sedangkan pada tingkat kedua pada masing² projeknya. Jadi yang kita akan sortir itu kriterianya dulu baru objeknya.
 
 ===Korelasi===
 
 Projek² di GitHub tentu berlainan jenis dan rupanya. Disini sekali lagi kita akan ''keras-kan'' sehingga apapun bentuknya maka karakter dari tensornya itu muat dalam satu floppy 1.44MB.
+
+[[https://user-images.githubusercontent.com/36441664/128025898-187ba576-795f-4578-af71-ff02a8b682b1.png]]
 
 Berdasarkan karakter dalam floppy ini maka kita bisa lakukan penyortiran. Gambaran kasarnya 1,44MB itu muat sekitar 10.000 baris kalimat, jika dibuat buku itu sekitar 500 lembar halaman.
 

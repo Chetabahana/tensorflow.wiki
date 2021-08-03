@@ -42,7 +42,7 @@ Jika muncul kotak hitam seperti di atas maka instalasi kivy sudah OK.
 
 ====Basis====
 
-Sesuai nama class: NeuralRandom selanjutnya kita buat file baru. Ini harus pakai huruf kecil semua dan dikasih extension: kv. Jadi nama filenya: '''neuralrandom.kv''' kemudian isi kode berikut:
+Sesuai nama class: NeuralRandom selanjutnya kita buat file pakai huruf kecil semua dan dikasih extension: kv. Jadi nama filenya: '''neuralrandom.kv''' kemudian isi kode berikut:
 
 ```py
 <MyRoot>:

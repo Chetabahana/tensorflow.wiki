@@ -68,6 +68,9 @@ Tahap yang pertama kali kita harus lakukan tentunya adalah membuat kasusnya lebi
 ====Umum====
 ====Khusus====
 ===System===
+
+[[<img src=https://user-images.githubusercontent.com/36441664/128068217-8ba85ba8-730a-4ba2-b1a8-0acc8862cf40.png>|https://www.tensorflow.org/guide/keras/custom_layers_and_models]]
+
 ====Filosofi====
 ====Analogi====
 ===Pattern===

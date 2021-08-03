@@ -83,5 +83,5 @@ Agar lebih lengkap maka kita akan bahas lebih lanjut dengan [[Developed Intellig
 
 
 ==''Referensi''==
-
+* [[Setup account integration on WSL|https://github.com/chetabahana/chetabahana.github.io/pull/67]]
 * [[Setup neural branches on flowchart diagram|https://github.com/chetabahana/chetabahana.github.io/pull/66]]

@@ -442,13 +442,15 @@ Sekarang kita akan bahas korelasi antara tensor pada kompiter dengan GitHub yang
 
 Dari jumlah ini kita akan pilih sekitar 100 projek untuk kita alokasikan seperti tensorflow. Dengan demikian tingkat penyortirannya adalah satu per sejuta (1/1000000).
 
-[[<img width=500 src=https://user-images.githubusercontent.com/36441664/128025898-187ba576-795f-4578-af71-ff02a8b682b1.png>|https://www.tensorflow.org/guide/advanced_autodiff]]
+[[https://user-images.githubusercontent.com/36441664/128030733-1b940632-8b07-4ab8-bad0-656fb6e7521f.png]]
 
 Disini kita akan melakukannya dalam dua tingkat sehingga per tingkatnya adalah satu per seribu (1/1000) atau akar kuardrat dari satu per sejuta. Itu sebabnya kita perlu ''[[Emulator 1000|https://github.com/chetabahana/tensorflow/wiki/Tensor-Kit#System]]''.
 
-[[<img src=https://user-images.githubusercontent.com/36441664/128027921-deab0e15-c3c9-4b87-b997-b0c8831f6b68.png>|https://www.tensorflow.org/guide/ragged_tensor]]
+[[<img width=500 src=https://user-images.githubusercontent.com/36441664/128025898-187ba576-795f-4578-af71-ff02a8b682b1.png>|https://www.tensorflow.org/guide/advanced_autodiff]]
 
 Penyortiran di tingkat pertama kita lakukan berdasarkan ''[[Graphics-Media#skema|klasifikasi objek]]'' sedangkan pada tingkat kedua pada masing² projeknya. Jadi yang kita akan sortir itu kriterianya dulu baru objeknya.
+
+[[<img src=https://user-images.githubusercontent.com/36441664/128027921-deab0e15-c3c9-4b87-b997-b0c8831f6b68.png>|https://www.tensorflow.org/guide/ragged_tensor]]
 
 ===Template===
 

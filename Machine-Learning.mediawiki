@@ -2,7 +2,7 @@
 * [[Machine Learning for Beginners|https://github.com/microsoft/ML-For-Beginners?utm_campaign=explore-email&utm_medium=email&utm_source=newsletter&utm_term=monthly]]
 * [[Machine Learning Buat yang Ngerasa Bodo|https://piyut-dyoni.medium.com/machine-learning-buat-yang-ngerasa-bodo-e37bc5b26d9d]]
 
-
+[[<img src=https://upload.wikimedia.org/wikipedia/commons/2/23/Fig-y_Part_of_ML_as_subfield_of_AI_or_AI_as_subfield_of_ML.jpg>|https://en.wikipedia.org/wiki/Artificial_intelligence]]
 
 ===Pola===
 

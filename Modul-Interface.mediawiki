@@ -78,12 +78,12 @@ Tahap yang pertama kali kita harus lakukan tentunya adalah membuat kasusnya lebi
 ===Pattern===
 
 
-[[<img src=https://user-images.githubusercontent.com/36441664/128068816-60c02f23-5238-43f3-9cb3-a407cf313677.png>|https://www.tensorflow.org/guide/keras/save_and_serialize]]
-
 ====Outlook====
 ====Scheme====
 
 ==Realisasi==
+
+[[<img src=https://user-images.githubusercontent.com/36441664/128068816-60c02f23-5238-43f3-9cb3-a407cf313677.png>|https://www.tensorflow.org/guide/keras/save_and_serialize]]
 
 ===Korelasi===
 

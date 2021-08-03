@@ -335,7 +335,11 @@ Untuk itu sangat diperlukan sistem backup. Saya sarankan untuk dapat '''reimage'
 
 [[https://user-images.githubusercontent.com/36441664/127487006-c464cbeb-acbf-4ef4-8e78-2679c5a77b93.png]]
 
+Salah satu caranya adalah dengan memakai software yang dapat membuat image dari setiap komponen. Disini saya gunakan ''Imdisk Toolkit''. Detilnya akan kita bahas terpisah.
+
 [[https://user-images.githubusercontent.com/36441664/127488156-6e83f5ec-9bce-4aa3-b783-21ca9839d818.png]]
+
+Prinsipnya adalah jauh lebih mudah maju dengan kesalahan yang kita buat pada dan situasi kondisi sebelum ada masalah, daripada mencari² solusi untuk bisa kembali ke kondisi tidak ada masalah.
 
 ====Analogi====
 

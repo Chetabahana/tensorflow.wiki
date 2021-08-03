@@ -96,8 +96,6 @@ Tahap yang pertama kali kita harus lakukan tentunya adalah membuat kasusnya lebi
 
 ===Template===
 
-[[<img src=https://user-images.githubusercontent.com/36441664/128071563-019f657e-1949-42ba-bd7b-28ad25d95dc6.png>|https://www.tensorflow.org/guide/keras/save_and_serialize]]
-
 ====Package====
 ====Updating====
 

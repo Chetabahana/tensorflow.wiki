@@ -32,6 +32,8 @@ Dari jumlah problem domain kita bisa lihat bahwa image menduduki tempat teratas,
 
 [[https://user-images.githubusercontent.com/36441664/127891049-1842761e-7dc1-4cdf-a223-87f0b6302e65.png]]
 
+====Basis====
+
 Karakter ini kita sematkan tensornya pada format json pada project dimana image domain akan menempati layar tersendiri (lihat sisi sebelah kanan).
 
 [[https://user-images.githubusercontent.com/36441664/127143053-c13c2a4c-a50f-4d09-9dbc-5dac9b190a5b.png]]
@@ -39,8 +41,6 @@ Karakter ini kita sematkan tensornya pada format json pada project dimana image 
 Dengan demikian simulasinya akan menempatkan text domain di awal (sebelah atas) sedangkan video dan audio pada bagian akhir (sebelah bawah).
 
 Berikutnya kita akan simak lebih detil lagi, tentang apa saja yang jadi problem yang dibahas di tiap interface ini. Juga tentunya kenapa itu menjadi suatu problem dan bagaimana solusinya.
-
-====Basis====
 
 ====Frame====
 Tahap yang pertama kali kita harus lakukan tentunya adalah membuat kasusnya lebih mudah ditelusuri. Disini kita gunakan ''[[The Sequential Model|https://www.tensorflow.org/guide/keras/sequential_model]]''.

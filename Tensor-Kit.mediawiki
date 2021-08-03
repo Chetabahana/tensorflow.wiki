@@ -452,6 +452,8 @@ Dataset ini yang kemudian kemudian kita uji lagi sewaktu booting. Kenapa diuji l
 
 Nah pengumpulan dataset ini yang akan menentukan arah tensor secara keseluruhan. Dimana dia akan sampai pada '''titik epoch''' jika kembali ke ''kondisi penuh'' seperti yang sudah diuraikan di awal.
 
+[[https://user-images.githubusercontent.com/36441664/125876123-5f13051e-d4f0-4af6-b5c5-b49d5551fa28.jpg]]
+
 ====Package====
 
 Konfigurasi ini akan kita jadikan ''[[model|https://machinelearningmastery.com/save-load-keras-deep-learning-models/]]'' yang dapat dioperasikan dengan tensorflow.keras. Model ini bisa menggunakan dua (2) macam format yaitu ''[[format json|https://chetabahana.github.io/feed.json]]'' dan ''[[format yaml|https://chetabahana.github.io/feeds.xml]]''.

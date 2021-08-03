@@ -25,13 +25,13 @@ from kivy.uix.label import Label
 
 kivy.require('1.9.0')
 
-class NueralRandom(App):
+class NeuralRandom(App):
 
     def build(self):
-        return Label(text="NueralRandom")
+        return Label(text="NeuralRandom")
 
-NueralRandom = NueralRandom()
-NueralRandom.run()
+NeuralRandom = NeuralRandom()
+NeuralRandom.run()
 ```
 
 Kemudian langsung dijalankan:
@@ -42,7 +42,7 @@ Jika muncul kotak hitam seperti di atas maka instalasi kivy sudah OK.
 
 ====Basis====
 
-Sesuai nama class: NueralRandom selanjutnya kita buat file baru. Ini harus pakai huruf kecil semua dan dikasih extension: kv. Jadi nama filenya: '''neuralrandom.kv''' kemudian isi kode berikut:
+Sesuai nama class: NeuralRandom selanjutnya kita buat file baru. Ini harus pakai huruf kecil semua dan dikasih extension: kv. Jadi nama filenya: '''neuralrandom.kv''' kemudian isi kode berikut:
 
 ```py
 <MyRoot>:

@@ -59,7 +59,7 @@ Jadi yang dimaksud disini bukan anatominya melainkan aliran algoritma di jaringa
 Aliran algoritma di jaringan syaraf itu saling berhubungan. Ini kemudian dibuat secara matematis kedalam bentuk array multidimensi. Array ini yang dimaksud disini sebagai tensor.
 
 <blockquote>
-'''[[Tensors|https://www.tensorflow.org/guide]]''' are multi-dimensional arrays with a uniform type (called a dtype). You can see all supported dtypes at tf.dtypes.DType.
+'''[[Tensors|https://www.tensorflow.org/guide/tensor]]''' are multi-dimensional arrays with a uniform type (called a dtype). You can see all supported dtypes at tf.dtypes.DType.
 </blockquote>
 
 Dengan demikian '''kit''' disini adalah algoritma atau buah hasil pembelajaran (learning) yang akan kita jadikan jaringan untuk di satukan dalam suatu bentuk model. 

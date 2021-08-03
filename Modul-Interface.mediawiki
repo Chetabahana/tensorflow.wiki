@@ -85,8 +85,6 @@ Tahap yang pertama kali kita harus lakukan tentunya adalah membuat kasusnya lebi
 
 ==Realisasi==
 
-[[<img src=https://user-images.githubusercontent.com/36441664/128069779-405c9096-6b92-47ad-aa33-333206998129.png>|https://www.tensorflow.org/guide/keras/customizing_what_happens_in_fit]]
-
 ===Korelasi===
 
 ====Grounds====

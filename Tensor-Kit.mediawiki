@@ -436,7 +436,7 @@ Dari angka dua (2) floppy dan tiga (3) hardisk ini kita buat matriksnya sehingga
 
 ====Diagram====
 
-Sekarang kita akan bahas korelasi antara tensor pada kompiter dengan GitHub yang sampai saat ini sudah menampung lebih dari 100 juta projek dari sekitar 50 juta akun pengguna (th 2021).
+Sekarang kita akan bahas korelasi antara tensor pada komputer dengan GitHub yang sampai saat ini sudah menampung lebih dari 100 juta projek dari sekitar 50 juta akun pengguna (th 2021).
 
 [[<img width=400 src=https://user-images.githubusercontent.com/36441664/88867844-d1517700-d238-11ea-8cc0-68b0480c500c.jpg>|https://en.m.wikipedia.org/wiki/GitHub]]
 

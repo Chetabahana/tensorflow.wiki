@@ -170,9 +170,9 @@ Begitu selesai kita tutup dulu WSL nya.<br>Kemudian kita open lagi untuk periksa
 
 [[https://user-images.githubusercontent.com/36441664/127812953-15fba23e-a0cb-41b4-9ee6-aee125e1870a.png]]
 
-Setelah itu kita jalankan proses kompile python ke '''apk''' sesuai petunjuk di Youtube:
+Setelah itu kita jalankan proses kompile python ke '''apk''' sesuai petunjuk di Youtube pada bagian ini:
 
-[[https://user-images.githubusercontent.com/36441664/127784713-76ab1d8a-b423-4112-a0b4-974fa62daed6.png]]
+[[<img src=https://user-images.githubusercontent.com/36441664/127784713-76ab1d8a-b423-4112-a0b4-974fa62daed6.png>|https://www.youtube.com/watch?v=6gNpSuE01qE&t=20m19s]]
 
 Berikut saya uraikan detilnya.
 .

@@ -165,6 +165,8 @@ __TOC__
 
 * [[Run Docker container from removable media|https://stackoverflow.com/questions/52082150/run-docker-container-from-removable-media]]
 
+[[https://user-images.githubusercontent.com/36441664/125876123-5f13051e-d4f0-4af6-b5c5-b49d5551fa28.jpg]]
+
 ====Grounds====
 
 ====Diagram====

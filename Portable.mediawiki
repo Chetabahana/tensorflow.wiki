@@ -38,7 +38,7 @@ Kemudian langsung dijalankan:
 
 [[https://user-images.githubusercontent.com/36441664/127777348-1ef5601c-3beb-4bc1-8e24-ae0d00f3e578.png]]
 
-Jika muncul kotak hitam seperti di gambar maka kita bisa lanjut.
+Jika muncul kotak hitam seperti di atas maka instalasi kivy sudah OK.
 
 ====Basis====
 

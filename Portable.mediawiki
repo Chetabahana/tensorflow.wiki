@@ -82,6 +82,8 @@ Untuk lebih jelasnya bisa disimak di Youtube pada bagian ini (klik gambarnya):
 
 [[<img src=https://user-images.githubusercontent.com/36441664/127782375-48ca4373-15dd-4cc9-bc6b-69679b7a893c.png>|https://www.youtube.com/watch?v=6gNpSuE01qE&t=21m50s]]
 
+Berikut saya uraikan cara jalankan filenya.
+
 ====Frame====
 
 Untuk menjalankannya kita ubah kode di file main.py seperti ini:

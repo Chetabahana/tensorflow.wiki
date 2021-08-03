@@ -77,7 +77,7 @@ Untuk lebih jelasnya bisa disimak di Youtube pada bagian ini (klik gambarnya):
 
 ====Frame====
 
-Untuk menjalankannya kita ubah kode main.py seperti ini:
+Untuk menjalankannya kita ubah kode di file main.py seperti ini:
 
 ```py
 import kivy

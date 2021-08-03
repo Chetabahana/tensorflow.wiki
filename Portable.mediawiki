@@ -10,6 +10,8 @@ $ conda.bat activate tf250
 $ exit
 ```
 
+Untuk lebih jelasnya bisa disimak di Youtube pada bagian ini (klik gambarnya)::
+
 [[<img src=https://user-images.githubusercontent.com/36441664/127776197-6bb2c352-85f4-4047-a46e-f6a4b8ae7719.png>|https://www.youtube.com/watch?v=6gNpSuE01qE&t=4m19s]]
 
 Berikutnya kita akan coba jalankan modul kivy ini.

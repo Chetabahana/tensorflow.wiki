@@ -582,8 +582,6 @@ Dengan demikian si folder '''.buildozer''' akan menetap duduk manis di Linux. Ga
 
 Nah compile nya sendiri memang lama. Mister yang di Youtube dia bilang sekitar ½ jam, kalau di komputer saya itu kira sejam. Hasil akhirnya akan ada file '''apk''' di folder '''$HOME/bin'''.
 
-[[https://user-images.githubusercontent.com/36441664/127834419-80c25c33-e91b-4607-b8f1-6f4be8ff7850.png]]
-
 Karena folder ini ada di Linux maka kita copy ke '''myapp''' (pilih salah satu): 
 
 ```sh
@@ -591,11 +589,15 @@ cp ~/bin/myapp-0.1-armeabi-v7a-debug.apk ~/myapp/myapp-0.1-armeabi-v7a-debug.apk
 cp $HOME/bin/myapp-0.1-armeabi-v7a-debug.apk $HOME/myapp/myapp-0.1-armeabi-v7a-debug.apk
 ```
 
-Jadi otomatis akan muncul di folder projek di Windows. Nah file apk ini yang kita kirim ke smartphone.
+Jadi otomatis file apk ini akan muncul di folder projek kita di Windows. 
+
+[[https://user-images.githubusercontent.com/36441664/127834419-80c25c33-e91b-4607-b8f1-6f4be8ff7850.png]]
+
+Nah file apk ini yang kita kirim ke smartphone. Kirimnya bebas bisa pakai kabel data, atau card reader. 
 
 [[https://user-images.githubusercontent.com/36441664/127834409-9b2eee4d-d7ea-4a90-9cca-5120a383053a.png]]
 
-Kirimnya bebas bisa pakai kabel data, atau card reader. Kalu saya kirim ke smartphone nya pakai Bluetooth karena selalu standby di komputer jadi gak repok colok².
+Kalu saya kirim nya pakai Bluetooth karena selalu standby di komputer jadi gak repok colok².
 
 ====Outline====
 

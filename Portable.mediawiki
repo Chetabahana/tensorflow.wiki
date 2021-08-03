@@ -65,10 +65,13 @@ Sesuai nama class: NeuralRandom selanjutnya kita buat file pakai huruf kecil sem
             on_press: root.generate_number()
 ```
 
+Disini kita pilih warna, kode warnanya bisa ambil di Internet:
+
+[[<img src=https://user-images.githubusercontent.com/36441664/127780472-5d5aeb16-58e2-4e3e-bb62-f4b2b8cfe4ce.png>|https://www.youtube.com/watch?v=6gNpSuE01qE&t=7m44s]]
+
 Untuk lebih jelasnya bisa disimak di Youtube pada bagian ini:
 
 [[<img src=https://user-images.githubusercontent.com/36441664/127782375-48ca4373-15dd-4cc9-bc6b-69679b7a893c.png>|https://www.youtube.com/watch?v=6gNpSuE01qE&t=21m50s]]
-[[<img src=https://user-images.githubusercontent.com/36441664/127780472-5d5aeb16-58e2-4e3e-bb62-f4b2b8cfe4ce.png>|https://www.youtube.com/watch?v=6gNpSuE01qE&t=7m44s]]
 
 ====Frame====
 

@@ -380,7 +380,7 @@ Dari jumlah ini kita akan pilih sekitar 100 projek untuk kita alokasikan seperti
 
 Disini kita akan melakukannya dalam dua tingkat sehingga per tingkatnya adalah satu per seribu (1/1000) atau akar kuardrat dari satu per sejuta. Itu sebabnya kita perlu ''[[Emulator 1000|https://github.com/chetabahana/tensorflow/wiki/Tensor-Kit#System]]''.
 
-[[https://user-images.githubusercontent.com/36441664/128027921-deab0e15-c3c9-4b87-b997-b0c8831f6b68.png]]
+[[<img src=https://user-images.githubusercontent.com/36441664/128027921-deab0e15-c3c9-4b87-b997-b0c8831f6b68.png>|https://www.tensorflow.org/guide/ragged_tensor]]
 
 Penyortiran di tingkat pertama kita lakukan berdasarkan ''[[Graphics-Media#skema|klasifikasi objek]]'' sedangkan pada tingkat kedua pada masing² projeknya. Jadi yang kita akan sortir itu kriterianya dulu baru objeknya.
 

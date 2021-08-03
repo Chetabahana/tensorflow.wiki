@@ -482,13 +482,15 @@ Saat booting profile di Drive B: ini kita uji lagi secara menyeluruh via dataset
 
 [[https://user-images.githubusercontent.com/36441664/128033043-7bfc9d38-3a46-4124-bf1c-30a53c6bf086.png]]
 
+Proses penyebaran ini akan merupakan proses yang paling rumit. Karena kita harus lakukan otomatisasi akses dari installer ke komputer pada posisi yang tepat saat komputernya booting.
+
 ====Updating====
 
-Drive A: ini hanya memuat satu (1) floppy. Sedangkan Drive B: digunakan ''[[Emulator]]'' sehingga bisa auto select ke salah satu profile dari '''seribu (1000)''' floppy berdasarkan output tensorflow.
+Drive A: hanya memuat satu (1) floppy. Sedangkan Drive B: digunakan ''[[Emulator]]'' sehingga bisa auto boot ke salah satu dari '''seribu (1000)''' floppy berdasarkan output tensorflow.
 
 [[Developed Intelligence|<img src=https://user-images.githubusercontent.com/36441664/123187010-84ffcd00-d4c3-11eb-8aad-6c40553b752b.png>]]
 
-Dengan demikian kita akan bisa ukur dan dapatkan dataset nya. MS-DOS yang masuk ke floppy disket bukan file aslinya melainkan versi yang sudah di ''keras-kan''. 
+Dengan demikian kita akan bisa ukur dan dapatkan dataset nya. MS-DOS yang masuk ke floppy juga bukan file aslinya melainkan versi yang sudah di ''keras-kan''. 
 
 [[https://user-images.githubusercontent.com/36441664/127490700-d70dced0-a240-4778-abce-e300d5b455e8.png]]
 

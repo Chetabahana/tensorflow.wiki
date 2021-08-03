@@ -45,11 +45,12 @@ Dengan demikian simulasinya akan menempatkan text domain di awal (sebelah atas) 
 Berikutnya kita akan simak lebih detil lagi, tentang apa saja yang jadi problem yang dibahas di tiap interface ini. Juga tentunya kenapa itu menjadi suatu problem dan bagaimana solusinya.
 
 ====Frame====
+===Form===
+
 Tahap yang pertama kali kita harus lakukan tentunya adalah membuat kasusnya lebih mudah ditelusuri. Disini kita gunakan ''[[The Sequential Model|https://www.tensorflow.org/guide/keras/sequential_model]]''.
 
 [[<img src=https://user-images.githubusercontent.com/36441664/128063005-9f9e5e1c-4aa7-4e8a-a972-d73a0b56920c.png>|https://www.tensorflow.org/guide/keras/sequential_model]]
 
-===Form===
 ====Shape====
 ====Profile====
 ===Node===

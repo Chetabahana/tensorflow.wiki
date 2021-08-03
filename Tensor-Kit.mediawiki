@@ -466,8 +466,6 @@ Jika profil projeknya lebih rumit maka kita bisa kompres lagi sehingga bisa muat
 
 Projek serumit apapun menurut saya bisa dipahami dalam satu semester. Jika tidak bisa maka ada dua kemungkinan. Entah projeknya yang ngaco atau otak kita yang gak nyampe.
 
-[[https://user-images.githubusercontent.com/36441664/128033043-7bfc9d38-3a46-4124-bf1c-30a53c6bf086.png]]
-
 Nah untuk program seperti ini kita sih simpel, skip saja.
 
 ====Package====
@@ -481,6 +479,8 @@ Formasi ini akan dilanjut dengan formasi komponen lain seperti CD, DVD dan tak k
 [[https://user-images.githubusercontent.com/36441664/127143053-c13c2a4c-a50f-4d09-9dbc-5dac9b190a5b.png]]
 
 Saat booting profile di Drive B: ini kita uji lagi secara menyeluruh via dataset yang kita simpan di Drive A: Jika cocok maka kita sebar lagi mulai dari tiga (3) drive seperti yang dijelaskan di atas.
+
+[[https://user-images.githubusercontent.com/36441664/128033043-7bfc9d38-3a46-4124-bf1c-30a53c6bf086.png]]
 
 ====Updating====
 

@@ -452,6 +452,10 @@ Penyortiran di tingkat pertama kita lakukan berdasarkan ''[[Graphics-Media#skema
 
 [[<img src=https://user-images.githubusercontent.com/36441664/128027921-deab0e15-c3c9-4b87-b997-b0c8831f6b68.png>|https://www.tensorflow.org/guide/ragged_tensor]]
 
+Projek serumit apapun menurut saya bisa dipahami kira satu semester. Jika tidak bisa maka ada dua kemungkinan. Entah projeknya yang ngaco atau otak kita yang gak nyampe.
+
+Nah untuk program seperti ini kita sih simpel, skip saja.
+
 ===Template===
 
 Projek² di GitHub tentu berlainan jenis dan rupanya. Disini sekali lagi kita akan ''keras-kan'' sehingga apapun bentuknya maka karakter dari tensornya itu muat dalam satu floppy 1.44MB.
@@ -463,10 +467,6 @@ Berdasarkan karakter dalam floppy ini maka kita bisa lakukan penyortiran. Gambar
 Kalau novel itu umumnya sekitar 200 halaman maka 500 halaman itu akan seperti buku panduan mata kuliah di kampus² atau seperti kitab² agama.
 
 Jika profil projeknya lebih rumit maka kita bisa kompres lagi sehingga bisa muat 100.000 baris, jadi jika semua dicetak akan ada 10 buku mata kuliah, muat untuk satu semester.
-
-Projek serumit apapun menurut saya bisa dipahami dalam satu semester. Jika tidak bisa maka ada dua kemungkinan. Entah projeknya yang ngaco atau otak kita yang gak nyampe.
-
-Nah untuk program seperti ini kita sih simpel, skip saja.
 
 ====Package====
 

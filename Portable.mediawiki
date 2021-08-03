@@ -1,8 +1,13 @@
+Pada sesi ini kita akan bahas sistem '''portable'''.
+
+__TOC__
+
 ==Skema==
 
 * [[Android App Development in Python wih Kivy - Youtube|https://youtu.be/6gNpSuE01qE]]
 
-Untuk membuat program Android ini kita akan gunakan modul '''kivy''':
+Kita awali dengan sistem operasi dari '''Android'''.<br>
+Untuk membuat program Android ini kita akan gunakan modul '''kivy''':<br><br>
 
 ```dos
 $ conda info --envs

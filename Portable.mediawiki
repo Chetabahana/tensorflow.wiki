@@ -21,11 +21,11 @@ Sebagai tes awal kita masukkan kode di file dengan nama '''main.py'''. Untuk leb
 
 [[<img src=https://user-images.githubusercontent.com/36441664/127776197-6bb2c352-85f4-4047-a46e-f6a4b8ae7719.png>|https://www.youtube.com/watch?v=6gNpSuE01qE&t=4m19s]]
 
-Berikutnya kita akan coba jalankan modul kivy ini.
+Berikutnya kita akan coba jalankan <code>modul kivy</code> ini.
 
 ===Pola===
 
-Di bawah ini saya tulis kodenya jadi Anda bisa copas:
+Di bawah ini saya tulis kodenya jadi Anda bisa tinggal copas:
 
 ```py
 import kivy
@@ -51,7 +51,7 @@ Jika muncul kotak hitam seperti di atas maka instalasi kivy sudah OK.
 
 ====Basis====
 
-Sesuai nama class: NeuralRandom selanjutnya kita buat file pakai huruf kecil semua dan dikasih extension: kv. Jadi nama filenya: '''neuralrandom.kv''' kemudian isi kode berikut:
+Sesuai nama <code>class: NeuralRandom</code> selanjutnya kita buat file pakai huruf kecil semua dan dikasih extension: <code>.kv</code>. Jadi nama filenya: '''neuralrandom.kv''' kemudian isi kode berikut:
 
 ```py
 <MyRoot>:
@@ -86,7 +86,7 @@ Berikut saya uraikan cara jalankan filenya.
 
 ====Frame====
 
-Untuk menjalankannya kita ubah kode di file main.py seperti ini:
+Untuk menjalankannya kita ubah kode di file <code>main.py</code> seperti ini:
 
 ```py
 import kivy
@@ -559,11 +559,11 @@ Setelah itu kita buat symbolik link seperti yang saya uraikan di atas.
 
 [[https://user-images.githubusercontent.com/36441664/127821267-4ae56c56-4b4b-4494-afb8-835dbdbd8035.png]]
 
-Nah disini artinya '''buildozer init''' akan tempatkan file '''buildozer.spec''' di '''$HOME''' bukan di folder projeknya.
+Nah disini artinya '''buildozer init''' akan tempatkan file <code>buildozer.spec</code> di directory kita di Linux: '''$HOME''' bukan di folder projeknya yang di Windows.
 
 [[https://user-images.githubusercontent.com/36441664/127832090-f4574f46-803f-4d76-817b-b59f181606a6.png]]
 
-Karena file buildozer.spec nya ada di Linux maka disini saya pakai editor bawaan Linux yang disebut '''nano''', perintahnya gunakan kode berikut (pilih salah satu):
+Karena file <code>buildozer.spec</code> sekarang ada di Linux maka disini saya pakai editor bawaan Linux yang disebut '''nano''', perintahnya gunakan kode berikut (pilih salah satu):
 
 ```sh
 nano ~/buildozer.spec
@@ -578,11 +578,11 @@ Setelah selesai diedit kita tekan '''Control X''' lalu pilih yes untuk disimpan.
 
 ====Theory====
 
-Dengan demikian si folder '''.buildozer''' akan menetap duduk manis di Linux. Gak jalan² linglung kesana kemari. Yang jalan² ke Windows hanya setelan kita saja di '''builder.spec'''.
+Dengan demikian si folder <code>.buildozer</code> akan menetap duduk manis di Linux. Gak jalan² linglung kesana kemari. Yang jalan² ke Windows hanya setelan kita saja di <code>buildozer.spec</code>.
 
 [[https://user-images.githubusercontent.com/36441664/127833584-33d6db02-0e12-4357-aed4-9d252a67f823.png]]
 
-Nah compile nya sendiri memang lama. ''Mister'' yang di Youtube dia bilang sekitar ½ jam, kalau di komputer saya itu kira sejam. Hasil akhirnya akan ada file '''apk''' di folder '''$HOME/bin'''.
+Nah compile nya sendiri memang lama. ''Mister'' yang di Youtube dia bilang sekitar ½ jam, kalau di komputer saya itu kira sejam. Hasil akhirnya akan ada </code>file apk</code> di folder '''$HOME/bin'''.
 
 Karena folder ini ada di Linux maka kita copy ke '''myapp''' (pilih salah satu): 
 
@@ -591,11 +591,11 @@ cp ~/bin/myapp-0.1-armeabi-v7a-debug.apk ~/myapp/myapp-0.1-armeabi-v7a-debug.apk
 cp $HOME/bin/myapp-0.1-armeabi-v7a-debug.apk $HOME/myapp/myapp-0.1-armeabi-v7a-debug.apk
 ```
 
-Jadi otomatis file apk ini akan muncul di folder projek kita di Windows. 
+Jadi otomatis <code>file apk</code> ini akan muncul di folder projek kita di Windows. 
 
 [[https://user-images.githubusercontent.com/36441664/127834419-80c25c33-e91b-4607-b8f1-6f4be8ff7850.png]]
 
-Nah file apk ini yang kita kirim ke smartphone.<br>
+Nah <code>file apk</code> ini yang kita kirim ke smartphone.<br>
 Kirimnya sih bebas bisa pakai kabel data, atau card reader. 
 
 [[https://user-images.githubusercontent.com/36441664/127834409-9b2eee4d-d7ea-4a90-9cca-5120a383053a.png]]

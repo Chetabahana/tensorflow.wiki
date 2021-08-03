@@ -466,6 +466,8 @@ Jika profil projeknya lebih rumit maka kita bisa kompres lagi sehingga bisa muat
 
 Projek serumit apapun menurut saya bisa dipahami dalam satu semester. Jika tidak bisa maka ada dua kemungkinan. Entah projeknya yang ngaco atau otak kita yang gak nyampe.
 
+[[https://user-images.githubusercontent.com/36441664/128033043-7bfc9d38-3a46-4124-bf1c-30a53c6bf086.png]]
+
 Nah untuk program seperti ini kita sih simpel, skip saja.
 
 ====Package====

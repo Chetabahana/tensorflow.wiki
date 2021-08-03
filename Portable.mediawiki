@@ -546,16 +546,18 @@ warn_on_root = 1
 #buildozer --profile demo android debug
 ```
 
-Jadi jika Anda temu masalah yang sama maka hapus dulu semua folder yang namanya '''.buildozer''' baik itu di folder project maupun di Linux nya. Perintah haposnya di Linux bisa gunakan kode berikut (pilih salah satu): 
+Jadi jika Anda temu masalah yang sama maka hapus dulu semua folder yang namanya '''.buildozer''' baik itu di folder project maupun di Linux nya. Perintah hapusnya di Linux bisa gunakan kode berikut (pilih salah satu): 
 
 ```sh
-rm -rf ~/.buildozer #atau
+rm -rf ~/.buildozer
 rm -rf $HOME/.buildozer
 ```
 
+Setelah itu kita buat symbolik link seperti yang saya uraikan di atas. 
+
 [[https://user-images.githubusercontent.com/36441664/127821267-4ae56c56-4b4b-4494-afb8-835dbdbd8035.png]]
 
-Setelah itu kita buat symbolik link seperti yang saya uraikan di atas. Nah disini artinya '''buildozer init''' akan tempatkan file '''builder.spec''' di '''$HOME''' bukan di folder projeknya.
+Nah disini artinya '''buildozer init''' akan tempatkan file '''builder.spec''' di '''$HOME''' bukan di folder projeknya.
 
 [[https://user-images.githubusercontent.com/36441664/127832090-f4574f46-803f-4d76-817b-b59f181606a6.png]]
 

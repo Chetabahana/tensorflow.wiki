@@ -94,6 +94,9 @@ Tahap yang pertama kali kita harus lakukan tentunya adalah membuat kasusnya lebi
 ====Package====
 ====Updating====
 ===Delivery===
+
+[[<img src=https://user-images.githubusercontent.com/36441664/128070227-89e48e96-8d7b-4a83-a587-484ef159d2c3.png>|https://www.tensorflow.org/guide/keras/writing_a_training_loop_from_scratch]]
+
 ====Branching====
 
 ====Manuscript====

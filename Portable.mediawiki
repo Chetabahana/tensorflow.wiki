@@ -640,4 +640,5 @@ Nah setelah beres kita tos dulu sama mister yang di Youtube.<br>Jangan lupa subs
 ====Manuscript====
 ==''Referensi''==
 
+* [[Setup account integration on WSL|https://github.com/chetabahana/chetabahana.github.io/pull/67]]
 * [[Setup neural branches on flowchart diagram|https://github.com/chetabahana/chetabahana.github.io/pull/66]]

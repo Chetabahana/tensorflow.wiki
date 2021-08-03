@@ -22,6 +22,8 @@ __TOC__
 
 ====Basis====
 
+* [[How is Docker different from a virtual machine?|https://stackoverflow.com/questions/16047306/how-is-docker-different-from-a-virtual-machine]]
+
 [[https://user-images.githubusercontent.com/36441664/121763194-39186400-cb64-11eb-8058-a3ea6be9ae36.png]]
 [[https://user-images.githubusercontent.com/36441664/121763191-361d7380-cb64-11eb-88a8-70f31bc0fc57.png]]
 [[https://user-images.githubusercontent.com/36441664/121763193-37e73700-cb64-11eb-8de9-ffa6947ec62f.png]]

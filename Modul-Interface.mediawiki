@@ -61,41 +61,49 @@ Tahap yang pertama kali kita harus lakukan tentunya adalah membuat kasusnya lebi
 ====Outline====
 
 ==Konsep==
-===Logics===
 
 [[<img src=https://user-images.githubusercontent.com/36441664/128067610-bfc5adb7-7bf3-4517-944c-ac5ce12dd986.png>|https://www.tensorflow.org/guide/keras/train_and_evaluate]]
+
+===Logics===
+
+[[<img src=https://user-images.githubusercontent.com/36441664/128068217-8ba85ba8-730a-4ba2-b1a8-0acc8862cf40.png>|https://www.tensorflow.org/guide/keras/custom_layers_and_models]]
 
 ====Umum====
 ====Khusus====
 ===System===
 
-[[<img src=https://user-images.githubusercontent.com/36441664/128068217-8ba85ba8-730a-4ba2-b1a8-0acc8862cf40.png>|https://www.tensorflow.org/guide/keras/custom_layers_and_models]]
+[[<img src=https://user-images.githubusercontent.com/36441664/128068816-60c02f23-5238-43f3-9cb3-a407cf313677.png>|https://www.tensorflow.org/guide/keras/save_and_serialize]]
 
 ====Filosofi====
 ====Analogi====
 ===Pattern===
 
-[[<img src=https://user-images.githubusercontent.com/36441664/128068816-60c02f23-5238-43f3-9cb3-a407cf313677.png>|https://www.tensorflow.org/guide/keras/save_and_serialize]]
+[[<img src=https://user-images.githubusercontent.com/36441664/128069271-7bc6cdc8-a5f1-4df6-800f-9c007d2b0128.png>|https://www.tensorflow.org/guide/keras/preprocessing_layers]]
 
 ====Outlook====
 ====Scheme====
 
 ==Realisasi==
-===Korelasi===
-
-[[<img src=https://user-images.githubusercontent.com/36441664/128069271-7bc6cdc8-a5f1-4df6-800f-9c007d2b0128.png>|https://www.tensorflow.org/guide/keras/preprocessing_layers]]
-
-====Grounds====
-====Diagram====
-===Template===
 
 [[<img src=https://user-images.githubusercontent.com/36441664/128069779-405c9096-6b92-47ad-aa33-333206998129.png>|https://www.tensorflow.org/guide/keras/customizing_what_happens_in_fit]]
 
-====Package====
-====Updating====
-===Delivery===
+===Korelasi===
 
 [[<img src=https://user-images.githubusercontent.com/36441664/128070227-89e48e96-8d7b-4a83-a587-484ef159d2c3.png>|https://www.tensorflow.org/guide/keras/writing_a_training_loop_from_scratch]]
+
+====Grounds====
+====Diagram====
+
+===Template===
+
+[[<img src=https://user-images.githubusercontent.com/36441664/128071563-019f657e-1949-42ba-bd7b-28ad25d95dc6.png>|https://www.tensorflow.org/guide/keras/save_and_serialize]]
+
+====Package====
+====Updating====
+
+===Delivery===
+
+[[<img src=https://user-images.githubusercontent.com/36441664/128071924-9f004563-21e6-43d2-be7a-26cf975ca90e.png>|https://www.tensorflow.org/guide/keras/masking_and_padding]]
 
 ====Branching====
 

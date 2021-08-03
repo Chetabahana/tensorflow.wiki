@@ -69,7 +69,7 @@ Disini kita pilih warna, kode warnanya bisa ambil di Internet:
 
 [[<img src=https://user-images.githubusercontent.com/36441664/127780472-5d5aeb16-58e2-4e3e-bb62-f4b2b8cfe4ce.png>|https://www.youtube.com/watch?v=6gNpSuE01qE&t=7m44s]]
 
-Untuk lebih jelasnya bisa disimak di Youtube pada bagian ini:
+Untuk lebih jelasnya bisa disimak di Youtube pada bagian ini (klik gambarnya):
 
 [[<img src=https://user-images.githubusercontent.com/36441664/127782375-48ca4373-15dd-4cc9-bc6b-69679b7a893c.png>|https://www.youtube.com/watch?v=6gNpSuE01qE&t=21m50s]]
 
@@ -103,7 +103,7 @@ NeuralRandom = NeuralRandom()
 NeuralRandom.run()
 ```
 
-Untuk lebih jelasnya bisa disimak di Youtube pada bagian ini:
+Untuk lebih jelasnya bisa disimak di Youtube pada bagian ini (klik gambarnya)::
 
 [[<img src=https://user-images.githubusercontent.com/36441664/127782376-da98654f-1634-4aa5-bdfb-95af24e0ec61.png>|https://www.youtube.com/watch?v=6gNpSuE01qE&t=21m10s]]
 [[<img src=https://user-images.githubusercontent.com/36441664/127784327-bc596c8e-e10d-4514-9414-7c4e8333b970.png>|https://www.youtube.com/watch?v=6gNpSuE01qE&t=14m52s]]

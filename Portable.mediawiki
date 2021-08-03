@@ -12,7 +12,11 @@ $ exit
 
 [[<img src=https://user-images.githubusercontent.com/36441664/127776197-6bb2c352-85f4-4047-a46e-f6a4b8ae7719.png>|https://www.youtube.com/watch?v=6gNpSuE01qE&t=4m19s]]
 
+Berikutnya kita akan coba jalankan modul kivy ini.
+
 ===Pola===
+
+Untuk tes awal kita masukkan kode berikut di file dengan nama '''main.py''':
 
 ```py
 import kivy
@@ -30,7 +34,11 @@ NueralRandom = NueralRandom()
 NueralRandom.run()
 ```
 
+Kemudian langsung dijalankan:
+
 [[https://user-images.githubusercontent.com/36441664/127777348-1ef5601c-3beb-4bc1-8e24-ae0d00f3e578.png]]
+
+Jika muncul kotak hitam seperti di gambar maka kita bisa lanjut.
 
 ====Basis====
 
@@ -57,10 +65,14 @@ Sesuai nama class: NueralRandom selanjutnya kita buat file baru. Namanya harus p
             on_press: root.generate_number()
 ```
 
+Untuk lebih jelasnya bisa disimak di Youtube pada bagian ini:
+
 [[<img src=https://user-images.githubusercontent.com/36441664/127782375-48ca4373-15dd-4cc9-bc6b-69679b7a893c.png>|https://www.youtube.com/watch?v=6gNpSuE01qE&t=21m50s]]
 [[<img src=https://user-images.githubusercontent.com/36441664/127780472-5d5aeb16-58e2-4e3e-bb62-f4b2b8cfe4ce.png>|https://www.youtube.com/watch?v=6gNpSuE01qE&t=7m44s]]
 
 ====Frame====
+
+Untuk menjalankannya kita ubah kode main.py seperti ini:
 
 ```py
 import kivy
@@ -87,6 +99,8 @@ class NeuralRandom(App):
 NeuralRandom = NeuralRandom()
 NeuralRandom.run()
 ```
+
+Untuk lebih jelasnya bisa disimak di Youtube pada bagian ini:
 
 [[<img src=https://user-images.githubusercontent.com/36441664/127782376-da98654f-1634-4aa5-bdfb-95af24e0ec61.png>|https://www.youtube.com/watch?v=6gNpSuE01qE&t=21m10s]]
 [[<img src=https://user-images.githubusercontent.com/36441664/127784327-bc596c8e-e10d-4514-9414-7c4e8333b970.png>|https://www.youtube.com/watch?v=6gNpSuE01qE&t=14m52s]]

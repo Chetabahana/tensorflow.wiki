@@ -78,12 +78,12 @@ Tahap yang pertama kali kita harus lakukan tentunya adalah membuat kasusnya lebi
 ====Analogi====
 ===Pattern===
 
-[[<img src=https://user-images.githubusercontent.com/36441664/128069271-7bc6cdc8-a5f1-4df6-800f-9c007d2b0128.png>|https://www.tensorflow.org/guide/keras/preprocessing_layers]]
-
 ====Outlook====
 ====Scheme====
 
 ==Realisasi==
+
+[[<img src=https://user-images.githubusercontent.com/36441664/128069271-7bc6cdc8-a5f1-4df6-800f-9c007d2b0128.png>|https://www.tensorflow.org/guide/keras/preprocessing_layers]]
 
 ===Korelasi===
 

@@ -94,6 +94,8 @@ Dengan program ini kita dapat pelajari ''[[Modul Interface|registry]]'' dari Win
 
 Dengan demikian pada gilirannya akun kita di Windows adalah juga akun di GitHub. Dari keduanya kita dapat ''keras-kan'' model yang kita bangun di komputer ke [[Dunia Internet|https://github.com/chetabahana/chetabahana.github.io/wiki/Dunia-Internet]] via tensorflow.
 
+[[<img src=https://user-images.githubusercontent.com/36441664/128073717-c04aab3b-07ab-4a29-bab4-16a18bf931b0.png>|https://www.tensorflow.org/guide/keras/training_keras_models_on_cloud]]
+
 [[Developed-Intelligence#system|<img src=https://user-images.githubusercontent.com/36441664/123424569-377e7f80-d5eb-11eb-9c85-1f5d72f14eed.png>]]
 
 Model inilah yang saya maksud dengan '''Tensor-Kit'''. Jadi simpelnya kata Tensor-Kit ini kita anggap saja adalah merupakan singkatan dari kalimat: ''Tensorflow please keras it..''.😅

@@ -1,4 +1,4 @@
-Pada sesi ini kita akan bahas sistem '''portable'''.
+Pada sesi ini kita akan bahas sistem '''portable''' yaitu sistem yang sifatnya bisa dijalankan secara mobile atau terpisah sehinga tidak bergantung ke suatu sistem operasi utama.
 
 __TOC__
 

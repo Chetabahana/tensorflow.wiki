@@ -561,11 +561,18 @@ Nah disini artinya '''buildozer init''' akan tempatkan file '''builder.spec''' d
 
 [[https://user-images.githubusercontent.com/36441664/127832090-f4574f46-803f-4d76-817b-b59f181606a6.png]]
 
-Karena file buildozer.spec nya ada di Linux maka disini saya pakai editor bawaan Linux yang disebut nano, jadi perintahnya itu: '''nano buildozer.spec'''.
+Karena file buildozer.spec nya ada di Linux maka disini saya pakai editor bawaan Linux yang disebut nano, perintahnya gunakan kode berikut (pilih salah satu):
+
+```sh
+nano ~/buildozer.spec
+nano $HOME/buildozer.spec
+```
+
+Ketika sudah masuk ke nano kita edit ''' source.dir = .''' jadi ''' source.dir = myapp''': 
 
 [[https://user-images.githubusercontent.com/36441664/127832101-b3849f5a-73ce-48f2-878f-743bbf6d98bb.png]]
 
-Ketika sudah masuk ke nano kita edit source.dir nya ubah valuenya dari '''.''' jadi '''myapp'''. Setelah selesai diedit kita tekan '''Control X''' lalu pilih yes untuk disimpan.
+Setelah selesai diedit kita tekan '''Control X''' lalu pilih yes untuk disimpan.
 
 ====Theory====
 

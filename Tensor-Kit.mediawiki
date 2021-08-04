@@ -128,8 +128,6 @@ Untuk kedua macam akun di GitHub kita dibatasi pin maksimum '''6 (enam)''' proje
 
 * [[How to Save and Load Your Keras Deep Learning Model|https://machinelearningmastery.com/save-load-keras-deep-learning-models/]]
 
-Dalam uraian² Anda akan lihat beda² isinya karena disesuaikan dengan topik yang sedang dibahas.
-
 Namun jumlah total atau lengkapnya akan mengambil filosopi banyaknya bulan dalam satu tahun. Dimana mau sistem barat, timur, arab, cina, jawa, sunda dll semua sama yaitu '''duabelas (12)'''.
 
 <br>[[https://user-images.githubusercontent.com/36441664/126632746-73c3bd1a-375a-4725-8688-373be48a88a0.png]]
@@ -231,6 +229,8 @@ Prinsipnya struktur akun di Windows ini kita dekati dengan struktur akun di GitH
 Dengan sistem Jekyll ini maka setiap ''[[file csv|https://en.wikipedia.org/wiki/Comma-separated_values]]'' yang kita masukan kedalam folder data akan secara otomatis dikonversikan kedalam json dan kemudian dapat diakses via ''[[GitHub API|https://github.com/chetabahana/chetabahana.github.io/wiki/GitHub-API]]''.
 
 [[<img src=https://user-images.githubusercontent.com/36441664/122887398-0ee85280-d36b-11eb-9044-fc660ad90fdb.png>|https://www.minitool.com/news/fix-windows-10-quick-access-not-working.html]]
+
+Dalam uraian² Anda akan lihat beda² isinya karena disesuaikan dengan topik yang sedang dibahas.
 
 ====Profile====
 

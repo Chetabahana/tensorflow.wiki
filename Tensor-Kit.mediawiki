@@ -66,6 +66,10 @@ Dengan demikian '''kit''' disini adalah algoritma atau buah hasil pembelajaran (
 
 [[<img src=https://upload.wikimedia.org/wikipedia/commons/5/58/Two-layer_feedforward_artificial_neural_network.png>|https://en.wikipedia.org/wiki/Artificial_neural_network]]
 
+Dalam selang waktu beberpa tahun terakhir ini Google mengembangkan TPU untuk mengakselerasi perhitungan terhadap tensor di lingkungan internalnya.
+
+[[<img width=100% src=https://user-images.githubusercontent.com/36441664/128121288-6afce7f6-3eb1-47b5-99bd-f9f02f6caa3a.jpg>|https://en.m.wikipedia.org/wiki/Tensor_Processing_Unit]]
+
 Hal ini dimungkinkan karena Tensorflow mengadopsi sistem ''[[Keras|https://www.tensorflow.org/guide/keras/save_and_serialize]]'' sebagai sistem operasi utama jadi dia itu seperti halnya drive '''C:\''' jika kita padankan dengan komputer berbasis Windows.
 
 [[<img src=https://user-images.githubusercontent.com/36441664/127012129-71a45745-92dd-4c41-a1bd-7d2d43b3427a.png>|https://keras.io/about/]]

@@ -65,6 +65,17 @@ __TOC__
 [[https://user-images.githubusercontent.com/36441664/121764896-7cc59a80-cb71-11eb-91b8-4ba998407f2e.png]]
 
 ====Theory====
+====Outline====
+
+==Konsep==
+
+```dos
+Set-ExecutionPolicy -ExecutionPolicy Unrestricted
+```
+[[https://user-images.githubusercontent.com/36441664/128226804-8facc1ef-bcc4-47d5-9547-9710886ef759.png]]
+[[https://user-images.githubusercontent.com/36441664/121763195-3a499100-cb64-11eb-9e03-cd5579fd9edc.png]]
+
+===Logics===
 
 ```dos
 # To check the WSL mode, run:
@@ -76,30 +87,24 @@ wsl.exe --set-version (distro name) 2
 # To set v2 as the default version for future installations, run:
 wsl.exe --set-default-version 2
 ```
-[[https://user-images.githubusercontent.com/36441664/128226804-8facc1ef-bcc4-47d5-9547-9710886ef759.png]]
-[[https://user-images.githubusercontent.com/36441664/121763198-3ae22780-cb64-11eb-898a-5351c1ffe4ba.png]]
-[[https://user-images.githubusercontent.com/36441664/121763195-3a499100-cb64-11eb-9e03-cd5579fd9edc.png]]
-[[https://user-images.githubusercontent.com/36441664/121763175-2e5dcf00-cb64-11eb-990c-f9e72aa1d8b8.png]]
 
-====Outline====
-
-[[https://user-images.githubusercontent.com/36441664/121765891-653de000-cb78-11eb-9299-03bddc0c2efb.png]]
 [[https://user-images.githubusercontent.com/36441664/121767504-9fac7a80-cb82-11eb-8154-7efdaaead706.png]]
+[[https://user-images.githubusercontent.com/36441664/121765891-653de000-cb78-11eb-9299-03bddc0c2efb.png]]
 [[https://user-images.githubusercontent.com/36441664/121767500-9d4a2080-cb82-11eb-917c-442de22bbadd.png]]
 
-==Konsep==
+====Umum====
 
-[[https://user-images.githubusercontent.com/36441664/121767499-9cb18a00-cb82-11eb-8a5a-99850545b4ca.png]]
-[[https://user-images.githubusercontent.com/36441664/121767497-99b69980-cb82-11eb-8ac8-bd5126c228f2.png]]
 [[https://user-images.githubusercontent.com/36441664/121767496-98856c80-cb82-11eb-8816-a32ca9367865.png]]
 
-===Logics===
+====Khusus====
 
 [[https://user-images.githubusercontent.com/36441664/121767494-97ecd600-cb82-11eb-81b3-45628b67b297.png]]
 [[https://user-images.githubusercontent.com/36441664/121767492-96bba900-cb82-11eb-8499-15cb08af6272.png]]
 [[https://user-images.githubusercontent.com/36441664/121767491-94f1e580-cb82-11eb-818b-d20e48701595.png]]
+[[https://user-images.githubusercontent.com/36441664/121767499-9cb18a00-cb82-11eb-8a5a-99850545b4ca.png]]
+[[https://user-images.githubusercontent.com/36441664/121767497-99b69980-cb82-11eb-8ac8-bd5126c228f2.png]]
 
-====Umum====
+===System===
 
 [[https://user-images.githubusercontent.com/36441664/121767490-93c0b880-cb82-11eb-9870-b7662d65f415.png]]
 [[https://user-images.githubusercontent.com/36441664/121767488-928f8b80-cb82-11eb-819a-84305d5d22b1.png]]
@@ -107,7 +112,7 @@ wsl.exe --set-default-version 2
 [[https://user-images.githubusercontent.com/36441664/121767485-902d3180-cb82-11eb-9bb2-8f8768ca46ce.png]]
 [[https://user-images.githubusercontent.com/36441664/121767484-8f949b00-cb82-11eb-8c69-37cd448f1e20.png]]
 
-====Khusus====
+====Filosofi====
 
 [[https://user-images.githubusercontent.com/36441664/121767482-8e636e00-cb82-11eb-9d05-2405193bfd96.png]]
 [[https://user-images.githubusercontent.com/36441664/121767480-8d324100-cb82-11eb-8892-cc82c93534bd.png]]
@@ -115,7 +120,7 @@ wsl.exe --set-default-version 2
 [[https://user-images.githubusercontent.com/36441664/121767477-8acfe700-cb82-11eb-9b33-fb45f33040f7.png]]
 [[https://user-images.githubusercontent.com/36441664/121767475-899eba00-cb82-11eb-8364-0f1222b7c66f.png]]
 
-===System===
+====Analogi====
 
 * [[A self-sufficient runtime for containers.|https://docs.docker.com/engine/reference/commandline/dockerd/]]
 * [[Configures to keep images and containers in an alternate path|https://www.devopsschool.com/blog/how-to-configure-docker-daemon-with-a-configuration-file/]]
@@ -125,28 +130,28 @@ wsl.exe --set-default-version 2
 [[https://user-images.githubusercontent.com/36441664/121767470-86a3c980-cb82-11eb-8796-48224881efd9.png]]
 [[https://user-images.githubusercontent.com/36441664/121767468-85729c80-cb82-11eb-8769-bd78c3abcc8f.png]]
 
-====Filosofi====
+===Pattern===
 
 [[https://user-images.githubusercontent.com/36441664/121767467-84416f80-cb82-11eb-9a61-f7e3dc28b953.png]]
 [[https://user-images.githubusercontent.com/36441664/121767466-83a8d900-cb82-11eb-9d38-42d637a94b56.png]]
 [[https://user-images.githubusercontent.com/36441664/121767464-8277ac00-cb82-11eb-8389-2ace3b96d057.png]]
 [[https://user-images.githubusercontent.com/36441664/121767462-81467f00-cb82-11eb-8654-418b4ede9d07.png]]
 
-====Analogi====
+====Outlook====
 
 [[https://user-images.githubusercontent.com/36441664/121767460-80155200-cb82-11eb-81e7-42c75d620b5e.png]]
 [[https://user-images.githubusercontent.com/36441664/121767459-7ee42500-cb82-11eb-83f2-70748b288cb1.png]]
 [[https://user-images.githubusercontent.com/36441664/121767457-7db2f800-cb82-11eb-9c15-1d95412ffbc8.png]]
 [[https://user-images.githubusercontent.com/36441664/121767455-7c81cb00-cb82-11eb-936c-01073475543b.png]]
 
-===Pattern===
+====Scheme====
 
 [[https://user-images.githubusercontent.com/36441664/121767453-7b509e00-cb82-11eb-8b2b-eb2503b01829.png]]
 [[https://user-images.githubusercontent.com/36441664/122176304-a56dcd00-ceae-11eb-9b10-9337102bc9f6.png]]
 [[https://user-images.githubusercontent.com/36441664/122176296-a30b7300-ceae-11eb-956a-1aa54e128d5e.png]]
 [[https://user-images.githubusercontent.com/36441664/122176307-a69efa00-ceae-11eb-82d7-53f62c796ab1.png]]
 
-====Outlook====
+==Realisasi==
 
 [[https://user-images.githubusercontent.com/36441664/121767452-7a1f7100-cb82-11eb-9a1b-de087e80b7e8.png]]
 [[https://user-images.githubusercontent.com/36441664/121767451-7986da80-cb82-11eb-90f8-39f565b5c11f.png]]
@@ -156,7 +161,8 @@ wsl.exe --set-default-version 2
 [[https://user-images.githubusercontent.com/36441664/121767679-f4042a00-cb83-11eb-972c-33492cd66b86.png]]
 [[https://user-images.githubusercontent.com/36441664/121767682-f9617480-cb83-11eb-81cb-5eb058f2fb7d.png]]
 
-====Scheme====
+===Korelasi===
+
 * [[Comparing WSL 1 and WSL 2|https://docs.microsoft.com/en-us/windows/wsl/compare-versions]]
 * [[WSL commands and launch configurations|https://docs.microsoft.com/en-us/windows/wsl/wsl-config]]
 
@@ -166,7 +172,7 @@ wsl.exe --set-default-version 2
 [[https://user-images.githubusercontent.com/36441664/123414234-d7351100-d5dd-11eb-8a85-2708037a5b3c.png]]
 [[Artificial-Intelligence#Khusus|<img src=https://user-images.githubusercontent.com/36441664/123415866-0a789f80-d5e0-11eb-88db-8e3a8ec9dd0c.png>]]
 
-==Realisasi==
+====Grounds====
 
 * [[Docker Desktop for Windows user manual|https://docs.docker.com/docker-for-windows/]]
 * [[PyCharm provides Docker support using the Docker plugin|https://www.jetbrains.com/help/pycharm/docker.html]]
@@ -175,14 +181,14 @@ wsl.exe --set-default-version 2
 [[https://user-images.githubusercontent.com/36441664/127974514-3fad555f-9296-4d8f-8b15-0e6fc55a23d9.png]]
 [[https://user-images.githubusercontent.com/36441664/127974504-5097ab94-5563-42a3-b760-6e35a8566e99.png]]
 
-===Korelasi===
+====Diagram====
 
 * [[Docker Desktop WSL 2 backend|https://docs.docker.com/docker-for-windows/wsl/]]
 * [[Run Docker container from removable media|https://stackoverflow.com/questions/52082150/run-docker-container-from-removable-media]]
 
 [[https://user-images.githubusercontent.com/36441664/125876123-5f13051e-d4f0-4af6-b5c5-b49d5551fa28.jpg]]
 
-====Grounds====
+===Template===
 
 * [[Use tmpfs mounts|https://docs.docker.com/storage/tmpfs/]]
 * [[In-memory storage driver|https://docs.docker.com/registry/storage-drivers/inmemory/]]
@@ -195,9 +201,10 @@ wsl.exe --set-default-version 2
 
 [[https://user-images.githubusercontent.com/36441664/127706438-b68f00ef-d6ac-484a-9821-de82dcd32d17.png]]
 
-====Diagram====
-===Template===
 ====Package====
+[[https://user-images.githubusercontent.com/36441664/121763198-3ae22780-cb64-11eb-898a-5351c1ffe4ba.png]]
+[[https://user-images.githubusercontent.com/36441664/121763175-2e5dcf00-cb64-11eb-990c-f9e72aa1d8b8.png]]
+
 ====Updating====
 ===Delivery===
 ====Branching====

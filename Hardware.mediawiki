@@ -1,5 +1,7 @@
 ==Skema==
 
+* [[Use TPU - Hardware Accelerator|https://www.tensorflow.org/guide/tpu]]
+
 ===Pola===
 
 * [[Make an exFAT Bootable USB Flash Drive|https://www.pendrivelinux.com/make-an-exfat-bootable-usb-flash-drive/]]

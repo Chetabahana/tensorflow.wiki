@@ -186,7 +186,8 @@ wsl.exe --set-default-version 2
 * [[Docker Desktop WSL 2 backend|https://docs.docker.com/docker-for-windows/wsl/]]
 * [[Run Docker container from removable media|https://stackoverflow.com/questions/52082150/run-docker-container-from-removable-media]]
 
-[[https://user-images.githubusercontent.com/36441664/125876123-5f13051e-d4f0-4af6-b5c5-b49d5551fa28.jpg]]
+[[https://user-images.githubusercontent.com/36441664/121763198-3ae22780-cb64-11eb-898a-5351c1ffe4ba.png]]
+[[https://user-images.githubusercontent.com/36441664/121763175-2e5dcf00-cb64-11eb-990c-f9e72aa1d8b8.png]]
 
 ===Template===
 
@@ -202,11 +203,10 @@ wsl.exe --set-default-version 2
 [[https://user-images.githubusercontent.com/36441664/127706438-b68f00ef-d6ac-484a-9821-de82dcd32d17.png]]
 
 ====Package====
-[[https://user-images.githubusercontent.com/36441664/121763198-3ae22780-cb64-11eb-898a-5351c1ffe4ba.png]]
-[[https://user-images.githubusercontent.com/36441664/121763175-2e5dcf00-cb64-11eb-990c-f9e72aa1d8b8.png]]
 
 ====Updating====
 ===Delivery===
+[[https://user-images.githubusercontent.com/36441664/125876123-5f13051e-d4f0-4af6-b5c5-b49d5551fa28.jpg]]
 ====Branching====
 
 ====Manuscript====

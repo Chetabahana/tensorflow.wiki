@@ -3,7 +3,6 @@
 * [[FREE resource for all Microsoft boot disks|https://www.allbootdisks.com/]]
 * [[How to run a DOS program in Windows 10|https://www.pcworld.com/article/3085032/how-to-run-a-dos-program-in-windows-10.html]]
 
-[[<img src=https://user-images.githubusercontent.com/36441664/128065238-cd3942a0-26bc-4386-b8f8-fdc3f24b80de.png>|https://www.tensorflow.org/guide/create_op]]
 [[<img src=https://chetabahana.github.io/images/docker/symphony.png>|https://github.com/chetabahana/MS-DOS]]
 [[https://user-images.githubusercontent.com/36441664/124517778-084be780-de0f-11eb-81a5-69e8660aeaaa.png]]
 

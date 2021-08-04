@@ -80,7 +80,7 @@ Simpelnya ''Keras'' ini adalah suatu modul yang dapat mengkonversi aliran dari s
 
 ====Basis====
 
-Dalam selang waktu beberapa tahun terakhir Google mengembangkan Tensor Processing Unit (TPU) untuk mengakselerasi perhitungan terhadap suatu model di lingkungan internalnya.
+Dalam selang waktu beberapa tahun terakhir Google mengembangkan Tensor Processing Unit (TPU) untuk mengakselerasi hasil perhitungan tensorflow terhadap suatu model.
 
 [[<img width=600 src=https://user-images.githubusercontent.com/36441664/128121288-6afce7f6-3eb1-47b5-99bd-f9f02f6caa3a.jpg>|https://en.m.wikipedia.org/wiki/Tensor_Processing_Unit]]
 

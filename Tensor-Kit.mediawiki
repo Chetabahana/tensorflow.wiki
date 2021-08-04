@@ -39,7 +39,7 @@ Dia menduduki [[tempat teratas|https://github.com/search?o=desc&q=python&s=stars
 
 Yang menjadi tema adalah bagaimana kita bisa memanfaatkannya. Sangat disayangkan bila cara atau hasil dari pemikiran orang² kelas dunia begini tidak kita pelajari.
 
-Brikut saya akan uraikan cara yang akan ditempuh.
+Berikut saya akan uraikan cara yang akan ditempuh.
 
 ===Pola===
 
@@ -92,36 +92,6 @@ Demikian juga di Windows interface ini lebih dikenal dengan istilah yang sama. D
 
 [[https://user-images.githubusercontent.com/36441664/122398822-746fc400-cfa4-11eb-853d-5a1a66f1d92e.png]]
 
-Untuk projek ini sendiri interface nya ada di ''[[Side Bar|https://docs.github.com/en/communities/documenting-your-project-with-wikis/creating-a-footer-or-sidebar-for-your-wiki#creating-a-sidebar]]'' pada bagian '''Mapping'''. Bila Anda mobile ada di bawah halaman yang Anda baca sedangkan jika pakai pc di sebelah kanan atas.
-
-[[<img src=https://user-images.githubusercontent.com/36441664/90973443-4e2bf400-e54c-11ea-9f8b-de0981890297.png>|https://github.com/chetabahana/chetabahana.github.io/wiki]]
-
-Interface pada sistem yang akan kita bahas mengadopsi sistem mapping dari dua (2) macam akun di GitHub yaitu akun '''user''' dan '''organisasi'''. Berikut saya uraikan algoritma sederhanannya.
-
-====Frame====
-
-* [[How to Save and Load Your Keras Deep Learning Model|https://machinelearningmastery.com/save-load-keras-deep-learning-models/]]
-
-Untuk kedua macam akun di GitHub kita dibatasi pin maksimum '''6 (enam)''' projek. Dalam uraian² Anda akan lihat beda² isinya karena disesuaikan dengan topik yang sedang dibahas.
-
-<br>[[https://user-images.githubusercontent.com/36441664/127580784-fe20d28b-faf2-4928-b0ca-19591778a76a.png]]
-
-Namun jumlah total atau lengkapnya akan mengambil filosopi banyaknya bulan dalam satu tahun. Dimana mau sistem barat, timur, arab, cina, jawa, sunda dll semua sama yaitu '''duabelas (12)'''.
-
-[[https://user-images.githubusercontent.com/36441664/126632746-73c3bd1a-375a-4725-8688-373be48a88a0.png]]
-
-Salah satu keistimewaan formasi ini adalah flexibel digeser dimana dalam kondisi normal mereka cenderung selalu mengisi penuh sehingga tidak ada tempat yang dibiarkan kosong.
-
-[[https://user-images.githubusercontent.com/36441664/127735091-9248ce46-eab9-467c-90b0-323eff61d6bb.png]]
-
-Pengecualiannya adalah memang kita sengaja memaksakan untuk mendapatkan tempat kosong. Nah darinya itu akan ada ketidakstabilan yang arahnya cenderung ingin kembali penuh.
-
-[[https://user-images.githubusercontent.com/36441664/127727367-846cc7ed-1589-43bc-b60b-c8a87764da75.png]]
-
-Perhatikan bahwa tempat kosong ini diawali dengan jumlah lima (5) kolom, diikuti dengan tujuh (7). Nah dua angka ke-1 dan ke-2, yaitu '''5 dan 7''' ini kita jumlah adalah juga 12.
-
-===Form===
-
 Nah pada projek ini model yang akan kita ambil ini gak jauh². Kita ambil ISO Image dari Windows Setup yang sekarang ini dapat di download secara gratis dengan kecepatan yang tidak dibatasi.
 
 [[https://user-images.githubusercontent.com/36441664/123896165-39e62e00-d98b-11eb-8c42-7f1c83faf94a.png]]
@@ -143,6 +113,36 @@ Dengan demikian pada gilirannya akun kita di Windows adalah juga akun di GitHub.
 Model inilah yang saya maksud dengan '''Tensor-Kit'''. Jadi simpelnya kata Tensor-Kit ini kita anggap saja adalah merupakan singkatan dari kalimat: ''Tensorflow please keras it..''.😅
 
 [[Developed-Intelligence#system|<img src=https://user-images.githubusercontent.com/36441664/123424569-377e7f80-d5eb-11eb-9c85-1f5d72f14eed.png>]]
+
+====Frame====
+
+* [[How to Save and Load Your Keras Deep Learning Model|https://machinelearningmastery.com/save-load-keras-deep-learning-models/]]
+
+Untuk projek ini sendiri interface nya ada di ''[[Side Bar|https://docs.github.com/en/communities/documenting-your-project-with-wikis/creating-a-footer-or-sidebar-for-your-wiki#creating-a-sidebar]]'' pada bagian '''Mapping'''. Bila Anda mobile ada di bawah halaman yang Anda baca sedangkan jika pakai pc di sebelah kanan atas.
+
+[[<img src=https://user-images.githubusercontent.com/36441664/90973443-4e2bf400-e54c-11ea-9f8b-de0981890297.png>|https://github.com/chetabahana/chetabahana.github.io/wiki]]
+
+Interface pada sistem yang akan kita bahas mengadopsi sistem mapping dari dua (2) macam akun di GitHub yaitu akun '''user''' dan '''organisasi'''. Berikut saya uraikan algoritma sederhanannya.
+
+Untuk kedua macam akun di GitHub kita dibatasi pin maksimum '''6 (enam)''' projek. Dalam uraian² Anda akan lihat beda² isinya karena disesuaikan dengan topik yang sedang dibahas.
+
+<br>[[https://user-images.githubusercontent.com/36441664/127580784-fe20d28b-faf2-4928-b0ca-19591778a76a.png]]
+
+Namun jumlah total atau lengkapnya akan mengambil filosopi banyaknya bulan dalam satu tahun. Dimana mau sistem barat, timur, arab, cina, jawa, sunda dll semua sama yaitu '''duabelas (12)'''.
+
+[[https://user-images.githubusercontent.com/36441664/126632746-73c3bd1a-375a-4725-8688-373be48a88a0.png]]
+
+Salah satu keistimewaan formasi ini adalah flexibel digeser dimana dalam kondisi normal mereka cenderung selalu mengisi penuh sehingga tidak ada tempat yang dibiarkan kosong.
+
+[[https://user-images.githubusercontent.com/36441664/127735091-9248ce46-eab9-467c-90b0-323eff61d6bb.png]]
+
+Pengecualiannya adalah memang kita sengaja memaksakan untuk mendapatkan tempat kosong. Nah darinya itu akan ada ketidakstabilan yang arahnya cenderung ingin kembali penuh.
+
+[[https://user-images.githubusercontent.com/36441664/127727367-846cc7ed-1589-43bc-b60b-c8a87764da75.png]]
+
+Perhatikan bahwa tempat kosong ini diawali dengan jumlah lima (5) kolom, diikuti dengan tujuh (7). Nah dua angka ke-1 dan ke-2, yaitu '''5 dan 7''' ini kita jumlah adalah juga 12.
+
+===Form===
 
 ====Shape====
 

@@ -2,6 +2,8 @@
 
 * [[Use TPU - Hardware Accelerator|https://www.tensorflow.org/guide/tpu]]
 
+[[<img src=https://user-images.githubusercontent.com/36441664/128139898-06a990ca-948b-45f9-9073-3f94ffedb88d.png>|https://www.tensorflow.org/guide/tpu]]
+
 ===Pola===
 
 TPU adalah singkatan dari ''[[Tensor Processing Unit|https://en.m.wikipedia.org/wiki/Tensor_Processing_Unit]]'' berikut ini definisinya di Wikipedia:

@@ -7,7 +7,7 @@
 TPU adalah singkatan dari ''[[Tensor Processing Unit|https://en.m.wikipedia.org/wiki/Tensor_Processing_Unit]]'' berikut ini definisinya di Wikipedia:
 
 <blockquote>
-Tensor Processing Unit (TPU) is an AI accelerator application-specific integrated circuit (ASIC) developed by Google specifically for neural network machine learning, particularly using Google's own TensorFlow software.[1] Google began using TPUs internally in 2015, and in 2018 made them available for third party use, both as part of its cloud infrastructure and by offering a smaller version of the chip for sale.
+Tensor Processing Unit (TPU) is an AI accelerator application-specific integrated circuit (ASIC) developed by Google specifically for neural network machine learning, particularly using Google's own TensorFlow software. Google began using TPUs internally in 2015, and in 2018 made them available for third party use, both as part of its cloud infrastructure and by offering a smaller version of the chip for sale.
 </blockquote>
 
 [[<img width=100% src=https://user-images.githubusercontent.com/36441664/128121288-6afce7f6-3eb1-47b5-99bd-f9f02f6caa3a.jpg>|https://en.m.wikipedia.org/wiki/Tensor_Processing_Unit]]

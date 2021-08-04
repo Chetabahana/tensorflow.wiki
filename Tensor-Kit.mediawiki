@@ -118,19 +118,21 @@ Pada projek ini dgunakan interface di ''[[Side Bar|https://docs.github.com/en/co
 
 <br>[[<img src=https://user-images.githubusercontent.com/36441664/90973443-4e2bf400-e54c-11ea-9f8b-de0981890297.png>|https://github.com/chetabahana/chetabahana.github.io/wiki]]
 
-Interface pada sistem yang akan kita bahas mengadopsi sistem mapping dari dua (2) macam akun di GitHub yaitu akun '''user''' dan '''organisasi'''. Berikut saya uraikan algoritma sederhanannya.
+Interface pada sistem yang akan kita bahas mengadopsi sistem mapping dari dua (2) macam akun di GitHub yaitu akun '''user''' dan '''organisasi'''.
+
+[[https://user-images.githubusercontent.com/36441664/127580784-fe20d28b-faf2-4928-b0ca-19591778a76a.png]]
+
+Untuk kedua macam akun di GitHub kita dibatasi pin maksimum '''6 (enam)''' projek. Berikut saya uraikan algoritma sederhanannya.
 
 ===Form===
 
 * [[How to Save and Load Your Keras Deep Learning Model|https://machinelearningmastery.com/save-load-keras-deep-learning-models/]]
 
-Untuk kedua macam akun di GitHub kita dibatasi pin maksimum '''6 (enam)''' projek. Dalam uraian² Anda akan lihat beda² isinya karena disesuaikan dengan topik yang sedang dibahas.
-
-<br>[[https://user-images.githubusercontent.com/36441664/127580784-fe20d28b-faf2-4928-b0ca-19591778a76a.png]]
+Dalam uraian² Anda akan lihat beda² isinya karena disesuaikan dengan topik yang sedang dibahas.
 
 Namun jumlah total atau lengkapnya akan mengambil filosopi banyaknya bulan dalam satu tahun. Dimana mau sistem barat, timur, arab, cina, jawa, sunda dll semua sama yaitu '''duabelas (12)'''.
 
-[[https://user-images.githubusercontent.com/36441664/126632746-73c3bd1a-375a-4725-8688-373be48a88a0.png]]
+<br>[[https://user-images.githubusercontent.com/36441664/126632746-73c3bd1a-375a-4725-8688-373be48a88a0.png]]
 
 Salah satu keistimewaan formasi ini adalah flexibel digeser dimana dalam kondisi normal mereka cenderung selalu mengisi penuh sehingga tidak ada tempat yang dibiarkan kosong.
 

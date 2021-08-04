@@ -351,7 +351,7 @@ Salah satu caranya adalah dengan memakai software yang dapat membuat image dari 
 
 [[https://user-images.githubusercontent.com/36441664/127488156-6e83f5ec-9bce-4aa3-b783-21ca9839d818.png]]
 
-Yang utama tentunya hardisk '''C:\Windows'''. Apapun metode yang Anda ambil usahakan itu bisa dilakukan sesingkat dan seakurat mungkin. Lebih mantap lagi bisa dengan sekali ''Enter'' atau ''Klik''.
+Yang utama tentunya hardisk '''C:\Windows'''. Apapun metode yang Anda ambil usahakan agar bisa dilakukan sesingkat dan seakurat mungkin. Lebih mantap lagi bisa dengan sekali ''Enter'' atau ''Klik''.
 
 [[https://user-images.githubusercontent.com/36441664/128170050-99992bdf-9f99-4d26-a9bc-905a2b69d303.png]]
 

@@ -246,9 +246,9 @@ Tensor ini yang akan kita jadikan modelnya.
 
 ====Profile====
 
-Dalam uraian² Anda akan lihat interface ini bisa berbeda² isinya karena disesuaikan dengan topik yang sedang dibahas. Contoh projek yang tercantum di interface itu beda dengan yang disematkan di GitHub.
+Dalam uraian² Anda akan lihat interface ini bisa berbeda² isinya. Contoh 12 item projek yang tercantum di interface pada bagian mapping berbeda dengan yang disematkan di GitHub.
 
-Namun secara lengkapnya akan sama banyaknya interface yang diatur komputer. 
+Itu karena disesuaikan dengan topik yang sedang dibahas. Namun secara lengkapnya akan sama banyaknya dengan jumlah semua interface yang diatur komputer: 
 
 [[https://user-images.githubusercontent.com/36441664/126632746-73c3bd1a-375a-4725-8688-373be48a88a0.png]]
 

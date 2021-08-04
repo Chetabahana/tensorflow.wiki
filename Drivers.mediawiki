@@ -1,5 +1,7 @@
 ==Skema==
 
+* [[Use a GPU - Graphic Processing Unit|https://www.tensorflow.org/guide/gpu]]
+
 ===Pola===
 ====Basis====
 ====Frame====

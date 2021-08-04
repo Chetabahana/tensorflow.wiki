@@ -212,11 +212,23 @@ Dengan sistem Jekyll ini maka setiap ''[[file csv|https://en.wikipedia.org/wiki/
 
 [[<img src=https://user-images.githubusercontent.com/36441664/122887398-0ee85280-d36b-11eb-9044-fc660ad90fdb.png>|https://www.minitool.com/news/fix-windows-10-quick-access-not-working.html]]
 
-Dalam uraian² Anda akan lihat beda² isinya karena disesuaikan dengan topik yang sedang dibahas.
-
 ====Shape====
 
 * [[How to Save and Load Your Keras Deep Learning Model|https://machinelearningmastery.com/save-load-keras-deep-learning-models/]]
+
+Skema dari akun Windows identik dengan '''/home/user''' pada sistem Linux. Sekarang ini Windows dan Linux terintegrasi via WSL sehingga kita tak perlu lagi dual boot.
+
+[[https://chetabahana.github.io/images/docker/orchestra.png]]
+
+Kita akan membuat akun pada dua (2) sistem ini saling diintegrasikan sehingga merupakan satu (1) unik akun yang sama.
+
+[[https://user-images.githubusercontent.com/36441664/122392753-5e5f0500-cf9e-11eb-9f97-828e7b3b63c8.png]]
+
+Berikutnya saya akan jelaskan hubungan semua yang saya uraikan di atas dengan tensorflow. Mudah²an akan jadi jelas kemana semua ini nyambungnya.
+
+====Profile====
+
+Dalam uraian² Anda akan lihat beda² isinya karena disesuaikan dengan topik yang sedang dibahas.
 
 Namun jumlah total atau lengkapnya akan mengambil filosopi banyaknya bulan dalam satu tahun. Dimana mau sistem barat, timur, arab, cina, jawa, sunda dll semua sama yaitu duabelas (12).
 
@@ -231,18 +243,6 @@ Pengecualiannya adalah memang kita sengaja memaksakan untuk mendapatkan tempat k
 [[https://user-images.githubusercontent.com/36441664/127727367-846cc7ed-1589-43bc-b60b-c8a87764da75.png]]
 
 Perhatikan bahwa tempat kosong ini diawali dengan jumlah lima (5) kolom, diikuti dengan tujuh (7). Nah dua angka ke-1 dan ke-2, yaitu '''5 dan 7''' ini kita jumlah adalah juga 12.
-
-====Profile====
-
-Skema dari akun Windows identik dengan '''/home/user''' pada sistem Linux. Sekarang ini Windows dan Linux terintegrasi via WSL sehingga kita tak perlu lagi dual boot.
-
-[[https://chetabahana.github.io/images/docker/orchestra.png]]
-
-Kita akan membuat akun pada dua (2) sistem ini saling diintegrasikan sehingga merupakan satu (1) unik akun yang sama.
-
-[[https://user-images.githubusercontent.com/36441664/122392753-5e5f0500-cf9e-11eb-9f97-828e7b3b63c8.png]]
-
-Berikutnya saya akan jelaskan hubungan semua yang saya uraikan di atas dengan tensorflow. Mudah²an akan jadi jelas kemana semua ini nyambungnya.
 
 ===Node===
 

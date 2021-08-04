@@ -242,13 +242,13 @@ Coba misalkan pada MS-DOS kita beri folder Program Files. Bukankah mirip struktu
 
 Berarti disini ada suatu kecenderungan yaitu untuk melengkapi atau menutupi kekurangan di versi sebelumnya. Bicara kecenderungan maka sudah barang tentu kita bicara tentang tensor.
 
-Dalam uraian² Anda akan lihat beda² isinya karena disesuaikan dengan topik yang sedang dibahas.
-
 ====Profile====
 
-Namun jumlah total atau lengkapnya akan mengambil filosopi banyaknya bulan dalam satu tahun. Dimana mau sistem barat, timur, arab, cina, jawa, sunda dll semua sama yaitu duabelas (12).
+Dalam uraian² Anda akan lihat interface bisa berbeda² isinya disesuaikan dengan topik yang sedang dibahas. Contohnya project yang disematkan di interface itu beda dengan yang di pin di GitHub.
 
-<br>[[https://user-images.githubusercontent.com/36441664/126632746-73c3bd1a-375a-4725-8688-373be48a88a0.png]]
+Namun seperti di komputer, secara lengkapnya akan mengambil filosopi banyaknya bulan dalam satu tahun. Dimana mau sistem barat, timur, arab, cina, jawa, sunda dll semua sama yaitu duabelas (12).
+
+[[https://user-images.githubusercontent.com/36441664/126632746-73c3bd1a-375a-4725-8688-373be48a88a0.png]]
 
 Salah satu keistimewaan formasi ini adalah flexibel digeser dimana dalam kondisi normal mereka cenderung selalu mengisi penuh sehingga tidak ada tempat yang dibiarkan kosong.
 

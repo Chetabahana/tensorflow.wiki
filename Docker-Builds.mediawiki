@@ -11,13 +11,15 @@ Dari pengalaman pasang Docker ini paling ringkih software nya. Namun dilain piha
 
 <br>[[<img src=https://user-images.githubusercontent.com/36441664/123531943-d5c92d00-d732-11eb-817a-6a910a7733d3.png>|https://docs.microsoft.com/en-us/virtualization/windowscontainers/about/]]
 
-Hal ini dapta Anda simak pada halaman dokumentasi Tensorflow:
+Hal ini dapat Anda simak pada halaman dokumentasi Tensorflow:
 
 <blockquote>
-The TensorFlow Docker images are already configured to run TensorFlow. A Docker container runs in a virtual environment and is the easiest way to set up GPU support.
+The TensorFlow Docker images are already configured to run TensorFlow. A Docker container runs in a virtual environment and is '''the easiest way''' to set up GPU support.
 </blockquote>
 
 [[<img src=https://user-images.githubusercontent.com/36441664/121989231-f6ee5d00-cdc5-11eb-9591-f486e7f96337.png>|https://www.tensorflow.org/install?hl=el]]
+
+
 [[<img src=https://user-images.githubusercontent.com/36441664/123531984-3d7f7800-d733-11eb-947c-da6ef0dcfa4d.png>|https://user-images.githubusercontent.com/36441664/123531984-3d7f7800-d733-11eb-947c-da6ef0dcfa4d.png]]
 [[<img src=https://user-images.githubusercontent.com/36441664/123531987-43755900-d733-11eb-9b04-0e7dd120706b.png>|https://user-images.githubusercontent.com/36441664/123531987-43755900-d733-11eb-9b04-0e7dd120706b.png]]
 [[Artificial-Intelligence#Outline|<img src=https://chetabahana.github.io/images/docker/orchestra.png>]]

@@ -64,11 +64,7 @@ Aliran algoritma di jaringan syaraf itu saling berhubungan. Ini kemudian dibuat 
 '''[[Tensors|https://www.tensorflow.org/guide/tensor]]''' are multi-dimensional arrays with a uniform type (called a dtype). You can see all supported dtypes at tf.dtypes.DType.
 </blockquote>
 
-Dalam selang waktu beberapa tahun terakhir Google mengembangkan Tensor Processing Unit (TPU) untuk mengakselerasi perhitungan terhadap tensor ini di lingkungan internalnya.
-
-[[<img width=600 src=https://user-images.githubusercontent.com/36441664/128121288-6afce7f6-3eb1-47b5-99bd-f9f02f6caa3a.jpg>|https://en.m.wikipedia.org/wiki/Tensor_Processing_Unit]]
-
-Dengan demikian '''kit''' disini adalah algoritma atau buah hasil pembelajaran (learning) yang akan kita jadikan jaringan untuk di satukan dalam suatu bentuk model. 
+Disini aliran algoritma akan merupakan buah hasil pembelajaran (learning) yaitu dalam bentuk suatu jaringan. Jaringan algoritma itu yang kemudian di satukan dalam suatu bentuk model. 
 
 [[<img src=https://upload.wikimedia.org/wikipedia/commons/5/58/Two-layer_feedforward_artificial_neural_network.png>|https://en.wikipedia.org/wiki/Artificial_neural_network]]
 
@@ -83,6 +79,10 @@ Hal ini dimungkinkan karena Tensorflow mengadopsi sistem ''[[Keras|https://www.t
 Simpelnya ''Keras'' ini adalah suatu modul yang dapat mengkonversi aliran dari suatu algoritma dan kemudian model nya itu dikompile kedalam suatu bentuk yang dapat dipahami oleh komputer. Ini yang saya maksud dengan ''keras-kan''.
 
 ====Basis====
+
+Dalam selang waktu beberapa tahun terakhir Google mengembangkan Tensor Processing Unit (TPU) untuk mengakselerasi perhitungan terhadap tensor ini di lingkungan internalnya.
+
+[[<img width=600 src=https://user-images.githubusercontent.com/36441664/128121288-6afce7f6-3eb1-47b5-99bd-f9f02f6caa3a.jpg>|https://en.m.wikipedia.org/wiki/Tensor_Processing_Unit]]
 
 Nah pada projek ini model yang akan kita ambil ini gak jauh². Kita ambil ISO Image dari Windows Setup yang sekarang ini dapat di download secara gratis dengan kecepatan yang tidak dibatasi.
 

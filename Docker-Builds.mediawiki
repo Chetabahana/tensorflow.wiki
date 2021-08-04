@@ -172,6 +172,8 @@ __TOC__
 
 ====Grounds====
 
+* [[Comparing WSL 1 and WSL 2|https://docs.microsoft.com/en-us/windows/wsl/compare-versions]]
+
 ====Diagram====
 ===Template===
 ====Package====

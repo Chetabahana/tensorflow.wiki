@@ -2,15 +2,17 @@
 
 * [[Use TPU - Hardware Accelerator|https://www.tensorflow.org/guide/tpu]]
 
-TPU adalah singkatan dari ''[[Tensor Processibg Unit|https://en.m.wikipedia.org/wiki/Tensor_Processing_Unit]]'' berikut ini definisinya di Wikipedia:
+===Pola===
 
-[[https://user-images.githubusercontent.com/36441664/128121288-6afce7f6-3eb1-47b5-99bd-f9f02f6caa3a.jpg]]
+TPU adalah singkatan dari ''[[Tensor Processing Unit|https://en.m.wikipedia.org/wiki/Tensor_Processing_Unit]]'' berikut ini definisinya di Wikipedia:
 
 <blockquote>
 Tensor Processing Unit (TPU) is an AI accelerator application-specific integrated circuit (ASIC) developed by Google specifically for neural network machine learning, particularly using Google's own TensorFlow software.[1] Google began using TPUs internally in 2015, and in 2018 made them available for third party use, both as part of its cloud infrastructure and by offering a smaller version of the chip for sale.
 </blockquote>
 
-===Pola===
+[[<img width=100% src=https://user-images.githubusercontent.com/36441664/128121288-6afce7f6-3eb1-47b5-99bd-f9f02f6caa3a.jpg>|https://en.m.wikipedia.org/wiki/Tensor_Processing_Unit]]
+
+====Basis====
 
 * [[Make an exFAT Bootable USB Flash Drive|https://www.pendrivelinux.com/make-an-exfat-bootable-usb-flash-drive/]]
 * [[Make USB Bootable from Windows|https://www.pendrivelinux.com/category/new-usb-linux-tutorials/]]
@@ -18,7 +20,7 @@ Tensor Processing Unit (TPU) is an AI accelerator application-specific integrate
 [[https://user-images.githubusercontent.com/36441664/123180341-4fec7e00-d4b5-11eb-8320-adf3aeb1b093.png]]
 [[https://user-images.githubusercontent.com/36441664/123180342-50851480-d4b5-11eb-803c-680746ebb902.png]]
 
-====Basis====
+====Frame====
 
 * [[USB BIOS Boot Options|https://www.pendrivelinux.com/category/bios-usb-boot-options/]]
 * [[Create Bootable USB with Live CD|https://www.pendrivelinux.com/category/usb-installs-from-linux/]]
@@ -26,7 +28,8 @@ Tensor Processing Unit (TPU) is an AI accelerator application-specific integrate
 [[https://user-images.githubusercontent.com/36441664/123180346-511dab00-d4b5-11eb-8020-96b388b6b357.png]]
 [[https://user-images.githubusercontent.com/36441664/125730716-0f8a0292-5496-4848-b124-8cff795888ec.png]]
 [[<img src=https://user-images.githubusercontent.com/36441664/126021489-9c2ea2b6-6ff0-4e0a-acfe-0e2ea1cfc51c.png>|https://github.com/chetabahana/MSDOS]]
-====Frame====
+
+===Form===
 
 * [[Bootsect Command-Line Options|https://docs.microsoft.com/en-us/previous-versions/windows/it-pro/windows-vista/cc749177(v=ws.10)?]]
 * [[How To: Check if My USB Flash Drive is Bootable?|https://www.getusb.info/how-to-check-if-my-usb-flash-drive-is-bootable/]]
@@ -35,7 +38,7 @@ Tensor Processing Unit (TPU) is an AI accelerator application-specific integrate
 [[https://user-images.githubusercontent.com/36441664/123183813-90032f00-d4bc-11eb-8419-22ed4fb182f6.png]]
 [[https://user-images.githubusercontent.com/36441664/123187877-33f0d880-d4c5-11eb-9556-6ab79f69dc45.png]]
 
-===Form===
+====Shape====
 
 * [[Rufus Downloads|http://rufus.ie/downloads/]]
 * [[How to create a floppy boot disk in Windows|https://www.bleepingcomputer.com/tutorials/create-floppy-boot-disk-in-windows/]]
@@ -43,7 +46,7 @@ Tensor Processing Unit (TPU) is an AI accelerator application-specific integrate
 [[https://user-images.githubusercontent.com/36441664/123233496-4fc79f00-d504-11eb-85ae-6869a2991f5b.png]]
 [[https://user-images.githubusercontent.com/36441664/123179408-8a551b80-d4b3-11eb-9396-9f328ac69fb4.jpg]]
 
-====Shape====
+====Profile====
 
 * [[GOTEK wireless floppy emulator preview|https://github.com/chetabahana/floppy/tree/Chetabahana/src/gotek/manual]]
 * [[Gotek drive - Flash Floppy custom firmware install (Youtube)|https://www.youtube.com/watch?v=-K31S2xqZIk&t=16m09s]]
@@ -52,7 +55,7 @@ Tensor Processing Unit (TPU) is an AI accelerator application-specific integrate
 [[https://user-images.githubusercontent.com/36441664/123179535-cd16f380-d4b3-11eb-95c3-0a5b7ef21ad4.jpg]]
 [[https://user-images.githubusercontent.com/36441664/123187010-84ffcd00-d4c3-11eb-8aad-6c40553b752b.png]]
 
-====Profile====
+===Node===
 
 * [[Make a Bootable USB drive|https://thesystemmaster.com/usb_bootable.php]]
 * [[Add a Boot Menu to a Bootable USB|https://thesystemmaster.com/usb_dos_menu.php]]
@@ -86,7 +89,7 @@ grub-install.exe --force --removable --no-floppy --target=i386-efi --boot-direct
 [[https://user-images.githubusercontent.com/36441664/123399523-e6609280-d5ce-11eb-9d2a-a3c361c2a624.png]]
 [[https://user-images.githubusercontent.com/36441664/123529795-25512e00-d71e-11eb-81ce-e558383da9c9.png]]
 
-===Node===
+====Theory====
 
 * [[Boot Disk – Guide for Windows XP, Vista, 7, 8, 8.1, 10|https://neosmart.net/wiki/boot-disk/]]
 * [[Windows XP Professional X64 edition (Pre activated)|https://archive.org/details/WindowsXPProfessional64BitCorporateEdition]]
@@ -94,7 +97,7 @@ grub-install.exe --force --removable --no-floppy --target=i386-efi --boot-direct
 [[https://user-images.githubusercontent.com/36441664/123492988-4a25a280-d645-11eb-9660-0bd4a1feefe9.png]]
 [[https://user-images.githubusercontent.com/36441664/123529791-22563d80-d71e-11eb-9bb7-72cdf8960fbf.png]]
 
-====Theory====
+====Outline====
 
 * [[Windows 7 Ultimate SP 1 Full Activated(x 86x 64)|https://archive.org/details/Windows7UltimateSP1FullActivatedx86x64Mshaz1000]]
 * [[Windows 7 Professional SP1 (32/64 bit (virtual machines)|https://archive.org/details/windows-7-professional-with-sp1-x64-dvd-iso]]
@@ -103,7 +106,7 @@ grub-install.exe --force --removable --no-floppy --target=i386-efi --boot-direct
 [[https://user-images.githubusercontent.com/36441664/123529793-24200100-d71e-11eb-8129-adec54076d53.png]]
 [[https://user-images.githubusercontent.com/36441664/123529794-24b89780-d71e-11eb-8e7f-50023b87ef13.png]]
 
-====Outline====
+==Konsep==
 
 * [[USB Boot Linux from a Flash Drive|https://www.pendrivelinux.com/]]
 * [[How to make WSL run services at startup|https://superuser.com/questions/1343558/how-to-make-wsl-run-services-at-startup]]
@@ -115,7 +118,7 @@ grub-install.exe --force --removable --no-floppy --target=i386-efi --boot-direct
 
 Namun yang sulit itu sebenernya ide nya, segala bahasa atau mesin serumit apapun kita bisa pelajari. Tapi ide jitu dan benar mau dapat darimana?
 
-==Konsep==
+===Logics===
 
 * [[Windows and Containers|https://docs.microsoft.com/en-us/virtualization/windowscontainers/about/]]
 * [[Portable App Directory|https://portableapps.com/apps]]
@@ -129,7 +132,7 @@ Dengan cara konfigurasi ini maka segala keterbatasan yang ada di komputer kita m
 
 [[https://user-images.githubusercontent.com/36441664/84532586-b2daff00-ad10-11ea-9880-ff7e97858cd3.gif]]
 
-===Logics===
+====Umum====
 
 * [[GUI Format FAT32 oleh Ridgecrop Consultants|http://ridgecrop.co.uk/index.htm?guiformat.htm]]
 * [[Cara Memformat Drive USB Lebih Besar Dari 32GB Dengan FAT32 di Windows|https://id.if-koubou.com/articles/how-to/how-to-format-usb-drives-larger-than-32gb-with-fat32-on-windows.html]]
@@ -150,7 +153,7 @@ Data lagu ini kita konversi ke ''[[Format CSV|https://en.wikipedia.org/wiki/Comm
 Hasilnya bisa masuk 100rb baris per Floppy.<br>
 Berikut kita bahas detil algoritmanya.
 
-====Umum====
+====Khusus====
 
 * [[Obtain Floppy Image Files|https://paulski.com/zpages.php?id=1712]]
 * [[Cara Repair Windows 7 Tanpa Install Ulang|https://trestleontenth.com/cara-repair-windows-7/]]
@@ -158,7 +161,7 @@ Berikut kita bahas detil algoritmanya.
 [[https://user-images.githubusercontent.com/36441664/123491057-fcf30200-d63f-11eb-9438-64f105324cfc.jpg]]
 [[<img src=https://user-images.githubusercontent.com/36441664/123491169-46435180-d640-11eb-8f84-f55b0dfcb50c.png>|https://en.wikipedia.org/wiki/Floppy_disk#Use_in_the_early_21st_century]]
 
-====Khusus====
+===System===
 
 * [[How to enable BitLocker encryption without a TPM chip in Windows|https://www.digitalcitizen.life/how-enable-bitlocker-without-tpm-chip-windows-7-windows-8/]]
 
@@ -166,7 +169,7 @@ Berikut kita bahas detil algoritmanya.
 [[https://user-images.githubusercontent.com/36441664/123530426-356c0c00-d724-11eb-992b-04555cd2e096.png]]
 [[https://user-images.githubusercontent.com/36441664/123493266-23b43700-d646-11eb-85d6-3b81127d489f.png]]
 
-===System===
+====Filosofi====
 
 * [[Trusted Platform Module Technology Overview|https://docs.microsoft.com/en-us/windows/security/information-protection/tpm/trusted-platform-module-overview]]
 * [[Find Windows 11 specs, features and computer requirements|https://www.microsoft.com/en-id/windows/windows-11-specifications]]
@@ -177,11 +180,10 @@ Berikut kita bahas detil algoritmanya.
 [[https://user-images.githubusercontent.com/36441664/123420859-4a428580-d5e6-11eb-827d-4c7363404ffd.png]]
 [[https://user-images.githubusercontent.com/36441664/123424569-377e7f80-d5eb-11eb-9c85-1f5d72f14eed.png]]
 
-====Filosofi====
+====Analogi====
 
 [[https://user-images.githubusercontent.com/36441664/124619169-9d4bf080-dea2-11eb-9198-e0fa0bcd8a0b.png]]
 
-====Analogi====
 ===Pattern===
 ====Outlook====
 ====Scheme====

@@ -1,5 +1,7 @@
 ==Skema==
 
+[[<img src=https://user-images.githubusercontent.com/36441664/128065238-cd3942a0-26bc-4386-b8f8-fdc3f24b80de.png>|https://www.tensorflow.org/guide/create_op]]
+
 ===Pola===
 ====Basis====
 ====Frame====

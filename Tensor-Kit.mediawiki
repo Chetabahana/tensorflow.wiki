@@ -593,7 +593,7 @@ Berikut akan diuraikan sistemnya secara umum.
 
 Untuk sumber kode saya pilih GitHub dan image di Docker Hubs sedangkan untuk cloudnya maka dari sekian banyak Cloud Provider saya pilih ''[[Google Cloud Platform|https://github.com/MarketLeader/Tutorial-Buka-Toko/wiki#kenapa-google-cloud]]''.
 
-<br>[[https://user-images.githubusercontent.com/36441664/128059040-d9fc2db6-1241-4a0b-89d2-18f0cb61b6e3.jpg]]
+<br>[[https://user-images.githubusercontent.com/36441664/128178812-e33607c4-b88d-4bf7-8f68-437b47e71fa8.png]]
 
 Dengan akun ini kita bisa berlangganan ''Cloud Service'' dari Google termasuk untuk menjalankan keras model dengan ''[[Tensorflow Cloud|https://github.com/chetabahana/tensorflow/wiki/Tensor-Kit#Analogi]]''. Nah darimana kita bisa mulai?
 

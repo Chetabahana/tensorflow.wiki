@@ -158,7 +158,6 @@ __TOC__
 * [[Docker Desktop for Windows user manual|https://docs.docker.com/docker-for-windows/]]
 * [[PyCharm provides Docker support using the Docker plugin|https://www.jetbrains.com/help/pycharm/docker.html]]
 
-[[https://user-images.githubusercontent.com/36441664/127974300-9f67a695-4ef5-413f-8c55-6d3669b7eb1e.png]]
 [[https://user-images.githubusercontent.com/36441664/127974517-14c8c935-f053-4646-8e46-0aa2e9cfe8e1.png]]
 [[https://user-images.githubusercontent.com/36441664/127974514-3fad555f-9296-4d8f-8b15-0e6fc55a23d9.png]]
 [[https://user-images.githubusercontent.com/36441664/127974504-5097ab94-5563-42a3-b760-6e35a8566e99.png]]

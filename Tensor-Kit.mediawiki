@@ -226,7 +226,7 @@ Kita akan membuat akun pada dua (2) sistem ini saling diintegrasikan sehingga me
 
 Disini saya ambil filosofi dari banyaknya jumlah bulan dalam satu tahun. Dimana mau sistem barat, timur, arab, cina, jawa, sunda dll semua seragam (uniform) yaitu duabelas (12).
 
-===Node===
+====Profile====
 
 Dalam uraian² Anda akan lihat interface ini bisa berbeda² isinya. Contoh 12 item projek yang tercantum di interface pada bagian mapping berbeda dengan yang disematkan di GitHub.
 
@@ -244,7 +244,7 @@ Pengecualiannya adalah memang kita sengaja memaksakan untuk mendapatkan tempat k
 
 Perhatikan bahwa tempat kosong ini diawali dengan jumlah lima (5) kolom, diikuti dengan tujuh (7). Nah dua angka ke-1 dan ke-2, yaitu '''5 dan 7''' ini kita jumlah adalah juga 12.
 
-====Profile====
+===Node===
 
 Kita akan bahas mulai dari yang dekat² dulu yaitu struktur dari file Windows di komputer. Kita akan simak dan bereksperimen mulai dari sumber '''[[MS-DOS|https://github.com/microsoft/MS-DOS]]''' versi awal yang muat dalam floppy disket.
 

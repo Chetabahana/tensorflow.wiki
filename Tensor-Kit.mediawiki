@@ -122,7 +122,11 @@ Interface pada sistem yang akan kita bahas ini mengadopsi sistem mapping dari du
 
 [[https://user-images.githubusercontent.com/36441664/127580784-fe20d28b-faf2-4928-b0ca-19591778a76a.png]]
 
-Untuk kedua macam akun di GitHub kita dibatasi pin maksimum '''6 (enam)''' projek. Maka jumlah dari kedua akun adalah 2 x 6 atau 12. Berikut saya uraikan algoritma sederhanannya.
+Untuk kedua macam akun di GitHub kita dibatasi pin maksimum '''6 (enam)''' projek. Maka jumlah dari kedua akun adalah 2 x 6 atau 12. 
+
+Disini saya ambil filosofi dari banyaknya jumlah bulan dalam satu tahun. Dimana mau sistem barat, timur, arab, cina, jawa, sunda dll semua seragam (uniform) yaitu duabelas (12).
+
+Berikut saya uraikan algoritma sederhanannya.
 
 ===Form===
 
@@ -226,11 +230,9 @@ Kita akan membuat akun pada dua (2) sistem ini saling diintegrasikan sehingga me
 
 [[https://user-images.githubusercontent.com/36441664/127974300-9f67a695-4ef5-413f-8c55-6d3669b7eb1e.png]]
 
-Hasilnya profile di kedua akun akan bersatu.
+Hasilnya profile di kedua akun jadi satu. Struktur file ini akan beraku valid dan seragan (uniform) baik itu akun user Windows, akun <code>$HOME</code> Linux maupun akun user GitHub sendiri.
 
 [[https://user-images.githubusercontent.com/36441664/122392753-5e5f0500-cf9e-11eb-9f97-828e7b3b63c8.png]]
-
-Disini saya ambil filosofi dari banyaknya jumlah bulan dalam satu tahun. Dimana mau sistem barat, timur, arab, cina, jawa, sunda dll semua seragam (uniform) yaitu duabelas (12).
 
 ====Profile====
 

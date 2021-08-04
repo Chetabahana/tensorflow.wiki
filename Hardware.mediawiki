@@ -2,6 +2,14 @@
 
 * [[Use TPU - Hardware Accelerator|https://www.tensorflow.org/guide/tpu]]
 
+TPU adalah singkatan dari ''[[Tensor Processibg Unit|https://en.m.wikipedia.org/wiki/Tensor_Processing_Unit]]'' berikut ini definisinya di Wikipedia:
+
+[[https://en.m.wikipedia.org/wiki/File:Tensor_Processing_Unit_3.0.jpg]]
+
+<blockquote>
+Tensor Processing Unit (TPU) is an AI accelerator application-specific integrated circuit (ASIC) developed by Google specifically for neural network machine learning, particularly using Google's own TensorFlow software.[1] Google began using TPUs internally in 2015, and in 2018 made them available for third party use, both as part of its cloud infrastructure and by offering a smaller version of the chip for sale.
+</blockquote>
+
 ===Pola===
 
 * [[Make an exFAT Bootable USB Flash Drive|https://www.pendrivelinux.com/make-an-exfat-bootable-usb-flash-drive/]]

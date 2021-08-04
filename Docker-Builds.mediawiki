@@ -66,6 +66,17 @@ __TOC__
 
 ====Theory====
 
+```dos
+# To check the WSL mode, run:
+wsl.exe -l -v
+
+# To upgrade your existing Linux distro to v2, run:
+wsl.exe --set-version (distro name) 2
+
+# To set v2 as the default version for future installations, run:
+wsl.exe --set-default-version 2
+```
+
 [[https://user-images.githubusercontent.com/36441664/121763198-3ae22780-cb64-11eb-898a-5351c1ffe4ba.png]]
 [[https://user-images.githubusercontent.com/36441664/121763195-3a499100-cb64-11eb-9e03-cd5579fd9edc.png]]
 [[https://user-images.githubusercontent.com/36441664/121763175-2e5dcf00-cb64-11eb-990c-f9e72aa1d8b8.png]]

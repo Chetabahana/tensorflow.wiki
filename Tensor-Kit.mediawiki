@@ -224,8 +224,6 @@ Kita akan membuat akun pada dua (2) sistem ini saling diintegrasikan sehingga me
 
 [[https://user-images.githubusercontent.com/36441664/122392753-5e5f0500-cf9e-11eb-9f97-828e7b3b63c8.png]]
 
-Berikutnya saya akan jelaskan hubungan semua yang saya uraikan di atas dengan tensorflow. Mudah²an akan jadi jelas kemana semua ini nyambungnya.
-
 ===Node===
 
 Kita akan bahas mulai dari yang dekat² dulu yaitu struktur dari file Windows di komputer. Kita akan simak dan bereksperimen mulai dari sumber '''[[MS-DOS|https://github.com/microsoft/MS-DOS]]''' versi awal yang muat dalam floppy disket.
@@ -290,11 +288,13 @@ Folder inilah yang nantinya akan jadi basis tensor. Kita akan bereksperimen sede
 
 [[https://user-images.githubusercontent.com/36441664/125709187-fb1e2e1e-a7e9-44cc-887b-80ec0a046cb9.png]]
 
-Pada sisa halaman ini akan saya uraikan apa saja fungsi dari masing² interface. Kita akan bahas sampai titik dimana kita akan menempatkan ''[[python|tensored python]]'' ini sebagai interface utama.
+Berikutnya saya akan jelaskan hubungan semua yang saya uraikan di atas dengan tensorflow. Mudah²an akan jadi jelas kemana semua ini nyambungnya.
 
 ==Konsep==
 
 * [[Symbolic Links|https://github.community/t/git-bash-symbolic-links-on-windows/522]]
+
+Pada bagian ini akan saya uraikan apa saja fungsi dari masing² interface. Kita akan bahas sampai titik dimana kita akan menempatkan ''[[python|tensored python]]'' ini sebagai interface utama.
 
 [[https://user-images.githubusercontent.com/36441664/127050459-9f514ee2-b480-4f21-b9db-ee5a13333257.png]]
 

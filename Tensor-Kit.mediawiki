@@ -224,6 +224,10 @@ Skema dari akun Windows identik dengan '''/home/user''' pada sistem Linux. Sekar
 
 Kita akan membuat akun pada dua (2) sistem ini saling diintegrasikan sehingga merupakan satu (1) unik akun yang sama.
 
+[[https://user-images.githubusercontent.com/36441664/127974300-9f67a695-4ef5-413f-8c55-6d3669b7eb1e.png]]
+
+Hasilnya profile di kedua akun akan bersatu.
+
 [[https://user-images.githubusercontent.com/36441664/122392753-5e5f0500-cf9e-11eb-9f97-828e7b3b63c8.png]]
 
 Disini saya ambil filosofi dari banyaknya jumlah bulan dalam satu tahun. Dimana mau sistem barat, timur, arab, cina, jawa, sunda dll semua seragam (uniform) yaitu duabelas (12).

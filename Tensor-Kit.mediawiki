@@ -80,7 +80,7 @@ Simpelnya ''Keras'' ini adalah suatu modul yang dapat mengkonversi aliran dari s
 
 Dalam selang waktu beberapa tahun terakhir Google mengembangkan Tensor Processing Unit (TPU) untuk mengakselerasi perhitungan terhadap tensor ini di lingkungan internalnya.
 
-[[<img width=100% src=https://user-images.githubusercontent.com/36441664/128121288-6afce7f6-3eb1-47b5-99bd-f9f02f6caa3a.jpg>|https://en.m.wikipedia.org/wiki/Tensor_Processing_Unit]]
+[[<img width=600 src=https://user-images.githubusercontent.com/36441664/128121288-6afce7f6-3eb1-47b5-99bd-f9f02f6caa3a.jpg>|https://en.m.wikipedia.org/wiki/Tensor_Processing_Unit]]
 
 Nah pada projek ini model yang akan kita ambil ini gak jauh². Kita ambil ISO Image dari Windows Setup yang sekarang ini dapat di download secara gratis dengan kecepatan yang tidak dibatasi.
 

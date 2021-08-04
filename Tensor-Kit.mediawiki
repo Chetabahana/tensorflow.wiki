@@ -39,6 +39,8 @@ Dia menduduki [[tempat teratas|https://github.com/search?o=desc&q=python&s=stars
 
 Yang menjadi tema adalah bagaimana kita bisa memanfaatkannya. Sangat disayangkan bila cara atau hasil dari pemikiran orang² kelas dunia begini tidak kita pelajari.
 
+Brikut saya akan uraikan cara yang akan ditempuh.
+
 ===Pola===
 
 * [[Keras to TensorFlow|https://github.com/amir-abdi/keras_to_tensorflow#keras-to-tensorflow]]

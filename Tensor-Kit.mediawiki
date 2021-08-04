@@ -524,7 +524,11 @@ Untuk sumber kode saya pilih GitHub dan image di Docker Hubs sedangkan untuk clo
 
 <br>[[https://user-images.githubusercontent.com/36441664/128059040-d9fc2db6-1241-4a0b-89d2-18f0cb61b6e3.jpg]]
 
-Pertama² tentu kita harus sinkronisasikan antar akun user dan organisasi. Akun user memegang kendali di komputer sedangkan akun organisasi kita setel di internet.
+Dengan akun ini kita bisa berlangganan cloud service dari Google termasuk juga diantaranya adalah service cloud untuk menjalankan tensorflow. Nah darimana kita bisa mulai?
+
+[[<img src=https://user-images.githubusercontent.com/36441664/128073717-c04aab3b-07ab-4a29-bab4-16a18bf931b0.png>|https://www.tensorflow.org/guide/keras/training_keras_models_on_cloud]]
+
+Langkah pertama tentu kita harus sinkronisasikan antar akun user dan organisasi. Akun user memegang kendali di komputer sedangkan akun organisasi kita setel di internet.
 
 [[<img src=https://chetabahana.files.wordpress.com/2018/06/market-leader.png>|https://github.com/MarketLeader]]
 

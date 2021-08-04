@@ -178,6 +178,8 @@ __TOC__
 
 [[<img src=https://user-images.githubusercontent.com/36441664/128202633-5513a698-42a2-4894-9c99-4087f9e70c8d.png>|https://docs.docker.com/storage/tmpfs/]]
 
+[[<img src=https://user-images.githubusercontent.com/36441664/128207514-6acdfb1f-d659-4bfb-b961-5660c7a5d45d.jpg>|https://docs.docker.com/storage/storagedriver/]]
+
 [[https://user-images.githubusercontent.com/36441664/127706438-b68f00ef-d6ac-484a-9821-de82dcd32d17.png]]
 
 ====Diagram====

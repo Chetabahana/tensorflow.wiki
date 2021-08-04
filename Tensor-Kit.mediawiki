@@ -398,6 +398,7 @@ Prinsipnya adalah jauh lebih mudah kita itu maju pada situasi dan kondisi sebelu
 </html>
 ```
 
+[[https://user-images.githubusercontent.com/36441664/126597792-ac1181c6-fac0-4606-b76e-566da1b985a6.png]]
 [[<img src=https://user-images.githubusercontent.com/36441664/128159481-9cee737a-288f-4a41-be1b-887b67900f0b.png>|https://www.tensorflow.org/js/tutorials/conversion/import_keras]]
 [[https://user-images.githubusercontent.com/36441664/127706455-d9c5f7db-71b4-4425-a19a-86b28d13a021.png]]
 [[https://user-images.githubusercontent.com/36441664/127706449-d306ac94-8df6-41a1-b67d-23e721b83c0b.png]]

@@ -1,3 +1,5 @@
+Pada sesi ini kita bahas cara pasang Docker. Karena prosedurnya cukup makan tempat untuk dibahas maka untuk penggunaannya dibahas di perbagai tempat di bagian lain.
+
 __TOC__
 
 ==Skema==

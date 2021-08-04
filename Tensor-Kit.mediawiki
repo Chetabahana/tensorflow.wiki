@@ -122,7 +122,7 @@ Interface pada sistem yang akan kita bahas mengadopsi sistem mapping dari dua (2
 
 [[https://user-images.githubusercontent.com/36441664/127580784-fe20d28b-faf2-4928-b0ca-19591778a76a.png]]
 
-Untuk kedua macam akun di GitHub kita dibatasi pin maksimum '''6 (enam)''' projek. Berikut saya uraikan algoritma sederhanannya.
+Untuk kedua macam akun di GitHub kita dibatasi pin maksimum '''6 (enam)''' projek. Maka jumlah dari kedua akun adalah 2 x 6 atau 12. Berikut saya uraikan algoritma sederhanannya.
 
 ===Form===
 

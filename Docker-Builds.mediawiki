@@ -1,4 +1,4 @@
-Pada sesi ini kita bahas cara asang ''[[Docker|https://www.tensorflow.org/install/docker]]''. Karena prosedurnya cukup makan tempat untuk dibahas maka penggunaannya ditaruh di perbagai tempat di bagian lain.
+Pada sesi ini kita bahas cara pasang ''[[Docker|https://www.tensorflow.org/install/docker]]''. Karena prosedurnya cukup makan tempat untuk dibahas maka penggunaannya ditaruh di perbagai tempat di bagian lain.
 
 __TOC__
 

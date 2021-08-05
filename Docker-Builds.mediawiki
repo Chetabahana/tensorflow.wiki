@@ -115,10 +115,12 @@ Berikut kita bahas persyaratan ini satu persatu.
 
 ==Konsep==
 
+* [[Docker Desktop fails to start with WSL2 based engine enabled|https://github.com/docker/for-win/issues/6971#issuecomment-636358053]]
 * [[[SOLVED] Docker Failed to Start - Docker Desktop for Windows|https://forums.docker.com/t/solved-docker-failed-to-start-docker-desktop-for-windows/106976]]
 
 ```dos
 Set-ExecutionPolicy -ExecutionPolicy Unrestricted
+wsl --unregister docker-desktop
 ```
 [[https://user-images.githubusercontent.com/36441664/128226804-8facc1ef-bcc4-47d5-9547-9710886ef759.png]]
 [[https://user-images.githubusercontent.com/36441664/121763195-3a499100-cb64-11eb-9e03-cd5579fd9edc.png]]

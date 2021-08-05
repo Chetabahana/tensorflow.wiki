@@ -301,9 +301,7 @@ Berikutnya saya akan jelaskan hubungan semua yang saya uraikan di atas dengan te
 * [[TOHow to Find your Windows 10 Product Key|https://www.groovypost.com/howto/find-your-windows-10-product-key/]]
 * [[2 Ways to Automatically Skip Windows 10 Login Screen with Password|https://www.isunshare.com/windows-10/2-ways-to-automatically-skip-windows-10-login-screen.html]]
 
-Pada bagian ini akan saya uraikan apa saja fungsi dari masing² interface. Kita akan bahas sampai titik dimana kita akan menempatkan ''[[python|tensored python]]'' ini sebagai interface utama.
-
-<br>Langjah pertama adalah instalasi Windows, ini dilakukan dalam tiga (3 tahap):
+Pada bagian ini akan saya uraikan apa saja fungsi dari masing² interface. Kita akan bahas sampai titik dimana kita akan menempatkan ''[[python|tensored python]]'' ini.
 
 # tahap pertama setup akun dan ''[[Hardware]]''
 # tahap kedua adalah setup ''[[Docker Builds]]''

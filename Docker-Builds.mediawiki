@@ -37,7 +37,11 @@ Hal yang pertama kali kita lakukan tentunya adalah Update Windows. Hal ini kita 
 
 <br>[[https://user-images.githubusercontent.com/36441664/128290436-dfcc1292-f00d-4b82-83b8-ded9fa5cb636.png]]
 
-Nah jika kita temukan pesan berikut bisa Anda lakukan ''System Restore'' atau ''System Backup''. Jika masih gagal silahkan ikuti cara lainnya disini (klik gambarnya):
+Nah jika kita temukan masalah bisa Anda lakukan ''System Restore'' atau ''System Backup''. Kemudian ulang kembali dari awal lagi.
+
+[[Home#Node|<ing src=https://user-images.githubusercontent.com/36441664/121504779-78cc3800-ca0c-11eb-8389-bf5f85642352.png>]]
+
+Jika masih gagal silahkan ikuti cara lainnya disini (klik gambarnya):
 
 [[<img width=100% src=https://user-images.githubusercontent.com/36441664/128291488-904a472c-27c8-4db2-bce6-89e2a231af4b.jpg>|https://www.zerodollartips.com/we-couldnt-complete-the-updates-undoing-changes/]]
 

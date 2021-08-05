@@ -452,6 +452,9 @@ Bagian penting berikutnya adalah Docker. Di Windows dia bisa berlaku sebagai ''C
 Instalasi Docker akan mengambil banyak sumber daya (resources) di komputer. Karenanya dia ini bisa sekaligus merupakan pengujian apakah setelan di komputer kita sudah betul.
 
 [[https://user-images.githubusercontent.com/36441664/128313747-e063372b-195d-4067-92bd-1277bed76670.png]]
+
+Jadi yang pertama kali harus kita siapkan justru sistem backupnya. Karena besar kemungkinan kita harus kembali menyetel komputer dari awal lagi.
+
 [[Home#Node|<img src=https://user-images.githubusercontent.com/36441664/121504779-78cc3800-ca0c-11eb-8389-bf5f85642352.png>]]
 
 [[https://user-images.githubusercontent.com/36441664/127488156-6e83f5ec-9bce-4aa3-b783-21ca9839d818.png]]

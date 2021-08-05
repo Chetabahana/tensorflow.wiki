@@ -85,13 +85,15 @@ Kaspersky juga bisa kita setel untuk update software, itu akan lebih aman karena
 
 ====Profile====
 
+* [[Fix the MBR – Windows XP, Vista, 7, 8, 8.1, 10|https://neosmart.net/wiki/fix-mbr/]]
+
 [[https://user-images.githubusercontent.com/36441664/121664400-a3cc8f80-cad1-11eb-9e3d-27a7de782fe4.jpg]]
 [[https://user-images.githubusercontent.com/36441664/121665421-9237b780-cad2-11eb-82f9-0e3790cfb0cb.png]]
 [[https://user-images.githubusercontent.com/36441664/123530598-7c5b0100-d726-11eb-9054-fce29ee0d32e.png]]
 
 ===Node===
 
-* [[Fix the MBR – Windows XP, Vista, 7, 8, 8.1, 10|https://neosmart.net/wiki/fix-mbr/]]
+* [[Fix Black Screen After or During Installing Windows 10|https://recoverit.wondershare.com/computer-problems/fix-black-screen-after-or-during-installing-windows-10.html]]
 * [[Restore Windows to a new Hard Drive with a Larger Space|https://www.ubackup.com/windows-10/restore-windows-10-image-to-new-hard-drive-4348.amp.html]]
 
 Suatu hal yang penting dilakukan adalah cara kembali ke awal jika kita melalukan kesalahan fatal dalam proses setup. Kadang ini bisa makan waktu berjam² hanya untuk mengembalikan ke kondisi semula. Bahkan tidak jarang kita harus instal ulang.

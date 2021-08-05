@@ -584,6 +584,8 @@ Jika profil projeknya lebih rumit maka kita bisa kompres lagi sehingga bisa muat
 
 Projek serumit apapun menurut saya bisa dipahami algoritmanya kira dalam satu semester. Jadi sekali kita bisa tangkap maka otomatis dalam sekejap bisa diberlakukan untuk semua projek. 
 
+[[https://user-images.githubusercontent.com/36441664/128071563-019f657e-1949-42ba-bd7b-28ad25d95dc6.png]]
+
 Jika misal ada yang tidak bisa juga maka ada dua kemungkinan. Entah projeknya yang ngaco atau otak kita yang gak nyampe. Nah untuk yang seperti ini kita buat simpel, skip saja.
 
 ====Package====

@@ -303,6 +303,7 @@ Berikutnya saya akan jelaskan hubungan semua yang saya uraikan di atas dengan te
 
 Pada bagian ini akan saya uraikan apa saja fungsi dari masing² interface. Kita akan bahas sampai titik dimana kita akan menempatkan ''[[python|tensored python]]'' ini.
 
+<br>Prosedurnya kita bagi dalam tiga (3) tahap:
 # tahap pertama setup akun dan ''[[Hardware]]''
 # tahap kedua adalah setup ''[[Docker Builds]]''
 # tahap ketiga adalah setup ''[[Cloud Hubs]]

@@ -105,7 +105,7 @@ Yang saya uraikan di halaman ini baru merupakan rangkuman. Agar lebih lengkap ma
 
 [[https://user-images.githubusercontent.com/36441664/123183813-90032f00-d4bc-11eb-8419-22ed4fb182f6.png]]
 
-Kita akan mulai dengan membahas seperti apa kodenya bekerja dalam beberapa kasus. Setelah itu kita tinjau dalam lingkup yang menjadi targetnya yaitu ''[[Artifial Intelligrnce]]''.
+Kita akan mulai dengan membahas seperti apa kodenya bekerja dalam beberapa kasus. Setelah itu kita tinjau dalam lingkup yang menjadi targetnya yaitu ''[[Artificial Intelligence]]''.
 
 ==''Referensi''==
 

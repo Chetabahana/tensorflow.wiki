@@ -455,8 +455,16 @@ model.fit(xs, ys).then(() => {
 ```
 
 [[<img src=https://user-images.githubusercontent.com/36441664/128160167-0b755248-3060-4bf8-befa-baddc1ad3ee2.png>|https://js.tensorflow.org/api_node/3.8.0/]]
+
+Nah sekarang bagaimana kita simulasikan di komputer antara keduanya agar bisa teratur satu persatu secara rapih. Apakah pakai filosofi duabelas (12) seperti Drive A: dan B:?
+
 [[https://user-images.githubusercontent.com/36441664/127706455-d9c5f7db-71b4-4425-a19a-86b28d13a021.png]]
+
+Ini yang akan diproses di tempat penyimpanan urutan ke '''sebelas (11)''' yang berbentuk memory sementara atau dikenal dengan istilah ''RamDisk'':
+
 [[https://user-images.githubusercontent.com/36441664/127706449-d306ac94-8df6-41a1-b67d-23e721b83c0b.png]]
+
+RamDisk ini akan kita jalankan via Docker.<br>Berikut ini ulasannya.
 
 ====Scheme====
 

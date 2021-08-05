@@ -489,9 +489,11 @@ Penyortiran di tingkat pertama kita lakukan berdasarkan ''[[Graphics-Media#skema
 
 [[<img src=https://user-images.githubusercontent.com/36441664/128027921-deab0e15-c3c9-4b87-b997-b0c8831f6b68.png>|https://www.tensorflow.org/guide/ragged_tensor]]
 
+Karenanya yang jadi kunci disini adalah cara mengambil konsep algoritma dari tensor tiap projek. 
+
 ===Korelasi===
 
-Karenanya yang jadi kunci disini adalah cara mengambil konsep algoritma dari tensor tiap projek. Karakter ini kita akan simulasikan dalam bentuk atau konfigurasi matriks aljabar.
+Karakter ini kita akan simulasikan dalam bentuk atau konfigurasi matriks aljabar.
 
 [[https://user-images.githubusercontent.com/36441664/122629637-bdc92c00-d0e8-11eb-81e2-32245fe3e4da.png]]
 

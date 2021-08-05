@@ -112,11 +112,11 @@ Berikut kita bahas persyaratan ini satu persatu.
 
 ====Theory====
 ====Outline====
+[[https://user-images.githubusercontent.com/36441664/121765891-653de000-cb78-11eb-9299-03bddc0c2efb.png]]
 
 ==Konsep==
 
 * [[Docker Desktop fails to start with WSL2 based engine enabled|https://github.com/docker/for-win/issues/6971#issuecomment-636358053]]
-* [[[SOLVED] Docker Failed to Start - Docker Desktop for Windows|https://forums.docker.com/t/solved-docker-failed-to-start-docker-desktop-for-windows/106976]]
 
 ```dos
 Set-ExecutionPolicy -ExecutionPolicy Unrestricted
@@ -126,6 +126,8 @@ wsl --unregister docker-desktop
 [[https://user-images.githubusercontent.com/36441664/121763195-3a499100-cb64-11eb-9e03-cd5579fd9edc.png]]
 
 ===Logics===
+
+* [[[SOLVED] Docker Failed to Start - Docker Desktop for Windows|https://forums.docker.com/t/solved-docker-failed-to-start-docker-desktop-for-windows/106976]]
 
 ```dos
 # To check the WSL mode, run:
@@ -138,8 +140,8 @@ wsl.exe --set-version (distro name) 2
 wsl.exe --set-default-version 2
 ```
 
+[[https://user-images.githubusercontent.com/36441664/128310859-a7bf2824-4bf4-4826-a410-380c7aa202de.png]]
 [[https://user-images.githubusercontent.com/36441664/121767504-9fac7a80-cb82-11eb-8154-7efdaaead706.png]]
-[[https://user-images.githubusercontent.com/36441664/121765891-653de000-cb78-11eb-9299-03bddc0c2efb.png]]
 [[https://user-images.githubusercontent.com/36441664/121767500-9d4a2080-cb82-11eb-917c-442de22bbadd.png]]
 
 ====Umum====

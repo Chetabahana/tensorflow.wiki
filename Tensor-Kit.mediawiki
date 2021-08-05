@@ -445,6 +445,8 @@ model.fit(xs, ys).then(() => {
 
 ====Scheme====
 
+Docker ini akan kita instal di Windows. Dia bisa berlaku sebagai ''Container'', ''Virtual Memory (Hyper-V)'' dan juga sistem image di Linux via WSL.
+
 [[<img src=https://user-images.githubusercontent.com/36441664/128161927-049baac4-51d9-4600-a1f2-8cbb58a48dbf.png>|https://www.tensorflow.org/install/docker]]
 
 Instalasi Docker akan mengambil banyak sumber daya (resources) di komputer. Karenanya dia ini bisa sekaligus merupakan pengujian apakah setelan di komputer kita sudah betul.

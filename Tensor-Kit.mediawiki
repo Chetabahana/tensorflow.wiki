@@ -303,7 +303,7 @@ Berikutnya saya akan jelaskan hubungan semua yang saya uraikan di atas dengan te
 
 Pada bagian ini akan saya uraikan apa saja fungsi dari masing² interface. Kita akan bahas sampai titik dimana kita akan menempatkan ''[[python|tensored python]]'' ini sebagai interface utama.
 
-<br>Untuk instalasi Windows kita akan lakukan dalam tiga (3 tahap):
+<br>Langjah pertama adalah instalasi Windows, ini dilakukan dalam tiga (3 tahap):
 
 # tahap pertama instalasi akun beserta komponen
 # tahap kedua adalah instalasi ''[[Docker Builds]]''

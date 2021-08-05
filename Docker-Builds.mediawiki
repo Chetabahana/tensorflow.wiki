@@ -7,7 +7,7 @@ __TOC__
 * [[Run a TensorFlow container|https://www.tensorflow.org/install?hl=el]]
 * [[Containers vs. virtual machines|https://docs.microsoft.com/en-us/virtualization/windowscontainers/about/containers-vs-vm]]
 
-Dari pengalaman pasang Docker ini paling ringkih software nya. Namun dilain pihak kita harus pasang karena dia merupakan solusi untuk banyak perihal pada penyetelan ''[[Tensor Kit|Tensor-Kit#scheme]]''.
+Dari pengalaman pasang Docker ini paling ringkih software nya. Namun dilain pihak kita harus pasang karena dia merupakan solusi untuk banyak perihal pada penyetelan ''[[Tensor-Kit#scheme|Tensor Kit]]''.
 
 <br>[[<img src=https://user-images.githubusercontent.com/36441664/123531943-d5c92d00-d732-11eb-817a-6a910a7733d3.png>|https://docs.microsoft.com/en-us/virtualization/windowscontainers/about/]]
 

@@ -333,9 +333,11 @@ fatal: Unable to process path assets/_feeds/skema/diagram/flowchart/boot.md
 
 ===System===
 
+* [[Fixed: Please Insert the Last Disk of the Multi-volume Set Error [Partition Magic]|https://www.partitionwizard.com/partitionmagic/please-insert-last-disk-of-the-multi-volume-set.html]]
+
 Berikut penampakan barang² yang saya pakai dalam melakukan uji tensorflow. Yang dibawah ini adalah USB yang dipasang di belakang komputer. Saya beli online yang murah² dari type terlaris.
 
-[[https://user-images.githubusercontent.com/36441664/126026268-8143367b-7f0d-43d9-af06-aa649fc704a0.png]]
+<br>[[https://user-images.githubusercontent.com/36441664/126026268-8143367b-7f0d-43d9-af06-aa649fc704a0.png]]
 
 Yang di bawah ini adalah emulator yang biasa dipakai di organ. Typenya GOTEK dengan tiga (3) digit sehingga bisa pilih irama lagu dari 000 s/d 999. Pas 1000.
 

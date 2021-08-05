@@ -437,7 +437,7 @@ Dengan demikian dari duabelas (12) posisi, kita sudah alokasikan dua (2) floppy,
 
 [[https://user-images.githubusercontent.com/36441664/127487006-c464cbeb-acbf-4ef4-8e78-2679c5a77b93.png]]
 
-Posisi urutan enam (6) dan duabelas (12) akan berhubungan dengan posisi penuh masing² akun. Untuk membedakan maka saya gunakan CD. Jadi total sebelas (11). Tinggal tersisa satu (1) lagi.
+Posisi urutan enam (6) dan duabelas (12) akan berhubungan dengan pin masing² akun. Untuk membedakan maka saya gunakan CD. Jadi total sebelas (11). Tinggal tersisa satu (1) lagi.
 
 ====Outlook====
 

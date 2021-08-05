@@ -43,7 +43,7 @@ Nah jika kita temukan masalah bisa Anda lakukan ''System Restore'' atau ''System
 
 [[Home#Node|<img src=https://user-images.githubusercontent.com/36441664/121504779-78cc3800-ca0c-11eb-8389-bf5f85642352.png>]]
 
-Jika masih gagal silahkan ikuti cara lainnya disini (klik gambarnya):
+Jikapun berhasil pastikan pada saat booting Anda tidak menemui pesan seperti berikut ini, jika masih ditemui silahkan ikuti cara lainnya disini (klik gambarnya):
 
 [[<img width=100% src=https://user-images.githubusercontent.com/36441664/128291488-904a472c-27c8-4db2-bce6-89e2a231af4b.jpg>|https://www.zerodollartips.com/we-couldnt-complete-the-updates-undoing-changes/]]
 

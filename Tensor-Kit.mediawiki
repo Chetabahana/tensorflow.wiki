@@ -457,11 +457,11 @@ Jadi yang pertama kali harus kita siapkan justru sistem backupnya. Karena besar 
 
 [[Home#Node|<img src=https://user-images.githubusercontent.com/36441664/121504779-78cc3800-ca0c-11eb-8389-bf5f85642352.png>]]
 
-Setelah berhasil maka kita akan lanjut dengan cara penempatan image oleh Docker yang istilahnya disebut dengan registry. Ini yang akan kita padukan penyimpanan model yang di ''keras-kan''.
+Setelah berhasil maka kita akan lanjut dengan cara penempatan image oleh Docker. Istilahnya disebut dengan registry. Ini yang akan kita padukan penyimpanan model yang di ''keras-kan''.
 
 [[https://user-images.githubusercontent.com/36441664/127488156-6e83f5ec-9bce-4aa3-b783-21ca9839d818.png]]
 
-Disini kita akan gunakan ''RamDisk'' sehingga modelnya akan terhapus secara otomatis saat komputer shutdown sehingga sebanyak apapun model yang diproses dia tidak akan mengambil ruang.
+Disini kita akan gunakan ''RamDisk'' sehingga modelnya akan terhapus otomatis saat komputer shutdown sehingga sebanyak apapun model yang diproses dia tidak akan mengambil ruang.
 
 [[https://user-images.githubusercontent.com/36441664/127706438-b68f00ef-d6ac-484a-9821-de82dcd32d17.png]]
 

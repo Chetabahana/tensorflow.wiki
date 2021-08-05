@@ -591,7 +591,7 @@ Sistem iterasi ini akan menyangkut sistem penyebaran atau jaringan ikatan sel sy
 
 Untuk itu kita akan gabungkan sistem nya dengan ''[[Docker Builds|Docker]]'' sehingga bisa flexible ke semua sistem tanpa tergantung dari salah satu pun sistem operasi.
 
-[[https://user-images.githubusercontent.com/36441664/121773410-fc6d5c80-cba5-11eb-93c2-b4c8f597357b.png]]
+[[Docker-Builds#skema|<img src=https://user-images.githubusercontent.com/36441664/121773410-fc6d5c80-cba5-11eb-93c2-b4c8f597357b.png>]]
 
 Berikut akan diuraikan sistemnya secara umum.
 

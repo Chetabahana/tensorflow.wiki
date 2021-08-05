@@ -50,7 +50,7 @@ Nah jika kita temukan pesan berikut bisa Anda lakukan ''System Restore'' atau ''
 
 [[<img src=https://user-images.githubusercontent.com/36441664/128291488-904a472c-27c8-4db2-bce6-89e2a231af4b.jpg>|https://www.zerodollartips.com/we-couldnt-complete-the-updates-undoing-changes/]]
 
-Hal ini salah satu yang bisa menghalangi kita instal ''Docker''.<br>Sesulit apapun kita harus dapat lalui masalah ini. 
+Hal ini salah satu yang bisa menghalangi kita instal ''Docker''. Karenanya sebelum kita lanjut maka sesulit apapun kita harus dapat lalui masalah ini. 
 
 ====Basis====
 

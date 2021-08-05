@@ -30,6 +30,8 @@ Pada projek dia ini tidak hanya merupakan cara termudah setel Tensor-Kit melaink
 
 [[Artificial-Intelligence#Outline|<img src=https://chetabahana.github.io/images/docker/orchestra.png>]]
 
+Berikutnya kita bahas detil cara pasangnya.
+
 ===Pola===
 
 * [[Docker Engine on Windows|https://docs.microsoft.com/en-us/virtualization/windowscontainers/manage-docker/configure-docker-daemon]]

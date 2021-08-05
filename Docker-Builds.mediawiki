@@ -43,7 +43,7 @@ Hal yang pertama kali kita lakukan tentunya adalah Update Windows. Hal ini kita 
 
 Nah jika kita temukan pesan berikut bisa Anda lakukan ''System Restore'' atau ''System Backup''. Jika masih gagal silahkan ikuti cara lainnya disini (klik gambarnya):
 
-[[<img src=https://user-images.githubusercontent.com/36441664/128291488-904a472c-27c8-4db2-bce6-89e2a231af4b.jpg>|https://www.zerodollartips.com/we-couldnt-complete-the-updates-undoing-changes/]]
+[[<img width=100% src=https://user-images.githubusercontent.com/36441664/128291488-904a472c-27c8-4db2-bce6-89e2a231af4b.jpg>|https://www.zerodollartips.com/we-couldnt-complete-the-updates-undoing-changes/]]
 
 Hal ini salah satu yang bisa menghalangi kita instal ''Docker''. Karenanya sebelum kita lanjut maka sesulit apapun kita harus dapat lalui masalah ini. 
 
@@ -57,11 +57,11 @@ Setelah siap maka kita simak persyaratan lain yang diperlukan.
 
 Disitu ada link untuk Download Installer. Sizenya kira 500MB. Ini bisa langsung kita lakukan. Namun lebih baiknya lagi jika Anda simak dahulu persyaratan instalnya.
 
-[[https://user-images.githubusercontent.com/36441664/121763200-3cabeb00-cb64-11eb-8672-5b0c7a0db627.png]]
+[[<img src=https://user-images.githubusercontent.com/36441664/121763200-3cabeb00-cb64-11eb-8672-5b0c7a0db627.png>|https://docs.docker.com/get-docker/]]
 
 Apapun opsi yang Anda ambil maka maka sambil menunggu proses download kita bisa simak terlebih dahulu persyaratan untuk instalnya. Dia ada di halaman ini (klik gambarnya):
 
-[[https://user-images.githubusercontent.com/36441664/121773410-fc6d5c80-cba5-11eb-93c2-b4c8f597357b.png]]
+[[<img src=https://user-images.githubusercontent.com/36441664/121773410-fc6d5c80-cba5-11eb-93c2-b4c8f597357b.png>|https://docs.docker.com/docker-for-windows/install/]]
 
 Berikut kita bahas persyaratan ini satu persatu.
 

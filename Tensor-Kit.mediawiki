@@ -460,7 +460,7 @@ Untuk fungsi² API nya sudah disediakan. Jika ada yang belum masuk atau masih ku
 
 [[<img src=https://user-images.githubusercontent.com/36441664/128160167-0b755248-3060-4bf8-befa-baddc1ad3ee2.png>|https://js.tensorflow.org/api_node/3.8.0/]]
 
-Nah sekarang bagaimana kita simulasikan di komputer antara kesemuanya ini bisa teratur satu persatu secara rapih. Apakah pakai filosofi duabelas (12) seperti Drive A: dan B:?
+Nah sekarang bagaimana kita simulasikan di komputer antara kesemuanya ini bisa teratur satu persatu secara rapih. Apakah pakai filosofi duabelas (12) juga?
 
 [[https://user-images.githubusercontent.com/36441664/127706455-d9c5f7db-71b4-4425-a19a-86b28d13a021.png]]
 

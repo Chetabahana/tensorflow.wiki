@@ -298,7 +298,7 @@ Berikutnya saya akan jelaskan hubungan semua yang saya uraikan di atas dengan te
 
 ==Konsep==
 
-* [[Symbolic Links|https://github.community/t/git-bash-symbolic-links-on-windows/522]]
+* [[2 Ways to Automatically Skip Windows 10 Login Screen with Password|https://www.isunshare.com/windows-10/2-ways-to-automatically-skip-windows-10-login-screen.html]]
 
 Pada bagian ini akan saya uraikan apa saja fungsi dari masing² interface. Kita akan bahas sampai titik dimana kita akan menempatkan ''[[python|tensored python]]'' ini sebagai interface utama.
 
@@ -307,6 +307,7 @@ Pada bagian ini akan saya uraikan apa saja fungsi dari masing² interface. Kita 
 ===Logics===
 
 * [[ImDisk Toolkit|https://sourceforge.net/projects/imdisk-toolkit/]]
+* [[Symbolic Links|https://github.community/t/git-bash-symbolic-links-on-windows/522]]
 
 ```md
 error: 'assets/_feeds/skema/diagram/flowchart/boot.md' is beyond a symbolic link

@@ -306,8 +306,8 @@ Pada bagian ini akan saya uraikan apa saja fungsi dari masing² interface. Kita 
 <br>Langjah pertama adalah instalasi Windows, ini dilakukan dalam tiga (3 tahap):
 
 # tahap pertama instalasi akun beserta komponen
-# tahap kedua adalah instalasi ''[[Docker Builds]]''
-# tahap ketiga adalah instalasi RamDisk
+# tahap kedua adalah instalasi ''[[Docker Builds]]'' dan ''RamDisk''
+# tahap ketiga adalah setup tensor-kit
 
 <br>[[https://user-images.githubusercontent.com/36441664/128424429-afe943ff-f993-44b3-91cd-e4624b2af307.png]]
 

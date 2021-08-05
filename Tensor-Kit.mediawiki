@@ -433,6 +433,8 @@ Jadi dengan script ini kita bisa jalankan modul tensorflow di web termasuk juga 
 
 ====Outlook====
 
+Untuk visualisasi di web juga sudah disediakan. Namanya ''TensorBoard'' yang dijalankan dengan nodejs. Seperti sudah diulas, nodejs sendiri bisa kita ikutkan di environtment python.
+
 ```js
 import * as tf from '@tensorflow/tfjs';
 
@@ -454,9 +456,11 @@ model.fit(xs, ys).then(() => {
 });
 ```
 
+Untuk fungsi² API nya sudah disediakan. Jika ada yang belum masuk atau masih kurang lengkap maka kita bisa minta nodejs untuk panggil anak-cucunya yang urusannya spesifik kesitu.
+
 [[<img src=https://user-images.githubusercontent.com/36441664/128160167-0b755248-3060-4bf8-befa-baddc1ad3ee2.png>|https://js.tensorflow.org/api_node/3.8.0/]]
 
-Nah sekarang bagaimana kita simulasikan di komputer antara keduanya agar bisa teratur satu persatu secara rapih. Apakah pakai filosofi duabelas (12) seperti Drive A: dan B:?
+Nah sekarang bagaimana kita simulasikan di komputer antara kesemuanya ini bisa teratur satu persatu secara rapih. Apakah pakai filosofi duabelas (12) seperti Drive A: dan B:?
 
 [[https://user-images.githubusercontent.com/36441664/127706455-d9c5f7db-71b4-4425-a19a-86b28d13a021.png]]
 

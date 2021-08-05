@@ -27,6 +27,8 @@ Pada saat ini penggunaannya hampir bisa dipastikan akan selalu menjadi bagian fi
 
 [[<img src=https://user-images.githubusercontent.com/36441664/123531987-43755900-d733-11eb-9b04-0e7dd120706b.png>|https://user-images.githubusercontent.com/36441664/123531987-43755900-d733-11eb-9b04-0e7dd120706b.png]]
 
+Pada projek dia ini tidak hanya merupakan cara termudah setel Tensor-Kit melainkan juga sebagai bagian yang penting dari keseluruhan sistem sehingga dapat sampai ke konfigurasi.
+
 Berikutnya kita bahas detil cara pasangnya.
 
 ===Pola===
@@ -197,8 +199,6 @@ wsl.exe --set-default-version 2
 
 ==Realisasi==
 
-Pada projek dia ini tidak hanya merupakan cara termudah setel Tensor-Kit melainkan juga sebagai bagian yang penting dari keseluruhan sistem sehingga dapat sampai ke konfigurasi.
-
 [[Artificial-Intelligence#Outline|<img src=https://chetabahana.github.io/images/docker/orchestra.png>]]
 
 ===Korelasi===
@@ -240,7 +240,6 @@ Pada projek dia ini tidak hanya merupakan cara termudah setel Tensor-Kit melaink
 [[https://user-images.githubusercontent.com/36441664/121763175-2e5dcf00-cb64-11eb-990c-f9e72aa1d8b8.png]]
 
 ====Package====
-
 
 * [[Use tmpfs mounts|https://docs.docker.com/storage/tmpfs/]]
 * [[In-memory storage driver|https://docs.docker.com/registry/storage-drivers/inmemory/]]

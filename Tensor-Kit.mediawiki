@@ -312,7 +312,11 @@ Pembagian ini saya susun berdasarkan tingkat kesulitan dan resiko kembali ulang.
 
 <br>[[https://user-images.githubusercontent.com/36441664/128424429-afe943ff-f993-44b3-91cd-e4624b2af307.png]]
 
+Pada setup akun hal yang harus diutamakan adalah automatic login dengan password. Hal ini diperlukan karena kita akan lakukan iterasi saat booting.
+
 [[https://user-images.githubusercontent.com/36441664/128425073-e714a172-be24-4928-ac01-97a9f0d0f846.png]]
+
+Untuk itu kita harus setup dengan akun lokal dan akun Microsoft. Selain integrasi dengan GitHub maka Microsoft akun dapat kita gunakan untuk recover activation key saat instal ulang.
 
 [[https://user-images.githubusercontent.com/36441664/127050459-9f514ee2-b480-4f21-b9db-ee5a13333257.png]]
 

@@ -433,9 +433,11 @@ Mekanismenya akan kita atur via pengalokasian USB. Pada projek ini kita akan alo
 
 [[https://user-images.githubusercontent.com/36441664/127487014-fc419b87-77dc-4ca4-ae0c-04050769ea93.png]]
 
-Denfan demikian dari duabelas (12) posisi, kita sudah alokasikan dua (2) floppy, tiga (3) hardisk dan empat (4) USB. Total sudah sembilan (9) posisi kita setel.
+Dengan demikian dari duabelas (12) posisi, kita sudah alokasikan dua (2) floppy, tiga (3) hardisk dan empat (4) USB. Total sudah sembilan (9) posisi kita setel.
 
 [[https://user-images.githubusercontent.com/36441664/127487006-c464cbeb-acbf-4ef4-8e78-2679c5a77b93.png]]
+
+Berikutnya kita akan alokasikan tiga (3) posisi yang tersissa yaitu posisi 10, 11 dan 12.
 
 ====Outlook====
 

@@ -433,7 +433,7 @@ Jadi dengan script ini kita bisa jalankan modul tensorflow di web termasuk juga 
 
 ====Outlook====
 
-Untuk visualisasi di web juga sudah disediakan. Namanya ''TensorBoard'' yang dijalankan dengan nodejs. Seperti sudah diulas, nodejs sendiri bisa kita ikutkan di environtment python.
+Untuk visualisasi di web juga sudah disediakan. Namanya '''TensorBoard''' yang dijalankan dengan ''[[nodejs|https://github.com/chetabahana/tensorflow/wiki/Tensor-Kit#theory]]''. Seperti sudah diulas, dia ini bisa kita ikutkan di environtment: ''tensored python''.
 
 ```js
 import * as tf from '@tensorflow/tfjs';

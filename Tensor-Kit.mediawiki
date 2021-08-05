@@ -464,7 +464,7 @@ Nah sekarang bagaimana kita simulasikan di komputer antara kesemuanya ini bisa t
 
 [[https://user-images.githubusercontent.com/36441664/127706455-d9c5f7db-71b4-4425-a19a-86b28d13a021.png]]
 
-Ini yang akan diproses di tempat penyimpanan urutan ke '''sebelas (11)''' yang berbentuk memory sementara atau dikenal dengan istilah ''RamDisk'':
+Ini yang akan diproses di tempat penyimpanan urutan ke '''sebelas (11)''' berupa memory sementara atau dikenal dengan istilah ''RamDisk'' sehingga bisa diproses dengan kecepatan tinggi:
 
 [[https://user-images.githubusercontent.com/36441664/127706449-d306ac94-8df6-41a1-b67d-23e721b83c0b.png]]
 

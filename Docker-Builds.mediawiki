@@ -115,6 +115,8 @@ Berikut kita bahas persyaratan ini satu persatu.
 
 ==Konsep==
 
+* [[[SOLVED] Docker Failed to Start - Docker Desktop for Windows|https://forums.docker.com/t/solved-docker-failed-to-start-docker-desktop-for-windows/106976]]
+
 ```dos
 Set-ExecutionPolicy -ExecutionPolicy Unrestricted
 ```

@@ -306,9 +306,11 @@ Pada bagian ini akan saya uraikan apa saja fungsi dari masing² interface. Kita 
 <br>Prosedurnya kita bagi dalam tiga (3) tahap:
 # tahap pertama setup akun dan ''[[Hardware]]''
 # tahap kedua adalah setup ''[[Docker Builds]]''
-# tahap ketiga adalah setup ''[[Cloud Hubs]]
+# tahap ketiga adalah setup ''[[Cloud Hubs]]''
 
-<br>[[https://user-images.githubusercontent.com/36441664/128424429-afe943ff-f993-44b3-91cd-e4624b2af307.png]]
+Pembagian ini saya susun berdasarkan tingkat kesulitan dan resiko kembali ulang. Karenanya akan lebih baik jika tiapa tahao kita pakai hardisk yang berbeda. Mulai dari yang kapasitasnya terendah.
+
+[[https://user-images.githubusercontent.com/36441664/128424429-afe943ff-f993-44b3-91cd-e4624b2af307.png]]
 
 [[https://user-images.githubusercontent.com/36441664/128425073-e714a172-be24-4928-ac01-97a9f0d0f846.png]]
 

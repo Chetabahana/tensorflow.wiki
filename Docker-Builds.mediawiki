@@ -33,7 +33,7 @@ Pada projek dia ini tidak hanya merupakan cara termudah setel Tensor-Kit melaink
 
 Berikutnya kita bahas detil cara pasangnya.
 
-====Basis====
+===Pola===
 
 * [[We couldn’t complete the updates Undoing changes Windows 10 Fix|https://www.zerodollartips.com/we-couldnt-complete-the-updates-undoing-changes/]]
 
@@ -47,7 +47,7 @@ Nah jika kita temukan pesan berikut bisa Anda lakukan ''System Restore'' atau ''
 
 Hal ini salah satu yang bisa menghalangi kita instal ''Docker''. Karenanya sebelum kita lanjut maka sesulit apapun kita harus dapat lalui masalah ini. 
 
-===Pola===
+====Basis====
 
 * [[Tensorflow Notes. to run latest version in a docker|https://medium.com/@j.zijlmans/tensorflow-notes-2d5192a4c7cd]]
 

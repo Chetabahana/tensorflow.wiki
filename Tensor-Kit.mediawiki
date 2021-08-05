@@ -428,6 +428,9 @@ TensorFlow.js is an open-source hardware-accelerated JavaScript library for trai
 Jadi dengan script ini kita bisa jalankan modul tensorflow di web termasuk juga ''Keras'':
 
 [[<img src=https://user-images.githubusercontent.com/36441664/128159481-9cee737a-288f-4a41-be1b-887b67900f0b.png>|https://www.tensorflow.org/js/tutorials/conversion/import_keras]]
+
+Mekanismenya akan kita atur via pengalokasian USB. Seperti Anda bisa lihat disini kita akan alokasikan untuk sumber kode (GIT-USB), cloud (HOST-USB), modeling (IMAGE-USB) dan emulator (NET-USB).
+
 [[https://user-images.githubusercontent.com/36441664/127487014-fc419b87-77dc-4ca4-ae0c-04050769ea93.png]]
 [[https://user-images.githubusercontent.com/36441664/127487006-c464cbeb-acbf-4ef4-8e78-2679c5a77b93.png]]
 

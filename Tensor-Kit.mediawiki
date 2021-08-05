@@ -432,6 +432,9 @@ Jadi dengan script ini kita bisa jalankan modul tensorflow di web termasuk juga 
 Mekanismenya akan kita atur via pengalokasian USB. Pada projek ini kita akan alokasikan untuk sumber kode (GIT-USB), cloud (HOST-USB), modeling (IMAGE-USB) dan emulator (NET-USB).
 
 [[https://user-images.githubusercontent.com/36441664/127487014-fc419b87-77dc-4ca4-ae0c-04050769ea93.png]]
+
+Denfan demikian dari duabelas (12) posisi, kita sudah alokasikan dua (2) floppy, tiga (3) hardisk dan empat (4) USB. Total sudah sembilan (9) posisi kita setel.
+
 [[https://user-images.githubusercontent.com/36441664/127487006-c464cbeb-acbf-4ef4-8e78-2679c5a77b93.png]]
 
 ====Outlook====

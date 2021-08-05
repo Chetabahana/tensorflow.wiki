@@ -21,16 +21,6 @@ Hal ini dapat Anda simak pada halaman dokumentasi Tensorflow (klik gambarnya):
 
 [[<img src=https://user-images.githubusercontent.com/36441664/121989231-f6ee5d00-cdc5-11eb-9591-f486e7f96337.png>|https://www.tensorflow.org/install?hl=el]]
 
-Pada saat ini penggunaannya hampir bisa dipastikan akan selalu menjadi bagian fitur utama di setiap provider, tak terkecuali Google, GitHub, dan juga Windows sendiri.
-
-[[<img src=https://user-images.githubusercontent.com/36441664/123531984-3d7f7800-d733-11eb-947c-da6ef0dcfa4d.png>|https://user-images.githubusercontent.com/36441664/123531984-3d7f7800-d733-11eb-947c-da6ef0dcfa4d.png]]
-
-[[<img src=https://user-images.githubusercontent.com/36441664/123531987-43755900-d733-11eb-9b04-0e7dd120706b.png>|https://user-images.githubusercontent.com/36441664/123531987-43755900-d733-11eb-9b04-0e7dd120706b.png]]
-
-Pada projek dia ini tidak hanya merupakan cara termudah setel Tensor-Kit melainkan juga sebagai bagian yang penting dari keseluruhan sistem sehingga dapat sampai ke konfigurasi.
-
-[[Artificial-Intelligence#Outline|<img src=https://chetabahana.github.io/images/docker/orchestra.png>]]
-
 Berikutnya kita bahas detil cara pasangnya.
 
 ===Pola===
@@ -197,6 +187,18 @@ wsl.exe --set-default-version 2
 
 ==Realisasi==
 
+Pada saat ini penggunaannya hampir bisa dipastikan akan selalu menjadi bagian fitur utama di setiap provider, tak terkecuali Google, GitHub, dan juga Windows sendiri.
+
+[[<img src=https://user-images.githubusercontent.com/36441664/123531984-3d7f7800-d733-11eb-947c-da6ef0dcfa4d.png>|https://user-images.githubusercontent.com/36441664/123531984-3d7f7800-d733-11eb-947c-da6ef0dcfa4d.png]]
+
+[[<img src=https://user-images.githubusercontent.com/36441664/123531987-43755900-d733-11eb-9b04-0e7dd120706b.png>|https://user-images.githubusercontent.com/36441664/123531987-43755900-d733-11eb-9b04-0e7dd120706b.png]]
+
+Pada projek dia ini tidak hanya merupakan cara termudah setel Tensor-Kit melainkan juga sebagai bagian yang penting dari keseluruhan sistem sehingga dapat sampai ke konfigurasi.
+
+[[Artificial-Intelligence#Outline|<img src=https://chetabahana.github.io/images/docker/orchestra.png>]]
+
+===Korelasi===
+
 [[https://user-images.githubusercontent.com/36441664/121767452-7a1f7100-cb82-11eb-9a1b-de087e80b7e8.png]]
 [[https://user-images.githubusercontent.com/36441664/121767451-7986da80-cb82-11eb-90f8-39f565b5c11f.png]]
 [[https://user-images.githubusercontent.com/36441664/121767448-78ee4400-cb82-11eb-8401-6fe6d823d4e6.png]]
@@ -205,7 +207,7 @@ wsl.exe --set-default-version 2
 [[https://user-images.githubusercontent.com/36441664/121767679-f4042a00-cb83-11eb-972c-33492cd66b86.png]]
 [[https://user-images.githubusercontent.com/36441664/121767682-f9617480-cb83-11eb-81cb-5eb058f2fb7d.png]]
 
-===Korelasi===
+====Grounds====
 
 * [[Comparing WSL 1 and WSL 2|https://docs.microsoft.com/en-us/windows/wsl/compare-versions]]
 * [[WSL commands and launch configurations|https://docs.microsoft.com/en-us/windows/wsl/wsl-config]]
@@ -216,7 +218,7 @@ wsl.exe --set-default-version 2
 [[https://user-images.githubusercontent.com/36441664/123414234-d7351100-d5dd-11eb-8a85-2708037a5b3c.png]]
 [[Artificial-Intelligence#Khusus|<img src=https://user-images.githubusercontent.com/36441664/123415866-0a789f80-d5e0-11eb-88db-8e3a8ec9dd0c.png>]]
 
-====Grounds====
+====Diagram====
 
 * [[Docker Desktop for Windows user manual|https://docs.docker.com/docker-for-windows/]]
 * [[PyCharm provides Docker support using the Docker plugin|https://www.jetbrains.com/help/pycharm/docker.html]]
@@ -225,7 +227,7 @@ wsl.exe --set-default-version 2
 [[https://user-images.githubusercontent.com/36441664/127974514-3fad555f-9296-4d8f-8b15-0e6fc55a23d9.png]]
 [[https://user-images.githubusercontent.com/36441664/127974504-5097ab94-5563-42a3-b760-6e35a8566e99.png]]
 
-====Diagram====
+===Template===
 
 * [[Docker Desktop WSL 2 backend|https://docs.docker.com/docker-for-windows/wsl/]]
 * [[Run Docker container from removable media|https://stackoverflow.com/questions/52082150/run-docker-container-from-removable-media]]
@@ -233,7 +235,8 @@ wsl.exe --set-default-version 2
 [[https://user-images.githubusercontent.com/36441664/121763198-3ae22780-cb64-11eb-898a-5351c1ffe4ba.png]]
 [[https://user-images.githubusercontent.com/36441664/121763175-2e5dcf00-cb64-11eb-990c-f9e72aa1d8b8.png]]
 
-===Template===
+====Package====
+
 
 * [[Use tmpfs mounts|https://docs.docker.com/storage/tmpfs/]]
 * [[In-memory storage driver|https://docs.docker.com/registry/storage-drivers/inmemory/]]
@@ -245,8 +248,6 @@ wsl.exe --set-default-version 2
 [[https://user-images.githubusercontent.com/36441664/128214434-ac9f2688-71d2-4952-ab2b-a72821312757.png]]
 
 [[https://user-images.githubusercontent.com/36441664/127706438-b68f00ef-d6ac-484a-9821-de82dcd32d17.png]]
-
-====Package====
 
 ====Updating====
 ===Delivery===

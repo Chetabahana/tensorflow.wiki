@@ -374,6 +374,8 @@ Prinsipnya adalah jauh lebih mudah kita itu maju pada situasi dan kondisi sebelu
 
 ===Pattern===
 
+Cloud yang saya uraikan di atas akan kita padukan dengan penampakan di internet. Caranya adalah via javascript. ''[[Scriptnya|https://cdn.jsdelivr.net/npm/@tensorflow/tfjs@2.0.0/dist/tf.min.js]]'' dapat dengan mudah dimuat dalam halaman web seperti contoh berikut ini:
+
 ```js
 <html>
   <head>

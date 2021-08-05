@@ -437,7 +437,7 @@ Dengan demikian dari duabelas (12) posisi, kita sudah alokasikan dua (2) floppy,
 
 [[https://user-images.githubusercontent.com/36441664/127487006-c464cbeb-acbf-4ef4-8e78-2679c5a77b93.png]]
 
-Berikutnya kita akan alokasikan tiga (3) posisi yang tersissa yaitu posisi 10, 11 dan 12.
+Berikutnya kita akan alokasikan tiga (3) posisi yang tersisa yaitu posisi 10, 11 dan 12.
 
 ====Outlook====
 

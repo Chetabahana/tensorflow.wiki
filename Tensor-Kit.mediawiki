@@ -447,7 +447,7 @@ model.fit(xs, ys).then(() => {
 
 [[<img src=https://user-images.githubusercontent.com/36441664/128161927-049baac4-51d9-4600-a1f2-8cbb58a48dbf.png>|https://www.tensorflow.org/install/docker]]
 
-Instalasi dari Docker ini akan mengambil sumber daya yang ada di komputer. Karenanya dia ini bisa sekaligus merupakan pengujian apakah setelan di komputer kita sudah betul.
+Instalasi Docker akan mengambil banyak sumber daya (resources) yang ada di komputer. Karenanya dia ini bisa sekaligus merupakan pengujian apakah setelan di komputer kita sudah betul.
 
 [[https://user-images.githubusercontent.com/36441664/128313747-e063372b-195d-4067-92bd-1277bed76670.png]]
 [[Home#Node|<img src=https://user-images.githubusercontent.com/36441664/121504779-78cc3800-ca0c-11eb-8389-bf5f85642352.png>]]

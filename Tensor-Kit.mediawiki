@@ -308,7 +308,7 @@ Pada bagian ini akan saya uraikan apa saja fungsi dari masing² interface. Kita 
 # tahap kedua adalah setup ''[[Docker Builds]]''
 # tahap ketiga adalah setup ''[[Cloud Hubs]]''
 
-Pembagian ini saya susun berdasarkan tingkat kesulitan dan resiko kembali ulang. Karenanya akan lebih baik jika tiapa tahao kita pakai hardisk yang berbeda. Mulai dari yang kapasitasnya terendah.
+Pembagian ini saya susun berdasarkan tingkat kesulitan dan resiko kembali ulang. Karenanya akan lebih baik jika tiap tahap kita pakai hardisk yang berbeda secara bertingkat.
 
 [[https://user-images.githubusercontent.com/36441664/128424429-afe943ff-f993-44b3-91cd-e4624b2af307.png]]
 

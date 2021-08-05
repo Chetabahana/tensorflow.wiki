@@ -372,11 +372,11 @@ Prinsipnya adalah jauh lebih mudah kita itu maju pada situasi dan kondisi sebelu
 [[https://user-images.githubusercontent.com/36441664/127432882-aea4302e-331d-474d-8c97-3e527662e468.png]]
 [[https://user-images.githubusercontent.com/36441664/127434807-1ee48609-f18e-4c48-97c9-54a3d33afd88.png]]
 
-Cloud yang saya uraikan di atas akan kita padukan dengan penampakan di internet. Berikut akan dijelaskan detilnya.
+Cloud yang saya uraikan di atas akan kita padukan dengan penampakan di internet. Berikut akan dijelaskan detil korelasinya.
 
 ===Pattern===
 
-Caranya adalah via javascript. ''[[Scriptnya|https://cdn.jsdelivr.net/npm/@tensorflow/tfjs@2.0.0/dist/tf.min.js]]'' dapat dengan mudah dimuat dalam halaman web seperti contoh berikut ini:
+Caranya adalah via <code>javascript</code>. ''[[Scriptnya|https://cdn.jsdelivr.net/npm/@tensorflow/tfjs@2.0.0/dist/tf.min.js]]'' dapat dengan mudah dimuat dalam halaman web seperti contoh berikut ini:
 
 ```js
 <html>

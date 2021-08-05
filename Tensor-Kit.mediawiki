@@ -298,7 +298,7 @@ Berikutnya saya akan jelaskan hubungan semua yang saya uraikan di atas dengan te
 
 ==Konsep==
 
-Prosedurnya kita bagi dalam tiga (3) tahap.
+Prosedurnya kita bagi dalam tiga (3) tahap. Setiap tahap ini kita pastikan bahwa komputer harus bisa restart tanpa gangguan apapun. Setel auto power on di BIOS untuk resiko mati listrik.
 
 # tahap pertama setup akun dan ''[[Hardware]]''
 # tahap kedua adalah setup ''[[Docker Builds]]''

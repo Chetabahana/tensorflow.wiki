@@ -37,9 +37,9 @@ Berikutnya kita bahas detil cara pasangnya.
 
 * [[We couldn’t complete the updates Undoing changes Windows 10 Fix|https://www.zerodollartips.com/we-couldnt-complete-the-updates-undoing-changes/]]
 
-Hal yang pertama kali kita lakukan tentunya adalah Update Windows.
+Hal yang pertama kali kita lakukan tentunya adalah Update Windows. Hal ini kita lakukan guna memastikan sistemnya siap untuk kita pasang ''Docker''.
 
-[[https://user-images.githubusercontent.com/36441664/128290436-dfcc1292-f00d-4b82-83b8-ded9fa5cb636.png]]
+<br>[[https://user-images.githubusercontent.com/36441664/128290436-dfcc1292-f00d-4b82-83b8-ded9fa5cb636.png]]
 
 Nah jika kita temukan pesan berikut bisa Anda lakukan ''System Restore'' atau ''System Backup''. Jika masih gagal silahkan ikuti cara lainnya disini (klik gambarnya):
 

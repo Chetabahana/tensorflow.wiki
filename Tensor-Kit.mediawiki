@@ -545,9 +545,19 @@ Berdasarkan karakter dalam floppy ini maka kita bisa lakukan penyortiran. Gambar
 
 Kalau novel itu umumnya sekitar 200 halaman maka 500 halaman itu akan seperti buku panduan mata kuliah di kampus² atau seperti kitab² agama.
 
+===Template===
+
+Drive A: hanya memuat satu (1) floppy. Sedangkan Drive B: digunakan ''[[Emulator]]'' sehingga bisa auto boot ke salah satu dari '''seribu (1000)''' floppy berdasarkan output tensorflow.
+
+[[Developed Intelligence|<img src=https://user-images.githubusercontent.com/36441664/123187010-84ffcd00-d4c3-11eb-8aad-6c40553b752b.png>]]
+
+Dengan demikian kita akan bisa ukur dan dapatkan dataset nya. MS-DOS yang masuk ke floppy juga bukan file aslinya melainkan versi yang sudah di ''keras-kan''. 
+
+[[https://user-images.githubusercontent.com/36441664/127490700-d70dced0-a240-4778-abce-e300d5b455e8.png]]
+
 Jika profil projeknya lebih rumit maka kita bisa kompres lagi sehingga bisa muat 100.000 baris, jadi jika semua dicetak akan ada 10 buku mata kuliah, muat untuk satu semester.
 
-===Template===
+====Package====
 
 * [[Android App Development in Python wih Kivy - Youtube|https://youtu.be/6gNpSuE01qE]]
 
@@ -569,7 +579,9 @@ Nah pengumpulan dataset ini yang akan menentukan arah tensor secara keseluruhan.
 
 [[https://user-images.githubusercontent.com/36441664/125876123-5f13051e-d4f0-4af6-b5c5-b49d5551fa28.jpg]]
 
-====Package====
+Untuk iterasinya bisa kita atur waktu komputernya idle.<br>Jadi bisa kita tinggal tidur..
+
+====Updating====
 
 Konfigurasi ini akan kita jadikan ''[[model|https://machinelearningmastery.com/save-load-keras-deep-learning-models/]]'' yang dapat dioperasikan dengan tensorflow.keras. Model ini bisa menggunakan dua (2) macam format yaitu ''[[format json|https://chetabahana.github.io/feed.json]]'' dan ''[[format yaml|https://chetabahana.github.io/feeds.xml]]''.
 
@@ -584,18 +596,6 @@ Saat booting profile di Drive B: ini kita uji lagi secara menyeluruh via dataset
 [[https://user-images.githubusercontent.com/36441664/128033043-7bfc9d38-3a46-4124-bf1c-30a53c6bf086.png]]
 
 Proses penyebaran ini akan merupakan proses yang paling rumit. Karena kita harus otomatisasi akses dari installer ke komputer pada posisi yang tepat saat komputernya booting.
-
-====Updating====
-
-Drive A: hanya memuat satu (1) floppy. Sedangkan Drive B: digunakan ''[[Emulator]]'' sehingga bisa auto boot ke salah satu dari '''seribu (1000)''' floppy berdasarkan output tensorflow.
-
-[[Developed Intelligence|<img src=https://user-images.githubusercontent.com/36441664/123187010-84ffcd00-d4c3-11eb-8aad-6c40553b752b.png>]]
-
-Dengan demikian kita akan bisa ukur dan dapatkan dataset nya. MS-DOS yang masuk ke floppy juga bukan file aslinya melainkan versi yang sudah di ''keras-kan''. 
-
-[[https://user-images.githubusercontent.com/36441664/127490700-d70dced0-a240-4778-abce-e300d5b455e8.png]]
-
-Untuk iterasinya bisa kita atur waktu komputernya idle.<br>Jadi bisa kita tinggal tidur..
 
 ===Delivery===
 

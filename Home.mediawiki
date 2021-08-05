@@ -91,6 +91,7 @@ Kaspersky juga bisa kita setel untuk update software, itu akan lebih aman karena
 
 ===Node===
 
+* [[Fix the MBR – Windows XP, Vista, 7, 8, 8.1, 10|https://neosmart.net/wiki/fix-mbr/]]
 * [[Restore Windows to a new Hard Drive with a Larger Space|https://www.ubackup.com/windows-10/restore-windows-10-image-to-new-hard-drive-4348.amp.html]]
 
 Suatu hal yang penting dilakukan adalah cara kembali ke awal jika kita melalukan kesalahan fatal dalam proses setup. Kadang ini bisa makan waktu berjam² hanya untuk mengembalikan ke kondisi semula. Bahkan tidak jarang kita harus instal ulang.

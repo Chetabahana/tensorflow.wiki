@@ -26,7 +26,8 @@ Pada saat ini penggunaannya hampir bisa dipastikan akan selalu menjadi bagian fi
 [[<img src=https://user-images.githubusercontent.com/36441664/123531984-3d7f7800-d733-11eb-947c-da6ef0dcfa4d.png>|https://user-images.githubusercontent.com/36441664/123531984-3d7f7800-d733-11eb-947c-da6ef0dcfa4d.png]]
 
 [[<img src=https://user-images.githubusercontent.com/36441664/123531987-43755900-d733-11eb-9b04-0e7dd120706b.png>|https://user-images.githubusercontent.com/36441664/123531987-43755900-d733-11eb-9b04-0e7dd120706b.png]]
-Pada projek dia ini tidak hanya merupakan cara termudah setel Tensor-Kit melainkan juga untuk bagian yang penting dari keseluruhan sistem sehingga dapat sampai ke konfigurasi.
+
+Pada projek dia ini tidak hanya merupakan cara termudah setel Tensor-Kit melainkan juga sebagai bagian yang penting dari keseluruhan sistem sehingga dapat sampai ke konfigurasi.
 
 [[Artificial-Intelligence#Outline|<img src=https://chetabahana.github.io/images/docker/orchestra.png>]]
 

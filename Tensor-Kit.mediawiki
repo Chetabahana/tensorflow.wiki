@@ -489,10 +489,6 @@ Penyortiran di tingkat pertama kita lakukan berdasarkan ''[[Graphics-Media#skema
 
 [[<img src=https://user-images.githubusercontent.com/36441664/128027921-deab0e15-c3c9-4b87-b997-b0c8831f6b68.png>|https://www.tensorflow.org/guide/ragged_tensor]]
 
-Projek serumit apapun menurut saya bisa dipahami kira satu semester. Jika tidak bisa maka ada dua kemungkinan. Entah projeknya yang ngaco atau otak kita yang gak nyampe.
-
-Nah untuk program seperti ini kita sih simpel, skip saja.
-
 ===Korelasi===
 
 Karenanya yang jadi kunci disini adalah cara mengambil konsep algoritma dari tensor tiap projek. Karakter ini kita akan simulasikan dalam bentuk atau konfigurasi matriks aljabar.
@@ -556,6 +552,10 @@ Dengan demikian kita akan bisa ukur dan dapatkan dataset nya. MS-DOS yang masuk 
 [[https://user-images.githubusercontent.com/36441664/127490700-d70dced0-a240-4778-abce-e300d5b455e8.png]]
 
 Jika profil projeknya lebih rumit maka kita bisa kompres lagi sehingga bisa muat 100.000 baris, jadi jika semua dicetak akan ada 10 buku mata kuliah, muat untuk satu semester.
+
+Projek serumit apapun menurut saya bisa dipahami kira satu semester. Jika tidak bisa maka ada dua kemungkinan. Entah projeknya yang ngaco atau otak kita yang gak nyampe.
+
+Nah untuk program seperti ini kita sih simpel, skip saja.
 
 ====Package====
 

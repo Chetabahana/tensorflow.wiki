@@ -298,12 +298,8 @@ Berikutnya saya akan jelaskan hubungan semua yang saya uraikan di atas dengan te
 
 ==Konsep==
 
-* [[TOHow to Find your Windows 10 Product Key|https://www.groovypost.com/howto/find-your-windows-10-product-key/]]
-* [[2 Ways to Automatically Skip Windows 10 Login Screen with Password|https://www.isunshare.com/windows-10/2-ways-to-automatically-skip-windows-10-login-screen.html]]
+Prosedurnya kita bagi dalam tiga (3) tahap.
 
-Pada bagian ini akan saya uraikan apa saja fungsi dari masing² interface. Kita akan bahas sampai titik dimana kita akan menempatkan ''[[python|tensored python]]'' ini.
-
-<br>Prosedurnya kita bagi dalam tiga (3) tahap:
 # tahap pertama setup akun dan ''[[Hardware]]''
 # tahap kedua adalah setup ''[[Docker Builds]]''
 # tahap ketiga adalah setup ''[[Cloud Hubs]]''
@@ -320,10 +316,12 @@ Untuk itu kita harus setup dengan akun lokal dan akun Microsoft. Selain integras
 
 [[https://user-images.githubusercontent.com/36441664/127050459-9f514ee2-b480-4f21-b9db-ee5a13333257.png]]
 
+Selanjutnya akan saya uraikan apa saja fungsi dari masing² interface. Kita akan bahas sampai titik dimana kita akan menempatkan ''[[python|tensored python]]''.
+
 ===Logics===
 
-* [[ImDisk Toolkit|https://sourceforge.net/projects/imdisk-toolkit/]]
-* [[Symbolic Links|https://github.community/t/git-bash-symbolic-links-on-windows/522]]
+* [[TOHow to Find your Windows 10 Product Key|https://www.groovypost.com/howto/find-your-windows-10-product-key/]]
+* [[2 Ways to Automatically Skip Windows 10 Login Screen with Password|https://www.isunshare.com/windows-10/2-ways-to-automatically-skip-windows-10-login-screen.html]]
 
 ```md
 error: 'assets/_feeds/skema/diagram/flowchart/boot.md' is beyond a symbolic link
@@ -333,8 +331,8 @@ fatal: Unable to process path assets/_feeds/skema/diagram/flowchart/boot.md
 
 ====Umum====
 
-* [[git bash symbolic links on windows|https://github.community/t/git-bash-symbolic-links-on-windows/522]]
-* [[Enable symbolic links for Git on Windows 10|https://gist.github.com/chetabahana/709c16c890f065a7f2a607afe8e1b584]]
+* [[ImDisk Toolkit|https://sourceforge.net/projects/imdisk-toolkit/]]
+* [[Symbolic Links|https://github.community/t/git-bash-symbolic-links-on-windows/522]]
 
 ```md
 * during installation, set config to enabled
@@ -344,6 +342,9 @@ fatal: Unable to process path assets/_feeds/skema/diagram/flowchart/boot.md
 [[https://user-images.githubusercontent.com/36441664/127050196-e5ed990c-4488-441a-9245-897e608ac860.png]]
 
 ====Khusus====
+
+* [[git bash symbolic links on windows|https://github.community/t/git-bash-symbolic-links-on-windows/522]]
+* [[Enable symbolic links for Git on Windows 10|https://gist.github.com/chetabahana/709c16c890f065a7f2a607afe8e1b584]]
 
 [[https://user-images.githubusercontent.com/36441664/127051675-a276281a-62b0-454c-b295-22c1dce44392.png]]
 [[https://user-images.githubusercontent.com/36441664/127051667-5972d642-586f-4fe3-8223-c68eac3aa8b1.png]]

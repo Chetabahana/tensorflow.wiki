@@ -376,7 +376,7 @@ Cloud yang saya uraikan di atas akan kita padukan dengan penampakan di internet.
 
 ===Pattern===
 
-Caranya adalah via <code>javascript</code> sehongga bisa dijalankan di halaman web. ''[[Scriptnya|https://cdn.jsdelivr.net/npm/@tensorflow/tfjs@2.0.0/dist/tf.min.js]]'' dapat dengan mudah dimuat di setiap halaman <code>html</code> seperti contoh berikut ini:
+Caranya adalah via <code>javascript</code> sehongga bisa dijalankan di halaman web. ''[[Scriptnya|https://cdn.jsdelivr.net/npm/@tensorflow/tfjs@2.0.0/dist/tf.min.js]]'' dapat dengan mudah dimuat pada halaman <code>html</code> seperti contoh berikut ini:
 
 ```js
 <html>

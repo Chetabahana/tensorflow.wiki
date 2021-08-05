@@ -209,8 +209,6 @@ wsl --unregister docker-desktop
 
 ==Realisasi==
 
-[[Artificial-Intelligence#Outline|<img src=https://chetabahana.github.io/images/docker/orchestra.png>]]
-
 ===Korelasi===
 
 [[https://user-images.githubusercontent.com/36441664/121767452-7a1f7100-cb82-11eb-9a1b-de087e80b7e8.png]]
@@ -268,6 +266,10 @@ wsl --unregister docker-desktop
 ====Branching====
 
 ====Manuscript====
+
+[[Modul Interface|<img src=https://chetabahana.github.io/images/docker/orchestra.png>]]
+
+
 ==''Referensi''==
 
 * [[Setup account integration on WSL|https://github.com/chetabahana/chetabahana.github.io/pull/67]]

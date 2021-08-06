@@ -131,7 +131,7 @@ Berikut saya uraikan algoritma sederhanannya.
 * [[Windows 10 News|https://thewincentral.com/windows-10-gets-modern-storage-spaces-settings-diskusage-tool-news-and-interests-on-the-taskbar-and-more-with-dev-build-21286/]]
 * [[How to Fix Windows 10 Quick Access Not Working?|https://www.minitool.com/news/fix-windows-10-quick-access-not-working.html]]
 
-Pertama² akan saya uraikan bagaimana menerapkan model ini ke dalam struktur json. Kita akan mulai dari fungsi file ''[[.gitignore|https://git-scm.com/docs/gitignore]]'' untuk simulasi akun Windows seperti contoh berikut:<br><br>
+Pertama² akan saya uraikan bagaimana menerapkan model profile akun ini ke dalam struktur projek. Kita akan mulai dari fungsi file ''[[.gitignore|https://git-scm.com/docs/gitignore]]'' untuk simulasi akun Windows seperti contoh berikut:<br><br>
 
 ```git
 # Default

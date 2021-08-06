@@ -332,10 +332,11 @@ fatal: Unable to process path assets/_feeds/skema/diagram/flowchart/boot.md
 ```
 
 Jika berhasil kita buat system image. Kemudian transfer.<br>
-Di hardisk yang baru kita setel lagi. Jadi langkahnya itu sama.
+Di hardisk yang baru kita setel lagi.
 
 [[https://user-images.githubusercontent.com/36441664/127050459-9f514ee2-b480-4f21-b9db-ee5a13333257.png]]
 
+Jadi langkahnya itu sama. Tujuannya supaya memperkecil resiko instal ulang.<br>
 Seterusnya juga sama, kita lakukan seperti itu..
 
 ====Umum====

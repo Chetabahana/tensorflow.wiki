@@ -312,11 +312,11 @@ Pada setup akun hal yang harus diutamakan adalah automatic login dengan password
 
 [[https://user-images.githubusercontent.com/36441664/128425073-e714a172-be24-4928-ac01-97a9f0d0f846.png]]
 
-Untuk itu kita harus setup dengan akun lokal dan akun Microsoft. Selain integrasi dengan GitHub maka Microsoft akun dapat kita gunakan untuk recover activation key saat instal ulang.
+Untuk itu kita harus setup dengan akun lokal dan akun Microsoft. Selain integrasi dengan GitHub maka Microsoft akun dapat kita gunakan untuk ''[[recover activation key|https://www.groovypost.com/howto/find-your-windows-10-product-key/]]'' saat instal ulang.
 
 ===Logics===
 
-* [[TOHow to Find your Windows 10 Product Key|https://www.groovypost.com/howto/find-your-windows-10-product-key/]]
+* [[How to Remove Sign in Password on Windows 10 Computers|https://www.isunshare.com/windows-10-password/remove-sign-in-password-on-windows-10-computers.html]]
 * [[2 Ways to Automatically Skip Windows 10 Login Screen with Password|https://www.isunshare.com/windows-10/2-ways-to-automatically-skip-windows-10-login-screen.html]]
 
 Caranya adalah kita buat system image. Kemudian kita tranfer.<br>Lalu di hardisk yang baru kita lakukan penyetelan. Misalkan kita ingin setel akun GitHub:

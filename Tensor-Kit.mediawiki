@@ -332,8 +332,7 @@ flowchart/boot.md' is beyond a symbolic link
 fatal: Unable to process path assets/_feeds/skema/diagram/flowchart/boot.md
 ```
 
-Namun jika berhasil kita lakukan hal yang sama di hardisk awal.<br>
-Lalu buat lagi system imagenya. Lalu transfer lagi. Di hardisk yang baru kita setel lagi.
+Namun jika berhasil kita lakukan hal yang sama di hardisk awal. Lalu buat lagi system imagenya. Lalu transfer lagi. Di hardisk yang baru kita setel yang lain lagi.
 
 [[https://user-images.githubusercontent.com/36441664/127050459-9f514ee2-b480-4f21-b9db-ee5a13333257.png]]
 

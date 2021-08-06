@@ -68,7 +68,7 @@ Disini aliran algoritma akan merupakan buah hasil pembelajaran (learning) yaitu 
 
 [[<img src=https://upload.wikimedia.org/wikipedia/commons/5/58/Two-layer_feedforward_artificial_neural_network.png>|https://en.wikipedia.org/wiki/Artificial_neural_network]]
 
-Dalam selang waktu beberapa tahun terakhir Google mengembangkan Tensor Processing Unit (TPU) untuk mengakselerasi hasil perhitungan tensorflow terhadap suatu model.
+Dalam selang waktu beberapa tahun terakhir Google mengembangkan '''Tensor Processing Unit (TPU)''' untuk mengakselerasi hasil perhitungan tensorflow terhadap suatu model.
 
 [[<img width=100% src=https://user-images.githubusercontent.com/36441664/128121288-6afce7f6-3eb1-47b5-99bd-f9f02f6caa3a.jpg>|https://en.m.wikipedia.org/wiki/Tensor_Processing_Unit]]
 

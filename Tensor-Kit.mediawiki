@@ -316,6 +316,22 @@ Untuk itu kita harus setup dengan akun lokal dan akun Microsoft. Selain integras
 
 ===Logics===
 
+Hal yang penting untuk dicatat bahwa dalam membuat Tensor-Kit ini besar kemungkinan timbul masalah kritis dikarenakan salah prosedur atau salah atur komponen berdasarkan speknya.
+
+[[https://user-images.githubusercontent.com/36441664/127487014-fc419b87-77dc-4ca4-ae0c-04050769ea93.png]]
+
+Untuk itu sangat diperlukan sistem backup. Saya sarankan untuk dapat '''reimage''' setiap komponen kembali ke kondisi sebelum masalah itu kita jumpai.
+
+[[https://user-images.githubusercontent.com/36441664/127488156-6e83f5ec-9bce-4aa3-b783-21ca9839d818.png]]
+
+Yang utama tentunya hardisk '''C:\Windows'''. Apapun metode yang Anda ambil usahakan agar bisa dilakukan sesingkat dan seakurat mungkin. Lebih mantap lagi bisa dengan sekali ''Enter'' atau ''Klik''.
+
+[[https://user-images.githubusercontent.com/36441664/128170050-99992bdf-9f99-4d26-a9bc-905a2b69d303.png]]
+
+Prinsipnya adalah jauh lebih mudah kita itu maju pada situasi dan kondisi sebelum ada masalah, daripada mencari² solusi untuk bisa kembali kesitu setelah terjadi masalah.
+
+====Umum====
+
 * [[How to Remove Sign in Password on Windows 10 Computers|https://www.isunshare.com/windows-10-password/remove-sign-in-password-on-windows-10-computers.html]]
 * [[2 Ways to Automatically Skip Windows 10 Login Screen with Password|https://www.isunshare.com/windows-10/2-ways-to-automatically-skip-windows-10-login-screen.html]]
 
@@ -338,7 +354,7 @@ Namun jika berhasil kita lakukan hal yang sama di hardisk awal. Lalu buat lagi s
 Jadi langkahnya itu sama. Tujuannya supaya memperkecil resiko instal ulang.<br>
 Seterusnya juga sama, kita lakukan seperti itu..
 
-====Umum====
+====Khusus====
 
 * [[git bash symbolic links on windows|https://github.community/t/git-bash-symbolic-links-on-windows/522]]
 * [[Enable symbolic links for Git on Windows 10|https://gist.github.com/chetabahana/709c16c890f065a7f2a607afe8e1b584]]
@@ -348,7 +364,7 @@ Seterusnya juga sama, kita lakukan seperti itu..
 
 Selanjutnya akan saya uraikan apa saja fungsi dari masing² interface. Kita akan bahas sampai titik dimana kita akan menempatkan ''[[python|tensored python]]''.
 
-====Khusus====
+===System===
 
 * [[ImDisk Toolkit|https://sourceforge.net/projects/imdisk-toolkit/]]
 * [[Symbolic Links|https://github.community/t/git-bash-symbolic-links-on-windows/522]]
@@ -363,22 +379,6 @@ Selanjutnya akan saya uraikan apa saja fungsi dari masing² interface. Kita akan
 [[https://user-images.githubusercontent.com/36441664/127487006-c464cbeb-acbf-4ef4-8e78-2679c5a77b93.png]]
 
 Salah satu caranya adalah dengan memakai software yang dapat membuat image dari setiap komponen. Disini saya gunakan ''Imdisk Toolkit''. Detilnya akan kita bahas terpisah.
-
-===System===
-
-Hal yang penting untuk dicatat bahwa dalam membuat Tensor-Kit ini besar kemungkinan timbul masalah kritis dikarenakan salah prosedur atau salah atur komponen berdasarkan speknya.
-
-[[https://user-images.githubusercontent.com/36441664/127487014-fc419b87-77dc-4ca4-ae0c-04050769ea93.png]]
-
-Untuk itu sangat diperlukan sistem backup. Saya sarankan untuk dapat '''reimage''' setiap komponen kembali ke kondisi sebelum masalah itu kita jumpai.
-
-[[https://user-images.githubusercontent.com/36441664/127488156-6e83f5ec-9bce-4aa3-b783-21ca9839d818.png]]
-
-Yang utama tentunya hardisk '''C:\Windows'''. Apapun metode yang Anda ambil usahakan agar bisa dilakukan sesingkat dan seakurat mungkin. Lebih mantap lagi bisa dengan sekali ''Enter'' atau ''Klik''.
-
-[[https://user-images.githubusercontent.com/36441664/128170050-99992bdf-9f99-4d26-a9bc-905a2b69d303.png]]
-
-Prinsipnya adalah jauh lebih mudah kita itu maju pada situasi dan kondisi sebelum ada masalah, daripada mencari² solusi untuk bisa kembali kesitu setelah terjadi masalah.
 
 ====Filosofi====
 

@@ -124,8 +124,6 @@ Interface pada sistem yang akan kita bahas ini mengadopsi sistem mapping dari du
 
 Untuk kedua macam akun di GitHub kita dibatasi pin maksimum '''6 (enam)''' projek. Maka jumlah dari kedua akun adalah 2 x 6 atau 12. 
 
-Disini saya ambil filosofi dari banyaknya jumlah bulan dalam satu tahun. Dimana mau sistem barat, timur, arab, cina, jawa, sunda dll semua seragam (uniform) yaitu duabelas (12).
-
 Berikut saya uraikan algoritma sederhanannya.
 
 ===Form===
@@ -234,9 +232,11 @@ Hasilnya profile di kedua akun jadi satu. Struktur file ini akan beraku valid da
 
 [[https://user-images.githubusercontent.com/36441664/122392753-5e5f0500-cf9e-11eb-9f97-828e7b3b63c8.png]]
 
+Jadi itu semua karena disesuaikan dengan topik yang sedang dibahas. Namun secara lengkapnya akan sama banyaknya dengan jumlah semua interface yang diatur komputer.
+
 ====Profile====
 
-Jadi itu semua karena disesuaikan dengan topik yang sedang dibahas. Namun secara lengkapnya akan sama banyaknya dengan jumlah semua interface yang diatur komputer: 
+Disini saya ambil filosofi dari banyaknya jumlah bulan dalam satu tahun. Dimana mau sistem barat, timur, arab, cina, jawa, sunda dll semua seragam (uniform) yaitu duabelas (12).
 
 [[https://user-images.githubusercontent.com/36441664/126632746-73c3bd1a-375a-4725-8688-373be48a88a0.png]]
 

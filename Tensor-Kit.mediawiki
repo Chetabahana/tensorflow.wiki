@@ -396,7 +396,7 @@ Prinsipnya adalah jauh lebih mudah kita itu maju pada situasi dan kondisi sebelu
 
 ====Analogi====
 
-Berikut kita akan bahas korelasi [[akun projek|https://github.com/chetabahana/tensorflow/wiki/Tensor-Kit#form]] di GitHub dengan Tensor-Kit yang kita bangun di komputer.
+Berikut kita akan bahas korelasi [[akun projek|https://github.com/chetabahana/tensorflow/wiki/Tensor-Kit#form]] di GitHub dengan Tensor-Kit yang kita bangun di komputer. Kita awali dengan skema cloud (klik gambarnya):
 
 [[<img src=https://user-images.githubusercontent.com/36441664/128168653-aa594c26-8bfc-493c-b2ea-ca34bb9849e0.png>|https://github.com/tensorflow/cloud]]
 [[https://user-images.githubusercontent.com/36441664/127434378-e6cef59e-8e12-44a9-9ba5-3980853eec9a.png]]

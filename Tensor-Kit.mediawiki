@@ -362,6 +362,7 @@ Selanjutnya akan saya uraikan apa saja fungsi dari masing² interface. Kita akan
 
 ===System===
 
+* [[8 Cara Mengatasi VIDEO TDR FAILURE Nvlddmkm.sys Di Windows 10|https://www.monitorteknologi.com/video-tdr-failure/]]
 * [[Fixed: Please Insert the Last Disk of the Multi-volume Set Error [Partition Magic]|https://www.partitionwizard.com/partitionmagic/please-insert-last-disk-of-the-multi-volume-set.html]]
 
 Berikut penampakan barang² yang saya pakai dalam melakukan uji tensorflow. Yang dibawah ini adalah USB yang dipasang di belakang komputer. Saya beli online yang murah² dari type terlaris.

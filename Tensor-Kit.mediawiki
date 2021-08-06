@@ -319,11 +319,11 @@ Untuk itu kita harus setup dengan akun lokal dan akun Microsoft. Selain integras
 * [[TOHow to Find your Windows 10 Product Key|https://www.groovypost.com/howto/find-your-windows-10-product-key/]]
 * [[2 Ways to Automatically Skip Windows 10 Login Screen with Password|https://www.isunshare.com/windows-10/2-ways-to-automatically-skip-windows-10-login-screen.html]]
 
-Caranya adalah kita buat system image. Kemudian kita tranfer.<br>Lalu di hardisk yang baru kita lakukan penyetelan.
+Caranya adalah kita buat system image. Kemudian kita tranfer.<br>Lalu di hardisk yang baru kita lakukan penyetelan. Misalkan kita ingin setel 
 
 <br>[[https://user-images.githubusercontent.com/36441664/127050159-7adb7fc8-4f68-43c3-8ef1-c1477322b914.png]]
 
-Jika setelan gagal ulangi proses transfernya.
+Jika setelan gagal kita dapat pesan error, maka ulangi proses transfernya.
 
 ```md
 error: 'assets/_feeds/skema/diagram/
@@ -331,8 +331,8 @@ flowchart/boot.md' is beyond a symbolic link
 fatal: Unable to process path assets/_feeds/skema/diagram/flowchart/boot.md
 ```
 
-Jika berhasil kita lakukan hal yang sama di hardisk awal.<br>
-Lalu buat system image. Kemudian transfer. Di hardisk yang baru kita setel lagi.
+Namun jika berhasil kita lakukan hal yang sama di hardisk awal.<br>
+Lalu buat lagi system imagenya. Lalu transfer lagi. Di hardisk yang baru kita setel lagi.
 
 [[https://user-images.githubusercontent.com/36441664/127050459-9f514ee2-b480-4f21-b9db-ee5a13333257.png]]
 

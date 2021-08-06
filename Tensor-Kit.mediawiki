@@ -705,7 +705,7 @@ Dengan akun ini kita bisa berlangganan berbagai macam ''Cloud Service'' dari Goo
 TPUs are typically ''[[Cloud TPU workers|https://www.tensorflow.org/guide/tpu]]'', which are different from the local process running the user's Python program. Thus, you need to do some initialization work to connect to the remote cluster and initialize the TPUs. Note that the tpu argument to '''tf.distribute.cluster_resolver.TPUClusterResolver''' is a special address just for Colab. If you are running your code on Google Compute Engine (GCE), you should instead pass in the name of your Cloud TPU.
 </blockquote>
 
-Jadi kita bisa setup ''[[tensorflow cloud|https://github.com/chetabahana/tensorflow/wiki/Tensor-Kit#analogi]]'' dengan TPU ini untuk mendapatkan hasil ''[[penyortiran|https://github.com/chetabahana/tensorflow/wiki/Tensor-Kit#Realisasi]]''. Ini yang harus kita atur mekanisme antara komputer ke internet, projek per projek, satu persatu supaya rapih.
+Jadi kita bisa setup ''[[tensorflow cloud|https://github.com/chetabahana/tensorflow/wiki/Tensor-Kit#analogi]]'' dengan TPU ini untuk mendapatkan hasil ''[[penyortiran|https://github.com/chetabahana/tensorflow/wiki/Tensor-Kit#Realisasi]]''. Ini yang kemudian harus kita atur mekanismenya antara setelan komputer ke setelan di internet. Kita akan lakukan projek per projek, satu persatu supaya rapih.
 
 [[Hardware|<img src=https://user-images.githubusercontent.com/36441664/128139898-06a990ca-948b-45f9-9073-3f94ffedb88d.png>]]
 

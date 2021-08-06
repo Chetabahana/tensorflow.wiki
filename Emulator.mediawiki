@@ -178,7 +178,6 @@ Sebelum kitakukan instalasi dari Windows Xp ini kita perlu lakukan pengamanan de
 
 [[https://user-images.githubusercontent.com/36441664/125154855-5dc52300-e186-11eb-8ee9-5d56e0d21d00.png]]
 
-[[https://user-images.githubusercontent.com/36441664/125365102-da7e1a00-e39d-11eb-83bd-7d71f710e1c9.png]]
 [[https://user-images.githubusercontent.com/36441664/125365082-d3efa280-e39d-11eb-8005-64abda407494.png]]
 [[https://user-images.githubusercontent.com/36441664/125365076-d225df00-e39d-11eb-8a79-750b81ef665b.png]]
 

@@ -340,6 +340,16 @@ Seterusnya juga sama, kita lakukan seperti itu..
 
 ====Umum====
 
+* [[git bash symbolic links on windows|https://github.community/t/git-bash-symbolic-links-on-windows/522]]
+* [[Enable symbolic links for Git on Windows 10|https://gist.github.com/chetabahana/709c16c890f065a7f2a607afe8e1b584]]
+
+[[https://user-images.githubusercontent.com/36441664/127051675-a276281a-62b0-454c-b295-22c1dce44392.png]]
+[[https://user-images.githubusercontent.com/36441664/127051667-5972d642-586f-4fe3-8223-c68eac3aa8b1.png]]
+
+Selanjutnya akan saya uraikan apa saja fungsi dari masing² interface. Kita akan bahas sampai titik dimana kita akan menempatkan ''[[python|tensored python]]''.
+
+====Khusus====
+
 * [[ImDisk Toolkit|https://sourceforge.net/projects/imdisk-toolkit/]]
 * [[Symbolic Links|https://github.community/t/git-bash-symbolic-links-on-windows/522]]
 
@@ -350,15 +360,9 @@ Seterusnya juga sama, kita lakukan seperti itu..
 ```
 [[https://user-images.githubusercontent.com/36441664/127050196-e5ed990c-4488-441a-9245-897e608ac860.png]]
 
-====Khusus====
+[[https://user-images.githubusercontent.com/36441664/127487006-c464cbeb-acbf-4ef4-8e78-2679c5a77b93.png]]
 
-* [[git bash symbolic links on windows|https://github.community/t/git-bash-symbolic-links-on-windows/522]]
-* [[Enable symbolic links for Git on Windows 10|https://gist.github.com/chetabahana/709c16c890f065a7f2a607afe8e1b584]]
-
-[[https://user-images.githubusercontent.com/36441664/127051675-a276281a-62b0-454c-b295-22c1dce44392.png]]
-[[https://user-images.githubusercontent.com/36441664/127051667-5972d642-586f-4fe3-8223-c68eac3aa8b1.png]]
-
-Selanjutnya akan saya uraikan apa saja fungsi dari masing² interface. Kita akan bahas sampai titik dimana kita akan menempatkan ''[[python|tensored python]]''.
+Salah satu caranya adalah dengan memakai software yang dapat membuat image dari setiap komponen. Disini saya gunakan ''Imdisk Toolkit''. Detilnya akan kita bahas terpisah.
 
 ===System===
 
@@ -382,10 +386,6 @@ Hal yang penting untuk dicatat bahwa dalam membuat Tensor-Kit ini besar kemungki
 [[https://user-images.githubusercontent.com/36441664/127487014-fc419b87-77dc-4ca4-ae0c-04050769ea93.png]]
 
 Untuk itu sangat diperlukan sistem backup. Saya sarankan untuk dapat '''reimage''' setiap komponen kembali ke kondisi sebelum masalah itu kita jumpai.
-
-[[https://user-images.githubusercontent.com/36441664/127487006-c464cbeb-acbf-4ef4-8e78-2679c5a77b93.png]]
-
-Salah satu caranya adalah dengan memakai software yang dapat membuat image dari setiap komponen. Disini saya gunakan ''Imdisk Toolkit''. Detilnya akan kita bahas terpisah.
 
 [[https://user-images.githubusercontent.com/36441664/127488156-6e83f5ec-9bce-4aa3-b783-21ca9839d818.png]]
 

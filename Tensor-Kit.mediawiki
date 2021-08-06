@@ -323,7 +323,7 @@ Caranya adalah kita buat system image. Kemudian kita tranfer.<br>Lalu di hardisk
 
 <br>[[https://user-images.githubusercontent.com/36441664/127050159-7adb7fc8-4f68-43c3-8ef1-c1477322b914.png]]
 
-Jika setelan gagal kita dapat pesan error dari GitHub nya. Nah jika tidak ada solusinya atau tidak bisa di ''restore'' maka ulangi lagi proses transfer yang tadi.
+Jika setelan gagal kita dapat pesan error dari GitHub nya. Nah jika tidak ada solusinya atau tidak bisa di ''[[Home#Node|restore]]'' maka ulangi lagi proses transfer yang tadi.
 
 ```md
 error: 'assets/_feeds/skema/diagram/

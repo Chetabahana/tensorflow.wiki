@@ -462,11 +462,11 @@ Mekanismenya akan kita atur via pengalokasian USB. Pada projek ini kita akan alo
 
 [[https://user-images.githubusercontent.com/36441664/127487014-fc419b87-77dc-4ca4-ae0c-04050769ea93.png]]
 
-Dengan demikian dari duabelas (12) posisi, kita sudah alokasikan dua (2) floppy, tiga (3) hardisk dan empat (4) USB. Total sudah sembilan (9) posisi kita setel.
+Dengan demikian dari duabelas (12) posisi, kita sudah alokasikan dua (2) floppy, tiga (3) hardisk dan empat (4) USB. Jadi totalnya disini ada sembilan (9) posisi kita setel.
 
 [[https://user-images.githubusercontent.com/36441664/127487006-c464cbeb-acbf-4ef4-8e78-2679c5a77b93.png]]
 
-Posisi urutan enam (6) dan duabelas (12) akan berhubungan dengan pin masing² akun. Untuk membedakan maka saya gunakan CD. Jadi total sebelas (11). Tinggal tersisa satu (1) lagi.
+Posisi urutan enam (6) dan duabelas (12) akan berhubungan dengan pin masing² akun. Untuk membedakan maka saya gunakan CD. Sekarang total sebelas (11). Tersisa satu (1) posisi lagi.
 
 ====Outlook====
 
@@ -501,7 +501,7 @@ Nah sekarang bagaimana kita simulasikan di komputer antara kesemuanya ini bisa t
 
 [[https://user-images.githubusercontent.com/36441664/127706455-d9c5f7db-71b4-4425-a19a-86b28d13a021.png]]
 
-Ini yang akan diproses di tempat penyimpanan urutan ke '''sebelas (11)''' berupa memory sementara atau dikenal dengan istilah ''RamDisk'' sehingga bisa diproses dengan kecepatan tinggi:
+Ini kita alokasikan di yang tersisa tadi yaitu urutan ke '''sebelas (11)'''. Dia berupa memory sementara atau ''RamDisk'' sehingga bisa diproses dengan kecepatan tinggi:
 
 [[https://user-images.githubusercontent.com/36441664/127706449-d306ac94-8df6-41a1-b67d-23e721b83c0b.png]]
 

@@ -714,7 +714,7 @@ Hasil dari antara kedua sistem ini maka kita akan dapat sebarkan sistem yang ada
 
 [[<img src=https://raw.githubusercontent.com/chetabahana/chetabahana.github.io/master/images/google/gcp_cheat_sheet.png>|https://github.com/MarketLeader/Tutorial-Buka-Toko/wiki#kenapa-google-cloud]]
 
-Langkah pertama tentu kita harus sinkronisasikan antar akun user dan organisasi. Jadi kita akan lakukan projek per projek, satu persatu serapih mungkin supaya menjadi default.
+Langkah pertama tentu kita harus sinkronisasikan antar akun user dan organisasi. Jadi kita akan lakukan projek per projek, satu persatu serapih mungkin supaya menjadi ''[[default|https://github.com/chetabahana/tensorflow/wiki/Tensor-Kit#Profile]]''.
 
 [[<img src=https://chetabahana.files.wordpress.com/2018/06/market-leader.png>|https://github.com/MarketLeader]]
 

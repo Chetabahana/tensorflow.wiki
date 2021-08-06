@@ -308,15 +308,15 @@ Pembagian ini saya susun berdasarkan tingkat kesulitan dan resiko instal ulang. 
 
 <br>[[https://user-images.githubusercontent.com/36441664/128424429-afe943ff-f993-44b3-91cd-e4624b2af307.png]]
 
-Pada setup akun hal yang harus diutamakan adalah automatic login dengan password. Hal ini diperlukan karena kita akan lakukan iterasi saat booting.
+Caranya adalah kita buat system image. Kemudian kita tranfer. Lalu di hardisk yang baru kita lakukan penyetelan. Jika setelan gagal ulangi proses transfernya. Terus begitu..
 
 [[https://user-images.githubusercontent.com/36441664/128425073-e714a172-be24-4928-ac01-97a9f0d0f846.png]]
 
-Untuk itu kita harus setup dengan akun lokal dan akun Microsoft. Selain integrasi dengan GitHub maka Microsoft akun dapat kita gunakan untuk recover activation key saat instal ulang.
+Pada setup akun hal yang harus diutamakan adalah automatic login dengan password. Hal ini diperlukan karena kita akan lakukan iterasi saat booting.
 
 [[https://user-images.githubusercontent.com/36441664/127050459-9f514ee2-b480-4f21-b9db-ee5a13333257.png]]
 
-Selanjutnya akan saya uraikan apa saja fungsi dari masing² interface. Kita akan bahas sampai titik dimana kita akan menempatkan ''[[python|tensored python]]''.
+Untuk itu kita harus setup dengan akun lokal dan akun Microsoft. Selain integrasi dengan GitHub maka Microsoft akun dapat kita gunakan untuk recover activation key saat instal ulang.
 
 ===Logics===
 
@@ -348,6 +348,8 @@ fatal: Unable to process path assets/_feeds/skema/diagram/flowchart/boot.md
 
 [[https://user-images.githubusercontent.com/36441664/127051675-a276281a-62b0-454c-b295-22c1dce44392.png]]
 [[https://user-images.githubusercontent.com/36441664/127051667-5972d642-586f-4fe3-8223-c68eac3aa8b1.png]]
+
+Selanjutnya akan saya uraikan apa saja fungsi dari masing² interface. Kita akan bahas sampai titik dimana kita akan menempatkan ''[[python|tensored python]]''.
 
 ===System===
 

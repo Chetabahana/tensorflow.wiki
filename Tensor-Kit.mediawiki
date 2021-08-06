@@ -319,11 +319,12 @@ Untuk itu kita harus setup dengan akun lokal dan akun Microsoft. Selain integras
 * [[TOHow to Find your Windows 10 Product Key|https://www.groovypost.com/howto/find-your-windows-10-product-key/]]
 * [[2 Ways to Automatically Skip Windows 10 Login Screen with Password|https://www.isunshare.com/windows-10/2-ways-to-automatically-skip-windows-10-login-screen.html]]
 
-Caranya adalah kita buat system image. Kemudian kita tranfer.<br>Lalu di hardisk yang baru kita lakukan penyetelan. Misalkan kita ingin setel 
+Caranya adalah kita buat system image. Kemudian kita tranfer.<br>Lalu di hardisk yang baru kita lakukan penyetelan. Misalkan kita ingin setel akun GitHub:
 
 <br>[[https://user-images.githubusercontent.com/36441664/127050159-7adb7fc8-4f68-43c3-8ef1-c1477322b914.png]]
 
-Jika setelan gagal kita dapat pesan error, maka ulangi proses transfernya.
+Jika setelan gagal kita dapat pesan error dari GitHub nya.<br>
+Nah jika tidak ada soluasinya maka ulangi lagi proses transfer yang tadi.
 
 ```md
 error: 'assets/_feeds/skema/diagram/

@@ -406,12 +406,13 @@ Ini merupakan paket tersendiri dari tensorflow. Disitu dijelaskan seperti beriku
 The '''TensorFlow Cloud''' repository provides APIs that will allow to easily go from debugging, training, tuning your Keras and TensorFlow code in a local environment to distributed training/tuning on Cloud.
 </blockquote>
 
-Jadi dia kita akan gunakan untuk distribusi setelan di komputer ke .
+Jadi dia kita akan gunakan untuk distribusi setelan model di komputer ke internet.
+
+[[<img src=https://user-images.githubusercontent.com/36441664/128073717-c04aab3b-07ab-4a29-bab4-16a18bf931b0.png>|https://www.tensorflow.org/guide/keras/training_keras_models_on_cloud]]
 
 [[https://user-images.githubusercontent.com/36441664/127434378-e6cef59e-8e12-44a9-9ba5-3980853eec9a.png]]
 [[https://user-images.githubusercontent.com/36441664/127432882-aea4302e-331d-474d-8c97-3e527662e468.png]]
 [[https://user-images.githubusercontent.com/36441664/127434807-1ee48609-f18e-4c48-97c9-54a3d33afd88.png]]
-
 Cloud yang saya uraikan di atas akan kita padukan dengan penampakan di internet. Detilnya kita akan bahas terpisah di ''[[Cloud Hubs]]''. Berikut akan dijelaskan korelasinya secara umum.
 
 ===Pattern===
@@ -706,7 +707,7 @@ TPUs are typically ''[[Cloud TPU workers|https://www.tensorflow.org/guide/tpu]]'
 
 Jadi kita bisa setup ''[[tensorflow cloud|https://github.com/chetabahana/tensorflow/wiki/Tensor-Kit#analogi]]'' untuk menjalankan keras model dengan TPU ini:
 
-[[<img src=https://user-images.githubusercontent.com/36441664/128073717-c04aab3b-07ab-4a29-bab4-16a18bf931b0.png>|https://www.tensorflow.org/guide/keras/training_keras_models_on_cloud]]
+[[Hardware|<img src=https://user-images.githubusercontent.com/36441664/128139898-06a990ca-948b-45f9-9073-3f94ffedb88d.png>]]
 
 Langkah pertama tentu kita harus sinkronisasikan antar akun user dan organisasi. Akun user memegang kendali di komputer sedangkan akun organisasi kita setel di internet.
 

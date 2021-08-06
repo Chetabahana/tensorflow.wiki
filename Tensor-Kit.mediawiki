@@ -308,13 +308,9 @@ Pembagian ini saya susun berdasarkan tingkat kesulitan dan resiko instal ulang. 
 
 <br>[[https://user-images.githubusercontent.com/36441664/128424429-afe943ff-f993-44b3-91cd-e4624b2af307.png]]
 
-Caranya adalah kita buat system image. Kemudian kita tranfer. Lalu di hardisk yang baru kita lakukan penyetelan. Jika setelan gagal ulangi proses transfernya. Terus begitu..
-
-[[https://user-images.githubusercontent.com/36441664/128425073-e714a172-be24-4928-ac01-97a9f0d0f846.png]]
-
 Pada setup akun hal yang harus diutamakan adalah automatic login dengan password. Hal ini diperlukan karena kita akan lakukan iterasi saat booting.
 
-[[https://user-images.githubusercontent.com/36441664/127050459-9f514ee2-b480-4f21-b9db-ee5a13333257.png]]
+[[https://user-images.githubusercontent.com/36441664/128425073-e714a172-be24-4928-ac01-97a9f0d0f846.png]]
 
 Untuk itu kita harus setup dengan akun lokal dan akun Microsoft. Selain integrasi dengan GitHub maka Microsoft akun dapat kita gunakan untuk recover activation key saat instal ulang.
 
@@ -323,11 +319,24 @@ Untuk itu kita harus setup dengan akun lokal dan akun Microsoft. Selain integras
 * [[TOHow to Find your Windows 10 Product Key|https://www.groovypost.com/howto/find-your-windows-10-product-key/]]
 * [[2 Ways to Automatically Skip Windows 10 Login Screen with Password|https://www.isunshare.com/windows-10/2-ways-to-automatically-skip-windows-10-login-screen.html]]
 
+Caranya adalah kita buat system image. Kemudian kita tranfer.<br>Lalu di hardisk yang baru kita lakukan penyetelan.
+
+<br>[[https://user-images.githubusercontent.com/36441664/127050159-7adb7fc8-4f68-43c3-8ef1-c1477322b914.png]]
+
+Jika setelan gagal ulangi proses transfernya.
+
 ```md
-error: 'assets/_feeds/skema/diagram/flowchart/boot.md' is beyond a symbolic link
+error: 'assets/_feeds/skema/diagram/
+flowchart/boot.md' is beyond a symbolic link
 fatal: Unable to process path assets/_feeds/skema/diagram/flowchart/boot.md
 ```
-[[https://user-images.githubusercontent.com/36441664/127050159-7adb7fc8-4f68-43c3-8ef1-c1477322b914.png]]
+
+Jika berhasil kita buat system image. Kemudian transfer.<br>
+Di hardisk yang baru kita setel lagi. Jadi langkahnya itu sama.
+
+[[https://user-images.githubusercontent.com/36441664/127050459-9f514ee2-b480-4f21-b9db-ee5a13333257.png]]
+
+Seterusnya juga sama, kita lakukan seperti itu..
 
 ====Umum====
 

@@ -366,21 +366,6 @@ Salah satu caranya adalah dengan memakai software yang dapat membuat image dari 
 
 ===System===
 
-* [[8 Cara Mengatasi VIDEO TDR FAILURE Nvlddmkm.sys Di Windows 10|https://www.monitorteknologi.com/video-tdr-failure/]]
-* [[Fixed: Please Insert the Last Disk of the Multi-volume Set Error [Partition Magic]|https://www.partitionwizard.com/partitionmagic/please-insert-last-disk-of-the-multi-volume-set.html]]
-
-Berikut penampakan barang² yang saya pakai dalam melakukan uji tensorflow. Yang dibawah ini adalah USB yang dipasang di belakang komputer. Saya beli online yang murah² dari type terlaris.
-
-<br>[[https://user-images.githubusercontent.com/36441664/126026268-8143367b-7f0d-43d9-af06-aa649fc704a0.png]]
-
-Yang di bawah ini adalah emulator yang biasa dipakai di organ. Typenya GOTEK dengan tiga (3) digit sehingga bisa pilih irama lagu dari 000 s/d 999. Pas 1000.
-
-[[https://user-images.githubusercontent.com/36441664/125156916-34aa8f80-e192-11eb-87d7-cbc92dcf7ad3.jpg]]
-
-Jadi barang²nya tidak ada yang canggih atau mahal². Komputernya pun yang biasa saja. Asal bisa dipasang Windows 10 maka yang jadulpun jadi. Semua orang yang berminat bisa ikuti.
-
-====Filosofi====
-
 Hal yang penting untuk dicatat bahwa dalam membuat Tensor-Kit ini besar kemungkinan timbul masalah kritis dikarenakan salah prosedur atau salah atur komponen berdasarkan speknya.
 
 [[https://user-images.githubusercontent.com/36441664/127487014-fc419b87-77dc-4ca4-ae0c-04050769ea93.png]]
@@ -395,7 +380,7 @@ Yang utama tentunya hardisk '''C:\Windows'''. Apapun metode yang Anda ambil usah
 
 Prinsipnya adalah jauh lebih mudah kita itu maju pada situasi dan kondisi sebelum ada masalah, daripada mencari² solusi untuk bisa kembali kesitu setelah terjadi masalah.
 
-====Analogi====
+====Filosofi====
 
 Berikut kita akan bahas korelasi [[akun projek|https://github.com/chetabahana/tensorflow/wiki/Tensor-Kit#form]] di GitHub dengan Tensor-Kit yang kita bangun di komputer. Kita awali dengan skema cloud (klik gambarnya):
 
@@ -416,7 +401,7 @@ Jadi dia akan kita gunakan untuk distribusi setelan model di komputer ke interne
 [[https://user-images.githubusercontent.com/36441664/127434807-1ee48609-f18e-4c48-97c9-54a3d33afd88.png]]
 Cloud yang saya uraikan di atas akan kita padukan dengan penampakan di internet. Detilnya kita akan bahas terpisah di ''[[Cloud Hubs]]''. Berikut akan dijelaskan korelasinya secara umum.
 
-===Pattern===
+====Analogi====
 
 Caranya adalah via <code>javascript</code> sehingga bisa dijalankan di halaman web. ''[[Scriptnya|https://cdn.jsdelivr.net/npm/@tensorflow/tfjs@2.0.0/dist/tf.min.js]]'' dapat dengan mudah dimuat pada halaman <code>html</code> seperti contoh berikut ini:
 
@@ -481,7 +466,7 @@ Dengan demikian dari duabelas (12) posisi, kita sudah alokasikan dua (2) floppy,
 
 Posisi urutan enam (6) dan duabelas (12) akan berhubungan dengan pin masing² akun. Untuk membedakan maka saya gunakan CD. Sekarang total sebelas (11). Tersisa satu (1) posisi lagi.
 
-====Outlook====
+===Pattern===
 
 Untuk visualisasi di web juga sudah disediakan. Namanya '''TensorBoard''' yang dijalankan dengan ''nodejs''. Seperti sudah diulas, dia ini bisa kita ikutkan di ''[[environtment python|https://github.com/chetabahana/tensorflow/wiki/Tensor-Kit#theory]]''.
 
@@ -520,7 +505,7 @@ Ini kita alokasikan di yang tersisa tadi yaitu urutan ke '''sebelas (11)'''. Dia
 
 RamDisk ini akan kita jalankan via Docker.<br>Berikut ini ulasannya.
 
-====Scheme====
+====Outlook====
 
 Bagian penting berikutnya adalah Docker. Di Windows dia bisa berlaku sebagai ''Container'', ''Virtual Memory (Hyper-V)'' dan juga sistem image di Linux via WSL.
 
@@ -547,6 +532,21 @@ Yang saya uraikan ini adalah sedikit dari banyak trik dalam mengatur sarana dan 
 [[https://user-images.githubusercontent.com/36441664/127744122-8d7d96c9-9069-4a9e-b7d2-bca4d277d815.png]]
 
 Kita batasi dulu sampai batas ini supaya tidak terlalu panjang ceritanya. Berikutnya kita bahas bagaimana mempersiapkan mereka sebagai ''Tensor-Kit''.
+
+====Scheme====
+
+* [[8 Cara Mengatasi VIDEO TDR FAILURE Nvlddmkm.sys Di Windows 10|https://www.monitorteknologi.com/video-tdr-failure/]]
+* [[Fixed: Please Insert the Last Disk of the Multi-volume Set Error [Partition Magic]|https://www.partitionwizard.com/partitionmagic/please-insert-last-disk-of-the-multi-volume-set.html]]
+
+Berikut penampakan barang² yang saya pakai dalam melakukan uji tensorflow. Yang dibawah ini adalah USB yang dipasang di belakang komputer. Saya beli online yang murah² dari type terlaris.
+
+<br>[[https://user-images.githubusercontent.com/36441664/126026268-8143367b-7f0d-43d9-af06-aa649fc704a0.png]]
+
+Yang di bawah ini adalah emulator yang biasa dipakai di organ. Typenya GOTEK dengan tiga (3) digit sehingga bisa pilih irama lagu dari 000 s/d 999. Pas 1000.
+
+[[https://user-images.githubusercontent.com/36441664/125156916-34aa8f80-e192-11eb-87d7-cbc92dcf7ad3.jpg]]
+
+Jadi barang²nya tidak ada yang canggih atau mahal². Komputernya pun yang biasa saja. Asal bisa dipasang Windows 10 maka yang jadulpun jadi. Semua orang yang berminat bisa ikuti.
 
 ==Realisasi==
 

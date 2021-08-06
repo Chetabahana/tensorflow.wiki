@@ -698,13 +698,13 @@ Untuk sumber kode saya pilih GitHub dan image di Docker Hubs sedangkan untuk clo
 
 <br>[[https://user-images.githubusercontent.com/36441664/128178812-e33607c4-b88d-4bf7-8f68-437b47e71fa8.png]]
 
-Dengan akun ini kita bisa berlangganan ''Cloud Service'' dari Google termasuk dengan ''[[Tensor Processing Unit|https://github.com/chetabahana/tensorflow/wiki/Tensor-Kit#Pola]]''.
+Dengan akun ini kita bisa berlangganan berbagai macam ''Cloud Service'' dari Google termasuk untuk menjalankan program dengan fasilitas ''[[Tensor Processing Unit|https://github.com/chetabahana/tensorflow/wiki/Tensor-Kit#Pola]]''.
 
 <blockquote>
-TPUs are typically ''[[Cloud TPU workers|https://www.tensorflow.org/guide/keras/sequential_model]]'', which are different from the local process running the user's Python program. Thus, you need to do some initialization work to connect to the remote cluster and initialize the TPUs. Note that the tpu argument to tf.distribute.cluster_resolver.TPUClusterResolver is a special address just for Colab. If you are running your code on Google Compute Engine (GCE), you should instead pass in the name of your Cloud TPU.
+TPUs are typically ''[[Cloud TPU workers|https://www.tensorflow.org/guide/keras/sequential_model]]'', which are different from the local process running the user's Python program. Thus, you need to do some initialization work to connect to the remote cluster and initialize the TPUs. Note that the tpu argument to '''tf.distribute.cluster_resolver.TPUClusterResolver''' is a special address just for Colab. If you are running your code on Google Compute Engine (GCE), you should instead pass in the name of your Cloud TPU.
 </blockquote>
 
-Jadi kita bisa setup cloud untuk menjalankan keras model dengan TPU ini:
+Jadi kita bisa setup ''[[tensorflow cloud|https://github.com/chetabahana/tensorflow/wiki/Tensor-Kit#analogi]]'' untuk menjalankan keras model dengan TPU ini:
 
 [[<img src=https://user-images.githubusercontent.com/36441664/128073717-c04aab3b-07ab-4a29-bab4-16a18bf931b0.png>|https://www.tensorflow.org/guide/keras/training_keras_models_on_cloud]]
 

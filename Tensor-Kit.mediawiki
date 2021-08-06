@@ -660,7 +660,7 @@ Nah pengumpulan dataset ini yang akan menentukan arah tensor secara keseluruhan.
 
 [[portable|<img src=https://user-images.githubusercontent.com/36441664/125876123-5f13051e-d4f0-4af6-b5c5-b49d5551fa28.jpg>]]
 
-Untuk statusnya sendiri kita bisa cek secara ''[[portable]]'' dan iterasinya bisa kita atur waktu komputernya idle. Jadi bisa kita tinggal tidur..
+Untuk statusnya sendiri kita bisa cek secara ''[[portable]]'' dan iterasinya bisa kita atur supaya aktif hanya waktu komputernya idle. Jadi bisa kita tinggal tidur..
 
 ====Updating====
 

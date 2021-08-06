@@ -406,7 +406,7 @@ Ini merupakan paket tersendiri dari tensorflow. Disitu dijelaskan seperti beriku
 The '''TensorFlow Cloud''' repository provides APIs that will allow to easily go from debugging, training, tuning your Keras and TensorFlow code in a local environment to distributed training/tuning on Cloud.
 </blockquote>
 
-Jadi dia kita akan gunakan untuk distribusi setelan model di komputer ke internet.
+Jadi dia akan kita gunakan untuk distribusi setelan model di komputer ke internet.
 
 [[<img src=https://user-images.githubusercontent.com/36441664/128073717-c04aab3b-07ab-4a29-bab4-16a18bf931b0.png>|https://www.tensorflow.org/guide/keras/training_keras_models_on_cloud]]
 

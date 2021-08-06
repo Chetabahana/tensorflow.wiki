@@ -400,7 +400,7 @@ Berikut kita akan bahas korelasi [[akun projek|https://github.com/chetabahana/te
 
 [[<img src=https://user-images.githubusercontent.com/36441664/128168653-aa594c26-8bfc-493c-b2ea-ca34bb9849e0.png>|https://github.com/tensorflow/cloud]]
 
-Disitu dijelaskan seperti berikut ini:
+Ini merupakan paket tersendiri dari tensorflow. Disitu dijelaskan seperti berikut ini:
 
 <blockquote>
 The '''TensorFlow Cloud''' repository provides APIs that will allow to easily go from debugging, training, tuning your Keras and TensorFlow code in a local environment to distributed training/tuning on Cloud.

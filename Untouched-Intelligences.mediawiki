@@ -14,6 +14,8 @@ Sistem DNA merupakan sistem alam yang sudah ada dari sedia kala. Dari halaman ya
 '''DNA is read by DNA polymerase in the 3′ to 5′ direction, meaning the new strand is synthesized in the 5' to 3' direction.'''
 </blockquote>
 
+[[https://user-images.githubusercontent.com/36441664/128616124-8a301c20-dbff-446b-9404-d63c4c6f6e8b.png]]
+
 ===Pola===
 
 [[Modul-Interface#Branching|<img src=https://user-images.githubusercontent.com/36441664/83331572-40563200-a2c1-11ea-951a-a626cdbb7443.png>]]

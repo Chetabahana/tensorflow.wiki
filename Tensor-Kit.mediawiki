@@ -597,9 +597,9 @@ Tensor 12 dari drive A: dan B: ini kita ''keras-kan'' lalu dalam kondisi boot [[
 
 [[Cloud-Hubs#skema|<img src=https://user-images.githubusercontent.com/36441664/126891094-707b46b2-beef-4196-8395-a505f9653bac.png>]]
 
-Dari angka dua (2) floppy dan tiga (3) hardisk ini kita buat matriksnya sehingga mewakili kondisi default. Konfigurasi inilah yang kita padankan dengan enam (6) pin project di GitHub hingga berujung di duabelas (12).
+Dari angka dua (2) floppy dan tiga (3) hardisk ini kita buat matriksnya sehingga mewakili kondisi default. Konfigurasinya sudah saya uraikan di halamn utama dari projek yang berujung seperti ini:
 
-```json
+ ```json
 True Prime Pairs:
 (5,7), (11,13), (17,19)
 
@@ -645,6 +645,8 @@ layer| 1st |       2nd       |                3rd                |∑(2,3)
      |--------------- 13¨ ---|
      |-- {12¨} --|
 ```
+
+Konfigurasi inilah yang kita padankan dengan enam (6) pin project di GitHub.<br> Ini yang kita akan bedah hingga berujung di duabelas (12).
 
 ====Grounds====
 

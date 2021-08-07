@@ -583,9 +583,9 @@ Seperti sudah dijelaskan diatas, angka 5 pada sistem 12 menyebabkan kekosongan s
 
 [[https://user-images.githubusercontent.com/36441664/128022652-4ef80c33-a820-47aa-b501-a5f8373eaaa4.png]]
 
-Tensor mereka akan kita simulasikan dengan ''[[Untouched Intelligences|Sistem DNA]]'' yang secara default akan melakukan replikasi untuk mengisi kekosongan ini supaya penuh kembali.
+Tensor mereka akan kita simulasikan dengan ''[[Untouched-Intelligences#Skema|Sistem DNA]]'' yang secara default akan melakukan replikasi untuk mengisi kekosongan ini supaya penuh kembali.
 
-[[<img width=600 src=https://user-images.githubusercontent.com/36441664/76159498-b1b79600-6153-11ea-91e4-bc312f9456ac.png>|https://github.com/chetabahana/chetabahana.github.io/wiki/Program]]
+[[Untouched-Intelligences#Skema|<img width=600 src=https://user-images.githubusercontent.com/36441664/76159498-b1b79600-6153-11ea-91e4-bc312f9456ac.png>]]
 
 Begitu penuh muncul angka 12. Dimana angka ini terdiri dari angka 1 dan 2 yang akan diwakili lagi oleh drive A: dan B: sehingga sistem balik dari angka 2 dan 3 ke angka 5 dan 7. Begitu seterusnya.
 

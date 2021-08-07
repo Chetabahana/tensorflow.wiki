@@ -106,6 +106,8 @@ Tahap yang pertama kali kita harus lakukan tentunya adalah membuat kasusnya lebi
 
 ====Branching====
 
+[[https://user-images.githubusercontent.com/36441664/83331572-40563200-a2c1-11ea-951a-a626cdbb7443.png]]
+
 ====Manuscript====
 
 Yang saya uraikan di halaman ini baru merupakan rangkuman. Jadi masih berkisar pada panduan. Agar lebih lengkap maka kita akan bahas lebih lanjut dengan [[Developed Intelligence|tutorial dan praktek]].

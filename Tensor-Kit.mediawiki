@@ -410,7 +410,7 @@ Berarti penulisan 12 dan semua angka² lain itu ''[[symbolik|https://github.com/
 
 [[https://user-images.githubusercontent.com/36441664/127434807-1ee48609-f18e-4c48-97c9-54a3d33afd88.png]]
 
-Maka dalam kasus ini tidak ada cara lain selain jejerkan itu duabelas (12) satu persatu. Lalu kita bedah di setiap jejernya itu ada ikatan (tensor) apa aja sehingga ujungnya menjadi angka 1 dan 2.
+Maka dalam kasus ini tidak ada cara lain selain jejerkan itu duabelas (12) satu persatu. Lalu di setiap jejernya itu kita besah ada ikatan (tensor) apa aja sehingga ujungnya menjadi angka 1 dan 2.
 
 ====Analogi====
 

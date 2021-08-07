@@ -61,9 +61,9 @@ Tahap yang pertama kali kita harus lakukan tentunya adalah membuat kasusnya lebi
 ====Theory====
 ====Outline====
 
-https://chetabahana.github.io/bash/grammar.html
+[[grmmar|https://github.com/chetabahana/chetabahana.github.io/wiki/Grammar]]
 
-[[https://github.com/chetabahana/chetabahana.github.io/wiki/Grammar]]
+[[<img src=https://user-images.githubusercontent.com/36441664/69497959-189e9f80-0f15-11ea-86bd-457378ca7567.png>|https://chetabahana.github.io/bash/grammar.html]]
 
 ==Konsep==
 

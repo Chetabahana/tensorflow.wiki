@@ -363,7 +363,7 @@ Yang saya contohkan di atas adalah untuk membuat ''symbolik link''. Di sistem be
 
 <br>[[https://user-images.githubusercontent.com/36441664/127051675-a276281a-62b0-454c-b295-22c1dce44392.png]]
 
-Untuk sistem Windows perintahnya hanya dapat dilakukan jika akun berlaku sebagai Administrator. Namun bisa dibuat oleh semua akun jika sudah disetel oleh sang Admin nya.
+Untuk sistem Windows perintahnya hanya dapat dilakukan pada akun Administrator. Namun bisa dibuat oleh semua akun jika sudah disetel oleh sang Admin nya.
 
 [[https://user-images.githubusercontent.com/36441664/127051667-5972d642-586f-4fe3-8223-c68eac3aa8b1.png]]
 

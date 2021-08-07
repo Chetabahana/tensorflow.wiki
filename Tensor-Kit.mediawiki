@@ -597,7 +597,7 @@ Tensor 12 dari drive A: dan B: ini kita ''keras-kan'' lalu dalam kondisi boot [[
 
 [[Cloud-Hubs#skema|<img src=https://user-images.githubusercontent.com/36441664/126891094-707b46b2-beef-4196-8395-a505f9653bac.png>]]
 
-Dari angka dua (2) floppy dan tiga (3) hardisk ini kita buat matriksnya sehingga mewakili kondisi default. Konfigurasinya sudah diuraikan di [[halaman muka|https://github.com/chetabahana/chetabahana.github.io/wiki]] dari projek yang berujung seperti ini:
+Dari angka dua (2) floppy dan tiga (3) hardisk ini kita buat matriksnya sehingga mewakili kondisi default. Konfigurasinya sudah diuraikan di [[halaman muka|https://github.com/chetabahana/chetabahana.github.io/wiki#Realisasi]] dari projek yang berujung seperti ini:
 
 ```json
 True Prime Pairs:

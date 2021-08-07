@@ -593,6 +593,8 @@ Begitu penuh muncul angka 12. Dimana angka ini terdiri dari angka 1 dan 2 yang a
 
 Teristimewanya 2, 3, 5, 7 adalah empat (4) angka prima di bawah angka 10. Sedangkan angka 10 sendiri memuat dua angka yaitu '''1 dan 0'''. Satu²nya bahasa yang dimengerti komputer.
 
+Itulah sebabnya pada sistem ini kita kondisikan penuhnya itu di angka 12.<br>Karena setelahnya maka angka yang muncul adalah angka 1 dan 2.
+
 ===Korelasi===
 
 Mekanisme ini yang saya maksud dengan kecenderungan. Sedangkan dalam dunia matematik arah kecenderungan dari sekumpulan objek itu yang dimaksud dengan istilah tensor.

@@ -583,6 +583,24 @@ Teristimewanya 2, 3, 5, 7 adalah empat (4) angka prima di bawah angka 10. Sedang
 
 ===Korelasi===
 
+Mekanisme ini yang saya maksud dengan kecenderungan. Sedangkan dalam dunia matematik arah kecenderungan dari sekumpulan objek itu yang dimaksud dengan istilah tensor.
+
+<blockquote>
+Dalam matematika, '''[[tensor|https://id.wikipedia.org/wiki/Tensor]]''' adalah objek aljabar yang menggambarkan sebuah hubungan (multilinear) di antara sehimpunan objek aljabar yang berhubungan dengan sebuah ruang vektor. Objek yang bisa dipetakan oleh tensor di antaranya vektor (yang biasanya, tapi tidak selalu, digambarkan sebagai anak panah dengan panjang dan arah tertentu) dan skalar (yang merupakan bilangan biasa seperti bilangan real), dan, bahkan tensor lainnya.
+</blockquote>
+
+Tensor ini kita petakan (mapping) untuk kedua akun di GitHub di dua (2) floppy drive A: dan B: jadi masing² mewakili '''1 dan 2'''. Nah jika keduanya digabung akan muncul tensor duabelas (12) tadi.
+
+[[https://user-images.githubusercontent.com/36441664/126632752-0f8cde81-d5eb-4d47-8096-77697163fc0c.png]]
+
+Tensor 12 dari drive A: dan B: ini kita ''keras-kan'' lalu dalam kondisi boot [[Tensor-Kit#Konsep|disebar]] ke '''tiga (3)''' hardisk utama yaitu drive C:, D:, dan E: dimana drive pertama tentunya memuat C:\Windows.
+
+[[Cloud-Hubs#skema|<img src=https://user-images.githubusercontent.com/36441664/126891094-707b46b2-beef-4196-8395-a505f9653bac.png>]]
+
+Dari angka dua (2) floppy dan tiga (3) hardisk ini kita buat matriksnya sehingga mewakili kondisi default. Konfigurasi inilah yang kita padankan dengan 6 (enam) pin project di GitHub.
+
+====Grounds====
+
 Sekarang kita akan bahas korelasi antara tensor pada komputer dengan GitHub yang sampai saat ini sudah menampung lebih dari 100 juta projek dari sekitar 50 juta akun pengguna (th 2021).
 
 [[<img width=400 src=https://user-images.githubusercontent.com/36441664/88867844-d1517700-d238-11ea-8cc0-68b0480c500c.jpg>|https://en.m.wikipedia.org/wiki/GitHub]]
@@ -600,24 +618,6 @@ Penyortiran di tingkat pertama kita lakukan berdasarkan ''[[Graphics-Media#skema
 [[<img src=https://user-images.githubusercontent.com/36441664/128027921-deab0e15-c3c9-4b87-b997-b0c8831f6b68.png>|https://www.tensorflow.org/guide/ragged_tensor]]
 
 Karenanya yang jadi kunci disini adalah cara mengambil konsep algoritma dari tensor tiap projek. Filosofinya adalah bahwa secanggih apapun tiap projek pasti dia ada ''[[lubang kekosongan|https://github.com/chetabahana/tensorflow/wiki/Tensor-Kit#node]]''.
-
-====Grounds====
-
-Mekanisme ini yang saya maksud dengan kecenderungan. Sedangkan dalam dunia matematik arah kecenderungan dari sekumpulan objek itu yang dimaksud dengan istilah tensor.
-
-<blockquote>
-Dalam matematika, '''[[tensor|https://id.wikipedia.org/wiki/Tensor]]''' adalah objek aljabar yang menggambarkan sebuah hubungan (multilinear) di antara sehimpunan objek aljabar yang berhubungan dengan sebuah ruang vektor. Objek yang bisa dipetakan oleh tensor di antaranya vektor (yang biasanya, tapi tidak selalu, digambarkan sebagai anak panah dengan panjang dan arah tertentu) dan skalar (yang merupakan bilangan biasa seperti bilangan real), dan, bahkan tensor lainnya.
-</blockquote>
-
-Tensor ini kita petakan (mapping) untuk kedua akun di GitHub di dua (2) floppy drive A: dan B: jadi masing² mewakili '''1 dan 2'''. Nah jika keduanya digabung akan muncul tensor duabelas (12) tadi.
-
-[[https://user-images.githubusercontent.com/36441664/126632752-0f8cde81-d5eb-4d47-8096-77697163fc0c.png]]
-
-Tensor 12 dari drive A: dan B: ini kita ''keras-kan'' lalu dalam kondisi boot [[Tensor-Kit#Konsep|disebar]] ke '''tiga (3)''' hardisk utama yaitu drive C:, D:, dan E: dimana drive pertama tentunya memuat C:\Windows.
-
-[[Cloud-Hubs#skema|<img src=https://user-images.githubusercontent.com/36441664/126891094-707b46b2-beef-4196-8395-a505f9653bac.png>]]
-
-Dari angka dua (2) floppy dan tiga (3) hardisk ini kita buat matriksnya sehingga mewakili kondisi default. Konfigurasi inilah yang kita padankan dengan 6 (enam) pin project di GitHub.
 
 ====Diagram====
 

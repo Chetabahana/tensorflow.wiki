@@ -8,6 +8,12 @@ Since the leading and lagging strand templates are oriented in opposite directio
 
 [[<img src=https://user-images.githubusercontent.com/8466209/90597914-32f37880-e21c-11ea-81b3-ffdcd47037b8.png>|https://en.wikipedia.org/wiki/DNA_replication#Replication_fork]]
 
+Dari halaman yang sama maka yang akan kita jadikan dataset adalah apa yang terpatri dalam kalimat ini:
+
+<blockquote>
+'''DNA is read by DNA polymerase in the 3′ to 5′ direction, meaning the new strand is synthesized in the 5' to 3' direction.'''
+</blockquote>
+
 ===Pola===
 
 [[Modul-Interface#Branching|<img src=https://user-images.githubusercontent.com/36441664/83331572-40563200-a2c1-11ea-951a-a626cdbb7443.png>]]

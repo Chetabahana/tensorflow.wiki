@@ -396,7 +396,7 @@ Jadi dia akan kita gunakan untuk distribusi setelan model di komputer ke interne
 
 [[<img src=https://user-images.githubusercontent.com/36441664/128073717-c04aab3b-07ab-4a29-bab4-16a18bf931b0.png>|https://www.tensorflow.org/guide/keras/training_keras_models_on_cloud]]
 
-Cloud yang saya uraikan di atas akan kita padukan dengan penampakan di internet. Detilnya kita akan bahas terpisah di ''[[Cloud Hubs]]''. Berikut akan dijelaskan flosofinya secara umum.
+Cloud yang saya uraikan di atas akan kita padukan dengan penampakan di internet. Detilnya kita akan bahas terpisah di ''[[Cloud Hubs]]''. Berikut akan dijelaskan filosofinya secara umum.
 
 [[https://user-images.githubusercontent.com/36441664/127434378-e6cef59e-8e12-44a9-9ba5-3980853eec9a.png]]
 
@@ -408,7 +408,7 @@ Nah bagaimana Anda bisa mengerti jika dia itu duabelas (12) padahal yang Anda li
 
 [[https://user-images.githubusercontent.com/36441664/127434807-1ee48609-f18e-4c48-97c9-54a3d33afd88.png]]
 
-Berarti penulisan 12 dan semua angka² lain itu ''[[symbolik|https://github.com/chetabahana/tensorflow/wiki/Tensor-Kit#Khusus]]'' karena kita bicara basis 10. Tidak seperti komputer jika memcerna angka 10. Satu (1) nya hidup. Nol (0) nya mati. Selesai.
+Berarti penulisan 12 dan semua angka² lain itu ''[[symbolik|https://github.com/chetabahana/tensorflow/wiki/Tensor-Kit#Khusus]]'' karena kita bicara basis 10. Tidak seperti komputer jika mencerna angka 10. Satu (1) nya hidup. Nol (0) nya mati. Selesai.
 
 ====Analogi====
 

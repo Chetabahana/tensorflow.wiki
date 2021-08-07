@@ -1,5 +1,7 @@
 ==Skema==
 
+[[<img width=600 src=https://user-images.githubusercontent.com/36441664/76159498-b1b79600-6153-11ea-91e4-bc312f9456ac.png>|https://github.com/chetabahana/chetabahana.github.io/wiki/Program]]
+
 ===Pola===
 ====Basis====
 ====Frame====

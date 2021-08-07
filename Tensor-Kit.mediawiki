@@ -820,6 +820,8 @@ Jadi kerumitan utamanya itu adalah sistem dari jutaan sel saraf (neuron) yang sa
 Sistem saraf merupakan '''jaringan paling rumit''' dan paling penting karena terdiri dari jutaan sel saraf (neuron) yang saling terhubung dan vital untuk perkembangan bahasa, pikiran dan ingatan. [[Wikipedia|https://id.m.wikipedia.org/wiki/Sistem_saraf]]
 </blockquote>
 
+Saat ini tengah digali kecerdasan yang diciptakan dan dimasukkan ke dalam suatu mesin (komputer) agar dapat melakukan pekerjaan seperti yang dapat dilakukan manusia. 
+
 [[https://upload.wikimedia.org/wikipedia/commons/thumb/b/b8/Kismet_robot_at_MIT_Museum.jpg/440px-Kismet_robot_at_MIT_Museum.jpg]]
 
 Apakah mungkin ilmu pengetahuan sampai ke tingkat dimana kita dapat menyetel sistem jaringan di komputer atau di internet sehingga dia bisa dewasa sendiri secara otomatis?

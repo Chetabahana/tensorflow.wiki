@@ -361,7 +361,10 @@ Seterusnya juga sama, kita lakukan seperti itu..
 
 Yang saya contohkan di atas adalah untuk membuat ''symbolik link''. Di sistem berbasis Windows tersedia  dengan perintah: <code>mklink</code>, sedangkan disistem linux perintahnya <code>ln</code>.
 
-[[https://user-images.githubusercontent.com/36441664/127051675-a276281a-62b0-454c-b295-22c1dce44392.png]]
+<br>[[https://user-images.githubusercontent.com/36441664/127051675-a276281a-62b0-454c-b295-22c1dce44392.png]]
+
+Untuk sistem Windows perintahnya hanya dapat dilakukan jika akun kita berlaku sebagi Administrator. Namun bisa dibuat oleh semua akun jika sudah disetel oleh Admin nya.
+
 [[https://user-images.githubusercontent.com/36441664/127051667-5972d642-586f-4fe3-8223-c68eac3aa8b1.png]]
 
 ===System===

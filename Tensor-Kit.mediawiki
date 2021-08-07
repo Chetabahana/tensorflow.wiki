@@ -559,7 +559,7 @@ Jadi barang²nya tidak ada yang canggih atau mahal². Komputernya pun yang biasa
 
 ==Realisasi==
 
-Karakter yang kita setel di komputer ini kita akan simulasikan dalam bentuk konfigurasi matriks aljabar. Seperti sudah dijelaskan, matriks (tensor) adalah urusan utama dari tensorflow.
+Karakter yang kita setel di komputer ini kita akan simulasikan dalam bentuk konfigurasi matriks aljabar. Seperti sudah dijelaskan, ''[[matriks (tensor)|https://github.com/chetabahana/tensorflow/wiki/Tensor-Kit#pola]] adalah urusan utama dari tensorflow.
 
 [[https://user-images.githubusercontent.com/36441664/122629637-bdc92c00-d0e8-11eb-81e2-32245fe3e4da.png]]
 

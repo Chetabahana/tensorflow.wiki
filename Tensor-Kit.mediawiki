@@ -382,7 +382,7 @@ Prosedur untuk mengaktifkan ''symbolic link'' ini adalah seperti berikut:<br><br
 * enable Windows Developer mode to bypass UAC requirement Search > For developer settings > Dev mode
 ```
 
-Diainj ''Symbolic link'' nya sih jadi. Sesuai dengan yang ada di petunjuk. Namun ketika saya pakai sebagai jalan pintas ternyata ditolak GitHub. Maunya harus berupa storage yang ril.
+Disini ''Symbolic link'' nya sih jadi. Sesuai dengan yang ada di petunjuk. Namun ketika saya pakai sebagai jalan pintas ternyata [[ditolak|https://github.com/chetabahana/tensorflow/wiki/Tensor-Kit#umum]] GitHub. Maunya harus berupa storage yang ril.
 
 [[https://user-images.githubusercontent.com/36441664/127050196-e5ed990c-4488-441a-9245-897e608ac860.png]]
 

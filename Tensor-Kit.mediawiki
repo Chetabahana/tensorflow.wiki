@@ -646,7 +646,7 @@ layer| 1st |       2nd       |                3rd                |∑(2,3)
      |-- {12¨} --|
 ```
 
-Baris dan kolomnya ada 12x10. Berujung di 114. Setiap angka akan kita bedah tensornya. Pada projek ini ada 2 repository yang masing² mewakili akun user dan organisasi plus 12 algoritma mewakili angka 12 unit, jadi total empatbelas (14). Maka sisa dari 114 nya pas seratus (100).
+Baris dan kolomnya ada 12x10. Berujung di 114. Setiap angka akan kita bedah tensornya. Pada projek ini ada 2 repository yang masing² mewakili akun user dan organisasi plus 12 algoritma mewakili angka 12 unit, jadi total empatbelas (14). Maka sisa dari 114 nya pas '''seratus (100)'''.
 
 Konfigurasi inilah yang kita padankan dengan enam (6) pin project di GitHub.<br> Ini yang kita akan bedah hingga berujung di duabelas di angka (12).
 
@@ -656,7 +656,7 @@ Sekarang kita akan bahas korelasi antara tensor pada komputer dengan GitHub yang
 
 [[<img width=400 src=https://user-images.githubusercontent.com/36441664/88867844-d1517700-d238-11ea-8cc0-68b0480c500c.jpg>|https://en.m.wikipedia.org/wiki/GitHub]]
 
-Dari jumlah ini kita akan pilih sekitar 100 projek untuk kita alokasikan seperti tensorflow. Dengan demikian tingkat penyortirannya adalah satu per sejuta (1/1000000).
+Dari jumlah ini kita akan pilih tepat '''100 projek''' untuk kita alokasikan seperti tensorflow. Dengan demikian tingkat penyortirannya adalah satu per sejuta (1/1000000).
 
 [[https://user-images.githubusercontent.com/36441664/128030733-1b940632-8b07-4ab8-bad0-656fb6e7521f.png]]
 

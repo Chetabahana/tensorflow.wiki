@@ -410,7 +410,7 @@ Nah bagaimana Anda bisa mengerti jika dia itu duabelas (12) padahal yang Anda li
 
 Berarti penulisan 12 dan semua angka² lain itu ''[[symbolik|https://github.com/chetabahana/tensorflow/wiki/Tensor-Kit#Khusus]]'' karena kita bicara basis 10. Tidak seperti komputer jika mencerna angka 10. Satu (1) nya hidup. Nol (0) nya mati. Selesai.
 
-Maka tidak ada cara lain selain jejerkan itu duabelas (12) satu persatu.
+Maka dalam kasus ini tidak ada cara lain selain jejerkan itu duabelas (12) satu persatu.
 
 ====Analogi====
 

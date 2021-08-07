@@ -646,6 +646,8 @@ layer| 1st |       2nd       |                3rd                |∑(2,3)
      |-- {12¨} --|
 ```
 
+Baris dan kolomnya ada 12x10. Berujung di 114. Setiap angka akan kita bedah tensornya. Pada projek ini ada 2 repository yang masing² mewakili akun user dan organisasi plus 12 algoritma mewakili angka 12 unit, jadi total empatbelas (14). Maka sisa dari 114 nya pas seratus (100).
+
 Konfigurasi inilah yang kita padankan dengan enam (6) pin project di GitHub.<br> Ini yang kita akan bedah hingga berujung di duabelas di angka (12).
 
 ====Grounds====

@@ -359,7 +359,7 @@ Seterusnya juga sama, kita lakukan seperti itu..
 * [[git bash symbolic links on windows|https://github.community/t/git-bash-symbolic-links-on-windows/522]]
 * [[Enable symbolic links for Git on Windows 10|https://gist.github.com/chetabahana/709c16c890f065a7f2a607afe8e1b584]]
 
-Yang saya contohkan di atas adalah untuk membuat ''symbolik link''. Di sistem berbasis Windows tersedia  dengan perintah: <code>mklink</code>, sedangkan disistem linux perintahnya <code>ln</code>.
+Yang saya contohkan di atas adalah untuk membuat ''[[symbolic link|https://id.m.wikipedia.org/wiki/Tautan_simbolis]]''. Di sistem berbasis Windows tersedia  dengan perintah: <code>mklink</code>, sedangkan disistem linux perintahnya <code>ln</code>.
 
 <br>[[https://user-images.githubusercontent.com/36441664/127051675-a276281a-62b0-454c-b295-22c1dce44392.png]]
 
@@ -367,14 +367,14 @@ Untuk sistem Windows perintahnya hanya dapat dilakukan pada akun Administrator. 
 
 [[https://user-images.githubusercontent.com/36441664/127051667-5972d642-586f-4fe3-8223-c68eac3aa8b1.png]]
 
-Berikutnya akan saya jelaskan hubungan symbolik ini dengan topik yang sedang kita bahas.
+Berikutnya akan saya jelaskan hubungan ''symbolic link'' ini dengan topik yang sedang kita bahas.
 
 ===System===
 
 * [[ImDisk Toolkit|https://sourceforge.net/projects/imdisk-toolkit/]]
 * [[Symbolic Links|https://github.community/t/git-bash-symbolic-links-on-windows/522]]
 
-Prosedur untuk mengaktifkan symbolik link ini adalah seperti berikut:<br><br>
+Prosedur untuk mengaktifkan ''symbolic link'' ini adalah seperti berikut:<br><br>
 
 ```md
 * during installation, set config to enabled
@@ -382,7 +382,7 @@ Prosedur untuk mengaktifkan symbolik link ini adalah seperti berikut:<br><br>
 * enable Windows Developer mode to bypass UAC requirement Search > For developer settings > Dev mode
 ```
 
-Symbolik link nya sih jadi. Sesuai dengan yang ada di petunjuk. Namun ketika saya pakai sebagai jalan pintas ternyata ditolak GitHub. Maunya harus berupa storage yang ril.
+Diainj ''Symbolic link'' nya sih jadi. Sesuai dengan yang ada di petunjuk. Namun ketika saya pakai sebagai jalan pintas ternyata ditolak GitHub. Maunya harus berupa storage yang ril.
 
 [[https://user-images.githubusercontent.com/36441664/127050196-e5ed990c-4488-441a-9245-897e608ac860.png]]
 
@@ -416,7 +416,7 @@ Kita kembali ke angka 12. Angka ini terdiri dari dua (2) angka yaitu 1 dan 2. Na
 
 [[https://user-images.githubusercontent.com/36441664/127432882-aea4302e-331d-474d-8c97-3e527662e468.png]]
 
-Berarti penulisan 12 dan semua angka² lain itu ''[[symbolik|https://github.com/chetabahana/tensorflow/wiki/Tensor-Kit#Khusus]]'' karena kita bicara basis 10. Tidak seperti komputer jika mencerna angka 10. Satu (1) nya hidup. Nol (0) nya mati. Selesai.
+Berarti penulisan 12 dan semua angka² lain itu ''[[symbolic|https://github.com/chetabahana/tensorflow/wiki/Tensor-Kit#Khusus]]'' karena kita bicara basis 10. Tidak seperti komputer jika mencerna angka 10. Satu (1) nya hidup. Nol (0) nya mati. Selesai.
 
 [[https://user-images.githubusercontent.com/36441664/127434807-1ee48609-f18e-4c48-97c9-54a3d33afd88.png]]
 

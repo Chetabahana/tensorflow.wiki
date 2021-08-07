@@ -400,7 +400,7 @@ Cloud yang saya uraikan di atas akan kita padukan dengan penampakan di internet.
 
 [[https://user-images.githubusercontent.com/36441664/127434378-e6cef59e-8e12-44a9-9ba5-3980853eec9a.png]]
 
-Nah sekarang saya jelaskan apa yang akan kita tuju. Kita kembali ke angka 12. Angka ini terdiri dari dua (2) angka yaitu 1 dan 2. Tapi dia merepresentasikan sejumlah duabelas (12) unit.
+Sekarang saya jelaskan apa yang akan kita tuju. Kita kembali ke angka 12. Angka ini terdiri dari dua (2) angka yaitu 1 dan 2. Tapi dia merepresentasikan sejumlah duabelas (12) unit.
 
 [[https://user-images.githubusercontent.com/36441664/127432882-aea4302e-331d-474d-8c97-3e527662e468.png]]
 

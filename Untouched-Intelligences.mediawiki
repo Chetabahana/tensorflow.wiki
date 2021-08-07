@@ -2,9 +2,9 @@
 
 [[Tensor-Kit#Realisasi|<img width=600 src=https://user-images.githubusercontent.com/36441664/76159498-b1b79600-6153-11ea-91e4-bc312f9456ac.png>]]
 
-[[Modul-Interface#Branching|<img src=https://user-images.githubusercontent.com/36441664/83331572-40563200-a2c1-11ea-951a-a626cdbb7443.png>]]
-
 ===Pola===
+
+[[Modul-Interface#Branching|<img src=https://user-images.githubusercontent.com/36441664/83331572-40563200-a2c1-11ea-951a-a626cdbb7443.png>]]
 
 [[https://user-images.githubusercontent.com/36441664/125712858-fd635048-1970-48f7-a063-758c9c99a3a7.png]]
 

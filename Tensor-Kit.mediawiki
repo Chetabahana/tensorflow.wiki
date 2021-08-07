@@ -403,6 +403,9 @@ Nah sekarang saya jelaskan apa yang akan kita tuju. Kita kembali ke filosofi 12.
 Nah bagaimana Anda bisa mengerti jika dia itu duabelas (12) padahal yang Anda lihat itu adalah angka 1 dan 2? Jika kita jejerkan itu duabelas barang bisa paham. Tapi ini 1 dan 2?
 
 [[https://user-images.githubusercontent.com/36441664/127432882-aea4302e-331d-474d-8c97-3e527662e468.png]]
+
+Berartu penulisan 12 dan semua angka² lain itu ''[[symbolik|https://github.com/chetabahana/tensorflow/wiki/Tensor-Kit#Khusus]]'' karena kita bicara basis 10. Tidak seperti komputer yang melihat angka 10. Satu (1) nya hidup. Nol (0) nya mati.
+
 [[https://user-images.githubusercontent.com/36441664/127434807-1ee48609-f18e-4c48-97c9-54a3d33afd88.png]]
 Cloud yang saya uraikan di atas akan kita padukan dengan penampakan di internet. Detilnya kita akan bahas terpisah di ''[[Cloud Hubs]]''. Berikut akan dijelaskan korelasinya secara umum.
 

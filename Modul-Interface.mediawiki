@@ -108,7 +108,7 @@ Tahap yang pertama kali kita harus lakukan tentunya adalah membuat kasusnya lebi
 
 [[https://user-images.githubusercontent.com/36441664/83331572-40563200-a2c1-11ea-951a-a626cdbb7443.png]]
 
-Supaya bisa didapatkan secara natural mungkin maka kita gunakan suatu model yang dapat kita ambil algoritmanya. Ini sudah kita bahas di [[Tensor-Kit#Node|Tensor Kit]].
+Supaya bisa didapatkan hasil senatural mungkin maka kita gunakan suatu model yang dapat kita ambil algoritmanya. Ini sudah kita bahas di [[Tensor-Kit#Node|Tensor Kit]].
 
 ====Manuscript====
 

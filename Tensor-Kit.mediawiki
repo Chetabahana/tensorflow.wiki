@@ -646,7 +646,7 @@ layer| 1st |       2nd       |                3rd                |∑(2,3)
      |-- {12¨} --|
 ```
 
-Konfigurasi inilah yang kita padankan dengan enam (6) pin project di GitHub.<br> Ini yang kita akan bedah hingga berujung di duabelas (12).
+Konfigurasi inilah yang kita padankan dengan enam (6) pin project di GitHub.<br> Ini yang kita akan bedah hingga berujung di duabelas di angka (12).
 
 ====Grounds====
 

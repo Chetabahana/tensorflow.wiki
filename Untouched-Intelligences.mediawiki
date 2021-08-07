@@ -3,7 +3,7 @@
 [[Tensor-Kit#Realisasi|<img width=600 src=https://user-images.githubusercontent.com/36441664/76159498-b1b79600-6153-11ea-91e4-bc312f9456ac.png>]]
 
 <blockquote>
-Since the leading and lagging strand templates are oriented in opposite directions at the replication fork, '''a major issue''' is how to achieve synthesis of new lagging strand DNA, whose direction of synthesis is opposite to the direction of the growing replication fork.
+Since the leading and lagging strand templates are oriented in opposite directions at the replication fork, '''a major issue''' is how to achieve synthesis of new lagging strand DNA, whose direction of synthesis is opposite to the direction of the growing replication fork. ''[[Wikipedia|https://en.wikipedia.org/wiki/DNA_replication#Replication_fork]]''
 </blockquote>
 
 [[<img src=https://user-images.githubusercontent.com/8466209/90597914-32f37880-e21c-11ea-81b3-ffdcd47037b8.png>|https://en.wikipedia.org/wiki/DNA_replication#Replication_fork]]

@@ -410,6 +410,8 @@ Nah bagaimana Anda bisa mengerti jika dia itu duabelas (12) padahal yang Anda li
 
 Berarti penulisan 12 dan semua angka² lain itu ''[[symbolik|https://github.com/chetabahana/tensorflow/wiki/Tensor-Kit#Khusus]]'' karena kita bicara basis 10. Tidak seperti komputer jika mencerna angka 10. Satu (1) nya hidup. Nol (0) nya mati. Selesai.
 
+Maka tidak ada cara lain selain jejerkan itu duabelas (12) satu persatu.
+
 ====Analogi====
 
 Caranya adalah via <code>javascript</code> sehingga bisa dijalankan di halaman web. ''[[Scriptnya|https://cdn.jsdelivr.net/npm/@tensorflow/tfjs@2.0.0/dist/tf.min.js]]'' dapat dengan mudah dimuat pada halaman <code>html</code> seperti contoh berikut ini:

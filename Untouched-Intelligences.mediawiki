@@ -19,8 +19,6 @@
 
 ==Konsep==
 
-[[https://user-images.githubusercontent.com/36441664/127580784-fe20d28b-faf2-4928-b0ca-19591778a76a.png]]
-
 ===Logics===
 ====Umum====
 ====Khusus====
@@ -32,6 +30,7 @@
 ====Scheme====
 
 ==Realisasi==
+
 ===Korelasi===
 ====Grounds====
 ====Diagram====

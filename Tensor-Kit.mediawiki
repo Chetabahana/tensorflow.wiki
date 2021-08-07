@@ -359,6 +359,8 @@ Seterusnya juga sama, kita lakukan seperti itu..
 * [[git bash symbolic links on windows|https://github.community/t/git-bash-symbolic-links-on-windows/522]]
 * [[Enable symbolic links for Git on Windows 10|https://gist.github.com/chetabahana/709c16c890f065a7f2a607afe8e1b584]]
 
+Yang saya contohkan di atas adalah untuk membuat ''symbolik link''. Di sistem berbasis Windows tersedia  dengan perintah: <code>mklink</code>, sedangkan disistem linux perintahnya <code>ln</code>.
+
 [[https://user-images.githubusercontent.com/36441664/127051675-a276281a-62b0-454c-b295-22c1dce44392.png]]
 [[https://user-images.githubusercontent.com/36441664/127051667-5972d642-586f-4fe3-8223-c68eac3aa8b1.png]]
 
@@ -367,7 +369,7 @@ Seterusnya juga sama, kita lakukan seperti itu..
 * [[ImDisk Toolkit|https://sourceforge.net/projects/imdisk-toolkit/]]
 * [[Symbolic Links|https://github.community/t/git-bash-symbolic-links-on-windows/522]]
 
-Prisedur ubtuk mengaktifkan symbolik link ini adalah seperti berikut:
+Prosedur untuk mengaktifkan symbolik link ini adalah seperti berikut:<br><br>
 
 ```md
 * during installation, set config to enabled

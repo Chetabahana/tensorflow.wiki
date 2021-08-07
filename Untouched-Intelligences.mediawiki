@@ -2,7 +2,7 @@
 
 [[Tensor-Kit#Realisasi|<img width=600 src=https://user-images.githubusercontent.com/36441664/76159498-b1b79600-6153-11ea-91e4-bc312f9456ac.png>]]
 
-[[https://user-images.githubusercontent.com/8466209/90597914-32f37880-e21c-11ea-81b3-ffdcd47037b8.png]]
+[[<img src=https://user-images.githubusercontent.com/8466209/90597914-32f37880-e21c-11ea-81b3-ffdcd47037b8.png>|https://en.wikipedia.org/wiki/DNA_replication#Replication_fork]]
 
 ===Pola===
 

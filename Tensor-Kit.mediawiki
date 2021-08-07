@@ -396,7 +396,12 @@ Jadi dia akan kita gunakan untuk distribusi setelan model di komputer ke interne
 
 [[<img src=https://user-images.githubusercontent.com/36441664/128073717-c04aab3b-07ab-4a29-bab4-16a18bf931b0.png>|https://www.tensorflow.org/guide/keras/training_keras_models_on_cloud]]
 
+Nah sekarang saya jelaskan apa yang akan kita tuju. Kita kembali ke filosofi 12. Angka ini terdiri dari dua (2) angka yaitu 1 dan 2. Tapi dia merepresentasikan sejumlah duabelas (12) unit.
+
 [[https://user-images.githubusercontent.com/36441664/127434378-e6cef59e-8e12-44a9-9ba5-3980853eec9a.png]]
+
+Nah bagaimana Anda bisa mengerti jika dia itu duabelas (12) padahal yang Anda lihat itu adalah angka 1 dan 2? Jika kita jejerkan itu duabelas barang bisa paham. Tapi ini 1 dan 2?
+
 [[https://user-images.githubusercontent.com/36441664/127432882-aea4302e-331d-474d-8c97-3e527662e468.png]]
 [[https://user-images.githubusercontent.com/36441664/127434807-1ee48609-f18e-4c48-97c9-54a3d33afd88.png]]
 Cloud yang saya uraikan di atas akan kita padukan dengan penampakan di internet. Detilnya kita akan bahas terpisah di ''[[Cloud Hubs]]''. Berikut akan dijelaskan korelasinya secara umum.

@@ -605,7 +605,7 @@ Dalam matematika, '''[[tensor|https://id.wikipedia.org/wiki/Tensor]]''' adalah o
 
 Tensor ini kita petakan (mapping) untuk kedua akun di GitHub di dua (2) floppy drive A: dan B: jadi masing² mewakili '''1 dan 2'''. Nah jika keduanya digabung akan muncul tensor duabelas (12) tadi.
 
-[[https://user-images.githubusercontent.com/36441664/126632752-0f8cde81-d5eb-4d47-8096-77697163fc0c.png]]
+[[https://user-images.githubusercontent.com/36441664/128616124-8a301c20-dbff-446b-9404-d63c4c6f6e8b.png]]
 
 Tensor 12 dari drive A: dan B: ini kita ''keras-kan'' lalu dalam kondisi boot [[Tensor-Kit#Konsep|disebar]] ke '''tiga (3)''' hardisk utama yaitu drive C:, D:, dan E: dimana drive pertama tentunya memuat C:\Windows.
 

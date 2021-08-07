@@ -367,11 +367,16 @@ Seterusnya juga sama, kita lakukan seperti itu..
 * [[ImDisk Toolkit|https://sourceforge.net/projects/imdisk-toolkit/]]
 * [[Symbolic Links|https://github.community/t/git-bash-symbolic-links-on-windows/522]]
 
+Prisedur ubtuk mengaktifkan symbolik link ini adalah seperti berikut:
+
 ```md
 * during installation, set config to enabled
 * edit policy, add your user on Local Comp Policy > Computer Configuration > Windows Settings > Security Settings > Local Policies > User Rights * Assignment > Create symbolic links
 * enable Windows Developer mode to bypass UAC requirement Search > For developer settings > Dev mode
 ```
+
+Symbolik link nya sih jadi. Sesuai dengan yang ada di petunjuk. Namun ketika saya pakai sebagai jalan pintas ternyata ditolak GitHub. Maunya harus berupa storage yang ril.
+
 [[https://user-images.githubusercontent.com/36441664/127050196-e5ed990c-4488-441a-9245-897e608ac860.png]]
 
 Salah satu caranya adalah dengan memakai software yang dapat membuat image dari setiap komponen. Disini saya gunakan ''Imdisk Toolkit''. Detilnya akan kita bahas terpisah.

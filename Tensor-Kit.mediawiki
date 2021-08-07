@@ -414,7 +414,7 @@ Maka dalam kasus ini tidak ada cara lain selain jejerkan itu duabelas (12) satu 
 
 ====Analogi====
 
-Untyk membedahnya kita akan gunakan <code>javascript</code> sehingga bisa dijalankan di halaman web. ''[[Scriptnya|https://cdn.jsdelivr.net/npm/@tensorflow/tfjs@2.0.0/dist/tf.min.js]]'' dapat dengan mudah dimuat pada halaman <code>html</code> seperti contoh berikut ini:
+Untuk membedahnya kita akan gunakan <code>javascript</code> sehingga bisa dijalankan di halaman web. ''[[Scriptnya|https://cdn.jsdelivr.net/npm/@tensorflow/tfjs@2.0.0/dist/tf.min.js]]'' dapat dengan mudah dimuat pada halaman <code>html</code> seperti contoh berikut ini:
 
 ```js
 <html>

@@ -656,7 +656,7 @@ Sekarang kita akan bahas korelasi antara tensor pada komputer dengan GitHub yang
 
 [[<img width=400 src=https://user-images.githubusercontent.com/36441664/88867844-d1517700-d238-11ea-8cc0-68b0480c500c.jpg>|https://en.m.wikipedia.org/wiki/GitHub]]
 
-Dari jumlah ini kita akan pilih tepat '''100 projek''' untuk kita alokasikan seperti tensorflow. Dengan demikian tingkat penyortirannya adalah sekitar satu per sejuta (1/1000000).
+Dari jumlah ini kita akan pilih tepat ''[[100 projek|https://github.com/chetabahana/tensorflow/wiki/Tensor-Kit#korelasi]]'' untuk kita alokasikan seperti tensorflow. Dengan demikian tingkat penyortirannya adalah sekitar satu per sejuta (1/1000000).
 
 [[https://user-images.githubusercontent.com/36441664/128030733-1b940632-8b07-4ab8-bad0-656fb6e7521f.png]]
 

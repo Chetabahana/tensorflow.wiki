@@ -812,13 +812,15 @@ Tema umum tentang ''[[Tensor-Kit|https://github.com/chetabahana/tensorflow/wiki/
 
 Namun perlu diketahui bahwa ilmu pengetahuan sampai saat ini masih berkisar di kulitnya atau imagenya saja, masih begitu banyak hal² rumit dari sistem jaringannya yang belum terungkap.
 
-<br>[[<img src=https://user-images.githubusercontent.com/36441664/127759828-22898e31-8ee6-4e1f-8620-eaa2df8b2a18.jpg>|https://developer.nvidia.com/blog/kings-college-london-accelerates-synthetic-brain-3d-image-creation-using-ai-models-powered-by-cambridge-1-supercomputer/]]
+<br>[[<img width =300 src=https://user-images.githubusercontent.com/36441664/127759828-22898e31-8ee6-4e1f-8620-eaa2df8b2a18.jpg>|https://developer.nvidia.com/blog/kings-college-london-accelerates-synthetic-brain-3d-image-creation-using-ai-models-powered-by-cambridge-1-supercomputer/]]
 
 Jadi kerumitan utamanya itu adalah sistem dari jutaan sel saraf (neuron) yang saling terhubung ini bekerja untuk perkembangan bahasa, pikiran dan ingatan dari sejak bayi sampai dewasa.
 
 <blockquote>
 Sistem saraf merupakan '''jaringan paling rumit''' dan paling penting karena terdiri dari jutaan sel saraf (neuron) yang saling terhubung dan vital untuk perkembangan bahasa, pikiran dan ingatan. [[Wikipedia|https://id.m.wikipedia.org/wiki/Sistem_saraf]]
 </blockquote>
+
+[[https://upload.wikimedia.org/wikipedia/commons/thumb/b/b8/Kismet_robot_at_MIT_Museum.jpg/440px-Kismet_robot_at_MIT_Museum.jpg]]
 
 Apakah mungkin ilmu pengetahuan sampai ke tingkat dimana kita dapat menyetel sistem jaringan di komputer atau di internet sehingga dia bisa dewasa sendiri secara otomatis?
 

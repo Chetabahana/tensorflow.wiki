@@ -116,7 +116,7 @@ Model inilah yang saya maksud dengan '''Tensor-Kit'''. Jadi simpelnya kata Tenso
 
 Pada projek ini dgunakan interface di ''[[Side Bar|https://docs.github.com/en/communities/documenting-your-project-with-wikis/creating-a-footer-or-sidebar-for-your-wiki#creating-a-sidebar]]'' pada bagian '''Mapping'''. Bila Anda mobile ada di bawah halaman yang Anda baca sedangkan jika pakai pc di sebelah kanan atas.
 
-[[<img src=https://user-images.githubusercontent.com/36441664/90973443-4e2bf400-e54c-11ea-9f8b-de0981890297.png>|https://github.com/chetabahana/chetabahana.github.io/wiki]]
+[[<img src=https://user-images.githubusercontent.com/36441664/90973443-4e2bf400-e54c-11ea-9f8b-de0981890297.png>|https://github.com/chetabahana/chetabahana.github.io/wiki/Program#bagan]]
 
 Interface pada sistem yang akan kita bahas ini mengadopsi sistem mapping dari dua (2) macam akun di GitHub yaitu akun '''user''' dan '''organisasi'''.
 

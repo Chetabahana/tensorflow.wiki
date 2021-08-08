@@ -16,6 +16,10 @@ Namun setiap pengetahuan itu biasanya ada intisari nya. Nah berdasarkan lingkup 
 
 [[<img src=https://user-images.githubusercontent.com/36441664/121990359-d921f780-cdc7-11eb-9983-3070194b6be5.png>|https://tfhub.dev/]]
 
+Dari jumlah problem domain kita bisa lihat bahwa image menduduki tempat teratas, sedangkan ketiga lainnya hampir sebanding.
+
+[[https://user-images.githubusercontent.com/36441664/127891049-1842761e-7dc1-4cdf-a223-87f0b6302e65.png]]
+
 Berangkat tipe interface ini kita akan coba rangkum sesimpel mungkin.
 
 ===Pola===
@@ -27,10 +31,6 @@ Empat (4) tipe ini bisa kita analogikan dengan ''[[teknologi digital|https://git
 Jadi urutannya terbalik dengan teknologi analog yang berkembang mula² justeru suara dulu via telepon dan radio am/fm baru kemudian suaranya itu bergambar dengan munculnya televisi.
 
 [[https://user-images.githubusercontent.com/36441664/127894968-35c5d7f5-c09e-44b7-beb8-d7d178a4d35a.png]]
-
-Dari jumlah problem domain kita bisa lihat bahwa image menduduki tempat teratas, sedangkan ketiga lainnya hampir sebanding.
-
-[[https://user-images.githubusercontent.com/36441664/127891049-1842761e-7dc1-4cdf-a223-87f0b6302e65.png]]
 
 Berikutnya kita akan simak lebih detil lagi, tentang apa saja yang jadi problem yang dibahas di tiap interface ini. Juga tentunya kenapa itu menjadi suatu problem dan bagaimana solusinya.
 

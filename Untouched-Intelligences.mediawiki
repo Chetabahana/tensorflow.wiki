@@ -22,12 +22,10 @@ Pada uraian ''[[Tensor-Kit#Korelasi|Tensor Kit]]'' sudah dijelaskan bahwa kita m
 
 Jadi jika setelan saya benar, tpu, gpu, dan semua program benar maka pada saat penuhnya akan terjadi pola ''''5' to 3' direction'''. Artinya pola duabelas (12) akan kembali ke angka satu (1) dan (2).
 
-Kondisi penuh ini adalah kondisi default atau kondisi ''[[Tensor-Kit#Package|epoch]]''.
-
-
 ===Pola===
 
-Sistem DNA merupakan sistem alam yang sudah ada dari sedia kala.
+Kondisi penuh ini adalah kondisi default atau kondisi ''[[Tensor-Kit#Package|epoch]]''.
+Sistem DNA merupakan sistem alam yang sudah ada dari sedia kala. 
 
 [[Modul-Interface#Branching|<img src=https://user-images.githubusercontent.com/36441664/83331572-40563200-a2c1-11ea-951a-a626cdbb7443.png>]]
 

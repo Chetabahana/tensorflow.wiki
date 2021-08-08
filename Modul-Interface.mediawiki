@@ -116,11 +116,13 @@ Tahap yang pertama kali kita harus lakukan tentunya adalah membuat kasusnya lebi
 
 ====Branching====
 
-====Manuscript====
+[[Tensor-Kit#Node|<img src=https://user-images.githubusercontent.com/36441664/83331572-40563200-a2c1-11ea-951a-a626cdbb7443.png>]]
 
 Supaya bisa didapatkan hasil senatural mungkin maka kita gunakan suatu model yang dapat kita ambil algoritmanya. Ini sudah kita bahas di [[Tensor-Kit#Node|Tensor Kit]].
 
-[[Tensor-Kit#Node|<img src=https://user-images.githubusercontent.com/36441664/83331572-40563200-a2c1-11ea-951a-a626cdbb7443.png>]]
+====Manuscript====
+
+[[https://user-images.githubusercontent.com/36441664/125712858-fd635048-1970-48f7-a063-758c9c99a3a7.png]]
 
 Jadi yang saya uraikan di halaman ini baru merupakan rangkuman. Masih berkisar pada panduan. Agar lebih lengkap maka kita akan bahas lebih lanjut dengan [[Developed Intelligence|tutorial dan praktek]].
 

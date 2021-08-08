@@ -682,11 +682,11 @@ Disini kita akan melakukannya dalam dua tingkat sehingga per tingkatnya adalah s
 In numerical analysis, Newton's method, also known as the Newton–Raphson method, named after Isaac Newton and Joseph Raphson, is '''a root-finding algorithm''' which produces successively better approximations to the roots (or zeroes) of a real-valued function. ''[[Wikipedia|https://id.wikipedia.org/wiki/Metode_Newton]]''
 </blockquote>
 
-Teknik pendekatan akar ini tersedia di tensorflow yaitu via ''[[Metode Newton|https://id.wikipedia.org/wiki/Metode_Newton]]''. Di tingkat pertama kita akan meratakan sumbu menjadi matriks, kemudian di tingkat kedua meratakan gradiennya ''[[menjadi vektor|https://github.com/chetabahana/tensorflow/wiki/Tensor-Kit#filosofi]]'':
+Pada tingkat pertama kita akan meratakan sumbu menjadi matriks. Kemudian di tingkat kedua meratakan gradiennya ''[[menjadi vektor|https://github.com/chetabahana/tensorflow/wiki/Tensor-Kit#filosofi]]'':
 
 [[<img width=500 src=https://user-images.githubusercontent.com/36441664/128025898-187ba576-795f-4578-af71-ff02a8b682b1.png>|https://id.wikipedia.org/wiki/Metode_Newton]]
 
-Detilnya bisa Anda simak pada halaman panduan tensorflow berikut (klik gambarnya):
+Teknik pendekatan akar ini tersedia di tensorflow yaitu via ''[[Metode Newton|https://id.wikipedia.org/wiki/Metode_Newton]]''. Detilnya bisa Anda simak pada halaman panduan tensorflow berikut (klik gambarnya):
 
 [[<img src=https://user-images.githubusercontent.com/36441664/128624639-b5d8c73f-79af-4433-8b7b-28a35e331d21.png>|https://www.tensorflow.org/guide/advanced_autodiff#example_hessian]]
 

@@ -28,7 +28,7 @@ Pada uraian ''[[Tensor-Kit#Korelasi|Tensor Kit]]'' sudah dijelaskan bahwa kita m
 
 [[https://user-images.githubusercontent.com/36441664/128616124-8a301c20-dbff-446b-9404-d63c4c6f6e8b.png]]
 
-Jadi jika simulasinya benar, tpu, gpu, program dan juga semua ''[[Tensor-Kit#Package|epoch]]'' benar maka finalnya terbentuk pola ''''5' to 3' direction'''. Artinya pola duabelas (12) akan kembali ke angka satu (1) dan (2).
+Jadi jika simulasi, tpu, gpu, program dan juga semua ''[[Tensor-Kit#Package|epoch]]'' benar maka finalnya terbentuk pola ''''5' to 3' direction'''. Artinya pola duabelas (12) akan kembali ke angka satu (1) dan (2).
 
 [[Modul-Interface#Branching|<img width=100% src=https://user-images.githubusercontent.com/36441664/83331572-40563200-a2c1-11ea-951a-a626cdbb7443.png>]]
 

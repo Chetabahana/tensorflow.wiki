@@ -1,3 +1,7 @@
+Halaman ini adalah sesi terakhir atau penutup. Disini akan diuraikan bagaimana kelanjutan dari penggunaan metoda tensorflow dalam struktur projek secara keseluruhan.
+
+__TOC__
+
 ==Skema==
 
 Sistem DNA merupakan sistem alam yang sudah ada dari sedia kala. 

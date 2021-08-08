@@ -36,7 +36,7 @@ Karakter ini kita sematkan pada format struktur project dimana text domain di aw
 
 [[https://user-images.githubusercontent.com/36441664/127143053-c13c2a4c-a50f-4d09-9dbc-5dac9b190a5b.png]]
 
-Dengan demikian simulasit ensornya akan menempatkan image domain akan menempati layar sendiri (lihat sisi sebelah kanan). Ini yang di setel di internet.
+Dengan demikian simulasit ensornya akan menempatkan image domain akan menempati layar sendiri (lihat sisi sebelah kanan). Ini yang ditensor dari komputer ke internet.
 
 ====Basis====
 

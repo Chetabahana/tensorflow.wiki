@@ -32,15 +32,13 @@ Jadi urutannya terbalik dengan teknologi analog yang berkembang mula² justeru s
 
 [[https://user-images.githubusercontent.com/36441664/127894968-35c5d7f5-c09e-44b7-beb8-d7d178a4d35a.png]]
 
-Berikutnya kita akan simak lebih detil lagi, tentang apa saja yang jadi problem yang dibahas di tiap interface ini. Juga tentunya kenapa itu menjadi suatu problem dan bagaimana solusinya.
-
-====Basis====
-
 Karakter ini kita sematkan pada format struktur project dimana text domain di awal (sebelah atas) sedangkan video dan audio pada bagian akhir (sebelah bawah). Ini disetel di komputer.
 
 [[https://user-images.githubusercontent.com/36441664/127143053-c13c2a4c-a50f-4d09-9dbc-5dac9b190a5b.png]]
 
 Dengan demikian simulasit ensornya akan menempatkan image domain akan menempati layar sendiri (lihat sisi sebelah kanan). Ini yang di setel di internet.
+
+====Basis====
 
 Pada domain text saya proyeksikan untuk mengorganisir dokumentasi projek seperti yang sedang Anda baca ini. Ini kita setel dahulu di komputer kemudian upload ke ''[[GitHub Wiki|https://guides.github.com/features/wikis/]]'' dan Website.
 
@@ -51,6 +49,8 @@ Untuk GitHub Wiki kita gunakan akses via Git. Sedangkan di Website saya canangka
 [[<img src=https://user-images.githubusercontent.com/36441664/128634724-e450cdfc-6932-4dde-9190-a12355a11492.png>|https://www.sphinx-doc.org/en/master/]]
 
 Kontennya akan sama. Perbedaan dari segi pengelolaan adalah jika setiap halaman Wiki di GitHub terdiri dari tigapuluh (30) sub maka setiap sub ini akan jadi halaman tersendiri di Website.
+
+Berikutnya kita akan simak lebih detil lagi, tentang apa saja yang jadi problem yang dibahas di tiap interface ini. Juga tentunya kenapa itu menjadi suatu problem dan bagaimana solusinya.
 
 ====Frame====
 

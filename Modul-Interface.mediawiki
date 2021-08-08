@@ -73,11 +73,11 @@ Tahap yang pertama kali kita harus lakukan tentunya adalah membuat kasusnya lebi
 
 ===Form===
 
+[[<img src=https://user-images.githubusercontent.com/36441664/128067062-7ae1efbc-a52f-4d42-befe-62ab1a17f4da.png>|https://www.tensorflow.org/guide/keras/functional]]
+
 ====Shape====
 ====Profile====
 ===Node===
-
-[[<img src=https://user-images.githubusercontent.com/36441664/128067062-7ae1efbc-a52f-4d42-befe-62ab1a17f4da.png>|https://www.tensorflow.org/guide/keras/functional]]
 
 ====Theory====
 ====Outline====

@@ -1,4 +1,4 @@
-Halaman ini adalah sesi terakhir atau penutup. Disini akan diuraikan bagaimana kelanjutan dari penggunaan metoda tensorflow dalam struktur projek secara keseluruhan.
+Halaman ini adalah sesi terakhir atau penutup. Disini akan diuraikan bagaimana kelanjutan dari penggunaan metoda tensorflow dalam ''[[struktur projek|https://chetabahana.github.io/feed.json]]'' secara keseluruhan.
 
 __TOC__
 

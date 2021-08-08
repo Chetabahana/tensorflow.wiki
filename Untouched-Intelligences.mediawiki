@@ -10,6 +10,8 @@ Kalinat ini bisa Anda simak pada halaman Wikipedia berikut ini (klik gambarnya):
 
 [[<img src=https://user-images.githubusercontent.com/8466209/90597914-32f37880-e21c-11ea-81b3-ffdcd47037b8.png>|https://en.wikipedia.org/wiki/DNA_replication#Replication_fork]]
 
+===Pola===
+
 Dari halaman yang sama maka yang akan kita jadikan dataset terkandung dalam kalimat ini:
 
 <blockquote>
@@ -18,13 +20,11 @@ Dari halaman yang sama maka yang akan kita jadikan dataset terkandung dalam kali
 
 Sistem DNA merupakan sistem alam yang sudah ada dari sedia kala. Maka kondisi ini adalah kondisi default.
 
-===Pola===
-
-[[Modul-Interface#Branching|<img src=https://user-images.githubusercontent.com/36441664/83331572-40563200-a2c1-11ea-951a-a626cdbb7443.png>]]
-
 [[https://user-images.githubusercontent.com/36441664/128616124-8a301c20-dbff-446b-9404-d63c4c6f6e8b.png]]
 
 ====Basis====
+
+[[Modul-Interface#Branching|<img src=https://user-images.githubusercontent.com/36441664/83331572-40563200-a2c1-11ea-951a-a626cdbb7443.png>]]
 
 [[https://user-images.githubusercontent.com/36441664/125712858-fd635048-1970-48f7-a063-758c9c99a3a7.png]]
 

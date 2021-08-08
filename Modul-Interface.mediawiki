@@ -36,6 +36,7 @@ Pada domain text saya proyeksikan untuk mengorganisir dokumentasi projek seperti
 
 [[<img src=https://user-images.githubusercontent.com/36441664/128634724-e450cdfc-6932-4dde-9190-a12355a11492.png>|https://www.sphinx-doc.org/en/master/]]
 
+Untuk GitHub kita gunakan akses via Git-Wiki. Sedangkan di Website saya canangkan memakai program yang umum dipakai untuk membuat dokumentasi python yaitu: ''[[Sphinx|https://www.sphinx-doc.org/en/master/]]''.
 
 ====Basis====
 

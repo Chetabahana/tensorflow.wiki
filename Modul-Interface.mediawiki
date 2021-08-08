@@ -118,8 +118,6 @@ Tahap yang pertama kali kita harus lakukan tentunya adalah membuat kasusnya lebi
 
 [[<img src=https://user-images.githubusercontent.com/36441664/128068816-60c02f23-5238-43f3-9cb3-a407cf313677.png>|https://www.tensorflow.org/guide/keras/save_and_serialize]]
 
-[[https://raw.githubusercontent.com/chetabahana/tree/gh-pages/test/fixtures/three.graphql/assets/screenshot.png]]
-
 ===Korelasi===
 
 ====Grounds====
@@ -138,13 +136,15 @@ Tahap yang pertama kali kita harus lakukan tentunya adalah membuat kasusnya lebi
 
 Supaya bisa didapatkan hasil senatural mungkin maka kita gunakan suatu model yang dapat kita ambil algoritmanya. Ini sudah kita bahas di [[Tensor-Kit#Node|Tensor Kit]].
 
+[[https://raw.githubusercontent.com/chetabahana/tree/gh-pages/test/fixtures/three.graphql/assets/screenshot.png]]
+
+[[https://user-images.githubusercontent.com/36441664/125712858-fd635048-1970-48f7-a063-758c9c99a3a7.png]]
+
 ====Manuscript====
 
 [[https://user-images.githubusercontent.com/36441664/103060456-b7934080-45da-11eb-938c-477c85e8bb76.png]]
 
 [[https://user-images.githubusercontent.com/36441664/128616124-8a301c20-dbff-446b-9404-d63c4c6f6e8b.png]]
-
-[[https://user-images.githubusercontent.com/36441664/125712858-fd635048-1970-48f7-a063-758c9c99a3a7.png]]
 
 Jadi yang saya uraikan di halaman ini baru merupakan rangkuman. Masih berkisar pada panduan. Agar lebih lengkap maka kita akan bahas lebih lanjut dengan [[Developed Intelligence|tutorial dan praktek]].
 

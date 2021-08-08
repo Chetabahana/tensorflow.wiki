@@ -18,9 +18,11 @@ Dari halaman yang sama maka yang akan kita jadikan dataset terkandung dalam kali
 '''DNA is read by DNA polymerase in the 3′ to 5′ direction, meaning the new strand is synthesized in the 5' to 3' direction.'''
 </blockquote>
 
-Sistem DNA merupakan sistem alam yang sudah ada dari sedia kala. Maka kondisi ini adalah kondisi default.
+Pada uraian ''[[Tensor Kit]]'' sudah dijelaskan bahwa kita menyetel dua (2) floppy dan (3) hardisk. Ini adalah pola untuk mensimulasi 3' to 5' direction:
 
 [[https://user-images.githubusercontent.com/36441664/128616124-8a301c20-dbff-446b-9404-d63c4c6f6e8b.png]]
+
+Sistem DNA merupakan sistem alam yang sudah ada dari sedia kala. Maka kondisi ini adalah kondisi default.
 
 ====Basis====
 

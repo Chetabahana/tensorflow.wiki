@@ -36,8 +36,6 @@ Disini hasil akhir yang benarnya kita tahu. Yang jadi persoalan adalah bagaimana
 
 ===Pola===
 
-[[https://user-images.githubusercontent.com/36441664/125712858-fd635048-1970-48f7-a063-758c9c99a3a7.png]]
-
 ====Basis====
 
 ====Frame====

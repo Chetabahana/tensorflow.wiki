@@ -28,7 +28,7 @@ Jadi jika simulasinya benar, tpu, gpu, dan semua program benar maka pada tiap sa
 
 [[Modul-Interface#Branching|<img width=100% src=https://user-images.githubusercontent.com/36441664/83331572-40563200-a2c1-11ea-951a-a626cdbb7443.png>]]
 
-Disini hasil akhir yang benarnya kita tahu. Yang jadi persoalan adalah bagaimana agar dalam tiap langkahnya itu cara dan outputnya benar. Itu yang akan kita ulas detilnya di halaman ini.
+Disini hasil akhir yang benarnya kita tahu. Yang jadi persoalan adalah bagaimana agar dalam tiap langkahnya itu cara dan input/outputnya benar. Itu yang akan kita ulas detilnya di halaman ini.
 
 ===Pola===
 

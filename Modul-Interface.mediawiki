@@ -16,7 +16,7 @@ Namun setiap pengetahuan itu biasanya ada intisari nya. Nah berdasarkan lingkup 
 
 [[<img src=https://user-images.githubusercontent.com/36441664/121990359-d921f780-cdc7-11eb-9983-3070194b6be5.png>|https://tfhub.dev/]]
 
-Berangkat tipe interface ini kita akan coba rangkum sesimpel mungkin.
+Berikutnya kita akan simak lebih detil lagi, tentang apa saja yang jadi problem yang dibahas di tiap interface ini. Juga tentunya kenapa itu menjadi suatu problem dan bagaimana solusinya.
 
 ===Pola===
 
@@ -55,8 +55,6 @@ Dengan demikian simulasit ensornya akan menempatkan image domain akan menempati 
 ====Frame====
 
 * [[Advanced Containers: GUI Web Browser on Docker Container|https://medium.com/@richahp031/advanced-containers-gui-web-browser-on-docker-container-51d53e27d579]]
-
-Berikutnya kita akan simak lebih detil lagi, tentang apa saja yang jadi problem yang dibahas di tiap interface ini. Juga tentunya kenapa itu menjadi suatu problem dan bagaimana solusinya.
 
 [[<img width=40% src=https://user-images.githubusercontent.com/36441664/88236810-13fad880-cca8-11ea-90cd-7a4c459b5656.png>|https://www.tensorflow.org/guide/keras/sequential_model]].
 

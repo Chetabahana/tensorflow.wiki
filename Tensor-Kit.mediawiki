@@ -674,7 +674,11 @@ Dari jumlah ini kita akan pilih tepat ''[[100 projek|https://github.com/chetabah
 
 [[<img src=https://user-images.githubusercontent.com/36441664/128030733-1b940632-8b07-4ab8-bad0-656fb6e7521f.png>|https://www.tensorflow.org/guide/advanced_autodiff]]
 
-Disini kita akan melakukannya dalam dua tingkat sehingga per tingkatnya adalah satu per seribu (1/1000) atau akar kuardrat dari satu per sejuta. Itu sebabnya kita perlu ''[[Emulator 1000|https://github.com/chetabahana/tensorflow/wiki/Tensor-Kit#System]]''.
+Disini kita akan melakukannya dalam dua tingkat sehingga per tingkatnya adalah satu per seribu (1/1000) atau '''akar kuardrat''' dari satu per sejuta. Itu sebabnya kita perlu ''[[Emulator 1000|https://github.com/chetabahana/tensorflow/wiki/Tensor-Kit#System]]''.
+
+<blockquote>
+In numerical analysis, Newton's method, also known as the Newton–Raphson method, named after Isaac Newton and Joseph Raphson, is '''a root-finding algorithm''' which produces successively better approximations to the roots (or zeroes) of a real-valued function. ''[[Wikipedia|https://id.wikipedia.org/wiki/Metode_Newton]]''
+</blockquote>
 
 [[<img width=500 src=https://user-images.githubusercontent.com/36441664/128025898-187ba576-795f-4578-af71-ff02a8b682b1.png>|https://id.wikipedia.org/wiki/Metode_Newton]]
 

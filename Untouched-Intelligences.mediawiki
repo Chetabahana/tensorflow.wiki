@@ -16,13 +16,13 @@ Dari halaman yang sama maka yang akan kita jadikan dataset terkandung dalam kali
 '''DNA is read by DNA polymerase in the 3′ to 5′ direction, meaning the new strand is synthesized in the 5' to 3' direction.'''
 </blockquote>
 
-Pada uraian ''[[Tensor Kit]]'' sudah dijelaskan bahwa kita menyetel dua (2) floppy dan tiga (3) hardisk. Ini adalah langkah awal untuk mensimulasi angka duabelas (12) ke pola '''3' to 5' direction''':
+Pada uraian ''[[Tensor-Kit#Korelasi|Tensor Kit]]'' sudah dijelaskan bahwa kita menyetel dua (2) floppy dan tiga (3) hardisk. Ini adalah langkah awal untuk mensimulasi angka duabelas (12) ke pola '''3' to 5' direction''':
 
 [[https://user-images.githubusercontent.com/36441664/128616124-8a301c20-dbff-446b-9404-d63c4c6f6e8b.png]]
 
 Jadi jika setelan saya benar, tpu, gpu, dan semua program benar maka pada saat penuhnya akan terjadi pola ''''5' to 3' direction'''. Artinya duabelas (12) akan kembali ke angka satu (1) dan (2).
 
-Sistem DNA merupakan sistem alam yang sudah ada dari sedia kala.<br>Maka kondisi ini adalah kondisi default atau kondisi ''epoch''.
+Sistem DNA merupakan sistem alam yang sudah ada dari sedia kala.<br>Maka kondisi penuh ini adalah kondisi default atau kondisi ''[[Tensor-Kit#Korelasi|epoch]]''.
 
 
 ===Pola===

@@ -1,5 +1,7 @@
 ==Skema==
 
+Sistem DNA merupakan sistem alam yang sudah ada dari sedia kala. 
+
 [[Tensor-Kit#Realisasi|<img src=https://user-images.githubusercontent.com/36441664/76159498-b1b79600-6153-11ea-91e4-bc312f9456ac.png>]]
 
 <blockquote>
@@ -25,7 +27,6 @@ Jadi jika simulasinya benar, tpu, gpu, dan semua program benar maka pada saat pe
 ===Pola===
 
 Kondisi penuh ini adalah kondisi default atau kondisi ''[[Tensor-Kit#Package|epoch]]''.
-Sistem DNA merupakan sistem alam yang sudah ada dari sedia kala. 
 
 [[Modul-Interface#Branching|<img src=https://user-images.githubusercontent.com/36441664/83331572-40563200-a2c1-11ea-951a-a626cdbb7443.png>]]
 

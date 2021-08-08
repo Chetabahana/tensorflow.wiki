@@ -98,6 +98,7 @@ Tahap yang pertama kali kita harus lakukan tentunya adalah membuat kasusnya lebi
 ====Outlook====
 ====Scheme====
 
+[[https://user-images.githubusercontent.com/36441664/69798579-26e60780-1204-11ea-8607-24eb711a297a.png]]
 [[https://user-images.githubusercontent.com/36441664/86481184-b72b9280-bd79-11ea-899b-51db929fc3d2.png]]
 
 ==Realisasi==

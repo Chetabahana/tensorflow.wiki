@@ -77,6 +77,8 @@ Tahap yang pertama kali kita harus lakukan tentunya adalah membuat kasusnya lebi
 
 ==Konsep==
 
+[[https://user-images.githubusercontent.com/36441664/70093176-74260700-1652-11ea-9201-7a83a10fc39c.png]]
+
 [[<img src=https://user-images.githubusercontent.com/36441664/128067610-bfc5adb7-7bf3-4517-944c-ac5ce12dd986.png>|https://www.tensorflow.org/guide/keras/train_and_evaluate]]
 
 ===Logics===

@@ -40,7 +40,7 @@ Untuk GitHub Wiki kita gunakan akses via Git. Sedangkan di Website saya canangka
 
 [[<img src=https://user-images.githubusercontent.com/36441664/128634724-e450cdfc-6932-4dde-9190-a12355a11492.png>|https://www.sphinx-doc.org/en/master/]]
 
-Kontennya akan sama. Perbedaan dari segi pengelolaan adalah jika setiap halaman Wiki di GitHub terdiri dari 30 sub bagian maka setiap sub ini akan jadi halaman tersendiri di Website.
+Kontennya akan sama. Perbedaan dari segi pengelolaan adalah jika setiap halaman Wiki di GitHub terdiri dari tigapuluh (30) sub maka setiap sub ini akan jadi halaman tersendiri di Website.
 
 ====Basis====
 

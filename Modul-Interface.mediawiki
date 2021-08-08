@@ -32,7 +32,11 @@ Dari jumlah problem domain kita bisa lihat bahwa image menduduki tempat teratas,
 
 [[https://user-images.githubusercontent.com/36441664/127891049-1842761e-7dc1-4cdf-a223-87f0b6302e65.png]]
 
+Pada domain text saya proyeksikan untuk mengorganisir dokumentasi projek seperti yang sedang Anda baca ini. Ini kita setel dahulu di komputer kemudian kita ke GitHub dan Website.
+
 [[<img src=https://user-images.githubusercontent.com/36441664/128634724-e450cdfc-6932-4dde-9190-a12355a11492.png>|https://www.sphinx-doc.org/en/master/]]
+
+
 ====Basis====
 
 Karakter ini kita sematkan tensornya pada format json pada project dimana image domain akan menempati layar tersendiri (lihat sisi sebelah kanan).

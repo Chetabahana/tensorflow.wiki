@@ -52,11 +52,12 @@ Berikutnya kita akan simak lebih detil lagi, tentang apa saja yang jadi problem 
 
 [[<img width=40% src=https://user-images.githubusercontent.com/36441664/88236810-13fad880-cca8-11ea-90cd-7a4c459b5656.png>|https://www.tensorflow.org/guide/keras/sequential_model]].
 
+[[https://user-images.githubusercontent.com/36441664/71309214-f0cd2980-2437-11ea-837f-61ed14e3c213.png]]
+
 ```dos
 $ docker build -t mywebbrowser .
 $ docker run -e DISPLAY -v $HOME/.Xauthority:/home/richa/.Xauthority --net=host mywebbrowser
 ```
-[[https://user-images.githubusercontent.com/36441664/71309214-f0cd2980-2437-11ea-837f-61ed14e3c213.png]]
 
 Karakter ini kita sematkan pada format struktur project dimana text domain di awal (sebelah atas) sedangkan video dan audio pada bagian akhir (sebelah bawah). Ini disetel di komputer.
 

@@ -44,7 +44,7 @@ Kontennya akan sama. Perbedaan dari segi pengelolaan adalah jika setiap halaman 
 
 ====Basis====
 
-Karakter ini kita sematkan tensornya pada format json pada project dimana image domain akan menempati layar tersendiri (lihat sisi sebelah kanan).
+Karakter ini kita sematkan tensornya pada format struktur project dimana image domain akan menempati layar tersendiri (lihat sisi sebelah kanan).
 
 [[https://user-images.githubusercontent.com/36441664/127143053-c13c2a4c-a50f-4d09-9dbc-5dac9b190a5b.png]]
 

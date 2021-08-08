@@ -44,6 +44,12 @@ Untuk GitHub Wiki kita gunakan akses via Git. Sedangkan di Website saya canangka
 
 Kontennya akan sama. Perbedaan dari segi pengelolaan adalah jika setiap halaman Wiki di GitHub terdiri dari tigapuluh (30) sub maka setiap sub ini akan jadi halaman tersendiri di Website.
 
+Karakter ini kita sematkan pada format struktur project dimana text domain di awal (sebelah atas) sedangkan video dan audio pada bagian akhir (sebelah bawah). Ini disetel di komputer.
+
+[[https://user-images.githubusercontent.com/36441664/127143053-c13c2a4c-a50f-4d09-9dbc-5dac9b190a5b.png]]
+
+Dengan demikian simulasit ensornya akan menempatkan image domain akan menempati layar sendiri (lihat sisi sebelah kanan). Ini yang ditensor dari komputer ke internet.
+
 ====Frame====
 
 * [[Advanced Containers: GUI Web Browser on Docker Container|https://medium.com/@richahp031/advanced-containers-gui-web-browser-on-docker-container-51d53e27d579]]
@@ -62,12 +68,6 @@ $ docker run -e DISPLAY -v $HOME/.Xauthority:/home/richa/.Xauthority --net=host 
 [[https://user-images.githubusercontent.com/36441664/67585032-fb8d7a00-f778-11e9-8578-881b6ac7afac.png]]
 
 [[https://user-images.githubusercontent.com/36441664/126891094-707b46b2-beef-4196-8395-a505f9653bac.png]]
-
-Karakter ini kita sematkan pada format struktur project dimana text domain di awal (sebelah atas) sedangkan video dan audio pada bagian akhir (sebelah bawah). Ini disetel di komputer.
-
-[[https://user-images.githubusercontent.com/36441664/127143053-c13c2a4c-a50f-4d09-9dbc-5dac9b190a5b.png]]
-
-Dengan demikian simulasit ensornya akan menempatkan image domain akan menempati layar sendiri (lihat sisi sebelah kanan). Ini yang ditensor dari komputer ke internet.
 
 ===Form===
 

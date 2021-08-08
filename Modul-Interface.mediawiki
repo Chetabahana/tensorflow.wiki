@@ -44,11 +44,11 @@ Kontennya akan sama. Perbedaan dari segi pengelolaan adalah jika setiap halaman 
 
 ====Basis====
 
-Karakter ini kita sematkan tensornya pada format struktur project dimana image domain akan menempati layar tersendiri (lihat sisi sebelah kanan).
+Karakter ini kita sematkan pada format struktur project dimana text domain di awal (sebelah atas) sedangkan video dan audio pada bagian akhir (sebelah bawah). Ini disetel di komputer.
 
 [[https://user-images.githubusercontent.com/36441664/127143053-c13c2a4c-a50f-4d09-9dbc-5dac9b190a5b.png]]
 
-Dengan demikian simulasinya akan menempatkan text domain di awal (sebelah atas) sedangkan video dan audio pada bagian akhir (sebelah bawah).
+Dengan demikian simulasit ensornya akan menempatkan image domain akan menempati layar sendiri (lihat sisi sebelah kanan). Ini yang di setel di interenet.
 
 [[https://user-images.githubusercontent.com/36441664/127744122-8d7d96c9-9069-4a9e-b7d2-bca4d277d815.png]]
 

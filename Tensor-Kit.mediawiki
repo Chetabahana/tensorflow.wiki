@@ -422,6 +422,8 @@ Berarti penulisan 12 dan semua angka² lain itu ''[[symbolic|https://github.com/
 
 Maka dalam kasus ini tidak ada cara lain selain jejerkan itu duabelas (12) satu persatu. Kemudian di setiap jejernya itu kita bedah apa algoritma nya sehingga akhirnya mereka jadi angka 1 dan 2.
 
+Dalam ''[[struktur projek|https://chetabahana.github.io/feed.json]]'' algoritma ini dibuat symbolic kedalam '''vektor matriks'''.
+
 ====Analogi====
 
 Untuk membedahnya kita akan gunakan <code>javascript</code> sehingga bisa dijalankan di halaman web. ''[[Scriptnya|https://cdn.jsdelivr.net/npm/@tensorflow/tfjs@2.0.0/dist/tf.min.js]]'' dapat dengan mudah dimuat pada halaman <code>html</code> seperti contoh berikut ini:

@@ -34,9 +34,11 @@ Dari jumlah problem domain kita bisa lihat bahwa image menduduki tempat teratas,
 
 Pada domain text saya proyeksikan untuk mengorganisir dokumentasi projek seperti yang sedang Anda baca ini. Ini kita setel dahulu di komputer kemudian upload ke ''[[GitHub Wiki|https://guides.github.com/features/wikis/]]'' dan Website.
 
-[[<img src=https://user-images.githubusercontent.com/36441664/128634724-e450cdfc-6932-4dde-9190-a12355a11492.png>|https://www.sphinx-doc.org/en/master/]]
+[[<img src=https://user-images.githubusercontent.com/36441664/128635420-706dded7-fd44-4ecf-bb98-32eb01c094bf.png>|https://guides.github.com/features/wikis/]]
 
 Untuk GitHub Wiki kita gunakan akses via Git. Sedangkan di Website saya canangkan memakai program yang umum dipakai untuk membuat dokumentasi python yaitu: ''[[Sphinx|https://www.sphinx-doc.org/en/master/]]''.
+
+[[<img src=https://user-images.githubusercontent.com/36441664/128634724-e450cdfc-6932-4dde-9190-a12355a11492.png>|https://www.sphinx-doc.org/en/master/]]
 
 ====Basis====
 

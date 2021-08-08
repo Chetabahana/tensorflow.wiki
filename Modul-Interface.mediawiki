@@ -68,6 +68,8 @@ Tahap yang pertama kali kita harus lakukan tentunya adalah membuat kasusnya lebi
 
 [[<img src=https://user-images.githubusercontent.com/36441664/128067062-7ae1efbc-a52f-4d42-befe-62ab1a17f4da.png>|https://www.tensorflow.org/guide/keras/functional]]
 
+[[https://user-images.githubusercontent.com/36441664/71309214-f0cd2980-2437-11ea-837f-61ed14e3c213.png]]
+
 ====Theory====
 ====Outline====
 
@@ -78,6 +80,8 @@ Tahap yang pertama kali kita harus lakukan tentunya adalah membuat kasusnya lebi
 ==Konsep==
 
 [[https://user-images.githubusercontent.com/36441664/70093176-74260700-1652-11ea-9201-7a83a10fc39c.png]]
+
+[[https://user-images.githubusercontent.com/36441664/70742805-f1d3cc00-1d50-11ea-9ce5-30bec85bee9c.png]]
 
 [[<img src=https://user-images.githubusercontent.com/36441664/128067610-bfc5adb7-7bf3-4517-944c-ac5ce12dd986.png>|https://www.tensorflow.org/guide/keras/train_and_evaluate]]
 
@@ -128,6 +132,8 @@ Supaya bisa didapatkan hasil senatural mungkin maka kita gunakan suatu model yan
 [[https://user-images.githubusercontent.com/36441664/125712858-fd635048-1970-48f7-a063-758c9c99a3a7.png]]
 
 ====Manuscript====
+
+[[https://user-images.githubusercontent.com/36441664/103060456-b7934080-45da-11eb-938c-477c85e8bb76.png]]
 
 Jadi yang saya uraikan di halaman ini baru merupakan rangkuman. Masih berkisar pada panduan. Agar lebih lengkap maka kita akan bahas lebih lanjut dengan [[Developed Intelligence|tutorial dan praktek]].
 

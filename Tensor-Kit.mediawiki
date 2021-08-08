@@ -680,7 +680,7 @@ Disini kita akan melakukannya dalam dua tingkat sehingga per tingkatnya adalah s
 In numerical analysis, Newton's method, also known as the Newton–Raphson method, named after Isaac Newton and Joseph Raphson, is '''a root-finding algorithm''' which produces successively better approximations to the roots (or zeroes) of a real-valued function. ''[[Wikipedia|https://id.wikipedia.org/wiki/Metode_Newton]]''
 </blockquote>
 
-Disini kita gunakan teknik algotitma yang sudah disediakan tensorflow:
+Teknik algotitma pendekatan akar ini sudah disediakan tensorflow yaitu via ''[[Metode Newton||https://id.wikipedia.org/wiki/Metode_Newton]]]]''. Pertama² kita akan meratakan sumbu menjadi matriks, lalu meratakan gradiennya menjadi vektor:
 
 [[<img width=500 src=https://user-images.githubusercontent.com/36441664/128025898-187ba576-795f-4578-af71-ff02a8b682b1.png>|https://id.wikipedia.org/wiki/Metode_Newton]]
 

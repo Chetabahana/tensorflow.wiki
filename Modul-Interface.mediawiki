@@ -32,12 +32,6 @@ Dari jumlah problem domain kita bisa lihat bahwa image menduduki tempat teratas,
 
 [[https://user-images.githubusercontent.com/36441664/127891049-1842761e-7dc1-4cdf-a223-87f0b6302e65.png]]
 
-Karakter ini kita sematkan pada format struktur project dimana text domain di awal (sebelah atas) sedangkan video dan audio pada bagian akhir (sebelah bawah). Ini disetel di komputer.
-
-[[https://user-images.githubusercontent.com/36441664/127143053-c13c2a4c-a50f-4d09-9dbc-5dac9b190a5b.png]]
-
-Dengan demikian simulasit ensornya akan menempatkan image domain akan menempati layar sendiri (lihat sisi sebelah kanan). Ini yang ditensor dari komputer ke internet.
-
 ====Basis====
 
 Pada domain text saya proyeksikan untuk mengorganisir dokumentasi projek seperti yang sedang Anda baca ini. Ini kita setel dahulu di komputer kemudian upload ke ''[[GitHub Wiki|https://guides.github.com/features/wikis/]]'' dan Website.
@@ -56,22 +50,28 @@ Berikutnya kita akan simak lebih detil lagi, tentang apa saja yang jadi problem 
 
 [[<img width=40% src=https://user-images.githubusercontent.com/36441664/88236810-13fad880-cca8-11ea-90cd-7a4c459b5656.png>|https://www.tensorflow.org/guide/keras/sequential_model]].
 
-Tahap yang pertama kali kita harus lakukan tentunya adalah membuat kasusnya lebih mudah ditelusuri. Disini kita gunakan ''[[The Sequential Model|https://www.tensorflow.org/guide/keras/sequential_model]]''.
+Karakter ini kita sematkan pada format struktur project dimana text domain di awal (sebelah atas) sedangkan video dan audio pada bagian akhir (sebelah bawah). Ini disetel di komputer.
 
-[[<img src=https://user-images.githubusercontent.com/36441664/128066552-6a44c92a-45ae-479a-8f4d-22c3cb407325.png>|https://www.tensorflow.org/guide/keras/sequential_model]]
+[[https://user-images.githubusercontent.com/36441664/127143053-c13c2a4c-a50f-4d09-9dbc-5dac9b190a5b.png]]
+
+Dengan demikian simulasit ensornya akan menempatkan image domain akan menempati layar sendiri (lihat sisi sebelah kanan). Ini yang ditensor dari komputer ke internet.
 
 ===Form===
 
-[[<img src=https://user-images.githubusercontent.com/36441664/128067062-7ae1efbc-a52f-4d42-befe-62ab1a17f4da.png>|https://www.tensorflow.org/guide/keras/functional]]
+Tahap yang pertama kali kita harus lakukan tentunya adalah membuat kasusnya lebih mudah ditelusuri. Disini kita gunakan ''[[The Sequential Model|https://www.tensorflow.org/guide/keras/sequential_model]]''.
+
+[[<img src=https://user-images.githubusercontent.com/36441664/128066552-6a44c92a-45ae-479a-8f4d-22c3cb407325.png>|https://www.tensorflow.org/guide/keras/sequential_model]]
 
 ====Shape====
 ====Profile====
 ===Node===
 
+[[<img src=https://user-images.githubusercontent.com/36441664/128067062-7ae1efbc-a52f-4d42-befe-62ab1a17f4da.png>|https://www.tensorflow.org/guide/keras/functional]]
+
 ====Theory====
 ====Outline====
 
-[[grmmar|https://github.com/chetabahana/chetabahana.github.io/wiki/Grammar]]
+[[grammar|https://github.com/chetabahana/chetabahana.github.io/wiki/Grammar]]
 
 [[<img src=https://user-images.githubusercontent.com/36441664/69497959-189e9f80-0f15-11ea-86bd-457378ca7567.png>|https://chetabahana.github.io/bash/grammar.html]]
 

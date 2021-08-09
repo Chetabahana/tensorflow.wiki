@@ -106,7 +106,7 @@ Harapannya adalah jika dia bisa mengadopsi solusi dari tujuh (7) kasus yang nama
 
 [[<img src=https://user-images.githubusercontent.com/36441664/88532912-903a4680-d02f-11ea-90f8-f26f972daf9e.jpg width=400>|https://github.com/chetabahana/chetabahana.github.io/wiki/Package#formasi]]
 
-Berhubung sedang butuh objek maka saya pikir tidak ada salahnya pelajari. Kemudian saya kelompokkan enam (6) kasus yang tersisa mengikuti karakter angka enam (6):
+Mulanya karena sedang butuh objek maka saya pikir tidak ada salahnya pelajari. Kemudian saya kelompokkan enam (6) kasus yang tersisa mengikuti karakter angka enam (6):
 
 ; 1 + 2 + 3 = 1 x 2 x 3 = 6
 

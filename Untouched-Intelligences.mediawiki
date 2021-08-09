@@ -4,7 +4,7 @@ __TOC__
 
 ==Skema==
 
-Sistem DNA merupakan sistem alam yang sudah ada dari sedia kala. 
+Kita awali dengan Sistem DNA yang merupakan sistem alam yang sudah ada dari sedia kala. Pada sistem ini tengah diketahui adanya suatu skema yang namanya replikasi.
 
 [[Tensor-Kit#Realisasi|<img src=https://user-images.githubusercontent.com/36441664/76159498-b1b79600-6153-11ea-91e4-bc312f9456ac.png>]]
 
@@ -34,7 +34,13 @@ Disini hasil akhir yang benarnya kita tahu. Yang jadi persoalan adalah bagaimana
 
 ===Pola===
 
+Setelah itu akan ada hal lain yang baru. Yaitu bahwasanya walaupun proses replikasi terus berlangsung namun secara unit dia akan mencapai apa yang saya istilahkan dengan '''break event point'''.
+
 [[Modul-Interface#Branching|<img width=100% src=https://user-images.githubusercontent.com/36441664/83331572-40563200-a2c1-11ea-951a-a626cdbb7443.png>]]
+
+Jadi pohon yang cepat tumbuh besar tapi itu akan ada berhentinya. Demikian juga semua mahluk hidup seperti manusia dari embrio kemudian bayi dan jadi dewasa. Setelah itu berhenti tumbuh.
+
+Padahal proses replikasinya terus jalan. Tapi mengapa tiap spesies bisa berhemti tumbuh?<br>Nah perihal break event point ini akan menjadi tema bahasan yang jauh lebih rumit lagi.
 
 ====Basis====
 

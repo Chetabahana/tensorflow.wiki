@@ -42,7 +42,7 @@ Perihal break event point sudah diulas sekilas di halaman muka dari projek (klik
 
 [[<img src=https://user-images.githubusercontent.com/36441664/93024501-41696000-f621-11ea-882b-59eb57d48d71.jpg>|https://github.com/chetabahana/chetabahana.github.io/wiki#chart]]
 
-Misal pohon dia cepat tumbuh besar tapi itu akan ada berhentinya. 
+Contoh sederhananya kita analogikan pola 12 ke angka 1 dan 2 dengan semisal pohon. Jika proses ini dilakukan terus menerus dia akan cepat tumbuh besar, tapi itu harus ada berhentinya. 
 
 [[Modul-Interface#Branching|<img width=100% src=https://user-images.githubusercontent.com/36441664/83331572-40563200-a2c1-11ea-951a-a626cdbb7443.png>]]
 

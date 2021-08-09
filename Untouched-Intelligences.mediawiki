@@ -98,7 +98,7 @@ Demikian juga semua mahluk hidup seperti manusia dari embrio kemudian bayi dan j
 
 [[Tensor-Kit#Manuscript|<img src=https://upload.wikimedia.org/wikipedia/commons/thumb/5/5b/Nervous_system_diagram-en.svg/1080px-Nervous_system_diagram-en.svg.png>]]
 
-Menurut saya ini sudah diluar batas kemampuan tensorflow karena dia hanya menampung solusi matematik sampai Metoda Newton dll untuk mendapatkan tensor akar (root) dan vektor gradien.
+Menurut saya ini sudah diluar batas kemampuan tensorflow karena dia hanya menampung solusi matematik sampai Metoda Newton dll untuk tensor dari akar (root) dan vektor gradien.
 
 ====Manuscript====
 

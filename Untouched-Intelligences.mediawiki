@@ -60,6 +60,8 @@ Nah perihal ini jika menjadi tema bahasan pasti detilnya jauh lebih rumit lagi. 
 ====Outline====
 ==Konsep==
 
+[[https://user-images.githubusercontent.com/36441664/81181797-2a619400-8fd7-11ea-8462-9e1aab20c709.jpg]]
+
 ===Logics===
 ====Umum====
 ====Khusus====

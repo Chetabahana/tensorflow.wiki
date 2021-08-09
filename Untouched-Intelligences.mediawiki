@@ -48,7 +48,7 @@ Misal pohon dia cepat tumbuh besar tapi itu akan ada berhentinya.
 
 Demikian juga semua mahluk hidup seperti manusia dari embrio kemudian bayi dan jadi dewasa. Setelah itu berhenti tumbuh. Padahal proses replikasinya terus jalan.
 
-Jadi mengapa tiap spesies bisa berhenti tumbuh? Nah perihal break event point ini akan menjadi tema bahasan yang jauh lebih rumit lagi. Karena jika komputer kita tidak tahu sepetti apa jadinya.
+Nah perihal break event point ini akan menjadi tema bahasan yang jauh lebih rumit lagi. Karena jika itu berjalan di sistem komputer kita tidak tahu seperti apa jadinya.
 
 ====Frame====
 

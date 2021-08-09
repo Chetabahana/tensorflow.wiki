@@ -111,6 +111,8 @@ Tahap yang pertama kali kita harus lakukan tentunya adalah membuat kasusnya lebi
 ====Analogi====
 ===Pattern===
 
+[[<img src=https://user-images.githubusercontent.com/36441664/128721847-8baa9ae2-2787-4e1b-9910-05b1c5cbb669.png>|https://www.tensorflow.org/guide/data_performance_analysis]]
+
 ====Outlook====
 ====Scheme====
 

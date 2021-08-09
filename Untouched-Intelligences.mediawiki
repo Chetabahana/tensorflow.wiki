@@ -30,11 +30,11 @@ Pada uraian ''[[Tensor-Kit#Korelasi|Tensor Kit]]'' sudah dijelaskan bahwa kita m
 
 Jadi jika baik simulasi, tpu, gpu, program dan juga ''[[Tensor-Kit#Package|epoch]]'' benar maka pada saatnya mereka akan membentuk pola '''5' to 3' direction''' sehingga sistem masuk seluruhnya ke floppy drive A: dan B: Dengan kata lain pola duabelas (12) akan kembali '''menjadi unit''' ke angka satu (1) dan (2).
 
-[[Modul-Interface#Branching|<img width=100% src=https://user-images.githubusercontent.com/36441664/83331572-40563200-a2c1-11ea-951a-a626cdbb7443.png>]]
-
 Disini hasil akhir yang benarnya kita tahu. Yang jadi persoalan adalah bagaimana agar dalam tiap langkahnya itu cara dan input/outputnya benar. Itu yang akan kita ulas detilnya di halaman ini.
 
 ===Pola===
+
+[[Modul-Interface#Branching|<img width=100% src=https://user-images.githubusercontent.com/36441664/83331572-40563200-a2c1-11ea-951a-a626cdbb7443.png>]]
 
 ====Basis====
 

@@ -76,7 +76,6 @@ Tahap yang pertama kali kita harus lakukan tentunya adalah membuat kasusnya lebi
 ====Shape====
 ====Profile====
 
-[[https://user-images.githubusercontent.com/36441664/128030733-1b940632-8b07-4ab8-bad0-656fb6e7521f.png]]
 [[https://user-images.githubusercontent.com/36441664/105896273-2b48c300-6049-11eb-91c5-5267c6d05c8d.png]]
 [[https://user-images.githubusercontent.com/36441664/71309214-f0cd2980-2437-11ea-837f-61ed14e3c213.png]]
 

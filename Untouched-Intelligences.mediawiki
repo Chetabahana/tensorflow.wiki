@@ -38,7 +38,7 @@ Setelah itu akan ada hal lain yang baru. Yaitu bahwasanya walaupun proses terus 
 
 [[Modul-Interface#Branching|<img width=100% src=https://user-images.githubusercontent.com/36441664/83331572-40563200-a2c1-11ea-951a-a626cdbb7443.png>]]
 
-Misal pohon yang cepat tumbuh besar tapi itu akan ada berhentinya. Demikian pula semua mahluk hidup seperti manusia dari embrio kemudian bayi dan jadi dewasa. Setelah itu berhenti tumbuh.
+Misal pohon dia cepat tumbuh besar tapi itu akan ada berhentinya. Demikian juga semua mahluk hidup seperti manusia dari embrio kemudian bayi dan jadi dewasa. Setelah itu berhenti tumbuh.
 
 Padahal proses replikasinya terus jalan. Tapi mengapa tiap spesies bisa berhemti tumbuh?<br>Nah perihal break event point ini akan menjadi tema bahasan yang jauh lebih rumit lagi.
 

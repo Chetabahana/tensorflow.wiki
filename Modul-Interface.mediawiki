@@ -76,8 +76,8 @@ Tahap yang pertama kali kita harus lakukan tentunya adalah membuat kasusnya lebi
 ====Shape====
 ====Profile====
 
+[[https://user-images.githubusercontent.com/36441664/128030733-1b940632-8b07-4ab8-bad0-656fb6e7521f.png]]
 [[https://user-images.githubusercontent.com/36441664/105896273-2b48c300-6049-11eb-91c5-5267c6d05c8d.png]]
-
 [[https://user-images.githubusercontent.com/36441664/71309214-f0cd2980-2437-11ea-837f-61ed14e3c213.png]]
 
 [[<img src=https://user-images.githubusercontent.com/36441664/128067062-7ae1efbc-a52f-4d42-befe-62ab1a17f4da.png>|https://www.tensorflow.org/guide/keras/functional]]
@@ -155,8 +155,6 @@ Supaya bisa didapatkan hasil senatural mungkin maka kita gunakan suatu model yan
 ====Manuscript====
 
 [[https://user-images.githubusercontent.com/36441664/71985808-de3b5880-325d-11ea-9604-de20e3846293.png]]
-
-[[https://user-images.githubusercontent.com/36441664/105645302-53abb280-5ecd-11eb-9f2d-5bb6417ffff4.png]]
 
 Jadi yang saya uraikan di halaman ini baru merupakan rangkuman. Masih berkisar pada panduan. Agar lebih lengkap maka kita akan bahas lebih lanjut dengan [[Developed Intelligence|tutorial dan praktek]].
 

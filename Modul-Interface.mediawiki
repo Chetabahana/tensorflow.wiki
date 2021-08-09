@@ -61,7 +61,7 @@ $ docker build -t mywebbrowser .
 $ docker run -e DISPLAY -v $HOME/.Xauthority:/home/richa/.Xauthority --net=host mywebbrowser
 ```
 
-[[https://user-images.githubusercontent.com/36441664/128731026-3d74cbe1-cfd6-4996-9eb1-58c29a9af3c7.png]]
+[[https://user-images.githubusercontent.com/36441664/128731549-bbee86e0-bfb1-48ed-87ab-8676df69f4b9.png]]
 [[https://user-images.githubusercontent.com/36441664/128730307-f0030d60-3977-4606-b505-2766d9bdb8d2.png]]
 [[https://user-images.githubusercontent.com/36441664/128616124-8a301c20-dbff-446b-9404-d63c4c6f6e8b.png]]
 

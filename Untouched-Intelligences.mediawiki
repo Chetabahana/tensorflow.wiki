@@ -98,11 +98,11 @@ Demikian juga semua mahluk hidup seperti manusia dari embrio kemudian bayi dan j
 
 Nah perihal ini jika menjadi tema bahasan pasti detilnya jauh lebih rumit lagi. Karena jika itu bisa berjalan di sistem komputer kita tidak tahu bakal seperti apa dan kapan berhentinya.
 
+Menurut saya ini sudah diluar batas kemampuan tensorflow karena dia hanya menampung solusi matematik sampai Metoda Newton.
+
 ====Manuscript====
 
-Menurut saya ini sudah diluar batas kemampuan tensorflow karena dia hanya sampai Metoda Newton.
-
-Pengecualian adalah jika dia dapat mengadopsi solusi dari kasus yang namanya ''[[The Seven Millenium Prize Problems|https://github.com/chetabahana/chetabahana.github.io/wiki/Package#Collections#Destinasi]]'' dimana satu (1) kasusnya sudah close. 
+Pengecualiannya adalah jika dia dapat mengadopsi solusi dari kasus yang namanya ''[[The Seven Millenium Prize Problems|https://github.com/chetabahana/chetabahana.github.io/wiki/Package#Collections#Destinasi]]'' dimana satu (1) kasusnya sudah close. 
 
 [[<img src=https://user-images.githubusercontent.com/36441664/88532912-903a4680-d02f-11ea-90f8-f26f972daf9e.jpg width=400>|https://github.com/chetabahana/chetabahana.github.io/wiki/Package#formasi]]
 

@@ -125,16 +125,16 @@ Tahap yang pertama kali kita harus lakukan tentunya adalah membuat kasusnya lebi
 [[<img src=https://user-images.githubusercontent.com/36441664/128068816-60c02f23-5238-43f3-9cb3-a407cf313677.png>|https://www.tensorflow.org/guide/keras/save_and_serialize]]
 
 ===Korelasi===
-
 ====Grounds====
 ====Diagram====
 
 ===Template===
-
+[[<img src=https://user-images.githubusercontent.com/36441664/128722751-c96cbecd-a959-4916-b9cf-95ea4d9c9163.png>|https://www.tensorflow.org/guide/checkpoint]]
 ====Package====
 ====Updating====
 
 ===Delivery===
+[[<img src=https://user-images.githubusercontent.com/36441664/128722732-46317339-ce39-4eec-a47e-299fd2dd798c.png>|https://www.tensorflow.org/guide/saved_model]]
 
 ====Branching====
 

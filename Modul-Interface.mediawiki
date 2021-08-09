@@ -83,6 +83,8 @@ Tahap yang pertama kali kita harus lakukan tentunya adalah membuat kasusnya lebi
 
 ===Node===
 
+[[<img src=https://user-images.githubusercontent.com/36441664/128725938-90d25dad-f2e4-485d-9733-dfe62e7de584.png>|https://www.tensorflow.org/guide/function]]
+
 ====Theory====
 ====Outline====
 

@@ -34,7 +34,7 @@ Disini hasil akhir yang benarnya kita tahu. Yang jadi persoalan adalah bagaimana
 
 ===Pola===
 
-Setelah itu akan ada hal lain yang baru. Yaitu bahwasanya walaupun proses replikasi terus berlangsung namun secara unit dia akan mencapai apa yang saya istilahkan dengan '''break event point'''.
+Setelah itu akan ada hal lain yang baru. Yaitu bahwasanya walaupun proses terus berlangsung namun secara unit dia akan mencapai apa yang saya istilahkan dengan '''break event point'''.
 
 [[Modul-Interface#Branching|<img width=100% src=https://user-images.githubusercontent.com/36441664/83331572-40563200-a2c1-11ea-951a-a626cdbb7443.png>]]
 

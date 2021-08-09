@@ -38,7 +38,7 @@ Disini hasil akhir yang benarnya kita tahu. Yang jadi persoalan adalah bagaimana
 
 Setelah itu akan ada hal lain yang baru. Yaitu bahwasanya walaupun proses terus berlangsung namun secara unit dia akan mencapai apa yang saya istilahkan dengan '''break event point'''.
 
-Apa algoritma nya sehingga setiap spesies apapun itu namanya, akan atau bisa berhenti. Perihal break event point sudah diulas sekilas di halaman muka dari projek (klik gambarnya):
+Apa algoritma nya sehingga setiap spesies apapun itu namanya, tumbuhnya akan atau bisa berhenti. Hal ini sudah diulas sekilas di halaman muka dari projek (klik gambarnya):
 
 [[<img src=https://user-images.githubusercontent.com/36441664/93024501-41696000-f621-11ea-882b-59eb57d48d71.jpg>|https://github.com/chetabahana/chetabahana.github.io/wiki#chart]]
 

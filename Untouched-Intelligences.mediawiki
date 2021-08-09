@@ -100,7 +100,7 @@ Nah perihal ini jika menjadi tema bahasan pasti detilnya jauh lebih rumit lagi. 
 
 ====Manuscript====
 
-Saya cari apapun yang berhubungan dengan tujuh (7). Cari sana-sini ternyata ada kasus yang namanya ''[[Collections#Destinasi|The Seven Millenium Prize Problems]]'' dimana satu (1) kasusnya sudah close. 
+Menurut saya ini sudah diluar batas kmemapuan tebsorflow kareana dia hanya samapai Metoda Newton. Pengecualian adalah jika dia dapat mengadopsi solusi dari kasus yang namanya ''[[The Seven Millenium Prize Problems|https://github.com/chetabahana/chetabahana.github.io/wiki/Package#Collections#Destinasi]]'' dimana satu (1) kasusnya sudah close. 
 
 [[<img src=https://user-images.githubusercontent.com/36441664/88532912-903a4680-d02f-11ea-90f8-f26f972daf9e.jpg width=400>|https://github.com/chetabahana/chetabahana.github.io/wiki/Package#formasi]]
 

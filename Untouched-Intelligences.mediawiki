@@ -96,5 +96,29 @@ Nah perihal ini jika menjadi tema bahasan pasti detilnya jauh lebih rumit lagi. 
 [[https://user-images.githubusercontent.com/36441664/103138547-5799b880-4706-11eb-8820-f51cbd57d367.png]]
 
 ====Manuscript====
+
+Saya cari apapun yang berhubungan dengan tujuh (7). Cari sana-sini ternyata ada kasus yang namanya ''[[Collections#Destinasi|The Seven Millenium Prize Problems]]'' dimana satu (1) kasusnya sudah close. 
+
+[[Collections#Destinasi|<img src=https://user-images.githubusercontent.com/36441664/88532912-903a4680-d02f-11ea-90f8-f26f972daf9e.jpg width=400>]]
+
+Berhubung sedang butuh objek maka saya pikir tidak ada salahnya pelajari. Kemudian saya kelompokkan enam (6) kasus yang tersisa mengikuti karakter angka enam (6):
+
+; 1 + 2 + 3 = 1 x 2 x 3 = 6
+
+Sama sekali diluar dugaan. Ternyata cocok..<br><br>
+
+```
+Kelompok  | Sifat Objek: Statis              | Sifat Objek: Dinamis        | ∑
+----------+------------------------------------+------------------------------
+Geometri  | BSD Conjecture (Kurva Elips)     | Hodge Conjecture (Topologi) | 2
+Mekanika  | Yang–Mills & Mass Gap (Partikel) | Navier–Stokes (Turbulensi)  | 2
+Algoritma | Riemann Hypothesis (Bilangan)    | P vs NP Problem (Kerumitan) | 2
+==========+==================================+=============================+==
+ ∑ items  |             3 items              |            3 items          | 6
+```
+
+[[https://user-images.githubusercontent.com/36441664/84181979-e3722d00-aab3-11ea-9868-982020dcd4b3.png]]
+[[https://user-images.githubusercontent.com/36441664/85267819-e996df00-b49f-11ea-8581-de6907d96853.jpg]]
+
 ==''Referensi''==
 

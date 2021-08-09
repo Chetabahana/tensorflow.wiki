@@ -126,7 +126,7 @@ Jika asumsi saya ini benar maka satu (1) kasus yang sudah close yaitu ''Poincare
 
 [[https://user-images.githubusercontent.com/36441664/84181979-e3722d00-aab3-11ea-9868-982020dcd4b3.png]]
 
-Sejauh analisa yang bisa saya bayangkan, tensor dari ''break event point'' ini bukan lagi hanya bolak-balik seperti tensor '''5' to 3' direction''' ke '''3' to 5' direction''' melainkan seperti bentuk ini:
+Sejauh analisa yang bisa saya bayangkan, tensor dari ''break event point'' ini bukan lagi hanya bolak-balik seperti tensor '''5' to 3' direction''' ke '''3' to 5' direction''' melainkan berpilin seperti bentuk ini:
 
 [[https://user-images.githubusercontent.com/36441664/85267819-e996df00-b49f-11ea-8581-de6907d96853.jpg]]
 

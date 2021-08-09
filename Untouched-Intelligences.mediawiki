@@ -46,7 +46,7 @@ Sederhananya kita analogikan pola 12 ke angka 1 dan 2 dengan semisal pohon. Jika
 
 [[Modul-Interface#Branching|<img width=100% src=https://user-images.githubusercontent.com/36441664/83331572-40563200-a2c1-11ea-951a-a626cdbb7443.png>]]
 
-Demikian juga semua mahluk hidup seperti manusia dari embrio kemudian bayi dan jadi dewasa. Setelah itu berhenti tumbuh. Padahal proses replikasi dari Sistem DNA sudah tentu terus berjalan. 
+Demikian juga semua mahluk hidup seperti manusia dari embrio kemudian bayi dan jadi dewasa. Setelah itu berhenti tumbuh. Padahal proses replikasi sudah barang tentu terus berjalan. 
 
 Nah perihal break event point ini akan menjadi tema bahasan yang jauh lebih rumit lagi. Karena jika itu berjalan di sistem komputer kita tidak tahu bakal seperti apa dan kapan berhentinya.
 

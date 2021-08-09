@@ -102,7 +102,7 @@ Menurut saya ini sudah diluar batas kemampuan tensorflow karena dia hanya menamp
 
 ====Manuscript====
 
-Harapannya adalah jika dia dapat mengadopsi solusi dari kasus yang namanya ''[[The Seven Millenium Prize Problems|https://github.com/chetabahana/chetabahana.github.io/wiki/Package#Collections#Destinasi]]'' dimana satu (1) kasusnya sudah close. 
+Harapannya adalah jika dia dapat mengadopsi solusi dari tujuh (7) kasus yang namanya ''[[The Seven Millenium Prize Problems|https://github.com/chetabahana/chetabahana.github.io/wiki/Package#Collections#Destinasi]]'' dimana satu (1) kasusnya sudah close. 
 
 [[<img src=https://user-images.githubusercontent.com/36441664/88532912-903a4680-d02f-11ea-90f8-f26f972daf9e.jpg width=400>|https://github.com/chetabahana/chetabahana.github.io/wiki/Package#formasi]]
 

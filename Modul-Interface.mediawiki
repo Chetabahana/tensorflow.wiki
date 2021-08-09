@@ -61,9 +61,9 @@ $ docker build -t mywebbrowser .
 $ docker run -e DISPLAY -v $HOME/.Xauthority:/home/richa/.Xauthority --net=host mywebbrowser
 ```
 
-Tahap yang pertama kali kita harus lakukan tentunya adalah membuat kasusnya lebih mudah ditelusuri. Disini kita gunakan ''[[The Sequential Model|https://www.tensorflow.org/guide/keras/sequential_model]]''.
-
 [[https://user-images.githubusercontent.com/36441664/103060456-b7934080-45da-11eb-938c-477c85e8bb76.png]]
+
+Tahap yang pertama kali kita harus lakukan tentunya adalah membuat kasusnya lebih mudah ditelusuri. Disini kita gunakan ''[[The Sequential Model|https://www.tensorflow.org/guide/keras/sequential_model]]''.
 
 [[<img src=https://user-images.githubusercontent.com/36441664/128066552-6a44c92a-45ae-479a-8f4d-22c3cb407325.png>|https://www.tensorflow.org/guide/keras/sequential_model]]
 

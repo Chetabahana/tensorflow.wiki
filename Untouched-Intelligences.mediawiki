@@ -46,7 +46,7 @@ Misal pohon dia cepat tumbuh besar tapi itu akan ada berhentinya.
 
 [[Modul-Interface#Branching|<img width=100% src=https://user-images.githubusercontent.com/36441664/83331572-40563200-a2c1-11ea-951a-a626cdbb7443.png>]]
 
-Demikian juga semua mahluk hidup seperti manusia dari embrio kemudian bayi dan jadi dewasa. Setelah itu berhenti tumbuh. Padahal proses replikasinya terus jalan.
+Demikian juga semua mahluk hidup seperti manusia dari embrio kemudian bayi dan jadi dewasa. Setelah itu berhenti tumbuh. Padahal proses replikasinya terus jalan. Apa algoritma nya sehingga setiap spesies apapun itu namanya, akan atau bisa berhenti.
 
 Nah perihal break event point ini akan menjadi tema bahasan yang jauh lebih rumit lagi. Karena jika itu berjalan di sistem komputer kita tidak tahu seperti apa jadinya.
 

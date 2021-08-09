@@ -128,7 +128,7 @@ Jika asumsi saya ini benar maka satu (1) kasus yang sudah close yaitu ''Poincare
 
 Sejauh analisa yang bisa saya bayangkan, tensor dari ''break event point'' ini bukan lagi hanya bolak-balik seperti tensor '''5' to 3' direction''' ke '''3' to 5' direction''' melainkan berpilin seperti bentuk ini:
 
-[[https://user-images.githubusercontent.com/36441664/85267819-e996df00-b49f-11ea-8581-de6907d96853.jpg]]
+[[https://user-images.githubusercontent.com/36441664/89131380-98661a80-d536-11ea-8879-1e1311edba95.png]]
 
 Nah perihal ini jika menjadi tema bahasan pasti detilnya jauh lebih rumit lagi. Karena jika itu bisa berjalan di sistem komputer kita tidak tahu bakal seperti apa dan kapan berhentinya.
 

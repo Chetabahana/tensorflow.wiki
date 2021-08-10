@@ -96,7 +96,7 @@ Sederhananya kita analogikan pola 12 ke angka 1 dan 2 dengan semisal pohon. Jika
 
 Demikian juga semua mahluk hidup seperti manusia dari embrio kemudian bayi dan jadi dewasa. Setelah itu berhenti tumbuh. Padahal proses replikasi sudah barang tentu terus berjalan. 
 
-[[Tensor-Kit#Manuscript|<img src=https://upload.wikimedia.org/wikipedia/commons/thumb/5/5b/Nervous_system_diagram-en.svg/1080px-Nervous_system_diagram-en.svg.png>]]
+[[Tensor-Kit#Manuscript|<img src=https://user-images.githubusercontent.com/36441664/128795186-6f58dbf1-b148-4fc0-b0e1-d79a01ac2e07.png>]]
 
 Menurut saya ini sudah diluar batas kemampuan tensorflow karena dia hanya menampung solusi matematik sampai Metoda Newton dll untuk tensor dari akar (root) dan vektor gradien.
 

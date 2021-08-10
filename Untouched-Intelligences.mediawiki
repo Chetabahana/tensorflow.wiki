@@ -139,7 +139,9 @@ Sampai disini kita sudah menempatkan algoritma replikasi.
 
 ====Branching====
 
-Namun setelah itu akan ada hal lain yang baru. Yaitu bahwasanya walaupun proses terus jalan, secara unit dia akan mencapai apa yang saya istilahkan dengan '''break event point'''.
+Namun setelah itu akan ada hal lain yang baru. Yaitu bahwasanya walaupun proses terus jalan, secara unit dia akan mencapai apa yang saya istilahkan dengan '''stop point'''.
+
+[[https://user-images.githubusercontent.com/36441664/128947673-cc489ed9-4789-4163-9607-28b862858740.jpg]]
 
 Apa algoritma nya sehingga setiap spesies apapun itu namanya, tumbuhnya akan atau bisa berhenti. Hal ini sudah diulas sekilas di halaman muka dari projek (klik gambarnya):
 
@@ -177,7 +179,7 @@ Algoritma | Riemann Hypothesis (Bilangan)    | P vs NP Problem (Kerumitan) | 2
  ∑ items  |             3 items              |            3 items          | 6
 ```
 
-Jika ini benar maka satu (1) kasus yang close adalah jalan bagi solusi enam (6) kasus sehingga ujungnya mereka dapat digunakan untuk mengungkap algoritma dari ''break event point'' tadi.
+Jika ini benar maka satu (1) kasus yang close adalah jalan bagi solusi enam (6) kasus sehingga ujungnya mereka dapat digunakan untuk mengungkap algoritma dari ''stop point'' tadi.
 
 [[https://user-images.githubusercontent.com/36441664/84181979-e3722d00-aab3-11ea-9868-982020dcd4b3.png]]
 

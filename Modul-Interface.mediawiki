@@ -182,6 +182,7 @@ Supaya bisa didapatkan hasil senatural mungkin maka kita gunakan suatu model yan
 
 ====Manuscript====
 
+[[https://user-images.githubusercontent.com/36441664/103060456-b7934080-45da-11eb-938c-477c85e8bb76.png]]
 [[https://user-images.githubusercontent.com/36441664/71985808-de3b5880-325d-11ea-9604-de20e3846293.png]]
 
 Jadi yang saya uraikan di halaman ini baru merupakan rangkuman. Masih berkisar pada panduan. Agar lebih lengkap maka kita akan bahas lebih lanjut dengan [[Developed Intelligence|tutorial dan praktek]].

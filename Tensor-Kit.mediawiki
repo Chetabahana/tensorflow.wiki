@@ -838,7 +838,7 @@ Saat ini dunia teknologi tengah menggali kecerdasan yang diciptakan dan dimasukk
 
 Apakah mungkin ilmu pengetahuan sampai ke tingkat dimana kita dapat menyetel sistem jaringan di komputer atau di internet sehingga dia bisa dewasa sendiri secara otomatis?
 
-[[<img src=https://upload.wikimedia.org/wikipedia/commons/thumb/5/5b/Nervous_system_diagram-en.svg/1080px-Nervous_system_diagram-en.svg.png>|https://id.m.wikipedia.org/wiki/Sistem_saraf]]
+[[<img src=https://user-images.githubusercontent.com/36441664/128795186-6f58dbf1-b148-4fc0-b0e1-d79a01ac2e07.png>|https://id.m.wikipedia.org/wiki/Sistem_saraf]]
 
 Kesimpulannya project ini juga tidak ada target apa². Kita hanya ingin ''[[Modul Interface|menyerap]]'' ilmu pengetahuan sejauh apa yang bisa kita dapat dari apa yang sudah dicapai.
 

@@ -83,6 +83,11 @@ classes, type checks, and python3 type hints.
 
 Dengan cara ini maka flowchart kita ini akan dapat diakses dimanapun tensorflow dijalankan baik itu di floppy disket, hardisk, cd/dvd, Ramdisk maupun USB.
 
+Berikut ini akan diuraikan detilnya.
+
+===Form===
+
+
 ```dos
 $ conda.bat activate tf250
 (tf250)$ pip uninstall tensorflow
@@ -90,10 +95,6 @@ $ conda.bat activate tf250
 (tf250)$ conda deactivate
 $ exit
 ```
-
-Berikut ini akan diuraikan detilnya.
-
-===Form===
 
 Tahap yang pertama kali kita harus lakukan tentunya adalah membuat kasusnya lebih mudah ditelusuri. Disini kita gunakan ''[[The Sequential Model|https://www.tensorflow.org/guide/keras/sequential_model]]''.
 

@@ -159,7 +159,7 @@ Menurut saya ini sudah diluar batas kemampuan tensorflow karena dia hanya menamp
 
 ====Manuscript====
 
-Harapannya adalah jika dia bisa mengadopsi solusi dari tujuh (7) kasus yang namanya ''[[The Seven Millenium Prize Problems|https://github.com/chetabahana/chetabahana.github.io/wiki/Package#Collections#Destinasi]]'' dimana satu (1) kasusnya sudah close. 
+Pengecualiannya adalah jika dia bisa mengadopsi solusi dari tujuh (7) kasus yang namanya ''[[The Seven Millenium Prize Problems|https://github.com/chetabahana/chetabahana.github.io/wiki/Package#Collections#Destinasi]]'' dimana satu (1) kasusnya sudah close. 
 
 [[<img src=https://user-images.githubusercontent.com/36441664/88532912-903a4680-d02f-11ea-90f8-f26f972daf9e.jpg width=400>|https://github.com/chetabahana/chetabahana.github.io/wiki/Package#formasi]]
 
@@ -179,7 +179,7 @@ Algoritma | Riemann Hypothesis (Bilangan)    | P vs NP Problem (Kerumitan) | 2
  ∑ items  |             3 items              |            3 items          | 6
 ```
 
-Jika ini benar maka satu (1) kasus yang close adalah jalan bagi solusi enam (6) kasus sehingga ujungnya mereka dapat digunakan untuk mengungkap algoritma dari ''stop point'' tadi.
+Jika ini benar maka satu (1) kasus yang close adalah jalan bagi solusi enam (6) kasus sehingga ujungnya mereka dapat diharapkan untuk menjangkau algoritma dari ''stop point'' tadi.
 
 [[https://user-images.githubusercontent.com/36441664/84181979-e3722d00-aab3-11ea-9868-982020dcd4b3.png]]
 

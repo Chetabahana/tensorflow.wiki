@@ -131,7 +131,7 @@ Disini angka dua (2) terhadap lima (5) menjadi sepuluh (10) dialokasikan dari se
 
 [[https://user-images.githubusercontent.com/36441664/105645302-53abb280-5ecd-11eb-9f2d-5bb6417ffff4.png]]
 
-Dengannya maka ke Drive A: dan B: bisa kembali melakukan proses berulang yang titik yang disebut ''[[Replication Fork|https://github.com/chetabahana/tensorflow/wiki/Untouched-Intelligences#Skema]]'' seperti yang sudah dikemukakan di awal.
+Dengannya maka ke Drive A: dan B: bisa kembali melakukan proses berulang secara terus nenerus via titik yang disebut ''[[Replication Fork|https://github.com/chetabahana/tensorflow/wiki/Untouched-Intelligences#Skema]]'' layaknya Sistem DNA.
 
 [[https://user-images.githubusercontent.com/36441664/103138547-5799b880-4706-11eb-8820-f51cbd57d367.png]]
 

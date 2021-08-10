@@ -127,13 +127,13 @@ layer| 1st |       2nd       |                3rd                |∑(2,3)
      |-- {12¨} --|
 ```
 
-[[https://user-images.githubusercontent.com/36441664/105645302-53abb280-5ecd-11eb-9f2d-5bb6417ffff4.png]]
-
 Disini angka dua (2) terhadap lima (5) menjadi sepuluh (10) dialokasikan dari sembilan (9) berkumpul di titik yaitu 9 dan 10 sehingga algoritmanya keduanya adalah Drive A: dan B:
 
-[[https://user-images.githubusercontent.com/36441664/103138547-5799b880-4706-11eb-8820-f51cbd57d367.png]]
+[[https://user-images.githubusercontent.com/36441664/105645302-53abb280-5ecd-11eb-9f2d-5bb6417ffff4.png]]
 
-Dengannya maka ke Drive A: dan B: bisa kembali melakukan proses berulang yang titik yang disebut Replication Fork seperti yang sudah dikemukakan di awal.
+Dengannya maka ke Drive A: dan B: bisa kembali melakukan proses berulang yang titik yang disebut ''[[Replication Fork|https://github.com/chetabahana/tensorflow/wiki/Untouched-Intelligences#Skema]]'' seperti yang sudah dikemukakan di awal.
+
+[[https://user-images.githubusercontent.com/36441664/103138547-5799b880-4706-11eb-8820-f51cbd57d367.png]]
 
 Setelah itu akan ada hal lain yang baru. Yaitu bahwasanya walaupun proses terus berlangsung namun secara unit dia akan mencapai apa yang saya istilahkan dengan '''break event point'''.
 

@@ -80,6 +80,10 @@ classes, type checks, and python3 type hints.
 
 Dengan cara ini maka flowchart kita ini akan dapat diakses dimanapun tensorflow dijalankan baik itu di floppy disket, hardisk, cd/dvd, Ramdisk maupun USB.
 
+```dos
+pip install git+https://github.com/chetabahana/tensorflow.git
+```
+
 Berikut ini akan diuraikan detilnya.
 
 ====Frame====

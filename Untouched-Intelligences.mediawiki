@@ -133,7 +133,7 @@ Disini angka dua (2) terhadap lima (5) menjadi sepuluh (10) dialokasikan dari se
 
 [[https://user-images.githubusercontent.com/36441664/103138547-5799b880-4706-11eb-8820-f51cbd57d367.png]]
 
-Dengannya maka kedua Drive A: dan B: bisa kembali melakukan proses berulang secara terus nenerus via titik yang disebut ''[[Replication Fork|https://github.com/chetabahana/tensorflow/wiki/Untouched-Intelligences#Skema]]'' layaknya Sistem DNA.
+Dengannya maka kedua Drive A: dan B: bisa kembali melakukan proses berulang secara terus nenerus via titik 10 ini layaknya Sistem DNA yang dikenal dengan istilah ''[[Replication Fork|https://github.com/chetabahana/tensorflow/wiki/Untouched-Intelligences#Skema]]''.
 
 Setelah itu akan ada hal lain yang baru. Yaitu bahwasanya walaupun proses terus berlangsung namun secara unit dia akan mencapai apa yang saya istilahkan dengan '''break event point'''.
 

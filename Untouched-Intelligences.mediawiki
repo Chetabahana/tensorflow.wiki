@@ -153,7 +153,7 @@ Demikian juga semua mahluk hidup seperti manusia dari embrio kemudian bayi dan j
 
 [[Tensor-Kit#Manuscript|<img src=https://user-images.githubusercontent.com/36441664/128795186-6f58dbf1-b148-4fc0-b0e1-d79a01ac2e07.png>]]
 
-Menurut saya ini sudah diluar batas kemampuan tensorflow karena dia hanya menampung solusi matematik sampai Metoda Newton dll untuk tensor dari akar (root) dan vektor gradien.
+Menurut saya ini sudah diluar batas kemampuan tensorflow karena dia hanya menampung solusi matematik sampai ''Metoda Newton'' dll untuk tensor dari akar (root) dan vektor gradien.
 
 ====Manuscript====
 

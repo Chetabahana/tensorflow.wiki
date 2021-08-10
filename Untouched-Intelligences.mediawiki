@@ -122,13 +122,13 @@ Algoritma | Riemann Hypothesis (Bilangan)    | P vs NP Problem (Kerumitan) | 2
  ∑ items  |             3 items              |            3 items          | 6
 ```
 
-Jika asumsi ini benar maka satu (1) kasus yang sudah close adalah jalan bagi solusi enam (6) kasus sehingga ujungnya mereka dapat digunakan sebagai pustaka dari algoritma tadi.
-
-[[https://user-images.githubusercontent.com/36441664/84181979-e3722d00-aab3-11ea-9868-982020dcd4b3.png]]
-
 Sejauh analisa yang bisa saya bayangkan, tensor dari ''break event point'' ini bukan lagi hanya bolak-balik seperti tensor '''5' to 3' direction''' ke '''3' to 5' direction''' melainkan berpilin seperti bentuk ini:
 
 [[<img src=https://user-images.githubusercontent.com/36441664/89131380-98661a80-d536-11ea-8879-1e1311edba95.png>|https://github.com/chetabahana/chetabahana.github.io/wiki/Skema#Desain]]
+
+Jika asumsi ini benar maka satu (1) kasus yang sudah close adalah jalan bagi solusi enam (6) kasus sehingga ujungnya mereka dapat digunakan sebagai pustaka dari algoritma tadi.
+
+[[https://user-images.githubusercontent.com/36441664/84181979-e3722d00-aab3-11ea-9868-982020dcd4b3.png]]
 
 Nah perihal ini jika menjadi tema bahasan pasti detilnya jauh lebih rumit lagi. Karena jika memang bisa dijalankan di sistem komputer kita tidak tahu bakal seperti apa dan kapan berhentinya.
 

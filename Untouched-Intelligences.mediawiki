@@ -145,7 +145,7 @@ Namun setelah itu akan ada hal lain yang baru. Yaitu bahwasanya walaupun proses 
 
 Apa algoritma nya sehingga setiap spesies apapun itu namanya, tumbuhnya akan atau bisa berhenti. Hal ini sudah diulas sekilas di halaman muka dari projek (klik gambarnya):
 
-[[<img src=https://user-images.githubusercontent.com/36441664/93024501-41696000-f621-11ea-882b-59eb57d48d71.jpg>|https://github.com/chetabahana/chetabahana.github.io/wiki#chart]]
+[[<img width=100% src=https://user-images.githubusercontent.com/36441664/93024501-41696000-f621-11ea-882b-59eb57d48d71.jpg>|https://github.com/chetabahana/chetabahana.github.io/wiki#chart]]
 
 Sederhananya kita analogikan pola 12 ke angka 1 dan 2 dengan semisal pohon. Jika proses ini dilakukan terus menerus dia akan cepat tumbuh besar, tapi itu harus ada berhentinya. 
 

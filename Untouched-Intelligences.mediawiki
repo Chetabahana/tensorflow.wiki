@@ -135,9 +135,11 @@ Disini angka dua (2) terhadap lima (5) menjadi sepuluh (10) dialokasikan dari an
 
 Dengannya maka kedua Drive A: dan B: bisa kembali melakukan proses berulang secara terus menerus via titik 10 ini layaknya Sistem DNA yang dikenal dengan istilah ''[[Replication Fork|https://github.com/chetabahana/tensorflow/wiki/Untouched-Intelligences#Skema]]''.
 
-Setelah itu akan ada hal lain yang baru. Yaitu bahwasanya walaupun proses terus berlangsung namun secara unit dia akan mencapai apa yang saya istilahkan dengan '''break event point'''.
+Sampai disini kita sudah menempatkan algoritma replikasi.
 
 ====Branching====
+
+Namun setelah itu akan ada hal lain yang baru. Yaitu bahwasanya walaupun proses terus berlangsung namun secara unit dia akan mencapai apa yang saya istilahkan dengan '''break event point'''.
 
 Apa algoritma nya sehingga setiap spesies apapun itu namanya, tumbuhnya akan atau bisa berhenti. Hal ini sudah diulas sekilas di halaman muka dari projek (klik gambarnya):
 

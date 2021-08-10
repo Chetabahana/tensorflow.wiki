@@ -95,15 +95,15 @@ Berikut ini akan diuraikan detilnya.
 
 ===Form===
 
-[[<img src=https://user-images.githubusercontent.com/36441664/90983338-96bccf00-e597-11ea-9f81-9a3847c0be27.jpg>|https://github.com/chetabahana/chetabahana.github.io/wiki#Orientasi]]
+Tahap yang pertama kali kita harus lakukan tentunya adalah membuat kasusnya lebih mudah ditelusuri. Disini kita gunakan ''[[The Sequential Model|https://www.tensorflow.org/guide/keras/sequential_model]]''.
+
+[[<img src=https://user-images.githubusercontent.com/36441664/128066552-6a44c92a-45ae-479a-8f4d-22c3cb407325.png>|https://www.tensorflow.org/guide/keras/sequential_model]]
 
 [[https://user-images.githubusercontent.com/36441664/71309214-f0cd2980-2437-11ea-837f-61ed14e3c213.png]]
 
 ====Shape====
 
-Tahap yang pertama kali kita harus lakukan tentunya adalah membuat kasusnya lebih mudah ditelusuri. Disini kita gunakan ''[[The Sequential Model|https://www.tensorflow.org/guide/keras/sequential_model]]''.
-
-[[<img src=https://user-images.githubusercontent.com/36441664/128066552-6a44c92a-45ae-479a-8f4d-22c3cb407325.png>|https://www.tensorflow.org/guide/keras/sequential_model]]
+[[<img src=https://user-images.githubusercontent.com/36441664/90983338-96bccf00-e597-11ea-9f81-9a3847c0be27.jpg>|https://github.com/chetabahana/chetabahana.github.io/wiki#Orientasi]]
 
 [[https://user-images.githubusercontent.com/36441664/105896273-2b48c300-6049-11eb-91c5-5267c6d05c8d.png]]
 

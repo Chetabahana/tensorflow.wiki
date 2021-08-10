@@ -84,7 +84,11 @@ classes, type checks, and python3 type hints.
 Dengan cara ini maka flowchart kita ini akan dapat diakses dimanapun tensorflow dijalankan baik itu di floppy disket, hardisk, cd/dvd, Ramdisk maupun USB.
 
 ```dos
-pip install git+https://github.com/chetabahana/tensorflow.git
+$ conda.bat activate tf250
+(tf250)$ pip uninstall tensorflow
+(tf250)$ pip install git+https://github.com/chetabahana/tensorflow.git
+(tf250)$ conda deactivate
+$ exit
 ```
 
 Berikut ini akan diuraikan detilnya.

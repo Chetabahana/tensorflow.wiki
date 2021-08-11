@@ -28,7 +28,7 @@ Berikut adalah definisi dari Tensorflow di ''[[Wikipedia|https://id.m.wikipedia.
 ===Pola===
 
 * [[NVIDIA profiling tools for CUDA|https://docs.nvidia.com/cuda/profiler-users-guide/index.html#visual]]
-* [[Setting up Java Runtime Environment|https://docs.oracle.com/goldengate/1212/gg-winux/GDRAD/java.htm]]
+* [[Fix Graphics Card Only Works in Safe Mode - Youtube|https://m.youtube.com/watch?v=MW6W1H4RXtI]]
 
 Supported NVIDIA GPUs: NVIDIA A10, A40, A100, T4, RTX 8000, RTX 6000, V100S, V100, P100, P40, P6, P4, M60, M10
 
@@ -95,7 +95,6 @@ Kaspersky juga bisa kita setel untuk update software, itu akan lebih aman karena
 
 ===Node===
 
-* [[Fix Graphics Card Only Works in Safe Mode - Youtube|https://m.youtube.com/watch?v=MW6W1H4RXtI]]
 * [[Fix Black Screen After or During Installing Windows 10|https://recoverit.wondershare.com/computer-problems/fix-black-screen-after-or-during-installing-windows-10.html]]
 
 Suatu hal yang penting dilakukan adalah cara kembali ke awal jika kita melalukan kesalahan fatal dalam proses setup. Kadang ini bisa makan waktu berjam² hanya untuk mengembalikan ke kondisi semula. Bahkan tidak jarang kita harus instal ulang.

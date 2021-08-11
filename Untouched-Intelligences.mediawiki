@@ -159,7 +159,7 @@ Menurut saya ini sudah diluar batas kemampuan tensorflow karena dia hanya menamp
 
 ====Manuscript====
 
-Pengecualiannya adalah jika dia bisa mengadopsi solusi dari tujuh (7) kasus yang namanya ''[[The Seven Millenium Prize Problems|https://github.com/chetabahana/chetabahana.github.io/wiki/Package#Collections#Destinasi]]'' dimana satu (1) kasusnya sudah close. 
+Sejauh analisa yang bisa saya asumsikan, pengecualiannya adalah jika dia bisa mengadopsi solusi dari tujuh (7) kasus yang namanya ''[[The Seven Millenium Prize Problems|https://github.com/chetabahana/chetabahana.github.io/wiki/Package#Collections#Destinasi]]'' dimana satu (1) kasusnya sudah close. 
 
 [[<img src=https://user-images.githubusercontent.com/36441664/88532912-903a4680-d02f-11ea-90f8-f26f972daf9e.jpg width=400>|https://github.com/chetabahana/chetabahana.github.io/wiki/Package#formasi]]
 
@@ -183,7 +183,7 @@ Jika ini benar maka satu (1) kasus yang close adalah jalan bagi solusi enam (6) 
 
 [[https://user-images.githubusercontent.com/36441664/84181979-e3722d00-aab3-11ea-9868-982020dcd4b3.png]]
 
-Sejauh analisa yang bisa saya bayangkan, tensor dari algoritmanya bukan lagi hanya bolak-balik seperti '''5' to 3' direction''' ke '''3' to 5' direction''' melainkan juga berpilin seperti ''[[bentuk trifoil|https://github.com/chetabahana/chetabahana.github.io/wiki/Skema#Desain]]'':
+Dari referensi² yang bisa saya dapat, tensor dari algoritmanya bukan lagi hanya bolak-balik seperti '''5' to 3' direction''' ke '''3' to 5' direction''' melainkan juga berpilin seperti ''[[bentuk trifoil|https://github.com/chetabahana/chetabahana.github.io/wiki/Skema#Desain]]'':
 
 [[<img src=https://user-images.githubusercontent.com/36441664/89131380-98661a80-d536-11ea-8879-1e1311edba95.png>|https://github.com/chetabahana/chetabahana.github.io/wiki/Skema#Desain]]
 

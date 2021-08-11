@@ -54,11 +54,11 @@ Untuk itu kita siapkan bagan terpisah untuk setelan kita di komputer dan interne
 
 ====Basis====
 
-Berikut adalah bagan alir (flowchart) yang saya siapkan untuk setelan di komputer. Disini ada '''sepuluh (10) model''' yang dihubungkan oleh duabelas (12) tanda panah:
+Berikut adalah bagan alir (flowchart) yang saya siapkan untuk setelan di komputer. Disini ada '''sepuluh (10) Model''' yang dihubungkan oleh duabelas (12) tanda panah:
 
 [[https://user-images.githubusercontent.com/36441664/128732737-81762604-0ae0-4a90-b5a8-30921cf46efb.png]]
 
-Masing² tanda panah ini mewakili drive di komputer jadi berurut abjad kecuali dua (2) drive akhir saya beri abjad R: dan W: berfungsi sebagai RamDisk untuk Docker dan CD untuk Windows.
+Alokasi 10 Model ini adalah tempat yang kita siapkan untuk [[Tensor-Kit#Node|penyortiran projek]]. Sedangkan tanda panah mewakili drive di komputer jadi berurut abjad kecuali dua (2) drive akhir saya beri abjad R: dan W: berfungsi sebagai RamDisk untuk Docker dan CD untuk Windows.
 
 [[Untouched-Intelligences#pola|<img src=https://user-images.githubusercontent.com/36441664/128616124-8a301c20-dbff-446b-9404-d63c4c6f6e8b.png>]]
 

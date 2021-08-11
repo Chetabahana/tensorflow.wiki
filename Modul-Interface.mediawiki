@@ -74,6 +74,8 @@ Detilnya bisa Anda simak pada halaman berikut (klik gambarnya):
 
 Cara meggunakan fasilitas ''Sequential Model'' untuk merubah semua drive menjadi anak panah ini tentunya bukan hal yang mudah. Kita akan bahas lebih lajut di ''[[Hardware]]''.
 
+Kita langsung bahas tentang algoritmanya.
+
 ====Frame====
 
 [[<img width=40% src=https://user-images.githubusercontent.com/36441664/88236810-13fad880-cca8-11ea-90cd-7a4c459b5656.png>|https://www.tensorflow.org/guide/keras/sequential_model]].

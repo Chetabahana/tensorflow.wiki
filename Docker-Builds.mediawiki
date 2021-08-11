@@ -265,6 +265,12 @@ wsl --unregister docker-desktop
 
 ====Branching====
 
+[[Modul Interface|<img src=https://chetabahana.github.io/images/docker/orchestra.png>]]
+
+[[<img src=https://user-images.githubusercontent.com/36441664/128207514-6acdfb1f-d659-4bfb-b961-5660c7a5d45d.jpg>|https://docs.docker.com/storage/storagedriver/]]
+
+====Manuscript====
+
 * [[Advanced Containers: GUI Web Browser on Docker Container|https://medium.com/@richahp031/advanced-containers-gui-web-browser-on-docker-container-51d53e27d579]]
 
 ```dos
@@ -273,12 +279,6 @@ $ docker run -e DISPLAY -v $HOME/.Xauthority:/home/richa/.Xauthority --net=host 
 ```
 
 [[https://user-images.githubusercontent.com/36441664/67585032-fb8d7a00-f778-11e9-8578-881b6ac7afac.png]]
-
-====Manuscript====
-
-[[Modul Interface|<img src=https://chetabahana.github.io/images/docker/orchestra.png>]]
-
-[[<img src=https://user-images.githubusercontent.com/36441664/128207514-6acdfb1f-d659-4bfb-b961-5660c7a5d45d.jpg>|https://docs.docker.com/storage/storagedriver/]]
 
 ==''Referensi''==
 

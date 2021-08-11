@@ -54,7 +54,11 @@ Dengan demikian simulasit ensornya akan menempatkan image domain akan menempati 
 
 [[<img width=40% src=https://user-images.githubusercontent.com/36441664/88236810-13fad880-cca8-11ea-90cd-7a4c459b5656.png>|https://www.tensorflow.org/guide/keras/sequential_model]].
 
+Berukut adalah bagan alir (flowchart) yang saya buat untuk setelan di komputer. Disini ada sepuluh (10) model yang dihubungkan oleh duabelas (12) tanda panah:
+
 [[https://user-images.githubusercontent.com/36441664/128732737-81762604-0ae0-4a90-b5a8-30921cf46efb.png]]
+
+Masing² tanda panah ini mewakili drive di komputer jadi berurut abjad kecuali dua (2) drive terakhir saya beri abjad R: dan W: sebagai fungsi RamDisk untuk Docker dan CD untuk Windows.
 
 [[Untouched-Intelligences#pola|<img src=https://user-images.githubusercontent.com/36441664/128616124-8a301c20-dbff-446b-9404-d63c4c6f6e8b.png>]]
 

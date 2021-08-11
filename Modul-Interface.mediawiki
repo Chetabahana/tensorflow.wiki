@@ -65,6 +65,12 @@ Masing² tanda panah ini mewakili drive di komputer jadi berurut abjad kecuali d
 
 Karenanya setiap tanda panah ini hanya mempunyai satu arah. Disini kita gunakan ''[[The Sequential Model|https://www.tensorflow.org/guide/keras/sequential_model]]'' yang digunakan untuk satu input dan satu output:
 
+<blockquote>
+'''A Sequential model''' is appropriate for a plain stack of layers where each layer has exactly one input tensor and one output tensor.
+</blockquote>
+
+Detilnya bisa Anda simak pada halaman berikut (klik gambarnya):
+
 [[<img src=https://user-images.githubusercontent.com/36441664/128066552-6a44c92a-45ae-479a-8f4d-22c3cb407325.png>|https://www.tensorflow.org/guide/keras/sequential_model]]
 
 ====Frame====

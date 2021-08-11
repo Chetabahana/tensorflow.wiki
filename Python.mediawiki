@@ -655,6 +655,78 @@ Silahkan cek Running Code di '''[[Google Lab|https://colab.research.google.com/d
 * [[How to test the dataset if model was created on training dataset?|https://www.researchgate.net/post/How_to_test_the_dataset_if_model_was_created_on_training_dataset]]
 
 ===Korelasi===
+
+```py
+import math
+import pandas_datareader as web
+import numpy as np
+import pandas as pd
+import matplotlib.pyplot as plt
+plt.style.use('fivethirtyeight')
+
+df = web.DataReader('AAPL', data_source='yahoo', start='2021-07-01', end='2021-07-20')
+print(df)
+print(df.shape[0])
+
+plt.plot(figsize=(16,8))
+plt.title('Close Price History')
+plt.plot(df['Close'])
+plt.xlabel('Data', fontsize=18)
+plt.ylabel('Close Price USD($)', fontsize=18)
+plt.show()
+
+data = df.filter(['Close'])
+print(data)
+print(data.shape[0])
+
+dataset = data.values
+print('dataset  -- numpy array')
+print(dataset)
+print(len(dataset))
+
+from sklearn.preprocessing import MinMaxScaler
+
+scaler = MinMaxScaler(feature_range=(0,1))
+scaled_data = scaler.fit_transform(dataset)
+print(scaled_data)
+print(len(scaled_data))
+
+training_data_len = math.ceil ( len(dataset) * 0.8 )  # asli 22 row dataset dibikin jadi 18 row data_training
+
+train_data = scaled_data[0:training_data_len , :]   #print train data yg 18 row
+print(train_data)
+
+x_train = []
+y_train = []
+
+M=5
+for i in range(M, len(train_data)):
+  x_train.append(train_data[i-M:i, 0])   #x_train : M_baris awal dari data_train
+  y_train.append(train_data[i, 0])       #y_train : satu baris ke M+1
+  if i<=M:
+    print(x_train)
+    print(y_train)
+    print()
+
+x_train, y_train = np.array(x_train), np.array(y_train)
+print(x_train)
+
+x_train = np.reshape(x_train, (x_train.shape[0], x_train.shape[1], 1))
+print(x_train.shape)
+
+from keras.models import Sequential
+from keras.layers import Dense, LSTM
+import tensorflow as tf
+
+#Membangun model LSTM (Long Short Term Memory)
+model = Sequential ()
+model.add(LSTM(50, return_sequences=True, input_shape = (x_train.shape[1], 1)))
+model.add(LSTM(50, return_sequences=False))
+model.add(Dense(25))
+model.add(Dense(1))
+
+```
+
 ====Grounds====
 ====Diagram====
 ===Template===

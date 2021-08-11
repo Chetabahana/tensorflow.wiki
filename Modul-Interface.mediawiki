@@ -62,7 +62,7 @@ Masing² tanda panah ini mewakili drive di komputer jadi berurut abjad kecuali d
 
 [[Untouched-Intelligences#pola|<img src=https://user-images.githubusercontent.com/36441664/128616124-8a301c20-dbff-446b-9404-d63c4c6f6e8b.png>]]
 
-Setiap tanda panah ini tentunya hanya mempunyai satu arah maka disini kita gunakan ''[[The Sequential Model|https://www.tensorflow.org/guide/keras/sequential_model]]'' sebagai model layar yang hanya mempunyai satu input dan satu output:
+Setiap tanda panah ini tentunya hanya mempunyai satu arah. Disini kita gunakan ''[[The Sequential Model|https://www.tensorflow.org/guide/keras/sequential_model]]'' sebagai model layar yang hanya mempunyai satu input dan satu output:
 
 <blockquote>
 '''A Sequential model''' is appropriate for a plain stack of layers where each layer has exactly one input tensor and one output tensor.

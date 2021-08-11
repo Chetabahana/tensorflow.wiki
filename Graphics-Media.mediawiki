@@ -446,6 +446,7 @@ Process finished with exit code 1
 
 ===Logics===
 
+* [[Documentation - pdf: ipywidgets|https://github.com/chetabahana/tensorflow/files/6969127/ipywidgets-readthedocs-io-en-stable.pdf]]
 Nah akhirnya ketemu. Jadi HBox sebenarnya dia ini bukan kode melainkan output dari Google Colab yang harusnya berupa progress bar namun tidak berjalan dengan semestinya.
 
 ```py

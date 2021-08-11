@@ -141,7 +141,7 @@ Sampai disini kita sudah setel komputer guna mendapatkan algoritma replikasi.
 
 ====Branching====
 
-Setelah itu akan ada hal lain yang baru. Yaitu bahwasanya walaupun proses terus jalan namun dalam [[realisasinya|https://github.com/chetabahana/tensorflow/wiki/Untouched-Intelligences#realisasi]] sebagai unit dia akan mencapai kondisi yang saya sebut dengan '''stop point'''.
+Setelah itu akan ada hal lain yang baru. Yaitu bahwa walaupun proses terus jalan namun dalam [[realisasi|https://github.com/chetabahana/tensorflow/wiki/Untouched-Intelligences#realisasi]] menjadi satu (1) unit dia akan mencapai kondisi yang saya sebut dengan '''stop point'''.
 
 [[<img width=40% src=https://user-images.githubusercontent.com/36441664/128947673-cc489ed9-4789-4163-9607-28b862858740.jpg>|https://github.com/chetabahana/tensorflow/wiki/Untouched-Intelligences#realisasi]]
 

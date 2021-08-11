@@ -55,8 +55,6 @@ Untuk itu kita siapkan bagan terpisah untuk setelan kita di komputer dan interne
 ====Basis====
 
 
-[[<img width=40% src=https://user-images.githubusercontent.com/36441664/88236810-13fad880-cca8-11ea-90cd-7a4c459b5656.png>|https://www.tensorflow.org/guide/keras/sequential_model]].
-
 Berikut adalah bagan alir (flowchart) yang saya siapkan untuk setelan di komputer. Disini ada '''sepuluh (10) model''' yang dihubungkan oleh duabelas (12) tanda panah:
 
 [[https://user-images.githubusercontent.com/36441664/128732737-81762604-0ae0-4a90-b5a8-30921cf46efb.png]]
@@ -65,7 +63,13 @@ Masing² tanda panah ini mewakili drive di komputer jadi berurut abjad kecuali d
 
 [[Untouched-Intelligences#pola|<img src=https://user-images.githubusercontent.com/36441664/128616124-8a301c20-dbff-446b-9404-d63c4c6f6e8b.png>]]
 
+Karenanya setiap tanda panah ini hanya mempunyai satu arah. Disini kita gunakan ''[[The Sequential Model|https://www.tensorflow.org/guide/keras/sequential_model]]'' yang digunakan untuk satu input dan satu output:
+
+[[<img src=https://user-images.githubusercontent.com/36441664/128066552-6a44c92a-45ae-479a-8f4d-22c3cb407325.png>|https://www.tensorflow.org/guide/keras/sequential_model]]
+
 ====Frame====
+
+[[<img width=40% src=https://user-images.githubusercontent.com/36441664/88236810-13fad880-cca8-11ea-90cd-7a4c459b5656.png>|https://www.tensorflow.org/guide/keras/sequential_model]].
 
 ```py
 """Python module for Keras base types.
@@ -94,10 +98,6 @@ $ conda.bat activate tf250
 (tf250)$ conda deactivate
 $ exit
 ```
-
-Tahap yang pertama kali kita harus lakukan tentunya adalah membuat kasusnya lebih mudah ditelusuri. Disini kita gunakan ''[[The Sequential Model|https://www.tensorflow.org/guide/keras/sequential_model]]''.
-
-[[<img src=https://user-images.githubusercontent.com/36441664/128066552-6a44c92a-45ae-479a-8f4d-22c3cb407325.png>|https://www.tensorflow.org/guide/keras/sequential_model]]
 
 [[https://user-images.githubusercontent.com/36441664/128733911-d03cd726-ab93-42e0-9e3f-6fe72c721457.png]]
 

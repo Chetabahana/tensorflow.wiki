@@ -260,8 +260,17 @@ wsl --unregister docker-desktop
 
 ====Updating====
 ===Delivery===
+
 [[https://user-images.githubusercontent.com/36441664/125876123-5f13051e-d4f0-4af6-b5c5-b49d5551fa28.jpg]]
+
 ====Branching====
+
+* [[Advanced Containers: GUI Web Browser on Docker Container|https://medium.com/@richahp031/advanced-containers-gui-web-browser-on-docker-container-51d53e27d579]]
+
+```dos
+$ docker build -t mywebbrowser .
+$ docker run -e DISPLAY -v $HOME/.Xauthority:/home/richa/.Xauthority --net=host mywebbrowser
+```
 
 ====Manuscript====
 

@@ -32,6 +32,8 @@ You can use the following statements to calculate RMSE:
 
 ===Pola===
 
+* [[conda is not recognized as an internal or external comman|https://stackoverflow.com/a/53763548]]
+
 Untuk hapus environtment gunakan <code>conda env remove -n ENV_NAME</code> seperti berikut:
 
 ```py

@@ -33,6 +33,9 @@ Berikut adalah definisi dari Tensorflow di ''[[Wikipedia|https://id.m.wikipedia.
 Supported NVIDIA GPUs: NVIDIA A10, A40, A100, T4, RTX 8000, RTX 6000, V100S, V100, P100, P40, P6, P4, M60, M10
 
 [[<img src=https://user-images.githubusercontent.com/36441664/121613134-0b5ced80-ca86-11eb-83ca-1fcb34fe76c4.png>|https://www.nvidia.com/en-us/data-center/graphics-cards-for-virtualization/]]
+[[https://user-images.githubusercontent.com/36441664/129008085-fb1ce0ef-d194-454b-b496-90ccd7e17200.png]]
+[[https://user-images.githubusercontent.com/36441664/129006292-14d30675-99d9-461c-89da-7bc5c884a933.png]]
+[[https://user-images.githubusercontent.com/36441664/129005917-2e013bff-1d09-4cc5-8e86-5f15a45c1365.png]]
 
 ====Basis====
 
@@ -40,6 +43,7 @@ Supported NVIDIA GPUs: NVIDIA A10, A40, A100, T4, RTX 8000, RTX 6000, V100S, V10
 
 [[https://user-images.githubusercontent.com/36441664/121610232-bf0eaf00-ca7f-11eb-9557-43a016d9033c.png]]
 [[https://user-images.githubusercontent.com/36441664/121609862-f92b8100-ca7e-11eb-9288-e3878fdaba77.png]]
+
 
 ====Frame====
 

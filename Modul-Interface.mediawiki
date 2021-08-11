@@ -62,7 +62,8 @@ $ docker run -e DISPLAY -v $HOME/.Xauthority:/home/richa/.Xauthority --net=host 
 ```
 
 [[https://user-images.githubusercontent.com/36441664/128732737-81762604-0ae0-4a90-b5a8-30921cf46efb.png]]
-[[https://user-images.githubusercontent.com/36441664/128616124-8a301c20-dbff-446b-9404-d63c4c6f6e8b.png]]
+
+[[Untouched-Intelligences#pola|<img src=https://user-images.githubusercontent.com/36441664/128616124-8a301c20-dbff-446b-9404-d63c4c6f6e8b.png>]]
 
 ====Frame====
 

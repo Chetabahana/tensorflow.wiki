@@ -92,17 +92,17 @@ Tahap yang pertama kali kita harus lakukan tentunya adalah membuat kasusnya lebi
 
 [[https://user-images.githubusercontent.com/36441664/128733911-d03cd726-ab93-42e0-9e3f-6fe72c721457.png]]
 
+Untuk menjalankannya di internet maka kita akan selalu menempatkan di dua (tempat) yaitu yang masih berupa sumber code atau image dan yang sudah menjadi website nya sendiri.
+
 [[https://user-images.githubusercontent.com/36441664/71309214-f0cd2980-2437-11ea-837f-61ed14e3c213.png]]
+
+Detilnya akan dibahas di ''[[Cloud Hubs]]'' dimana untuk setiap item porsi internet yaitu dari '''Drive G: sd W:''' kita bagi dua (2). Satu untuk Hubs dan satunya lagi di Cloud.
 
 ====Shape====
 
 [[<img src=https://user-images.githubusercontent.com/36441664/90983338-96bccf00-e597-11ea-9f81-9a3847c0be27.jpg>|https://github.com/chetabahana/chetabahana.github.io/wiki#Orientasi]]
 
-Untuk menjalankannya di internet maka kita akan selalu menempatkan di dua (tempat) yaitu yang masih berupa sumber code atau image dan yang sudah menjadi website nya sendiri.
-
 [[https://user-images.githubusercontent.com/36441664/105896273-2b48c300-6049-11eb-91c5-5267c6d05c8d.png]]
-
-Detilny akan dibahas di ''[[Cloud Hubs]]'' dimana untuk setiap item porsi internet yaitu dari '''Drive G: sd W:''' kita bagi dua (2). Satu untuk Hubs dan satunya lagi di Cloud.
 
 ====Profile====
 

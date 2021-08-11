@@ -82,7 +82,7 @@ Berikut ini akan diuraikan detilnya.
 
 ===Form===
 
-* [[https://tech-cookbook.com/2019/11/05/how-to-pip-install-from-github-repo/|https://tech-cookbook.com/2019/11/05/how-to-pip-install-from-github-repo/]]
+* [[How to pip install from GitHub Repo|https://tech-cookbook.com/2019/11/05/how-to-pip-install-from-github-repo/]]
 
 ```dos
 $ conda.bat activate tf250

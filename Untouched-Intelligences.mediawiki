@@ -135,7 +135,7 @@ Disini angka dua (2) terhadap lima (5) menjadi sepuluh (10) dialokasikan dari an
 
 Dengannya maka kedua Drive A: dan B: bisa kembali melakukan proses berulang secara terus menerus ''[[via 10 titik|https://github.com/chetabahana/tensorflow/wiki/Modul-Interface#manuscript]]'' ini layaknya Sistem DNA yang dikenal dengan istilah ''[[Replication Fork|https://github.com/chetabahana/tensorflow/wiki/Untouched-Intelligences#Skema]]''.
 
-Sampai disini kita sudah menempatkan setelan di komputer guna mendapatkan algoritma replikasi.
+Sampai disini kita sudah setel komputer guna mendapatkan algoritma replikasi.
 
 ====Branching====
 

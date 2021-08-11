@@ -278,7 +278,7 @@ $ docker build -t mywebbrowser .
 $ docker run -e DISPLAY -v $HOME/.Xauthority:/home/richa/.Xauthority --net=host mywebbrowser
 ```
 
-[[https://user-images.githubusercontent.com/36441664/67585032-fb8d7a00-f778-11e9-8578-881b6ac7afac.png]]
+[[Modul-Interface|<img src=https://user-images.githubusercontent.com/36441664/67585032-fb8d7a00-f778-11e9-8578-881b6ac7afac.png>]]
 
 ==''Referensi''==
 

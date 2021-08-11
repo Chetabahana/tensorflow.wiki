@@ -1,4 +1,4 @@
-Pada sesi ini kita akan bahas sistem '''portable''' yaitu sistem yang sifatnya bisa dijalankan secara mobile atau terpisah sehinga tidak bergantung ke suatu sistem operasi utama.
+Pada sesi ini kita akan bahas sistem '''portable''' yaitu sistem yang sifatnya bisa dijalankan secara mobile atau terpisah sehingga tidak bergantung ke suatu sistem operasi utama.
 
 __TOC__
 
@@ -16,6 +16,10 @@ $ conda.bat activate tf250
 (tf250)$ conda deactivate
 $ exit
 ```
+
+Berikut panampakannya di layar komputer:
+
+[[https://user-images.githubusercontent.com/36441664/129003520-c0af362d-f67f-48bc-b077-14dfa8369dc6.png]]
 
 Sebagai tes awal kita masukkan kode di file dengan nama <code>main.py</code>. Untuk lebih jelasnya bisa disimak tutorialnya di Youtube (klik gambarnya)::
 

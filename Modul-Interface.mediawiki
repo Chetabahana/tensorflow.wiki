@@ -96,7 +96,7 @@ Untuk menjalankannya di internet maka kita akan selalu menempatkan di dua (tempa
 
 [[https://user-images.githubusercontent.com/36441664/71309214-f0cd2980-2437-11ea-837f-61ed14e3c213.png]]
 
-Detilnya akan dibahas di ''[[Cloud Hubs]]'' dimana untuk setiap item porsi internet yaitu dari '''Drive G: sd W:''' kita bagi dua (2). Satu untuk Hubs dan satunya lagi di Cloud.
+Detilnya akan dibahas di ''[[Cloud Hubs]]'' dimana untuk setiap item porsi internet yaitu dari '''Drive G:, H:, I:, J:, R: dan W:''' kita bagi dua (2). Satu untuk Hubs dan satunya lagi di Cloud.
 
 ====Shape====
 

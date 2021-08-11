@@ -103,6 +103,7 @@ Detilnya akan dibahas di ''[[Cloud Hubs]]'' dimana untuk setiap item porsi inter
 ====Shape====
 
 [[<img src=https://user-images.githubusercontent.com/36441664/90983338-96bccf00-e597-11ea-9f81-9a3847c0be27.jpg>|https://github.com/chetabahana/chetabahana.github.io/wiki#Orientasi]]
+Berdasarkan chart ini maka yang jadi patokan adalah angka garis tengah. Misal antara 1 dan 2 ada angka 9, antara 2 dan 3 ada angka 11 dst, ini kita susun sampai angka 18.
 
 [[https://user-images.githubusercontent.com/36441664/105896273-2b48c300-6049-11eb-91c5-5267c6d05c8d.png]]
 

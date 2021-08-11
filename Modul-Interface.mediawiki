@@ -50,7 +50,7 @@ Karakter ini kita sematkan pada format struktur project dimana text domain di aw
 
 Dengan demikian simulasi tensornya akan menempatkan image domain akan menempati layar sendiri (lihat sisi sebelah kanan). Ini yang ditensor dari komputer ke internet.
 
-Jadi disini kita siapkan bagan untuk setelan kita di komputer dan internet.
+Untuk itu kita siapkan bagan terpisah untuk setelan kita di komputer dan internet.
 
 ====Basis====
 

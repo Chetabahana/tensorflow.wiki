@@ -1,5 +1,6 @@
 ==Skema==
 
+* [[Java Platform, Standard Edition|https://www.oracle.com/java/technologies/javase-downloads.html]]
 * [[Setting up Java Runtime Environment|https://docs.oracle.com/goldengate/1212/gg-winux/GDRAD/java.htm]]
 
 [[https://user-images.githubusercontent.com/36441664/121760531-7e816500-cb55-11eb-89d4-5261d31a8375.png]]

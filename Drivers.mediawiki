@@ -6,7 +6,7 @@
 
 ===Pola===
 
-* [[NVIDIA Driver Downloads|https://www.nvidia.com/Download/index.aspx]]
+* [[NVIDIA Advance Driver Downloads|https://www.nvidia.com/Download/Find.aspx?lang=en-us]]
 
 [[https://user-images.githubusercontent.com/36441664/129008085-fb1ce0ef-d194-454b-b496-90ccd7e17200.png]]
 [[https://user-images.githubusercontent.com/36441664/129006292-14d30675-99d9-461c-89da-7bc5c884a933.png]]

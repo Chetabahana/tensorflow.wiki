@@ -40,6 +40,7 @@ Supported NVIDIA GPUs: NVIDIA A10, A40, A100, T4, RTX 8000, RTX 6000, V100S, V10
 ====Basis====
 
 * [[Stay protected with Windows Security|https://support.microsoft.com/en-us/windows/stay-protected-with-windows-security-2ae0363d-0ada-c064-8b56-6a39afb6a963]]
+* [[Top 7 Fixes to DPC Watchdog Violation Windows 10 (2021 Updated)|https://www.partitionwizard.com/partitionmagic/dpc-watchdog-violation.html]]
 
 [[https://user-images.githubusercontent.com/36441664/121610232-bf0eaf00-ca7f-11eb-9557-43a016d9033c.png]]
 [[https://user-images.githubusercontent.com/36441664/121609862-f92b8100-ca7e-11eb-9288-e3878fdaba77.png]]

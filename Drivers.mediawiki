@@ -8,7 +8,7 @@
 
 * [[NVIDIA Advance Driver Downloads|https://www.nvidia.com/Download/Find.aspx?lang=en-us]]
 
-[[https://user-images.githubusercontent.com/36441664/129167438-5a445a6a-be56-4bd6-ae8e-fe18ace65e87.png]]
+[[https://user-images.githubusercontent.com/36441664/129168196-e5c9fe36-1269-418b-94dc-6e401d86f0a2.png]]
 [[https://user-images.githubusercontent.com/36441664/129166684-85a129fa-c965-4324-b549-51f757e3e836.png]]
 [[https://user-images.githubusercontent.com/36441664/129166694-3508d8b6-72e0-4b00-a810-6a0b9c7d6403.png]]
 

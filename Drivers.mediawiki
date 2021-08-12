@@ -14,6 +14,8 @@
 
 ====Basis====
 
+* [[Cara Mengatasi VIDEO TDR FAILURE Nvlddmkm.sys Di Windows 10|https://www.monitorteknologi.com/video-tdr-failure/]]
+
 [[https://user-images.githubusercontent.com/36441664/129008085-fb1ce0ef-d194-454b-b496-90ccd7e17200.png]]
 [[https://user-images.githubusercontent.com/36441664/129006292-14d30675-99d9-461c-89da-7bc5c884a933.png]]
 

@@ -3,6 +3,7 @@
 * [[Use a GPU - Graphic Processing Unit|https://www.tensorflow.org/guide/gpu]]
 
 [[<img src=https://user-images.githubusercontent.com/36441664/128139910-e8c3d93e-8906-4aec-860d-e5d725851451.png>|https://www.tensorflow.org/guide/gpu]]
+[[https://user-images.githubusercontent.com/36441664/126748494-9468b2e8-33c8-450f-9691-b2a16ed32da6.png]]
 
 ===Pola===
 

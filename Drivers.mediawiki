@@ -3,7 +3,10 @@
 * [[Use a GPU - Graphic Processing Unit|https://www.tensorflow.org/guide/gpu]]
 
 [[<img src=https://user-images.githubusercontent.com/36441664/128139910-e8c3d93e-8906-4aec-860d-e5d725851451.png>|https://www.tensorflow.org/guide/gpu]]
+
 ===Pola===
+
+* [[NVIDIA Driver Downloads|https://www.nvidia.com/Download/index.aspx]]
 
 [[https://user-images.githubusercontent.com/36441664/129008085-fb1ce0ef-d194-454b-b496-90ccd7e17200.png]]
 [[https://user-images.githubusercontent.com/36441664/129006292-14d30675-99d9-461c-89da-7bc5c884a933.png]]

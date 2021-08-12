@@ -3,15 +3,16 @@
 * [[Use a GPU - Graphic Processing Unit|https://www.tensorflow.org/guide/gpu]]
 
 [[<img src=https://user-images.githubusercontent.com/36441664/128139910-e8c3d93e-8906-4aec-860d-e5d725851451.png>|https://www.tensorflow.org/guide/gpu]]
-[[https://user-images.githubusercontent.com/36441664/126748494-9468b2e8-33c8-450f-9691-b2a16ed32da6.png]]
-
 ===Pola===
 
 [[https://user-images.githubusercontent.com/36441664/129008085-fb1ce0ef-d194-454b-b496-90ccd7e17200.png]]
 [[https://user-images.githubusercontent.com/36441664/129006292-14d30675-99d9-461c-89da-7bc5c884a933.png]]
-[[https://user-images.githubusercontent.com/36441664/129005917-2e013bff-1d09-4cc5-8e86-5f15a45c1365.png]]
 
 ====Basis====
+
+[[https://user-images.githubusercontent.com/36441664/129005917-2e013bff-1d09-4cc5-8e86-5f15a45c1365.png]]
+[[https://user-images.githubusercontent.com/36441664/126748494-9468b2e8-33c8-450f-9691-b2a16ed32da6.png]]
+
 ====Frame====
 ===Form===
 ====Shape====

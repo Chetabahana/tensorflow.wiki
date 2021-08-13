@@ -550,7 +550,7 @@ Disini kita akan gunakan ''RamDisk'' agar file dan sisa² terhapus otomatis saat
 
 [[https://user-images.githubusercontent.com/36441664/127706438-b68f00ef-d6ac-484a-9821-de82dcd32d17.png]]
 
-Yang saya uraikan ini adalah sedikit dari banyak trik dalam mengatur sarana dan prasarana yang bisa kita pasang di komputer. Prinsipnya kita [[Modul-Interface#Pola|persiapkan]] mereka untuk bisa sedefault mungkin.
+Yang saya uraikan ini adalah sedikit dari banyak trik dalam mengatur sarana dan prasarana yang bisa kita pasang di komputer. Prinsipnya kita [[Modul-Interface#Basis|persiapkan]] mereka untuk bisa sedefault mungkin.
 
 [[https://user-images.githubusercontent.com/36441664/127744122-8d7d96c9-9069-4a9e-b7d2-bca4d277d815.png]]
 

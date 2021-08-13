@@ -209,7 +209,7 @@ Dengan demikian sepuluh (10) model yang kita sudah persiapkan tempatnya pada saa
 
 [[https://user-images.githubusercontent.com/36441664/103060456-b7934080-45da-11eb-938c-477c85e8bb76.png]]
 
-Setelah itu kita akan dapat melakukan ''training'' terhadap algoritma dari internet (GitHub) dengan algoritma dari komputer (Windows) sehingga menjadi dataset untuk kita simpan.
+Setelah itu kita akan dapat melakukan ''training'' terhadap algoritma dari internet (GitHub) dengan algoritma dari komputer (Windows) sehingga menjadi dataset untuk pengujian berikutnya.
 
 [[https://user-images.githubusercontent.com/36441664/71985808-de3b5880-325d-11ea-9604-de20e3846293.png]]
 

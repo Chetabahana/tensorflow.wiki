@@ -317,7 +317,7 @@ Untuk itu kita harus setup dengan akun lokal dan akun Microsoft. Selain integras
 ===Logics===
 
 * [[How to Remove Sign in Password on Windows 10 Computers|https://www.isunshare.com/windows-10-password/remove-sign-in-password-on-windows-10-computers.html]]
-* [[2 Ways to Automatically Skip Windows 10 Login Screen with Password|https://www.isunshare.com/windows-10/2-ways-to-automatically-skip-windows-10-login-screen.html]
+* [[2 Ways to Automatically Skip Windows 10 Login Screen with Password|https://www.isunshare.com/windows-10/2-ways-to-automatically-skip-windows-10-login-screen.html]]
 
 Hal yang penting untuk dicatat bahwa dalam membuat Tensor-Kit ini besar kemungkinan timbul masalah kritis dikarenakan salah prosedur atau salah atur komponen berdasarkan speknya.
 
@@ -358,16 +358,18 @@ Seterusnya juga sama, kita lakukan seperti itu..
 
 ====Khusus====
 
-* [[git bash symbolic links on windows|https://github.community/t/git-bash-symbolic-links-on-windows/522]]
+* [[Git bash Symbolic Links on Windows|https://github.community/t/git-bash-symbolic-links-on-windows/522]]
 * [[Enable symbolic links for Git on Windows 10|https://gist.github.com/chetabahana/709c16c890f065a7f2a607afe8e1b584]]
 
-Untuk setelannya maka kita perlu mengijinkan scripts agar dapat dijalankan oleh Powershell, karenanaya kita perlu mengaktifkan ''Developer Mode'':
+Untuk setelannya maka kita perlu mengijinkan scripts agar dapat dijalankan oleh PowerShell.<br><br>
 
 <blockquote>
 Changes made via Set-ExecutionPolicy only become effective when local and domain policies are set to '''Not Configured''' (execution policy Undefined in the scopes MachinePolicy and UserPolicy).
 </blockquote>
 
-<br>[[https://user-images.githubusercontent.com/36441664/127051675-a276281a-62b0-454c-b295-22c1dce44392.png]]
+Karenanya kita perlu mengaktifkan ''Developer Mode'' di setelan Windows:
+
+[[https://user-images.githubusercontent.com/36441664/127051675-a276281a-62b0-454c-b295-22c1dce44392.png]]
 
 Untuk sistem Windows perintahnya hanya dapat dilakukan pada akun Administrator. Namun bisa dibuat oleh semua akun jika sudah disetel oleh sang Admin nya.
 

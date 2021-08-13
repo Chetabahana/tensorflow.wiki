@@ -73,8 +73,6 @@ classes, type checks, and python3 type hints.
 
 [[https://user-images.githubusercontent.com/36441664/128803827-0277d0c9-eda8-4ace-8678-ef3c17a6f507.png]]
 
-Dengan cara ini maka flowchart kita ini akan dapat diakses dimanapun tensorflow dijalankan baik itu di floppy disket, hardisk, cd/dvd, Ramdisk maupun USB.
-
 ====Frame====
 
 Berikut adalah bagan alir ([[flowchart|https://github.com/MarketLeader/flowchart/wiki]]) yang sudah saya persiapkan untuk setelan default komputer dengan alur '''Sepuluh (10) Model''' yang dihubungkan oleh duabelas (12) tanda panah:
@@ -106,6 +104,8 @@ Kita langsung bahas langkah² berikutnya.
 ===Form===
 
 * [[How to pip install from GitHub Repo|https://tech-cookbook.com/2019/11/05/how-to-pip-install-from-github-repo/]]
+
+Dengan cara ini maka flowchart kita ini akan dapat diakses dimanapun tensorflow dijalankan baik itu di floppy disket, hardisk, cd/dvd, Ramdisk maupun USB.
 
 ```dos
 $ conda.bat activate tf250

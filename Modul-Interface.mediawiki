@@ -72,7 +72,7 @@ Detilnya bisa Anda simak pada halaman berikut (klik gambarnya):
 
 [[<img src=https://user-images.githubusercontent.com/36441664/128066552-6a44c92a-45ae-479a-8f4d-22c3cb407325.png>|https://www.tensorflow.org/guide/keras/sequential_model]]
 
-Cara meggunakan algoritma dari ''Sequential Model'' untuk merubah setiap drive menjadi anak panah ini tentunya bukan hal yang sederhana. Kita akan bahas lebih lanjut di ''[[Connectors]]''.
+Cara meggunakan algoritma dari ''Sequential Model'' untuk merubah setiap drive menjadi anak panah ini tentunya bukan hal yang sederhana. Kita akan bahas lebih lanjut di ''[[Connectors#Skema|Connectors]]''.
 
 Kita langsung bahas langkah² berikutnya.
 

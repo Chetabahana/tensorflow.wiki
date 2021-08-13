@@ -75,7 +75,7 @@ File system ini tidak langsung kita masukkan melainkan melalui padanan diagramny
 
 [[https://user-images.githubusercontent.com/36441664/128803827-0277d0c9-eda8-4ace-8678-ef3c17a6f507.png]]
 
-Class² ini akan menampung model² diagram. Untuk itu kita siapkan ''[[Tensor-Kit#Konsep|setelan terpisah]]'' antara komputer dan internet. Berikut ini akan diuraikan detil dari cara penerapannya.
+Class² ini akan menampung model² ragam diagram. Untuk itu kita siapkan ''[[Tensor-Kit#Konsep|setelan terpisah]]'' antara komputer dan internet. Berikut ini akan diuraikan detil dari cara penerapannya.
 
 ====Frame====
 

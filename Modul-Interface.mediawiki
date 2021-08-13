@@ -64,7 +64,7 @@ classes, type checks, and python3 type hints.
 
 [[https://user-images.githubusercontent.com/36441664/128803723-6c9bbfe8-ed1c-4d11-9e4f-94ad008ede14.png]]
 
-Yang akan kita implementasikan di ''basis keras'' adalah file system kita di Windows Registry. Caranya yaitu dengan menggunakan salah satu fasilitas yang tersedia di ''Windows Feature'':
+Yang akan kita implementasikan di ''basis keras'' adalah hiraki atu struktur file system di Windows Registry. Caranya yaitu dengan menggunakan salah satu fasilitas yang tersedia di ''Windows Feature'':
 
 <blockquote>
 * The Windows Projected File System (''[[ProjFS|https://docs.microsoft.com/en-us/windows/win32/projfs/projected-file-system]]'') allows a user-mode application called a "provider" to project hierarchical data from a backing data store into the file system, making it appear as files and directories in the file system.

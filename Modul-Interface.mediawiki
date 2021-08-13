@@ -66,6 +66,11 @@ classes, type checks, and python3 type hints.
 
 [[https://user-images.githubusercontent.com/36441664/128803723-6c9bbfe8-ed1c-4d11-9e4f-94ad008ede14.png]]
 
+<blockquote>
+* The Windows Projected File System (''[[ProjFS|https://docs.microsoft.com/en-us/windows/win32/projfs/projected-file-system]]'') allows a user-mode application called a "provider" to project hierarchical data from a backing data store into the file system, making it appear as files and directories in the file system.
+* For example, a simple provider could project the '''Windows Registry''' into the file system, making registry keys and values appear as files and directories, respectively. An example of a more complex provider is VFS for Git, which is used to virtualize very large git repos.
+</blockquote>
+
 [[https://user-images.githubusercontent.com/36441664/128803827-0277d0c9-eda8-4ace-8678-ef3c17a6f507.png]]
 
 Dengan cara ini maka flowchart kita ini akan dapat diakses dimanapun tensorflow dijalankan baik itu di floppy disket, hardisk, cd/dvd, Ramdisk maupun USB.

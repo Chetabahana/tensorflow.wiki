@@ -50,9 +50,9 @@ Karakter ini kita sematkan pada format struktur project dimana text domain di aw
 
 Dengan demikian simulasi tensornya akan menempatkan image domain akan menempati layar sendiri (lihat sisi sebelah kanan). Ini yang ditensor dari komputer ke internet.
 
-Untuk itu kita siapkan ''[[Tensor-Kit#Konsep|setelan terpisah]]'' antara komputer dan internet. Berikut ini akan diuraikan detil dari cara penerapannya.
-
 ====Basis====
+
+Untuk itu kita siapkan ''[[Tensor-Kit#Konsep|setelan terpisah]]'' antara komputer dan internet. Berikut ini akan diuraikan detil dari cara penerapannya.
 
 [[<img width=40% src=https://user-images.githubusercontent.com/36441664/88236810-13fad880-cca8-11ea-90cd-7a4c459b5656.png>|https://www.tensorflow.org/guide/keras/sequential_model]].
 

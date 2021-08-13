@@ -73,7 +73,7 @@ Yang akan kita implementasikan di ''basis keras'' adalah file system kita di Win
 * For example, a simple provider could project the '''Windows Registry''' into the file system, making registry keys and values appear as files and directories, respectively. An example of a more complex provider is VFS for Git, which is used to virtualize very large git repos.
 </blockquote>
 
-Fule system ini tidak langsung kita masukkan ke tensorflow melainkan melalui padanannya di internet. Padanan ini yang kemudian kita alirakan ke tensorflow.
+File system ini tidak langsung kita masukkan ke tensorflow melainkan melalui padanannya di internet. Padanan ini yang kemudian kita buat dalam ''class²'' baru dialirkan ke tensorflow.
 
 [[https://user-images.githubusercontent.com/36441664/128803827-0277d0c9-eda8-4ace-8678-ef3c17a6f507.png]]
 

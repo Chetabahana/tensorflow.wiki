@@ -105,8 +105,6 @@ Kita langsung bahas langkah² berikutnya.
 
 * [[How to pip install from GitHub Repo|https://tech-cookbook.com/2019/11/05/how-to-pip-install-from-github-repo/]]
 
-Dengan cara ini maka flowchart kita ini akan dapat diakses dimanapun tensorflow dijalankan baik itu di floppy disket, hardisk, cd/dvd, Ramdisk maupun USB.
-
 ```dos
 $ conda.bat activate tf250
 (tf250)$ pip uninstall tensorflow
@@ -114,6 +112,8 @@ $ conda.bat activate tf250
 (tf250)$ conda deactivate
 $ exit
 ```
+
+Dengan cara ini maka flowchart kita ini akan dapat diakses dimanapun tensorflow dijalankan baik itu di floppy disket, hardisk, cd/dvd, Ramdisk maupun USB.
 
 [[https://user-images.githubusercontent.com/36441664/128733911-d03cd726-ab93-42e0-9e3f-6fe72c721457.png]]
 

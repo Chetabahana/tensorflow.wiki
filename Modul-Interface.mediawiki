@@ -54,7 +54,7 @@ Untuk itu kita siapkan ''[[Tensor-Kit#Konsep|setelan terpisah]]'' antara kompute
 
 ====Basis====
 
-Berikut adalah bagan alir ([[flowchart|https://github.com/chetabahana/chetabahana.github.io/wiki/Flowchart]]) yang sudah saya siapkan untuk setelan default komputer. Disini ada '''Sepuluh (10) Model''' yang dihubungkan oleh duabelas (12) tanda panah:
+Berikut adalah bagan alir ([[flowchart|https://github.com/chetabahana/chetabahana.github.io/wiki/Flowchart]]) yang sudah saya persiapkan untuk setelan default komputer. Disini ada '''Sepuluh (10) Model''' yang dihubungkan oleh duabelas (12) tanda panah:
 
 [[https://user-images.githubusercontent.com/36441664/128732737-81762604-0ae0-4a90-b5a8-30921cf46efb.png]]
 

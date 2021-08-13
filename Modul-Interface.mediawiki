@@ -52,8 +52,6 @@ Dengan demikian simulasi tensornya akan menempatkan image domain akan menempati 
 
 ====Basis====
 
-Untuk itu kita siapkan ''[[Tensor-Kit#Konsep|setelan terpisah]]'' antara komputer dan internet. Berikut ini akan diuraikan detil dari cara penerapannya.
-
 [[<img width=40% src=https://user-images.githubusercontent.com/36441664/88236810-13fad880-cca8-11ea-90cd-7a4c459b5656.png>|https://www.tensorflow.org/guide/keras/sequential_model]].
 
 ```py
@@ -76,6 +74,8 @@ Yang akan kita implementasikan di ''basis keras'' adalah file system kita di Win
 File system ini tidak langsung kita masukkan melainkan melalui padanan diagramnya di internet. Padanan ini yang kemudian kita buat dalam ''class² python''. Ini yang dialirkan ke tensorflow.
 
 [[https://user-images.githubusercontent.com/36441664/128803827-0277d0c9-eda8-4ace-8678-ef3c17a6f507.png]]
+
+Untuk itu kita siapkan ''[[Tensor-Kit#Konsep|setelan terpisah]]'' antara komputer dan internet. Berikut ini akan diuraikan detil dari cara penerapannya.
 
 ====Frame====
 

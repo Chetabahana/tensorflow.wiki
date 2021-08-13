@@ -2,7 +2,7 @@
 
 [[Modul-Interface#Basis|<img src=https://user-images.githubusercontent.com/36441664/128066552-6a44c92a-45ae-479a-8f4d-22c3cb407325.png>]]
 
-[[Artificial-Intelligence#konsep|<img src=https://user-images.githubusercontent.com/36441664/123406728-67bb2380-d5d5-11eb-8840-8d8170ab10de.png>]]
+[[Developed-Intelligence#konsep|<img src=https://user-images.githubusercontent.com/36441664/123406728-67bb2380-d5d5-11eb-8840-8d8170ab10de.png>]]
 
 ===Pola===
 

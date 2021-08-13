@@ -301,7 +301,7 @@ Berikutnya saya akan jelaskan hubungan semua yang saya uraikan di atas dengan te
 Prosedurnya kita bagi dalam tiga (3) tahap. Setiap tahap ini kita pastikan bahwa komputer harus bisa restart tanpa gangguan apapun. Setel auto power on di BIOS untuk resiko mati listrik.
 
 # tahap pertama adalah setup ''[[Home#Node|restore]]'' tanpa internet (pakai akun lokal)
-# tahap kedua adalah setup akun Microsoft, ''[[Drivers|GPU]]'', dan ''[[Emulator]]''
+# tahap kedua adalah setup ''[[Drivers|GPU]]'', dan ''[[Emulator]]'' (pakai akun Microsoft)
 # tahap ketiga adalah setup ''[[Docker Builds]]'' dan ''[[Cloud Hubs]]''
 
 Pembagian ini saya susun berdasarkan tingkat kesulitan dan resiko instal ulang. Karenanya akan lebih baik jika tiap tahap kita pakai hardisk yang berbeda dengan kapasitas secara bertingkat.

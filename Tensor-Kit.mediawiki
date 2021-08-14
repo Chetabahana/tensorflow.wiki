@@ -367,6 +367,12 @@ Untuk setelannya maka kita perlu mengijinkan scripts agar dapat dijalankan oleh 
 Changes made via Set-ExecutionPolicy only become effective when local and domain policies are set to '''Not Configured''' (execution policy Undefined in the scopes MachinePolicy and UserPolicy).
 </blockquote>
 
+```dos
+Set-ExecutionPolicy -ExecutionPolicy Unrestricted
+```
+
+[[https://user-images.githubusercontent.com/36441664/128226804-8facc1ef-bcc4-47d5-9547-9710886ef759.png]]
+
 Karenanya kita perlu mengaktifkan ''Developer Mode'' di setelan Windows:
 
 [[https://user-images.githubusercontent.com/36441664/127051675-a276281a-62b0-454c-b295-22c1dce44392.png]]

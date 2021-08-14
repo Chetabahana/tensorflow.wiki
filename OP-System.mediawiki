@@ -75,8 +75,8 @@ ren C:\boot\bcd bcd.old
 bootrec /rebuildbcd
 ```
 
-[[https://user-images.githubusercontent.com/36441664/129441596-74eeb5e1-851c-4428-b850-828ca402637f.jpg]]
 [[https://user-images.githubusercontent.com/36441664/129441594-e9f6b99b-3c6b-4526-90ef-77f2e695a64d.jpg]]
+[[https://user-images.githubusercontent.com/36441664/129441596-74eeb5e1-851c-4428-b850-828ca402637f.jpg]]
 
 ====Outline====
 ==Konsep==

@@ -64,6 +64,8 @@ Disini filosofinya adalah bahwasanya sumber kode dari MS- DOS versi 1.25 dan 2.0
 
 ====Theory====
 
+* [[Cara Memperbaiki Master Boot Record (MBR) di Windows 10|https://winpoin.com/cara-memperbaiki-master-boot-record-mbr-di-windows-10/]]
+
 ====Outline====
 ==Konsep==
 

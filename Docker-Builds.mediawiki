@@ -97,7 +97,11 @@ Berikut kita bahas persyaratan ini satu persatu.
 [[https://user-images.githubusercontent.com/36441664/121764899-80592180-cb71-11eb-88cb-990678045beb.png]]
 
 ====Profile====
-[[https://user-images.githubusercontent.com/36441664/121764891-7afbd700-cb71-11eb-9246-2bd50a202493.png]]
+
+* [[Windows Subsystem for Linux Installation Guide for Windows 10|https://docs.microsoft.com/en-us/windows/wsl/install-win10]]
+
+[[<img src=https://user-images.githubusercontent.com/36441664/121764891-7afbd700-cb71-11eb-9246-2bd50a202493.png>|https://docs.microsoft.com/en-us/windows/wsl/install-win10]]
+
 [[https://user-images.githubusercontent.com/36441664/121764889-79caaa00-cb71-11eb-9616-4a24baf256ea.png]]
 [[https://user-images.githubusercontent.com/36441664/121764888-7800e680-cb71-11eb-896e-4af32e89a486.png]]
 [[https://user-images.githubusercontent.com/36441664/121764875-661f4380-cb71-11eb-9f72-c965bfa6a9f6.png]]

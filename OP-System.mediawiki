@@ -64,6 +64,10 @@ Disini filosofinya adalah bahwasanya sumber kode dari MS- DOS versi 1.25 dan 2.0
 
 ====Theory====
 
+====Outline====
+
+==Konsep==
+
 * [[Cara Memperbaiki Master Boot Record (MBR) di Windows 10|https://winpoin.com/cara-memperbaiki-master-boot-record-mbr-di-windows-10/]]
 
 ```dos
@@ -77,9 +81,6 @@ bootrec /rebuildbcd
 
 [[https://user-images.githubusercontent.com/36441664/129441594-e9f6b99b-3c6b-4526-90ef-77f2e695a64d.jpg]]
 [[https://user-images.githubusercontent.com/36441664/129441596-74eeb5e1-851c-4428-b850-828ca402637f.jpg]]
-
-====Outline====
-==Konsep==
 
 ====Umum====
 ====Khusus====
@@ -124,6 +125,7 @@ bootrec /rebuildbcd
 [[https://user-images.githubusercontent.com/36441664/125733257-194f4ae2-447f-4dff-8d14-05f35c6bcfd2.png]]
 [[https://user-images.githubusercontent.com/36441664/125734464-f2a23adb-30a7-4b32-b6f1-34c640a26302.png]]
 [[https://user-images.githubusercontent.com/36441664/125735445-ae628e94-5014-432e-a355-4598e897cdf5.png]]
+
 ===Template===
 
 * [[Copy full disk image from Android to computer|https://stackoverflow.com/questions/29442630/copy-full-disk-image-from-android-to-computer]]

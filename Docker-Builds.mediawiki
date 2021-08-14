@@ -148,7 +148,7 @@ wsl --unregister docker-desktop
 
 ====Umum====
 
-* [[Docker cannot start on Windows|https://stackoverflow.com/a/61062715/4058484]]
+* [[Docker cannot start on Windows|https://stackoverflow.com/a/59064744/4058484]]
 
 [[https://user-images.githubusercontent.com/36441664/121767496-98856c80-cb82-11eb-8816-a32ca9367865.png]]
 

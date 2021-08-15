@@ -97,6 +97,7 @@ Kaspersky juga bisa kita setel untuk update software, itu akan lebih aman karena
 ===Node===
 
 * [[Fix Black Screen After or During Installing Windows 10|https://recoverit.wondershare.com/computer-problems/fix-black-screen-after-or-during-installing-windows-10.html]]
+* [[Insufficient Storage for VSS Error "0x8004231F or Error: VSSControl: -2147467259"|https://www.veeam.com/kb1794]]
 
 Suatu hal yang penting dilakukan adalah cara kembali ke awal jika kita melalukan kesalahan fatal dalam proses setup. Kadang ini bisa makan waktu berjam² hanya untuk mengembalikan ke kondisi semula. Bahkan tidak jarang kita harus instal ulang.
 

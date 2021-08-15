@@ -20,6 +20,12 @@
 * [[Cara Mengatasi VIDEO TDR FAILURE Nvlddmkm.sys Di Windows 10|https://www.monitorteknologi.com/video-tdr-failure/]]
 * [[Monitor display blank screen issue after driver update (Updated 1/23/14)|https://www.nvidia.com/en-us/geforce/forums/game-ready-drivers/13/164760/monitor-display-blank-screen-issue-after-driver-up/?topicPage=24&commentPage=7]]
 
+```dos
+CD C:\
+ENTER
+then type expand.exe nvlddmkm.sy_ nvlddmkm.sys
+ENT
+```
 [[https://user-images.githubusercontent.com/36441664/129008085-fb1ce0ef-d194-454b-b496-90ccd7e17200.png]]
 [[https://user-images.githubusercontent.com/36441664/129006292-14d30675-99d9-461c-89da-7bc5c884a933.png]]
 

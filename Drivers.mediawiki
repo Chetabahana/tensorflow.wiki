@@ -45,6 +45,9 @@ ENT
 * [[Nvidia Geforce 9500 GT driver windows 10: 341.95 (Windows 7/8)|https://infoogratiss.wordpress.com/2019/03/13/nvidia-geforce-9500-gt-driver-windows-10/]]
 
 ====Shape====
+
+* [[Random black screen flickers|https://www.nvidia.com/en-us/geforce/forums/game-ready-drivers/13/271141/random-black-screen-flickers/]]
+
 ====Profile====
 ===Node===
 ====Theory====

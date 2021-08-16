@@ -37,7 +37,11 @@ ENT
 [[Home#Form|<img src=https://user-images.githubusercontent.com/36441664/121496027-47e80500-ca04-11eb-9a4c-590aa2af9414.png>]]
 
 [[<img src=https://user-images.githubusercontent.com/36441664/129469840-537b4bf0-25a3-4c9d-9713-e39f002c3e84.jpg>|https://www.msi.com/Landing/afterburner]]
+
 ===Form===
+
+* [[[Solved] Memory Management error [Windows 10 / Nvidia]|https://windowsreport.com/memory_management-windows-10/]]
+
 ====Shape====
 ====Profile====
 ===Node===

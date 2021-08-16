@@ -1,6 +1,7 @@
 ==Skema==
 
 * [[Use a GPU - Graphic Processing Unit|https://www.tensorflow.org/guide/gpu]]
+* [[NVIDIA Advance Driver Downloads|https://www.nvidia.com/Download/Find.aspx?lang=en-us]]
 
 [[https://user-images.githubusercontent.com/36441664/129005917-2e013bff-1d09-4cc5-8e86-5f15a45c1365.png]]
 [[<img src=https://user-images.githubusercontent.com/36441664/128139910-e8c3d93e-8906-4aec-860d-e5d725851451.png>|https://www.tensorflow.org/guide/gpu]]
@@ -8,8 +9,8 @@
 
 ===Pola===
 
-* [[NVIDIA Advance Driver Downloads|https://www.nvidia.com/Download/Find.aspx?lang=en-us]]
 * [[Fix Graphics Card Only Works in Safe Mode - Youtube|https://m.youtube.com/watch?v=MW6W1H4RXtI]]
+* [[How to Fix VIDEO TDR FAILURE (nvlddmkm.sys Failed) on Windows 10|https://www.addictivetips.com/windows-tips/video-tdr-failure/]]
 
 [[https://user-images.githubusercontent.com/36441664/129168196-e5c9fe36-1269-418b-94dc-6e401d86f0a2.png]]
 [[https://user-images.githubusercontent.com/36441664/129166684-85a129fa-c965-4324-b549-51f757e3e836.png]]

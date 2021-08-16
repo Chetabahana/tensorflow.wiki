@@ -265,6 +265,12 @@ Transfer via cloning jika targetnya hanya isi dari drive ke drive lain tidak ter
 
 Kita sudah menjalankan docker secara otomatis, nah jika hasil cloning nya persis sama namun muncul docker is not running maka itu belum berhasil dipindah.
 
+```
+Service is not running
+
+Docker Dekstop service is not running, would you like to start it?
+Windows will ask you for elevated access.
+```
 ====Branching====
 
 ====Manuscript====

@@ -261,6 +261,9 @@ wsl --unregister docker-desktop
 ====Updating====
 ===Delivery===
 
+* [[AlwaysUp - Run any application as a Windows Service|https://www.coretechnologies.com/products/AlwaysUp/]]
+* [[How to start Docker daemon (windows service) at startup without the need to log-in?|https://stackoverflow.com/questions/51252181/how-to-start-docker-daemon-windows-service-at-startup-without-the-need-to-log]]
+
 Transfer via cloning jika targetnya hanya isi dari drive ke drive lain tidak terlalu rumit. Namun lain jika bukan hanya isi tapi validitasnya terhadap sistem.
 
 Kita sudah menjalankan docker secara otomatis, nah jika hasil cloning nya persis sama namun muncul docker is not running maka itu belum berhasil dipindah.

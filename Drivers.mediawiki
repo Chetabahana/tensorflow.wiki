@@ -41,6 +41,7 @@ ENT
 ===Form===
 
 * [[[Solved] Memory Management error [Windows 10 / Nvidia]|https://windowsreport.com/memory_management-windows-10/]]
+* [[nvidia Geforce 9500 GT driver windows 10: 341.95 (Windows 7/8)|https://infoogratiss.wordpress.com/2019/03/13/nvidia-geforce-9500-gt-driver-windows-10/]]
 
 ====Shape====
 ====Profile====

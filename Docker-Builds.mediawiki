@@ -268,7 +268,7 @@ Kita sudah menjalankan docker secara otomatis, nah jika hasil cloning nya persis
 ```
 Service is not running
 
-Docker Dekstop service is not running, would you like to start it?
+Docker Dekstop Service is not running, would you like to start it?
 Windows will ask you for elevated access.
 ```
 ====Branching====

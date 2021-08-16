@@ -31,8 +31,8 @@ ENT
 
 ====Frame====
 
-* [[Cara Mengatasi VIDEO TDR FAILURE Nvlddmkm.sys Di Windows 10|https://www.monitorteknologi.com/video-tdr-failure/]]
 * [[5 Easy Ways to Fix the nvlddmkm.sys Error in Windows 10|https://www.makeuseof.com/easy-ways-fix-nvlddmkm-sys-error-in-windows-10/amp/]]
+* [[Cara Mengatasi VIDEO TDR FAILURE Nvlddmkm.sys Di Windows 10|https://www.monitorteknologi.com/video-tdr-failure/]]
 
 [[Home#Form|<img src=https://user-images.githubusercontent.com/36441664/121496027-47e80500-ca04-11eb-9a4c-590aa2af9414.png>]]
 

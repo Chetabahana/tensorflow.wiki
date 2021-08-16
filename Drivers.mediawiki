@@ -48,6 +48,8 @@ ENT
 
 * [[Random black screen flickers|https://www.nvidia.com/en-us/geforce/forums/game-ready-drivers/13/271141/random-black-screen-flickers/]]
 
+[[https://user-images.githubusercontent.com/36441664/129609149-d1188d99-c147-4531-b4f6-e435f5be33e0.png]]
+
 ====Profile====
 ===Node===
 ====Theory====

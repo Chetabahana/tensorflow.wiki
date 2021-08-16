@@ -261,6 +261,10 @@ wsl --unregister docker-desktop
 ====Updating====
 ===Delivery===
 
+Transfer via cloning jika targetnya hanya isi dari drive ke drive lain tidak terlalu rumit. Namun lain jika bukan hanya isi tapi validitasnya terhadap sistem.
+
+Kita sudah menjalankan docker secara otomatis, nah jika hasil cloning nya persis sama namun muncul docker is not running maka itu belum berhasil dipindah.
+
 ====Branching====
 
 ====Manuscript====

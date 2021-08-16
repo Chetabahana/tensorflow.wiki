@@ -261,13 +261,7 @@ wsl --unregister docker-desktop
 ====Updating====
 ===Delivery===
 
-[[https://user-images.githubusercontent.com/36441664/125876123-5f13051e-d4f0-4af6-b5c5-b49d5551fa28.jpg]]
-
 ====Branching====
-
-[[Modul Interface|<img src=https://chetabahana.github.io/images/docker/orchestra.png>]]
-
-[[<img src=https://user-images.githubusercontent.com/36441664/128207514-6acdfb1f-d659-4bfb-b961-5660c7a5d45d.jpg>|https://docs.docker.com/storage/storagedriver/]]
 
 ====Manuscript====
 
@@ -278,7 +272,13 @@ $ docker build -t mywebbrowser .
 $ docker run -e DISPLAY -v $HOME/.Xauthority:/home/richa/.Xauthority --net=host mywebbrowser
 ```
 
+[[Modul Interface|<img src=https://chetabahana.github.io/images/docker/orchestra.png>]]
+
+[[<img src=https://user-images.githubusercontent.com/36441664/128207514-6acdfb1f-d659-4bfb-b961-5660c7a5d45d.jpg>|https://docs.docker.com/storage/storagedriver/]]
+
 [[Modul-Interface|<img src=https://user-images.githubusercontent.com/36441664/67585032-fb8d7a00-f778-11e9-8578-881b6ac7afac.png>]]
+
+[[https://user-images.githubusercontent.com/36441664/125876123-5f13051e-d4f0-4af6-b5c5-b49d5551fa28.jpg]]
 
 ==''Referensi''==
 

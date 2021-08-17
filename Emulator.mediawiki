@@ -19,6 +19,8 @@ Tujuan akhirnya adalah kita ingin jalankan sistem pemulihan pada saat ''[[Chips]
 
 [[https://user-images.githubusercontent.com/36441664/123896165-39e62e00-d98b-11eb-8c42-7f1c83faf94a.png]]
 
+Yang saya jadikan kasus adalah pemulihan terhadap GPU, dimana dia BSOD krmudian menjadi ''Black Screen'' ketika Windows update ''[[Driver|driver defaultnya]]''. Akhirnya terpaksa saya disable.
+ 
 Disini tensorflow kita gunakan sebagai sensornya. Logika sederhana adalah bahwa kita tidak bisa akses ke sistem dari provider kecuali default. Itu yang kita analogikan sebagai BIOS di komputer.
 
 Kegagalan sudah jadi hal biasa disini. Tidak terhitung berapa kali terpaksa instal maupun restore Windows nya. Bagi saya yang paling terkuras disini bukan otak atau tenaga melainkan kesabaran..

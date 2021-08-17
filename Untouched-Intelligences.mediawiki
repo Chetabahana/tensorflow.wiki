@@ -43,7 +43,7 @@ Itu sebabnya kita manusia ini punya toleransi terhadap kesalahan.
 
 ====Basis====
 
-Dilain pihak kesalahan adalah sebuah jalan untuk mendapatkan suatu kebenaran asalkan kita mau perbaiki atau lengkapi. Filosofi ini yang kita pakai dalam menyusun ''[[Tensor Kit]]''.
+Dilain pihak kesalahan adalah sebuah jalan untuk mendapatkan suatu kebenaran asalkan kita mau perbaiki atau lengkapi. Filosofi ini yang kita pakai dalam menyusun sistem ubtuj mendapatkan algoritma.
 
 Pada uraian ''[[Tensor-Kit#Korelasi|Tensor Kit]]'' sudah dijelaskan bahwa kita menyetel dua (2) floppy dan tiga (3) hardisk. Ini adalah langkah awal untuk mensimulasi angka duabelas (12) ke pola '''3' to 5' direction''':
 

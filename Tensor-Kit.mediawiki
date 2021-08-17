@@ -316,7 +316,7 @@ Untuk itu kita harus setup dengan akun lokal dan akun Microsoft. Selain integras
 
 [[Home#Node|<img src=https://user-images.githubusercontent.com/36441664/121501573-8e8c2e00-ca09-11eb-9f0a-ecbd2b80eb54.png>]]
 
-Untuk tiga (3) tahapan ''Drive C:\'' ini  saya labelkan hardisk '''CORE''' dengan kapasitas 80, 120 dan 240GB.
+Untuk tiga (3) tahapan ''Drive C:\'' ini  saya labelkan hardisk '''CORE''' dengan kapasitas 80, 120 dan 240GB. Port SATA sisa satu (1) lagi. Ini dipersiapkan untuk ''[[Pool Storage|https://support.microsoft.com/en-us/windows/storage-spaces-in-windows-10-b6c8b540-b8d8-fb8a-e7ab-4a75ba11f9f2]]''.
 
 [[https://user-images.githubusercontent.com/36441664/129773615-53dfd6c8-c407-49b9-9e80-3409c3f34df2.jpg]]
 

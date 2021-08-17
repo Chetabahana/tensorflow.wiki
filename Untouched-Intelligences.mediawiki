@@ -42,7 +42,7 @@ Itu sebabnya kita manusia ini punya toleransi terhadap kesalahan.
 
 ====Basis====
 
-Dilain pihak kesalahan adalah sebuah jalan untuk mendapatkan suatu kebenaran asalkan kita mau perbaiki atau lengkapi. Filosofi ini yang kita pakai dalam menyusun sistem ubtuj mendapatkan algoritma.
+Dilain pihak kesalahan adalah sebuah jalan untuk mendapatkan suatu kebenaran asalkan kita mau perbaiki atau lengkapi. Filosofi ini yang kita pakai dalam mendapatkan algoritma.
 
 [[https://user-images.githubusercontent.com/36441664/125712858-fd635048-1970-48f7-a063-758c9c99a3a7.png]]
 

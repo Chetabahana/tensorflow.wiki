@@ -54,7 +54,7 @@ Jadi jika baik simulasi, tpu, gpu, program dan juga ''[[Tensor-Kit#Package|epoch
 
 Dengan kata lain pola duabelas (12) akan kembali '''menjadi unit''' ke angka satu (1) dan (2).
 
-Disini caranya kita bisa toleransi karena itu pikiran manusia jadi bisa salah bisa benar. Namun hasilnya tidak ada toleransi katena ikut Sistem DNA.
+Disini caranya kita bisa toleransi karena itu pikiran saya dari referensi². Jadi bisa salah bisa benar. Namun hasilnya tidak ada toleransi katena ikut Sistem DNA.
 
 ====Frame====
 

@@ -180,7 +180,7 @@ Sejauh analisa yang bisa saya asumsikan, pengecualiannya adalah jika dia juga bi
 
 [[<img src=https://user-images.githubusercontent.com/36441664/88532912-903a4680-d02f-11ea-90f8-f26f972daf9e.jpg width=400>|https://github.com/chetabahana/chetabahana.github.io/wiki/Package#formasi]]
 
-Yang sudah solve ini memakai metoda ''Ricci Flow'' sekarang dia sudah ''[[dikembangkan|http://engine.scichina.com/publisher/scp/journal/SCIS/62/9/10.1007/s11432-018-9702-7]]'' bukan hanya bentuk² geometris melainkan sampai konversi bentuk² wajah dalam tiga (3) dimensi secara persis ke data komputer. Suatu loncatan di bidang AI. Tak heran sekarang semua ilmu mengarah ke AI.
+Yang sudah solve ini memakai metoda ''Ricci Flow'' sekarang dia sudah ''[[dikembangkan|http://engine.scichina.com/publisher/scp/journal/SCIS/62/9/10.1007/s11432-018-9702-7]]'' bukan hanya bentuk² geometris melainkan sampai konversi bentuk² wajah dalam tiga (3) dimensi secara persis ke data komputer. Suatu loncatan di bidang ''[[Artificial-Intelligence|AI]]''. Tak heran sekarang semua ilmu mengarah kesitu.
 
 [[https://user-images.githubusercontent.com/36441664/82712407-12b22d00-9cb2-11ea-9cc2-3cf392b2d35c.png]]
 

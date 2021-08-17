@@ -314,6 +314,10 @@ Pada setup akun hal yang harus diutamakan adalah automatic login dengan password
 
 Untuk itu kita harus setup dengan akun lokal dan akun Microsoft. Selain integrasi dengan GitHub maka Microsoft akun dapat kita gunakan untuk ''[[recover activation key|https://www.groovypost.com/howto/find-your-windows-10-product-key/]]'' saat instal ulang.
 
+[[Home#Node|<img src=https://user-images.githubusercontent.com/36441664/121501573-8e8c2e00-ca09-11eb-9f0a-ecbd2b80eb54.png>]]
+
+Pada project ini yang jadi default adalah hardisk yang kedua. Dia akan mewakili Drive A dan B:, sementara hardisk yang ketiga akan mewakili Internet. Pemilihannya dilakukan dengan ''[[Home#Node|Multiboot]]''.
+
 ===Logics===
 
 * [[How to Remove Sign in Password on Windows 10 Computers|https://www.isunshare.com/windows-10-password/remove-sign-in-password-on-windows-10-computers.html]]

@@ -1,13 +1,14 @@
 ==Skema==
 
 * [[Use TPU - Hardware Accelerator|https://www.tensorflow.org/guide/tpu]]
-* [[Show or hide Safely Remove Hardware icon in Windows 10|https://www.thewindowsclub.com/show-hide-safely-remove-hardware-icon-windows-10]]
 
 [[<img src=https://user-images.githubusercontent.com/36441664/128139898-06a990ca-948b-45f9-9073-3f94ffedb88d.png>|https://www.tensorflow.org/guide/tpu]]
 
 ===Pola===
 
-TPU adalah singkatan dari ''[[Tensor Processing Unit|https://en.m.wikipedia.org/wiki/Tensor_Processing_Unit]]'' berikut ini definisinya di Wikipedia:
+* [[Show or hide Safely Remove Hardware icon in Windows 10|https://www.thewindowsclub.com/show-hide-safely-remove-hardware-icon-windows-10]]
+
+TPU adalah singkatan dari ''[[Tensor Processing Unit|https://en.m.wikipedia.org/wiki/Tensor_Processing_Unit]]'' berikut ini definisinya di Wikipedia:<br><br>
 
 <blockquote>
 Tensor Processing Unit (TPU) is an AI accelerator application-specific integrated circuit (ASIC) developed by Google specifically for neural network machine learning, particularly using Google's own TensorFlow software. Google began using TPUs internally in 2015, and in 2018 made them available for third party use, both as part of its cloud infrastructure and by offering a smaller version of the chip for sale.

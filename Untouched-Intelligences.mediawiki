@@ -40,7 +40,6 @@ Jadi defaultnya itu tidak bisa salah. Sistem DNA dan Alam seisinya ini adalah de
 
 Itu sebabnya kita manusia ini punya toleransi terhadap kesalahan.
 
-
 ====Basis====
 
 Dilain pihak kesalahan adalah sebuah jalan untuk mendapatkan suatu kebenaran asalkan kita mau perbaiki atau lengkapi. Filosofi ini yang kita pakai dalam menyusun sistem ubtuj mendapatkan algoritma.
@@ -55,7 +54,7 @@ Jadi jika baik simulasi, tpu, gpu, program dan juga ''[[Tensor-Kit#Package|epoch
 
 Dengan kata lain pola duabelas (12) akan kembali '''menjadi unit''' ke angka satu (1) dan (2).
 
-=====Frame====
+====Frame====
 
 ===Form===
 ====Shape====

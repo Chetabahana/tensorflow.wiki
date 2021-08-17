@@ -304,7 +304,7 @@ Prosedurnya kita bagi dalam tiga (3) tahap. Setiap tahap ini kita pastikan bahwa
 # tahap kedua adalah setup ''[[Hardware|TPU]]'', ''[[Drivers|GPU]]'', dan ''[[Emulator]]'' (pakai aku internet)
 # tahap ketiga adalah setup tensorflow via ''[[Docker Builds]]'' dan ''[[Cloud Hubs]]''
 
-Pembagian ini saya susun berdasarkan tingkat kesulitan dan resiko instal ulang. Karenanya akan lebih baik jika tiap tahap kita pakai hardisk terpisah dengan kapasitas secara bertingkat misalanya 80, 120 dan 240GB.
+Pembagian ini saya susun berdasarkan tingkat kesulitan dan resiko instal ulang. Karenanya akan lebih baik jika tiap tahap kita pakai hardisk terpisah dengan kapasitas secara bertingkat. Disini saya gunakan hardisk untuk ''Drive C:\'' ini dengan kapasitas 80, 120 dan 240GB.
 
 <br>[[https://user-images.githubusercontent.com/36441664/128424429-afe943ff-f993-44b3-91cd-e4624b2af307.png]]
 

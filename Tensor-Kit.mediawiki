@@ -320,7 +320,7 @@ Untuk tiga (3) tahapan ''Drive C:\'' ini  saya labelkan hardisk '''CORE''' denga
 
 [[https://user-images.githubusercontent.com/36441664/129773615-53dfd6c8-c407-49b9-9e80-3409c3f34df2.jpg]]
 
-Pada project ini yang jadi default adalah hardisk yang ke '''1 dan 2'''. Mereka mewakili Drive A dan B:, sementara hardisk yang ketiga akan mewakili Internet. Pemilihannya dilakukan dengan ''[[Home#Node|Multiboot]]''.
+Pada project ini yang jadi default adalah hardisk yang ke '''1 dan 2'''. Mereka berproses dari Drive A dan B:, sementara hardisk yang lain akan mewakili Internet. Pemilihannya dilakukan dengan ''[[Home#Node|Multiboot]]''.
 
 ===Logics===
 

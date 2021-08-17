@@ -43,6 +43,8 @@ Itu sebabnya kita manusia ini punya toleransi terhadap kesalahan.
 
 ====Basis====
 
+Dilain pihak kesalahan adalah sebuah jalan untuk mendapatkan suatu kebenaran asalkan kita mau perbaiki atau lengkapi. Filosofi ini yang kita pakai dalam menyusun ''[[Tensor Kit]]''.
+
 Pada uraian ''[[Tensor-Kit#Korelasi|Tensor Kit]]'' sudah dijelaskan bahwa kita menyetel dua (2) floppy dan tiga (3) hardisk. Ini adalah langkah awal untuk mensimulasi angka duabelas (12) ke pola '''3' to 5' direction''':
 
 [[Modul-Interface#Basis|<img src=https://user-images.githubusercontent.com/36441664/128616124-8a301c20-dbff-446b-9404-d63c4c6f6e8b.png>]]
@@ -52,8 +54,6 @@ Jadi jika baik simulasi, tpu, gpu, program dan juga ''[[Tensor-Kit#Package|epoch
 Dengan kata lain pola duabelas (12) akan kembali '''menjadi unit''' ke angka satu (1) dan (2).
 
 =====Frame====
-
-Dilain pihak kesalahan adalah sebuah jalan untuk mendapatkan suatu kebenaran asalkan kita mau perbaiki atau lengkapi. Filosofi ini yang kita pakai dalam menyusun ''[[Tensor Kit]]''.
 
 ===Form===
 ====Shape====

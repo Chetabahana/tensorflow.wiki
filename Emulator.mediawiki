@@ -19,13 +19,17 @@ Tujuan akhirnya adalah kita ingin jalankan sistem pemulihan pada saat ''[[Chips]
 
 [[https://user-images.githubusercontent.com/36441664/123896165-39e62e00-d98b-11eb-8c42-7f1c83faf94a.png]]
 
-Yang saya jadikan kasus adalah pemulihan terhadap GPU, dimana dia BSOD krmudian menjadi ''Black Screen'' ketika Windows update ''[[Drivers|driver default]]'' nya. Akhirnya terpaksa saya disable.
+===Pola===
+
+Yang saya jadikan kasus adalah pemulihan terhadap GPU, dimana dia BSOD krmudian menjadi ''Black Screen'' ketika Windows update ''[[Drivers#Form|driver display]]''. Akhirnya terpaksa saya disable.
+
+[[Drivers#Form|<img src=https://user-images.githubusercontent.com/36441664/129469840-537b4bf0-25a3-4c9d-9713-e39f002c3e84.jpg>]]
 
 Disini tensorflow kita gunakan sebagai sensornya. Logika sederhana adalah bahwa kita tidak bisa akses ke sistem dari provider kecuali default. Itu yang kita analogikan sebagai BIOS di komputer.
 
 Kegagalan sudah jadi hal biasa disini. Tidak terhitung berapa kali terpaksa instal maupun restore Windows nya. Bagi saya yang paling terkuras disini bukan otak atau tenaga melainkan kesabaran..
 
-===Pola===
+====Basis====
 
 * [[Ventoy LiveCD Instructions|https://www.ventoy.net/en/doc_livecd.html]]
 * [[DVD Drive keeps opening by itself|https://www.dell.com/community/Storage-Drives-Media/DVD-Drive-keeps-opening-by-itself/td-p/3862695]]
@@ -34,14 +38,14 @@ Kegagalan sudah jadi hal biasa disini. Tidak terhitung berapa kali terpaksa inst
 [[https://user-images.githubusercontent.com/36441664/123896619-1a033a00-d98c-11eb-8069-9194854b5a00.png]]
 [[https://user-images.githubusercontent.com/36441664/123896602-12dc2c00-d98c-11eb-8476-0bc79168d7aa.png]]
 
-====Basis====
+====Frame====
 
 [[https://user-images.githubusercontent.com/36441664/123896176-3f437880-d98b-11eb-8956-cd918811c303.png]]
 [[https://user-images.githubusercontent.com/36441664/123896173-3e124b80-d98b-11eb-9506-54dbc55ccc74.png]]
 [[https://user-images.githubusercontent.com/36441664/123896169-3ce11e80-d98b-11eb-811d-bb0cab4d531d.png]]
 [[<img src=https://user-images.githubusercontent.com/36441664/125159484-d84f6c00-e1a1-11eb-8c22-b96082e00479.png>|https://www.mediafire.com/file/cye31pmzl2xy12y/Windows_11.iso/file]]
 
-====Frame====
+===Form===
 
 * [[Membuat boot disk/startup disk pada Windows XP|https://bnparte.wordpress.com/2007/06/07/membuat-boot-diskstartup-disk-pada-windows-xp/amp/]]
 * [[How to enter the BIOS Setup Utility in Window 8, 10|https://support.lenovo.com/ec/id/videos/vid100750]]
@@ -50,11 +54,11 @@ Kegagalan sudah jadi hal biasa disini. Tidak terhitung berapa kali terpaksa inst
 [[https://user-images.githubusercontent.com/36441664/123899248-01495300-d991-11eb-8374-fe5f71bccf8f.png]]
 [[https://user-images.githubusercontent.com/36441664/123898549-b5e27500-d98f-11eb-9b29-de582ecc202e.png]]
 
-===Form===
+====Shape====
 
 [[https://user-images.githubusercontent.com/36441664/124619169-9d4bf080-dea2-11eb-9198-e0fa0bcd8a0b.png]]
 
-====Shape====
+====Profile====
 
 [[https://user-images.githubusercontent.com/36441664/124802591-56352c80-df82-11eb-9bbd-658fa9ea2d1b.png]]
 [[https://user-images.githubusercontent.com/36441664/125173783-3e141600-e1eb-11eb-8339-001972d6727a.png]]
@@ -62,7 +66,7 @@ Kegagalan sudah jadi hal biasa disini. Tidak terhitung berapa kali terpaksa inst
 [[https://user-images.githubusercontent.com/36441664/124794595-61d02580-df79-11eb-8ed2-97acfa6f8759.png]]
 [[https://user-images.githubusercontent.com/36441664/124795262-0bafb200-df7a-11eb-8eb4-6a95dd35f5b1.png]]
 
-====Profile====
+===Node===
 
 * [[ServiWin v1.71|https://www.nirsoft.net/utils/serviwin.html]]
 * [[USB Device Tree Viewer V3.7.2|https://www.uwe-sieber.de/usbtreeview_e.html]]
@@ -86,7 +90,7 @@ _
 
 [[https://user-images.githubusercontent.com/36441664/124703087-d70d0d80-df1b-11eb-9401-e246ceb3d383.png]]
 
-===Node===
+====Theory====
 
 * [[Will Win 10 support a 3.5 floppy drive?|https://www.tenforums.com/drivers-hardware/74430-will-win-10-support-3-5-floppy-drive-5.html]]
 * [[Floppy Disk is Not Accessible, Not Formatted, or Not Recognized by Windows|https://support.microsoft.com/en-us/topic/floppy-disk-is-not-accessible-not-formatted-or-not-recognized-by-windows-17c4e169-ed8d-2d5a-aaf0-fd257b80ac3a]]
@@ -96,7 +100,7 @@ _
 
 [[https://user-images.githubusercontent.com/36441664/125006107-8dd9cc80-e087-11eb-81c7-7c59707f3ab0.png]]
 
-====Theory====
+====Outline====
 
 * [[The new USB multiboot solution (Legacy+UEFI)|https://www.easy2boot.com/add-payload-files/windows-install-isos/install-xp-using-dpms/]]
 * [[Windows 10 boot up displays Remove disks or other media Press any key to restart|https://answers.microsoft.com/en-us/windows/forum/windows_10-update-winpc/windows-10-boot-up-displays-remove-disks-or-other/3d1da2ae-738c-46d4-94e1-a5ece57fb53c]]
@@ -132,7 +136,7 @@ byte and is at offset hexadecimal 21 (15h).
 [[https://user-images.githubusercontent.com/36441664/125009986-da290a80-e08f-11eb-9143-5738cd5012af.png]]
 [[https://user-images.githubusercontent.com/36441664/125016042-de0e5a00-e09a-11eb-92ef-64ca7e098d50.png]]
 
-====Outline====
+==Konsep==
 
 * [[Floppy drive not working in Win 10|https://www.techsupportforum.com/threads/floppy-drive-not-working-in-win-10.1080713/#post-6828657]]
 * [[How to troubleshoot floppy disk drive issues|https://www.computerhope.com/issues/ch000277.htm]]
@@ -151,14 +155,14 @@ Setelah coba beberapa alternatif solusi lain ahirnya tiada pilihan selain instal
 
 Berikut saya akan uraikan bagaimana cara instalnya di Windows 10.
 
-==Konsep==
+===Logics===
 
 * [[Windows XP Professional SP3 32-bit|https://archive.org/details/WinXPProSP3x86]]
 * [[Windows XP Professional SP1 64-bit|https://filehare.com/download-297/]]
 
 [[<img src=https://user-images.githubusercontent.com/36441664/125076961-c232a480-e0ea-11eb-80c1-e6e572aad3d7.png>|https://archive.org/details/WinXPProSP3x86]]
 
-===Logics===
+====Umum====
 
 * [[Error loading operating system: Fix for Windows XP, Vista, 7|https://neosmart.net/wiki/error-loading-operating-system/]]
 * [[Cara Mengatasi Error Access is denied Perintah bootrec /FixBoot|https://www.aplikasipc.com/cara-mengatasi-memperbaiki-error-access-is-denied-bootrec-fixboot/]]
@@ -169,7 +173,7 @@ Kedua link ini berfungsi dengan baik saat mendownload. Kita pilih untuk simpan d
 
 [[https://user-images.githubusercontent.com/36441664/125079753-2dca4100-e0ee-11eb-9f48-df8bc8e0d8c0.png]]
 
-====Umum====
+====Khusus====
 
 * [[MultiBoot USB bootloader issues|https://msfn.org/board/topic/173908-multiboot-usb-bootloader-issues/]]
 * [[Windows Backup fails to create Shadow Copy|https://superuser.com/questions/262876/windows-backup-fails-to-create-shadow-copy]]
@@ -185,7 +189,7 @@ Sebelum kitakukan instalasi dari Windows Xp ini kita perlu lakukan pengamanan de
 
 Setelah kita susun booting dari hardisk yang akan diinstal maka kita siap instal WindowsXp. Pastikan untuk '''melepas hardisk utama''' yang kita sudah instal dengan Windows 10.
 
-====Khusus====
+===System===
 
 * [[Creating a FAT partition with a bootsector as an MBR|https://stackoverflow.com/questions/48464600/creating-a-fat-partition-with-a-bootsector-as-an-mbr]]
 * [[[SOLVED] Cannot mount selected partition|https://www.techsupportforum.com/threads/solved-cannot-mount-selected-partition.201817/]]
@@ -194,13 +198,13 @@ Setelah kita susun booting dari hardisk yang akan diinstal maka kita siap instal
 [[https://user-images.githubusercontent.com/36441664/125156907-2fe5db80-e192-11eb-9ce2-19ef1ab2f2f2.jpg]]
 [[https://user-images.githubusercontent.com/36441664/125156919-36745300-e192-11eb-9eb1-d852a8bebd1f.jpg]]
 
-===System===
+====Filosofi====
 
 [[https://user-images.githubusercontent.com/36441664/125156901-2b212780-e192-11eb-9897-3c4f702d6cc9.jpg]]
 [[https://user-images.githubusercontent.com/36441664/125156908-307e7200-e192-11eb-86eb-e7efb907bf85.jpg]]
 [[https://user-images.githubusercontent.com/36441664/125156909-31af9f00-e192-11eb-8836-b594bbf68ded.jpg]]
 
-====Filosofi====
+====Analogi====
 
 [[https://user-images.githubusercontent.com/36441664/125156913-32e0cc00-e192-11eb-8a8d-0420474d370c.jpg]]
 [[https://user-images.githubusercontent.com/36441664/125156921-370ce980-e192-11eb-864d-143824fc1d6d.jpg]]
@@ -210,7 +214,7 @@ Setelah kita susun booting dari hardisk yang akan diinstal maka kita siap instal
 [[https://user-images.githubusercontent.com/36441664/125438536-1e88362a-7229-4ac4-8b77-abadf2d6590c.jpg]]
 [[https://user-images.githubusercontent.com/36441664/125397522-42515680-e3d8-11eb-8afa-49abb2398da0.jpg]]
 
-====Analogi====
+===Pattern===
 
 [[https://user-images.githubusercontent.com/36441664/125397553-49786480-e3d8-11eb-87a4-c5770a5ce4e6.jpg]]
 [[https://user-images.githubusercontent.com/36441664/125397526-441b1a00-e3d8-11eb-9d3b-68d4c0dbb9a3.jpg]]
@@ -218,12 +222,12 @@ Setelah kita susun booting dari hardisk yang akan diinstal maka kita siap instal
 [[https://user-images.githubusercontent.com/36441664/125156914-33796280-e192-11eb-8d7b-e1a3ed40c43d.jpg]]
 [[https://user-images.githubusercontent.com/36441664/125157274-32e1cb80-e194-11eb-94e2-401acad5f334.png]]
 
-===Pattern===
+====Outlook====
 
 [[https://user-images.githubusercontent.com/36441664/125401215-12588200-e3dd-11eb-8878-4826e05cc26f.png]]
 [[https://user-images.githubusercontent.com/36441664/125397468-306fb380-e3d8-11eb-965f-d3f04dd5fe1e.jpg]]
 
-====Outlook====
+====Scheme====
 
 [[https://user-images.githubusercontent.com/36441664/125397490-36fe2b00-e3d8-11eb-8f65-60bba4ff1cf2.jpg]]
 [[https://user-images.githubusercontent.com/36441664/125397472-31084a00-e3d8-11eb-9725-8730c2f966b7.jpg]]
@@ -231,7 +235,6 @@ Setelah kita susun booting dari hardisk yang akan diinstal maka kita siap instal
 [[https://user-images.githubusercontent.com/36441664/125427867-f2b87cfb-0779-4ede-89e0-17cb6d60aade.png]]
 [[https://user-images.githubusercontent.com/36441664/125447857-a88b45a1-5dba-42a8-9e49-e2a564a37cba.png]]
 
-====Scheme====
 ==Realisasi==
 
 [[Docker-Builds#Skema|<img src=https://chetabahana.github.io/images/docker/orchestra.png>]]

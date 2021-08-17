@@ -304,7 +304,7 @@ Prosedurnya kita bagi dalam tiga (3) tahap. Setiap tahap ini kita pastikan bahwa
 # tahap kedua adalah setup ''[[Hardware|TPU]]'', ''[[Drivers|GPU]]'', dan ''[[Emulator]]'' (pakai aku internet)
 # tahap ketiga adalah setup tensorflow via ''[[Docker Builds]]'' dan ''[[Cloud Hubs]]''
 
-Pembagian ini saya susun berdasarkan tingkat kesulitan dan resiko instal ulang. Karenanya akan lebih baik jika tiap tahap kita pakai hardisk yang berbeda dengan kapasitas secara bertingkat.
+Pembagian ini saya susun berdasarkan tingkat kesulitan dan resiko instal ulang. Karenanya akan lebih baik jika tiap tahap kita pakai hardisk terpisah dengan kapasitas secara bertingkat misalanya 80, 120 dan 240GB.
 
 <br>[[https://user-images.githubusercontent.com/36441664/128424429-afe943ff-f993-44b3-91cd-e4624b2af307.png]]
 
@@ -316,7 +316,7 @@ Untuk itu kita harus setup dengan akun lokal dan akun Microsoft. Selain integras
 
 [[Home#Node|<img src=https://user-images.githubusercontent.com/36441664/121501573-8e8c2e00-ca09-11eb-9f0a-ecbd2b80eb54.png>]]
 
-Pada project ini yang jadi default adalah hardisk yang kedua. Dia akan mewakili Drive A dan B:, sementara hardisk yang ketiga akan mewakili Internet. Pemilihannya dilakukan dengan ''[[Home#Node|Multiboot]]''.
+Pada project ini yang jadi default adalah hardisk yang ke '''1 dan 2'''. Mereka mewakili Drive A dan B:, sementara hardisk yang ketiga akan mewakili Internet. Pemilihannya dilakukan dengan ''[[Home#Node|Multiboot]]''.
 
 ===Logics===
 

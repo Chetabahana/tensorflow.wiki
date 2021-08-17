@@ -21,9 +21,11 @@ Tujuan akhirnya adalah kita ingin jalankan sistem pemulihan pada saat ''[[Chips]
 
 ===Pola===
 
+* [[EVGA Nvidia GTX 670 Black Screen After Driver Install (Windows 10)|https://youtu.be/Zbnvp6VrmaY]]
+
 Yang saya jadikan kasus adalah pemulihan terhadap GPU, dimana dia BSOD kemudian menjadi ''[[Black Screen|https://youtu.be/Zbnvp6VrmaY]]'' ketika Windows update ''[[Drivers#Form|driver display]]''. Akhirnya terpaksa saya disable.
 
-[[Drivers#Form|<img src=https://user-images.githubusercontent.com/36441664/129469840-537b4bf0-25a3-4c9d-9713-e39f002c3e84.jpg>]]
+<br>[[Drivers#Form|<img src=https://user-images.githubusercontent.com/36441664/129469840-537b4bf0-25a3-4c9d-9713-e39f002c3e84.jpg>]]
 
 Disini tensorflow kita gunakan sebagai sensornya. Logika sederhana adalah bahwa kita tidak bisa akses ke sistem dari provider kecuali default. Itu yang kita analogikan sebagai BIOS di komputer.
 

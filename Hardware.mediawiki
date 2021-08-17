@@ -1,6 +1,7 @@
 ==Skema==
 
 * [[Use TPU - Hardware Accelerator|https://www.tensorflow.org/guide/tpu]]
+* [[Show or hide Safely Remove Hardware icon in Windows 10|https://www.thewindowsclub.com/show-hide-safely-remove-hardware-icon-windows-10]]
 
 [[<img src=https://user-images.githubusercontent.com/36441664/128139898-06a990ca-948b-45f9-9073-3f94ffedb88d.png>|https://www.tensorflow.org/guide/tpu]]
 

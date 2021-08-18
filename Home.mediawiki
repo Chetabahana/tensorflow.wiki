@@ -84,7 +84,6 @@ Kaspersky juga bisa kita setel untuk update software, itu akan lebih aman karena
 
 [[https://user-images.githubusercontent.com/36441664/121976249-a4a14200-cdad-11eb-9eea-c261e7478c2c.png]]
 
-
 ====Profile====
 
 * [[Fix the MBR – Windows XP, Vista, 7, 8, 8.1, 10|https://neosmart.net/wiki/fix-mbr/]]
@@ -125,7 +124,7 @@ Jika salah atur maka bisa gagal karena komputernya tidak mau proses. Jangan terj
 
 Jika sudah berhasil maka setiap mau ulang sistem tidak perlu lepas² lagi, langsung saja boot ke USB. Dia juga bisa kita boot tanpa tombol F9, tinggal geser pakai keyboard. Ini bisa kita atur menunya dengan Grub4dos yang aslinya itu dibuat untuk sistem Linux.
 
-[[Emulator|<img src=https://user-images.githubusercontent.com/36441664/127362131-acc34452-1c82-4f66-843c-6f0847f8113c.jpeg>]]
+[[OP-System#profile|<img src=https://user-images.githubusercontent.com/36441664/127362131-acc34452-1c82-4f66-843c-6f0847f8113c.jpeg>]]
 
 Selanjutnya komputer akan restart dan balik ke posisi persis saat image nya dibuat. Jika ada lebih dari satu hardisk maka Windows akan otomatis proteksi salah satunya yang bukan C:\.
 

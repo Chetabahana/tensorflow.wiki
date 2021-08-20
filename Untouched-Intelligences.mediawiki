@@ -58,6 +58,7 @@ Dengan kata lain pola duabelas (12) akan kembali '''menjadi unit''' ke angka sat
 
 Disini caranya kita bisa toleransi karena itu pikiran saya dari referensi². Jadi bisa salah bisa benar. Namun hasil defaultnya tidak ada toleransi. Dia harus benar karena ikut Sistem DNA.
 
+[[<img src=https://user-images.githubusercontent.com/36441664/102439863-a6ce5200-4051-11eb-9ac0-5d375aea9011.jpg>|https://www.google.com/search?q=How+to+Create+a+Chromosome+Map+from+Crossover+Frequencies&tbm=isch]
 ===Form===
 ====Shape====
 ====Profile====

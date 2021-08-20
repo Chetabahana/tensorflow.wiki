@@ -75,6 +75,9 @@ Pada komputer dengan sistem Windows yang di pertama booting adalah Drive C:\, se
 Disini caranya kita bisa toleransi karena itu pikiran saya dari referensi². Jadi bisa salah bisa benar. Namun hasil defaultnya tidak ada toleransi. Dia harus benar karena ikut Sistem DNA.
 
 ===Form===
+
+[[https://user-images.githubusercontent.com/36441664/129665290-97caf1d4-06c0-420b-8568-18469a919635.png]]
+
 ====Shape====
 ====Profile====
 ===Node===

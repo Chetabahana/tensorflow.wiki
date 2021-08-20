@@ -56,13 +56,21 @@ Dengan kata lain pola duabelas (12) akan kembali '''menjadi unit''' ke angka sat
 
 ====Frame====
 
-Disini caranya kita bisa toleransi karena itu pikiran saya dari referensi². Jadi bisa salah bisa benar. Namun hasil defaultnya tidak ada toleransi. Dia harus benar karena ikut Sistem DNA.
+[[<img src=https://user-images.githubusercontent.com/36441664/101999470-f50ce980-3d0f-11eb-9861-8a466e7ce2a5.jpg>|https://www.google.com/search?q=chromosome+mutation&tbm=isch]]
+
+Berikut saya uraikan konsepnya hingga menjadi '''5 vs 12''' tahapan proses.
+
+Cari sana-sini ahirnya ketemu cara yang menurut saya logis untuk diterapkan. Anda bisa dapatkan detilnya dengan kata kunci ''[[How to Create a Chromosome Map from Crossover Frequencies|https://www.google.com/search?q=How+to+Create+a+Chromosome+Map+from+Crossover+Frequencies&tbm=isch]]'':
 
 [[<img src=https://user-images.githubusercontent.com/36441664/102439863-a6ce5200-4051-11eb-9ac0-5d375aea9011.jpg>|https://github.com/chetabahana/chetabahana.github.io/wiki/Flowchart#model]]
+
+Flowchart ini didesain terdiri dari '''duabelas (12)''' alur proses berfungsi untuk menjalankan program berupa ''Class'' di '''lima (5)''' partisi berdasarkan skema ''[[Mutasi DNA|https://www.google.com/search?q=chromosome+mutation&tbm=isch]]'' seperti berikut:
 
 [[Modul-Interface#Frame|<img src=https://user-images.githubusercontent.com/36441664/128732737-81762604-0ae0-4a90-b5a8-30921cf46efb.png>]]
 
 [[Op-System#Profile|<img src=https://user-images.githubusercontent.com/36441664/129665988-9fe96ac1-423e-4225-a1e4-7e966bdd8195.jpg>]]
+
+Disini caranya kita bisa toleransi karena itu pikiran saya dari referensi². Jadi bisa salah bisa benar. Namun hasil defaultnya tidak ada toleransi. Dia harus benar karena ikut Sistem DNA.
 
 ===Form===
 ====Shape====

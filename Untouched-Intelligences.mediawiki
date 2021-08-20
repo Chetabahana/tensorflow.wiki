@@ -67,18 +67,6 @@ Dengan kata lain pola duabelas (12) akan kembali '''menjadi unit''' ke angka sat
 ===Node===
 ====Theory====
 ====Outline====
-==Konsep==
-
-===Logics===
-====Umum====
-====Khusus====
-===System===
-====Filosofi====
-====Analogi====
-===Pattern===
-====Outlook====
-====Scheme====
-
 Berikut saya uraikan konsepnya hingga menjadi '''5 vs 12''' tahapan proses.
 
 [[<img src=https://user-images.githubusercontent.com/36441664/101999470-f50ce980-3d0f-11eb-9861-8a466e7ce2a5.jpg>|https://www.google.com/search?q=chromosome+mutation&tbm=isch]]
@@ -96,6 +84,18 @@ Pada komputer dengan sistem Windows yang di pertama booting adalah Drive C:\, se
 [[Op-System#Profile|<img src=https://user-images.githubusercontent.com/36441664/129665988-9fe96ac1-423e-4225-a1e4-7e966bdd8195.jpg>]]
 
 Disini caranya kita bisa toleransi karena itu pikiran saya dari referensi². Jadi bisa salah bisa benar. Namun hasil defaultnya tidak ada toleransi. Dia harus benar karena ikut Sistem DNA.
+
+==Konsep==
+
+===Logics===
+====Umum====
+====Khusus====
+===System===
+====Filosofi====
+====Analogi====
+===Pattern===
+====Outlook====
+====Scheme====
 
 ==Realisasi==
 

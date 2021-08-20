@@ -62,6 +62,8 @@ Disini caranya kita bisa toleransi karena itu pikiran saya dari referensi². Jad
 
 [[Modul-Interface#Frame|<img src=https://user-images.githubusercontent.com/36441664/128732737-81762604-0ae0-4a90-b5a8-30921cf46efb.png>]]
 
+[[Op-System#Profile|<img src=https://user-images.githubusercontent.com/36441664/129665988-9fe96ac1-423e-4225-a1e4-7e966bdd8195.jpg>]]
+
 ===Form===
 ====Shape====
 ====Profile====

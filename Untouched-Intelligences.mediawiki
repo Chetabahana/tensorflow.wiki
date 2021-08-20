@@ -60,7 +60,7 @@ Disini caranya kita bisa toleransi karena itu pikiran saya dari referensi². Jad
 
 [[<img src=https://user-images.githubusercontent.com/36441664/102439863-a6ce5200-4051-11eb-9ac0-5d375aea9011.jpg>|https://github.com/chetabahana/chetabahana.github.io/wiki/Flowchart#model]]
 
-[[Modul-Interface|<img src=https://user-images.githubusercontent.com/36441664/128732737-81762604-0ae0-4a90-b5a8-30921cf46efb.png>]]
+[[Modul-Interface#Frame|<img src=https://user-images.githubusercontent.com/36441664/128732737-81762604-0ae0-4a90-b5a8-30921cf46efb.png>]]
 
 ===Form===
 ====Shape====

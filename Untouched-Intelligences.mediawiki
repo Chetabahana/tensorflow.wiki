@@ -56,6 +56,10 @@ Dengan kata lain pola duabelas (12) akan kembali '''menjadi unit''' ke angka sat
 
 ====Frame====
 
+[[https://user-images.githubusercontent.com/36441664/101231659-56fd9b80-36df-11eb-87a2-6b4b211a6334.gif]]
+[[https://user-images.githubusercontent.com/36441664/100724931-fe37b580-33f5-11eb-9569-87292bb2c90a.png]]
+[[https://user-images.githubusercontent.com/36441664/129665290-97caf1d4-06c0-420b-8568-18469a919635.png]]
+
 ===Form===
 
 ====Shape====
@@ -64,11 +68,6 @@ Dengan kata lain pola duabelas (12) akan kembali '''menjadi unit''' ke angka sat
 ====Theory====
 ====Outline====
 ==Konsep==
-
-[[https://user-images.githubusercontent.com/36441664/101231659-56fd9b80-36df-11eb-87a2-6b4b211a6334.gif]]
-[[https://user-images.githubusercontent.com/36441664/100724931-fe37b580-33f5-11eb-9569-87292bb2c90a.png]]
-[[https://user-images.githubusercontent.com/36441664/129665290-97caf1d4-06c0-420b-8568-18469a919635.png]]
-
 
 ===Logics===
 ====Umum====

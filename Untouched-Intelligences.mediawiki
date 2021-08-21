@@ -28,9 +28,6 @@ Disini hasil akhir yang benarnya kita tahu. Yang jadi persoalan adalah bagaimana
 
 ===Pola===
 
-
-[[https://user-images.githubusercontent.com/36441664/86317848-aafce380-bc5a-11ea-8d14-dda6ea27daea.png]]
-
 Sistem DNA adalah salah satu sistem yang tidak mentolerir kesalahan. Anda bayangkan saja jika ada toleransi terhadap kesalahan. Apa jadinya sel² dalam tubuh kita ini. Minimal kanker.
 
 [[https://user-images.githubusercontent.com/36441664/81181797-2a619400-8fd7-11ea-8462-9e1aab20c709.jpg]]
@@ -75,6 +72,8 @@ Dengan kata lain pola duabelas (12) akan kembali '''menjadi unit''' ke angka sat
 ====Theory====
 ====Outline====
 ==Konsep==
+
+[[https://user-images.githubusercontent.com/36441664/86317848-aafce380-bc5a-11ea-8d14-dda6ea27daea.png]]
 
 [[https://user-images.githubusercontent.com/36441664/97512721-d3081380-19bc-11eb-9778-96bba45c7e74.png]]
 

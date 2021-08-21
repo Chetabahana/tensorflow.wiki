@@ -28,6 +28,8 @@ Disini hasil akhir yang benarnya kita tahu. Yang jadi persoalan adalah bagaimana
 
 ===Pola===
 
+[[https://user-images.githubusercontent.com/36441664/91654837-66fd5200-ead6-11ea-885f-26660998c1ac.png]]
+
 Sistem DNA adalah salah satu sistem yang tidak mentolerir kesalahan. Anda bayangkan saja jika ada toleransi terhadap kesalahan. Apa jadinya sel² dalam tubuh kita ini. Minimal kanker.
 
 [[https://user-images.githubusercontent.com/36441664/81181797-2a619400-8fd7-11ea-8462-9e1aab20c709.jpg]]
@@ -61,8 +63,6 @@ Dengan kata lain pola duabelas (12) akan kembali '''menjadi unit''' ke angka sat
 ===Form===
 
 [[https://user-images.githubusercontent.com/36441664/86317848-aafce380-bc5a-11ea-8d14-dda6ea27daea.png]]
-
-[[https://user-images.githubusercontent.com/36441664/91654837-66fd5200-ead6-11ea-885f-26660998c1ac.png]]
 
 ====Shape====
 ====Profile====

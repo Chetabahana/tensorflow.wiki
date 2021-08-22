@@ -44,7 +44,11 @@ Itu sebabnya kita manusia ini punya toleransi terhadap kesalahan.
 
 * [[Jangan belajar dari cerita sukses - Youtube|https://youtu.be/3MeMfg9_wgw]]
 
-Dilain pihak kesalahan ini adalah sebuah jalan untuk mendapatkan suatu kebenaran asalkan kita mau perbaiki atau lengkapi. Filosofi ini yang kita pakai dalam mendapatkan algoritma.
+Dilain pihak kesalahan ini adalah sebuah jalan untuk mendapatkan suatu kebenaran asalkan kita mau perbaiki atau lengkapi. 
+
+<br>[[<img width=400 src=https://user-images.githubusercontent.com/36441664/130342612-3ea87362-04b0-4676-95f3-9a5a3b5320e1.png>|https://youtu.be/3MeMfg9_wgw]]
+
+Filosofi ini yang kita pakai dalam mendapatkan algoritma.
 
 [[https://user-images.githubusercontent.com/36441664/125712858-fd635048-1970-48f7-a063-758c9c99a3a7.png]]
 

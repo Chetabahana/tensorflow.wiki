@@ -32,6 +32,8 @@ Sistem DNA adalah salah satu sistem yang tidak mentolerir kesalahan. Anda bayang
 
 [[https://user-images.githubusercontent.com/36441664/81181797-2a619400-8fd7-11ea-8462-9e1aab20c709.jpg]]
 
+[[https://user-images.githubusercontent.com/36441664/101093483-6ac8d500-35ed-11eb-92d1-e264d22b341f.jpg]]
+
 Dia itu persis seperti angka². Jika kita salah hitung maka sudah pasti bukan angkanya yang salah melainkan rumus atau kalkulator yang digunakan. Jadi algoritmanya adalah sistem gugur.
 
 [[https://user-images.githubusercontent.com/36441664/99020210-96c5dd00-2590-11eb-8201-7590eb31ac59.jpg]]

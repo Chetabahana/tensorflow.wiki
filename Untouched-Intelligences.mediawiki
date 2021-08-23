@@ -242,13 +242,13 @@ Yang sudah solve ini memakai metoda ''Ricci Flow'' sekarang dia sudah ''[[dikemb
 
 [[https://user-images.githubusercontent.com/36441664/84181979-e3722d00-aab3-11ea-9868-982020dcd4b3.png]]
 
-Jika ini benar maka satu (1) kasus yang close adalah jalan bagi solusi enam (6) kasus sehingga ujungnya mereka dapat diharapkan untuk ''[[mengarahkan|https://github.com/chetabahana/chetabahana.github.io/wiki/Directions]]'' ke tensor algoritma dari ''stop point'' tadi.
-
-[[<img src=https://user-images.githubusercontent.com/36441664/83422576-efc30e00-a453-11ea-9609-4e22a747dd59.jpeg>|https://github.com/chetabahana/chetabahana.github.io/wiki/Directions#Definisi]]
-
 Dari referensi ini berikut lain² yang saya dapat, tensor algoritma stop point bukan lagi hanya bolak-balik seperti ''5' to 3' direction'' ke ''3' to 5' direction'' melainkan juga berpilin seperti ''[[bentuk trifoil|https://github.com/chetabahana/chetabahana.github.io/wiki/Skema#Desain]]'':
 
 [[<img src=https://user-images.githubusercontent.com/36441664/89131380-98661a80-d536-11ea-8879-1e1311edba95.png>|https://github.com/chetabahana/chetabahana.github.io/wiki/Skema#Desain]]
+
+Jika ini benar maka satu (1) kasus yang close adalah jalan bagi solusi enam (6) kasus sehingga ujungnya mereka dapat diharapkan untuk ''[[mengarahkan|https://github.com/chetabahana/chetabahana.github.io/wiki/Directions]]'' ke tensor algoritma dari ''stop point'' tadi.
+
+[[<img src=https://user-images.githubusercontent.com/36441664/83422576-efc30e00-a453-11ea-9609-4e22a747dd59.jpeg>|https://github.com/chetabahana/chetabahana.github.io/wiki/Directions#Definisi]]
 
 Nah perihal ini jika menjadi tema bahasan pasti detilnya jauh lebih rumit lagi. Karena jika memang bisa dijalankan di sistem komputer kita tidak tahu bakal seperti apa dan kapan bisa berhentinya.
 

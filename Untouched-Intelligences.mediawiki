@@ -238,7 +238,7 @@ Algoritma | Riemann Hypothesis (Bilangan)    | P vs NP Problem (Kerumitan) | 2
  ∑ items  |             3 items              |            3 items          | 6
 ```
 
-Jika ini benar maka satu (1) kasus yang close adalah jalan bagi solusi enam (6) kasus sehingga ujungnya mereka dapat diharapkan untuk menjangkau algoritma dari ''stop point'' tadi.
+Jika ini benar maka satu (1) kasus yang close adalah jalan bagi solusi enam (6) kasus sehingga ujungnya mereka dapat diharapkan untuk ''[[mengarahkan|https://github.com/chetabahana/chetabahana.github.io/wiki/Directions]]'' ke algoritma dari ''stop point'' tadi.
 
 [[https://user-images.githubusercontent.com/36441664/84181979-e3722d00-aab3-11ea-9868-982020dcd4b3.png]]
 

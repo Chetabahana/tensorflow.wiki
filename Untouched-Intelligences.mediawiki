@@ -182,13 +182,13 @@ Dengan setelan yang kita siapkan pada duabelas (12) drive di komputer maka dari 
 
 [[https://user-images.githubusercontent.com/36441664/99020210-96c5dd00-2590-11eb-8201-7590eb31ac59.jpg]]
 
-[[https://user-images.githubusercontent.com/36441664/105645302-53abb280-5ecd-11eb-9f2d-5bb6417ffff4.png]]
-
 Disini angka sepuluh (10) terhadap lima (5) menjadi dua (2) dialokasikan dari angka sembilan (9) berkumpul di dua titik yaitu 9 dan 10 sehingga algoritmanya keduanya persis ''[[Drive A: dan B:|https://github.com/chetabahana/tensorflow/wiki/Untouched-Intelligences#Pola]]''.
 
-[[https://user-images.githubusercontent.com/36441664/103138547-5799b880-4706-11eb-8820-f51cbd57d367.png]]
+[[https://user-images.githubusercontent.com/36441664/105645302-53abb280-5ecd-11eb-9f2d-5bb6417ffff4.png]]
 
 Dengannya maka kedua Drive A: dan B: bisa kembali melakukan proses berulang secara terus menerus ''[[via 10 titik|https://github.com/chetabahana/tensorflow/wiki/Modul-Interface#manuscript]]'' ini layaknya Sistem DNA yang dikenal dengan istilah ''[[Replication Fork|https://github.com/chetabahana/tensorflow/wiki/Untouched-Intelligences#Skema]]''.
+
+[[https://user-images.githubusercontent.com/36441664/103138547-5799b880-4706-11eb-8820-f51cbd57d367.png]]
 
 Sampai disini kita sudah setel komputer guna mendapatkan algoritma replikasi.
 

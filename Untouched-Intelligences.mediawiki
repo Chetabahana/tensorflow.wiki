@@ -111,7 +111,7 @@ t = earth rotation (sinodik) = 24 hours = 24 x 3600 sec = 86164.0906 sec
 L = Ve x Tm = 3682,07 km/hours x cos 26,92848° x 655,71986 = 2152612.336257 km
 ```
 
-Pergitungan waktu 1000 tahun ini tentunya tidak semua orang akan sepaham. Namun yang sepaham adalah bahwa nilai kecepatan inilah yang ditemukan sebagai fungsi kesetaraan antara massa dan energi.
+Angka 1000 ini tentunya tidak semua orang akan sepaham. Yang sepaham adalah bahwa nilai kecepatan inilah yang ditemukan sebagai fungsi kesetaraan antara massa dan energi.
 
 [[<img src=https://user-images.githubusercontent.com/36441664/90888069-be693700-e3df-11ea-8504-4733f56f8ab4.jpeg>|https://id.wikipedia.org/wiki/Ekuivalensi_massa%E2%80%93energi]]
 

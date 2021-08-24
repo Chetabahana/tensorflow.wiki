@@ -83,7 +83,7 @@ Dengan kata lain pola duabelas (12) akan kembali '''menjadi unit''' ke angka sat
 
 [[https://user-images.githubusercontent.com/36441664/85060684-db12a400-b1cf-11ea-8f37-6b9b3bcab2f2.gif]]
 
-<br>Dalam artikel ''[[Dunia Internet|https://github.com/chetabahana/chetabahana.github.io/wiki/Dunia-Internet#Kabel_Optik]]'' disebutkan bahwa [[laju cahaya|https://id.wikipedia.org/wiki/Laju_cahaya]] adalah 300,000 km/detik. Ini adalah pendekatan dimana nilai presisi nya adalah 299,792 km/detik berdasarkan perhitungan jarak yang tempuh cahaya dalam 1 hari sama dengan jarak tempuh Bulan selama tepat 1000 tahun:
+<br>Dalam artikel ''[[Dunia Internet|https://github.com/chetabahana/chetabahana.github.io/wiki/Dunia-Internet#Kabel_Optik]]'' disebutkan bahwa [[laju cahaya|https://id.wikipedia.org/wiki/Laju_cahaya]] adalah 300,000 km/detik. Ini adalah pendekatan dimana nilai presisi nya adalah 299,792 km/detik berdasarkan perhitungan jarak tempuh cahaya dalam 1 hari sama dengan jarak tempuh Bulan selama tepat 1000 tahun:
 
 ```
 1 year = 12 months

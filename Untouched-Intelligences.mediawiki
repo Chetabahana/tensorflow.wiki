@@ -24,9 +24,11 @@ Dari halaman yang sama maka yang akan kita jadikan dataset terkandung dalam kali
 '''DNA is read by DNA polymerase in the 3′ to 5′ direction, meaning the new strand is synthesized in the 5' to 3' direction.'''
 </blockquote>
 
+Disini hasil akhir yang benarnya kita tahu. Yang jadi persoalan adalah bagaimana agar dalam tiap langkahnya itu cara dan input/outputnya benar.
+
 [[https://user-images.githubusercontent.com/36441664/71659208-5515b480-2d79-11ea-859f-a20dea0cf680.jpg]]
 
-Disini hasil akhir yang benarnya kita tahu. Yang jadi persoalan adalah bagaimana agar dalam tiap langkahnya itu cara dan input/outputnya benar. Itu yang akan kita ulas detilnya.
+Itu yang akan kita ulas detilnya.
 
 ===Pola===
 

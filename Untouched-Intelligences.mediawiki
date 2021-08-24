@@ -107,9 +107,12 @@ L = Ve x Tm = 3682,07 km/hours x cos 26,92848° x 655,71986 = 2152612.336257 km
 
 ====Outline====
 
+==Konsep==
+
 [[https://user-images.githubusercontent.com/36441664/123187010-84ffcd00-d4c3-11eb-8aad-6c40553b752b.png]]
 
-==Konsep==
+===Logics===
+====Umum====
 
 [[<img width=200 src=https://user-images.githubusercontent.com/36441664/97512721-d3081380-19bc-11eb-9778-96bba45c7e74.png>]]
 
@@ -117,8 +120,6 @@ L = Ve x Tm = 3682,07 km/hours x cos 26,92848° x 655,71986 = 2152612.336257 km
 
 [[https://user-images.githubusercontent.com/36441664/128803827-0277d0c9-eda8-4ace-8678-ef3c17a6f507.png]]
 
-===Logics===
-====Umum====
 ====Khusus====
 ===System===
 

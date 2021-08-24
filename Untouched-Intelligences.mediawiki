@@ -28,7 +28,7 @@ Disini hasil akhir yang benarnya kita tahu. Yang jadi persoalan adalah bagaimana
 
 [[https://user-images.githubusercontent.com/36441664/71659208-5515b480-2d79-11ea-859f-a20dea0cf680.jpg]]
 
-Cara yang akan kita tempuh adalah via integrasi matriks dengan tensorflow. Bagaimana matriksnya bisa ditentukan? Itu yang akan kita ulas detilnya.
+Dengan modal dataset ini maka cara yang akan kita tempuh adalah via integrasi matriks dengan tensorflow. Bagaimana matriksnya bisa ditentukan? Itu yang akan kita ulas detilnya.
 
 ===Pola===
 

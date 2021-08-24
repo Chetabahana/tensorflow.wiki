@@ -18,7 +18,7 @@ Kalimat ini bisa Anda simak pada halaman Wikipedia berikut ini (klik gambarnya):
 
 [[<img src=https://user-images.githubusercontent.com/8466209/90597914-32f37880-e21c-11ea-81b3-ffdcd47037b8.png>|https://en.wikipedia.org/wiki/DNA_replication#Replication_fork]]
 
-Dari halaman yang sama maka yang akan kita jadikan dataset terkandung dalam kalimat ini:
+Dari halaman yang sama maka yang akan kita jadikan '''dataset''' terkandung dalam kalimat ini:
 
 <blockquote>
 '''DNA is read by DNA polymerase in the 3′ to 5′ direction, meaning the new strand is synthesized in the 5' to 3' direction.'''

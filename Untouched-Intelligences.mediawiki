@@ -67,12 +67,12 @@ Dengan kata lain pola duabelas (12) akan kembali '''menjadi unit''' ke angka sat
 <br>Dalam artikel ''[[Dunia Internet|https://github.com/chetabahana/chetabahana.github.io/wiki/Dunia-Internet#Kabel_Optik]]'' disebutkan bahwa [[laju cahaya|https://id.wikipedia.org/wiki/Laju_cahaya]] adalah 300,000 km/detik. Ini adalah pendekatan dimana nilai presisi nya adalah 299,792 km/detik berdasarkan perhitungan jarak yang tempuh cahaya dalam 1 hari sama dengan jarak tempuh Bulan selama tepat 1000 tahun:
 
 ```
+1 year = 12 months
+1000 years = 12,000 months
+
 c = 12,000 x L / t
   = 299,792.4998 km / sec
   = 12,000 x 2152612.336257 km / 86164.0906 sec
-
-1 year = 12 months
-1000 years = 12,000 months
 
 Note:
 Te = earth revolution = 365,25636 days

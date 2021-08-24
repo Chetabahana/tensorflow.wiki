@@ -113,7 +113,7 @@ L = Ve x Tm = 3682,07 km/hours x cos 26,92848° x 655,71986 = 2152612.336257 km
 
 [[<img src=https://user-images.githubusercontent.com/36441664/90888069-be693700-e3df-11ea-8504-4733f56f8ab4.jpeg>|https://id.wikipedia.org/wiki/Ekuivalensi_massa%E2%80%93energi]]
 
-Disini kecepatan cahaya adalah kuardrat atau pangkat dua (2) dari nilai aslinya. Maka dengan tensorflow kita akan tiba di cara perhitungan atau metoda untuk menentukan '''akar (root)'''.
+Disini cahaya berlipat diri jadi pangkat dua (2) atau '''kuardrat''' dari nilai aslinya. Maka dengan tensorflow kita akan tiba di cara perhitungan atau metoda untuk menentukan '''akar (root)'''.
 
 ==Konsep==
 

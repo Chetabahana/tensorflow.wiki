@@ -62,6 +62,17 @@ Dengan kata lain pola duabelas (12) akan kembali '''menjadi unit''' ke angka sat
 
 ====Frame====
 
+===Form===
+
+[[https://user-images.githubusercontent.com/36441664/101231659-56fd9b80-36df-11eb-87a2-6b4b211a6334.gif]]
+[[https://user-images.githubusercontent.com/36441664/91654837-66fd5200-ead6-11ea-885f-26660998c1ac.png]]
+[[https://user-images.githubusercontent.com/36441664/100724931-fe37b580-33f5-11eb-9569-87292bb2c90a.png]]
+[[https://user-images.githubusercontent.com/36441664/129665290-97caf1d4-06c0-420b-8568-18469a919635.png]]
+
+====Shape====
+====Profile====
+===Node===
+
 [[https://user-images.githubusercontent.com/36441664/85060684-db12a400-b1cf-11ea-8f37-6b9b3bcab2f2.gif]]
 
 <br>Dalam artikel ''[[Dunia Internet|https://github.com/chetabahana/chetabahana.github.io/wiki/Dunia-Internet#Kabel_Optik]]'' disebutkan bahwa [[laju cahaya|https://id.wikipedia.org/wiki/Laju_cahaya]] adalah 300,000 km/detik. Ini adalah pendekatan dimana nilai presisi nya adalah 299,792 km/detik berdasarkan perhitungan jarak yang tempuh cahaya dalam 1 hari sama dengan jarak tempuh Bulan selama tepat 1000 tahun:
@@ -83,17 +94,6 @@ Tm = moon revolution (sidereal) = 27,321661 days = 655,719816 hours
 t = earth rotation (sinodik) = 24 hours = 24 x 3600 sec = 86164.0906 sec
 L = Ve x Tm = 3682,07 km/hours x cos 26,92848° x 655,71986 = 2152612.336257 km
 ```
-
-===Form===
-
-====Shape====
-====Profile====
-===Node===
-
-[[https://user-images.githubusercontent.com/36441664/101231659-56fd9b80-36df-11eb-87a2-6b4b211a6334.gif]]
-[[https://user-images.githubusercontent.com/36441664/91654837-66fd5200-ead6-11ea-885f-26660998c1ac.png]]
-[[https://user-images.githubusercontent.com/36441664/100724931-fe37b580-33f5-11eb-9569-87292bb2c90a.png]]
-[[https://user-images.githubusercontent.com/36441664/129665290-97caf1d4-06c0-420b-8568-18469a919635.png]]
 
 ====Theory====
 ====Outline====

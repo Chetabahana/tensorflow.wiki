@@ -85,10 +85,13 @@ Dengan kata lain pola duabelas (12) akan kembali '''menjadi unit''' ke angka sat
 
 ====Outline====
 
-Namun ada hal yang sepaham yaitu bahwa satu (1) kali bumi beredar mengelilingi matahari maka bulan mengelilingi bumi sebanyak '''duabelas (12)''' kali. Mau ambil metode manapun akan sama.
+Cara perhitungan hari perbulan itu bisa lain². Otomatis jumlah hari pertahunpun juga lain². Itu semua tergantung siapa atau kelompok mana yang memakai. 
 
 [[https://user-images.githubusercontent.com/36441664/85060684-db12a400-b1cf-11ea-8f37-6b9b3bcab2f2.gif]]
-<br>Dalam artikel ''[[Dunia Internet|https://github.com/chetabahana/chetabahana.github.io/wiki/Dunia-Internet#Kabel_Optik]]'' disebutkan bahwa [[laju cahaya|https://id.wikipedia.org/wiki/Laju_cahaya]] adalah 300,000 km/detik. Ini adalah pendekatan dimana nilai presisi nya adalah 299,792 km/detik berdasarkan perhitungan jarak tempuh cahaya dalam 1 hari sama dengan putaran bulan selama '''1000 (seribu)''' tahun:
+
+Namun ada hal yang sepaham yaitu bahwa satu (1) kali bumi beredar mengelilingi matahari maka bulan mengelilingi bumi sebanyak '''duabelas (12)''' kali. Mau ambil metode manapun akan sama.
+
+Dalam artikel ''[[Dunia Internet|https://github.com/chetabahana/chetabahana.github.io/wiki/Dunia-Internet#Kabel_Optik]]'' disebutkan bahwa [[laju cahaya|https://id.wikipedia.org/wiki/Laju_cahaya]] adalah 300,000 km/detik. Ini adalah pendekatan dimana nilai presisi nya adalah 299,792 km/detik berdasarkan perhitungan jarak tempuh cahaya dalam 1 hari sama dengan putaran bulan selama '''1000 (seribu)''' tahun:
 
 ```
 1 year = 12 months
@@ -109,8 +112,6 @@ L = Ve x Tm = 3682,07 km/hours x cos 26,92848° x 655,71986 = 2152612.336257 km
 ```
 
 [[<img src=https://user-images.githubusercontent.com/36441664/90888069-be693700-e3df-11ea-8504-4733f56f8ab4.jpeg>|https://id.wikipedia.org/wiki/Ekuivalensi_massa%E2%80%93energi]]
-
-Jadi cara perhitungan hari perbulan itu bisa lain². Otomatis jumlah hari pertahunpun juga lain². Itu semua tergantung siapa atau kelompok mana yang memakai. 
 
 ==Konsep==
 

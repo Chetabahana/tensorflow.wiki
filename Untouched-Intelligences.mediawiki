@@ -109,7 +109,7 @@ Jadi cara perhitungan hari perbulan itu bisa lain². Otomatis jumlah hari pertah
 
 ====Outline====
 
-Namun satu hal yang pasti adalah bahwa satu (1) kali bumi beredar mengelilingi matahari maka bulan mengelilingi bumi sebanyak '''duabelas (12)''' kali. Mau ambil metode manapun akan sama.
+Namun ada hal yang sepaham yaitu bahwa satu (1) kali bumi beredar mengelilingi matahari maka bulan mengelilingi bumi sebanyak '''duabelas (12)''' kali. Mau ambil metode manapun akan sama.
 
 [[https://user-images.githubusercontent.com/36441664/85060684-db12a400-b1cf-11ea-8f37-6b9b3bcab2f2.gif]]
 

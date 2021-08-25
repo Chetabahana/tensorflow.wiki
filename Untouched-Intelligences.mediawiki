@@ -333,7 +333,36 @@ Jika ini benar maka satu (1) kasus yang close adalah jalan bagi solusi enam (6) 
 
 Nah perihal ini jika menjadi tema bahasan tentu detilnya jauh lebih rumit lagi. Karena jika memang bisa dijalankan di sistem komputer kita tidak tahu bakal seperti apa dan kapan bisa berhentinya.
 
+Tak lupa saya haturkan terimakasih atas waktunya.
+
+Sekian.<br>29.10.1442H
+
+
+'''SALAM Sukses!'''<br>
+'''© [[Chetabahana Project|https://github.com/MarketLeader]]'''<br>
+[[<img src=https://stackexchange.com/users/flair/5054985.png>|https://stackoverflow.com/users/4058484/chetabahana?tab=profile]]  
+
 ==''Referensi''==
 
-* [[Setup neural branches on flowchart diagram|https://github.com/chetabahana/tensorflow/pull/12]]
+* [[Setup neural branches on flowchart diagram|https://github.com/chetabahana/chetabahana.github.io/pull/66]]
 
+<table>
+  <thead>
+    <tr>
+      <th>[[:arrow_double_up:|https://github.com/chetabahana/chetabahana.github.io/wiki]]</th>
+      <th>[[:arrow_up_small:|https://github.com/chetabahana/chetabahana.github.io/wiki]]</th>
+      <th>[[Home|:rewind:]] [[Home|Intro]]</th>
+      <th>[[Home|:arrow_backward:]] [[Home|Prev]]</th>
+      <th>[[Tensor-Kit|:repeat:]] [[Tensor-Kit|Base]]</th>
+      <th>[[Python|Next]] [[Python|:arrow_forward:]]</th>
+      <th>[[Untouched Intelligences|Last]] [[Untouched Intelligences|:fast_forward:]]</th>
+      <th>[[:arrow_down_small:|https://github.com/MarketLeader/marketleader.github.io/wiki]]</th>
+      <th>[[:arrow_double_down:|https://github.com/chetabahana/wpt/wiki]]</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>[[<img src="https://avatars1.githubusercontent.com/u/36441664?v=3&s=20" class="avatar">|https://github.com/chetabahana]]</td><td colspan="7">This [[Tensor-Kit#table-of-contents|wiki]] is courtesy of '''[[Chetabahana Project|https://github.com/MarketLeader]]'''. Find all of them on '''[[Project Map|https://github.com/chetabahana/chetabahana.github.io/wiki/Skema#Implementasi]]'''.</td><td>[[<img src="https://avatars2.githubusercontent.com/u/36441943?v=3&s=20">|https://github.com/MarketLeader]]</td>   
+    </tr>
+  </tbody>
+</table>

@@ -220,9 +220,10 @@ layer| 1st |       2nd       |                3rd                |∑(2,3)
      |-- {12¨} --|
 ```
 
+====Diagram====
+
 [[https://user-images.githubusercontent.com/36441664/90983338-96bccf00-e597-11ea-9f81-9a3847c0be27.jpg]]
 
-====Diagram====
 ===Template===
 
 [[https://user-images.githubusercontent.com/36441664/84945795-e43d3b80-b111-11ea-900a-f0b9236d7e69.png]]

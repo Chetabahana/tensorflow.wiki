@@ -344,7 +344,8 @@ Sekian.<br>29.10.1442H
 
 ==''Referensi''==
 
-* [[Setup neural branches on flowchart diagram|https://github.com/chetabahana/chetabahana.github.io/pull/66]]
+* [[Setup neural branches on flowchart diagram|https://github.com/chetabahana/tensorflow/pull/12]]
+* [[Allocate tensorflow to directions of stop point|https://github.com/chetabahana/chetabahana.github.io/pull/68]]
 
 <table>
   <thead>

@@ -314,7 +314,7 @@ Alasan sampai ke id dan gradien ini panjang ceritanya, simpelnya ini hasil anali
 
 [[<img src=https://user-images.githubusercontent.com/36441664/88532912-903a4680-d02f-11ea-90f8-f26f972daf9e.jpg width=400>|https://github.com/chetabahana/chetabahana.github.io/wiki/Package#formasi]]
 
-Sedangkan korelasi ke angka 16 adalah kondisi dimana salah satu (1) dari tujuh (7) kasus sudah ada solusi (solved) sehingga sisanya enam (6). Jadi 16 berasal dari angka 1 dan 6 yang digabungkan.
+Sedangkan korelasi ke angka 16 adalah kondisi dimana salah satu (1) dari tujuh (7) kasus sudah ada solusi (solved) sehingga sisanya enam (6). Jadi 16 berasal dari gabungan angka 1 dan 6.
 
 [[<img width=600 src=https://user-images.githubusercontent.com/36441664/82712407-12b22d00-9cb2-11ea-9cc2-3cf392b2d35c.png>|https://github.com/chetabahana/chetabahana.github.io/wiki/Bagan#pelaksanaan]]
 

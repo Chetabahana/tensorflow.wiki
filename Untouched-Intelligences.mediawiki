@@ -295,7 +295,7 @@ Menurut saya ini sudah diluar batas kemampuan tensorflow karena dia hanya menamp
 
 ====Manuscript====
 
-Sebagai penutup berikut ini alokasi vektor untuk tensorflow dalam struktur projek dengan ''id: 68'' yang gradiennya dimulai di angka '''tujuh (7)''' ke enambelas (16) yang terdiri dari angka '''1 dan 6'''.
+Sebagai penutup berikut ini alokasi vektor untuk tensorflow dalam struktur projek dengan ''id: 68'' yang gradiennya dimulai di angka '''tujuh (7)''' ke 16 dan berujung di 52.
 
 ```json
 ---
@@ -314,7 +314,7 @@ Alasan sampai ke id dan gradien ini panjang ceritanya, simpelnya ini hasil anali
 
 [[<img src=https://user-images.githubusercontent.com/36441664/88532912-903a4680-d02f-11ea-90f8-f26f972daf9e.jpg width=400>|https://github.com/chetabahana/chetabahana.github.io/wiki/Package#formasi]]
 
-Dimana salah satu (1) kasusnya sudah ada solusi (solved).
+Sedangkan korelasi ke angka 16 adalah kondisi dimana salah satu (1) dari tujuh (7) kasus sudah ada solusi (solved) sehingga sisanya enam (6). Jadi 16 berasal dari kedua angka 1 dan 6 yang digabungkan.
 
 [[<img width=600 src=https://user-images.githubusercontent.com/36441664/82712407-12b22d00-9cb2-11ea-9cc2-3cf392b2d35c.png>|https://github.com/chetabahana/chetabahana.github.io/wiki/Bagan#pelaksanaan]]
 

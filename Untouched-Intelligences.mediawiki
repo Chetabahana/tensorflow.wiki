@@ -1,3 +1,24 @@
+<table>
+  <thead>
+    <tr>
+      <td>[[<img src="https://avatars1.githubusercontent.com/u/36441664?v=3&s=20" class="avatar">|https://github.com/chetabahana]]</td><td colspan="7">This [[Tensor-Kit|wiki]] is courtesy of '''[[Chetabahana Project|https://github.com/MarketLeader]]'''. Find all of them on '''[[Project Map|https://github.com/chetabahana/chetabahana.github.io/wiki/Skema#Implementasi]]'''.</td><td>[[<img src="https://avatars2.githubusercontent.com/u/36441943?v=3&s=20">|https://github.com/MarketLeader]]</td>   
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <th>[[:arrow_double_up:|https://github.com/chetabahana/chetabahana.github.io/wiki]]</th>
+      <th>[[:arrow_up_small:|https://github.com/chetabahana/chetabahana.github.io/wiki]]</th>
+      <th>[[Home|:rewind:]] [[Home|Intro]]</th>
+      <th>[[Home|:arrow_backward:]] [[Home|Prev]]</th>
+      <th>[[Untouched Intelligences|:repeat:]] [[Untouched Intelligences|Base]]</th>
+      <th>[[Untouched Intelligences|Next]] [[Untouched Intelligences|:arrow_forward:]]</th>
+      <th>[[Untouched Intelligences|Last]] [[Untouched Intelligences|:fast_forward:]]</th>
+      <th>[[:arrow_down_small:|https://github.com/MarketLeader/marketleader.github.io/wiki]]</th>
+      <th>[[:arrow_double_down:|https://github.com/chetabahana/wpt/wiki]]</th>
+    </tr>
+  </tbody>
+</table>
+
 Halaman ini adalah sesi terakhir atau penutup. Disini akan diuraikan bagaimana kelanjutan dari penggunaan metoda tensorflow dalam ''[[struktur projek|https://chetabahana.github.io/feed.json]]'' secara keseluruhan.
 
 __TOC__

@@ -19,7 +19,7 @@
   </tbody>
 </table>
 
-Halaman ini adalah sesi terakhir atau penutup. Disini akan diuraikan bagaimana kelanjutan dari penggunaan metoda tensorflow dalam ''[[struktur projek|https://chetabahana.github.io/feed.json]]'' secara keseluruhan.
+Halaman ini adalah sesi terakhir atau penutup. Disini akan diuraikan bagaimana kelanjutan dari penggunaan metoda tensorflow dalam struktur projek secara keseluruhan.
 
 __TOC__
 
@@ -295,7 +295,7 @@ Menurut saya ini sudah diluar batas kemampuan tensorflow karena dia hanya menamp
 
 ====Manuscript====
 
-Sebagai penutup berikut ini alokasi vektor untuk tensorflow dalam struktur projek dengan ''id: 68'' yang gradiennya dimulai di angka '''tujuh (7)''' ke 16 dan berujung di 52.
+Sebagai penutup berikut ini alokasi vektor untuk tensorflow dalam ''[[struktur projek|https://chetabahana.github.io/feed.json]]'' dengan ''id: 68'' yang gradiennya dimulai di angka '''tujuh (7)''' ke 16 dan berujung di 52.
 
 ```json
 ---

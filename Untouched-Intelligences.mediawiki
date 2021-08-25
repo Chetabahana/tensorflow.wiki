@@ -353,8 +353,8 @@ Sekian.<br>29.10.1442H
       <th>[[:arrow_up_small:|https://github.com/chetabahana/chetabahana.github.io/wiki]]</th>
       <th>[[Home|:rewind:]] [[Home|Intro]]</th>
       <th>[[Home|:arrow_backward:]] [[Home|Prev]]</th>
-      <th>[[Tensor-Kit|:repeat:]] [[Tensor-Kit|Base]]</th>
-      <th>[[Python|Next]] [[Python|:arrow_forward:]]</th>
+      <th>[[Untouched Intelligences|:repeat:]] [[Untouched Intelligences|Base]]</th>
+      <th>[[Untouched Intelligences|Next]] [[Untouched Intelligences|:arrow_forward:]]</th>
       <th>[[Untouched Intelligences|Last]] [[Untouched Intelligences|:fast_forward:]]</th>
       <th>[[:arrow_down_small:|https://github.com/MarketLeader/marketleader.github.io/wiki]]</th>
       <th>[[:arrow_double_down:|https://github.com/chetabahana/wpt/wiki]]</th>

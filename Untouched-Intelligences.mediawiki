@@ -295,7 +295,7 @@ Menurut saya ini sudah diluar batas kemampuan tensorflow karena dia hanya menamp
 
 ====Manuscript====
 
-Sebagai penutup berikut ini vektor yang dialokasikan pada struktur projek untuk tensorflow dengan nilai gradiennya dimulai di angka '''tujuh (7)''' ke enambelas (16) yang terdiri dari angka '''1 dan 6'''.
+Sebagai penutup berikut ini alokasi vektor untuk tensorflow pada struktur projek dengan nilai gradiennya dimulai di angka '''tujuh (7)''' ke enambelas (16) yang terdiri dari angka '''1 dan 6'''.
 
 ```json
 ---

@@ -153,6 +153,7 @@ Disini cahaya berlipat diri jadi pangkat dua (2) atau '''kuardrat''' dari nilai 
 
 ==Konsep==
 
+[[https://user-images.githubusercontent.com/36441664/84532586-b2daff00-ad10-11ea-9880-ff7e97858cd3.gif]]
 [[https://user-images.githubusercontent.com/36441664/123187010-84ffcd00-d4c3-11eb-8aad-6c40553b752b.png]]
 
 ===Logics===
@@ -175,6 +176,9 @@ Disini cahaya berlipat diri jadi pangkat dua (2) atau '''kuardrat''' dari nilai 
 [[https://user-images.githubusercontent.com/36441664/84944411-ebfbe080-b10f-11ea-9e4b-2e59f3c45858.jpg]]
 
 ====Analogi====
+
+[[https://user-images.githubusercontent.com/36441664/83518525-bd251e00-a504-11ea-8cad-6428cb69bf28.jpg]]
+
 ===Pattern===
 
 Berikut saya uraikan konsepnya hingga menjadi '''5 vs 12''' tahapan proses.

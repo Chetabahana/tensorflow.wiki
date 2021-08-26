@@ -344,7 +344,7 @@ Jadi yang kita sudah bahas di wiki ini seluruhnya tak lain adalah pengejawantaha
 
 [[https://user-images.githubusercontent.com/36441664/84181979-e3722d00-aab3-11ea-9868-982020dcd4b3.png]]
 
-Dari referensi ini berikut lain² yang saya dapat, tensor algoritma stop point bukan lagi hanya bolak-balik seperti ''5' to 3' direction'' ke ''3' to 5' direction'' melainkan juga berpilin seperti ''[[bentuk trifoil|https://github.com/chetabahana/chetabahana.github.io/wiki/Skema#Desain]]'':
+Dengan uraian ini Anda tentu sudah bisa menduga kemana arah selanjutnya. Itu sebabnya kita perlu solusi sisa enam (6) kasus lainnya. Dari referensi ini berikut lain² yang saya dapat, tensor algoritma stop point bukan lagi hanya bolak-balik seperti ''5' to 3' direction'' ke ''3' to 5' direction'' melainkan juga berpilin seperti ''[[bentuk trifoil|https://github.com/chetabahana/chetabahana.github.io/wiki/Skema#Desain]]'':
 
 [[<img src=https://user-images.githubusercontent.com/36441664/89131380-98661a80-d536-11ea-8879-1e1311edba95.png>|https://github.com/chetabahana/chetabahana.github.io/wiki/Skema#Desain]]
 

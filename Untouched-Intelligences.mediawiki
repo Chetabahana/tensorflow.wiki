@@ -340,7 +340,7 @@ Yang sudah solve ini memakai metoda ''Ricci Flow'' sekarang dia sudah ''[[dikemb
 
 [[https://user-images.githubusercontent.com/36441664/84187330-17515080-aabc-11ea-8e53-47f12a248d4c.jpg]]
 
-Jadi yang kita sudah bahas di wiki ini seluruhnya tak lain adalah pengejawantahan dari ''Poincare Conjecture'' yang sudah solve ini. Dia ini yang saya ''[[alokasikan|https://github.com/chetabahana/tensorflow/wiki/Untouched-Intelligences#Delivery]]'' ke angka sepuluh (10) yang kemudian berujung dari angka lima (5) ke dua (2). Nah jika kita gabung jadi angka 52 tadi.
+Jadi yang kita sudah bahas di wiki ini seluruhnya tak lain adalah pengejawantahan dari ''Poincare Conjecture'' yang sudah solve ini. Dia ini yang saya ''[[alokasikan|https://github.com/chetabahana/tensorflow/wiki/Untouched-Intelligences#Delivery]]'' ke angka sepuluh (10). Inilah yang kemudian berujung dari angka lima (5) ke dua (2). Nah jika kita gabung jadi angka 52 tadi.
 
 [[https://user-images.githubusercontent.com/36441664/84181979-e3722d00-aab3-11ea-9868-982020dcd4b3.png]]
 

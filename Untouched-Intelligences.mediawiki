@@ -63,7 +63,7 @@ Dia itu persis seperti angka². Jika kita salah hitung maka sudah pasti bukan an
 
 Maka defaultnya itu tidak bisa salah. Sistem DNA dan Alam seisinya ini adalah default. Yang tidak ikut default adalah pikiran kita atau apapun hasil dibuat itu berasal dari akal pikiran manusia.
 
-[[https://user-images.githubusercontent.com/36441664/130915150-53008020-e253-48b6-99c8-b14c974775e2.jpg]]
+[[https://user-images.githubusercontent.com/36441664/83518550-c7dfb300-a504-11ea-9983-51c3eab2220d.jpg]]
 
 Itu sebabnya kita manusia ini punya toleransi terhadap kesalahan.
 
@@ -74,6 +74,8 @@ Itu sebabnya kita manusia ini punya toleransi terhadap kesalahan.
 Dilain pihak kesalahan ini adalah sebuah jalan untuk mendapatkan suatu kebenaran asalkan kita mau perbaiki atau lengkapi. 
 
 <br>[[<img width=400 src=https://user-images.githubusercontent.com/36441664/130342612-3ea87362-04b0-4676-95f3-9a5a3b5320e1.png>|https://youtu.be/3MeMfg9_wgw]]
+
+[[https://user-images.githubusercontent.com/36441664/130915150-53008020-e253-48b6-99c8-b14c974775e2.jpg]]
 
 Filosofi ini yang kita pakai dalam mendapatkan algoritma.
 
@@ -88,8 +90,6 @@ Jadi jika baik simulasi, tpu, gpu, program dan juga ''[[Tensor-Kit#Package|epoch
 Dengan kata lain pola duabelas (12) akan kembali '''menjadi unit''' ke angka satu (1) dan (2).
 
 ====Frame====
-
-[[https://user-images.githubusercontent.com/36441664/83518550-c7dfb300-a504-11ea-9983-51c3eab2220d.jpg]]
 
 ===Form===
 

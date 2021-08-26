@@ -324,7 +324,7 @@ Mulanya karena sedang butuh objek maka saya pikir tidak ada salahnya pelajari. K
 
 ; 1 + 2 + 3 = 1 x 2 x 3 = 6
 
-Mereka kita kelompokan mulai dari kasus² yang sejenis dengan kasus yang sudah solve yaitu secara geometri. Sama sekali diluar dugaan. Ternyata cocok..<br><br>
+Caranya mereka ini kita kelompokan mulai dari kasus² yang sejenis dengan kasus yang sudah solve yaitu secara geometri. Sama sekali diluar dugaan. Ternyata cocok..<br><br>
 
 ```
 Kelompok  | Sifat Objek: Statis              | Sifat Objek: Dinamis        | ∑

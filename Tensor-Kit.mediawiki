@@ -778,7 +778,7 @@ Konfigurasi ini akan kita jadikan ''[[model|https://machinelearningmastery.com/s
 
 [[https://user-images.githubusercontent.com/36441664/127143060-fa394520-af7d-4313-961c-87d30ff2ce93.png]]
 
-Formasi ini akan dilanjut dengan formasi komponen lain seperti CD, DVD dan tak ketinggalan USB sehingga semua terwakili. Di salah satu ujung titik balik ke floppy kita ''[[alokasikan|https://github.com/chetabahana/tensorflow/wiki/Tensor-Kit#pattern]]'' tensorflow.
+Formasi ini akan dilanjut dengan formasi komponen lain seperti CD, DVD dan tak ketinggalan USB sehingga semua terwakili. Di salah satu ujung titik balik ke floppy kita ''[[Untouched-Intelligences#manuscript|alokasikan]]'' tensorflow.
 
 [[https://user-images.githubusercontent.com/36441664/127143053-c13c2a4c-a50f-4d09-9dbc-5dac9b190a5b.png]]
 

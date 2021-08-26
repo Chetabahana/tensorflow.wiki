@@ -299,7 +299,7 @@ Menurut saya ini sudah diluar batas kemampuan tensorflow karena dia hanya menamp
 
 [[<img src=https://user-images.githubusercontent.com/36441664/130899101-671bc0ca-29c4-405c-8588-303cfc56ebab.png>|https://chetabahana.github.io/feed.json]]
 
-Sebagai penutup berikut ini alokasi vektor untuk tensorflow dalam ''[[struktur projek|https://chetabahana.github.io/feed.json]]'' dengan ''id: 68'' yang gradiennya dimulai di angka '''tujuh (7)''' ke 16 dan berujung di 52.
+Sebagai penutup berikut ini alokasi vektor untuk tensorflow dalam ''[[struktur projek|https://chetabahana.github.io/feed.json]]'' yaitu dengan ''id: 68'' yang gradiennya dimulai di angka '''tujuh (7)''' ke 16 dan berujung di 52.
 
 ====Manuscript====
 
@@ -318,7 +318,7 @@ tags: [7,16,32,33,36,50,52]
 ---
 ```
 
-Yaitu jika dia juga bisa mengadopsi solusi dari '''tujuh (7) kasus''' yang dikenal luas dengan nama ''[[The Seven Millenium Prize Problems|https://github.com/chetabahana/chetabahana.github.io/wiki/Package#Collections#Destinasi]]''.
+Yaitu jika dia juga bisa mengadopsi solusi dari '''tujuh (7)''' kasus besar dalam dunia matematik yang dikenal luas dengan nama ''[[The Seven Millenium Prize Problems|https://github.com/chetabahana/chetabahana.github.io/wiki/Package#Collections#Destinasi]]''.
 
 [[<img src=https://user-images.githubusercontent.com/36441664/88532912-903a4680-d02f-11ea-90f8-f26f972daf9e.jpg width=400>|https://github.com/chetabahana/chetabahana.github.io/wiki/Package#formasi]]
 

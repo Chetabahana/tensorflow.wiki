@@ -273,7 +273,7 @@ Jadi proses ino betlangsung terus-menerus layaknya Sistem DNA yang dikenal denga
 
 [[https://user-images.githubusercontent.com/36441664/103138547-5799b880-4706-11eb-8820-f51cbd57d367.png]]
 
-Sampai disini kita sudah setel komputer guna mendapatkan algoritma replikasi. Jadi pada prinsipnya maka analisa dari algoritma yang kita lakukan adalah secara geometri.
+Sampai disini kita sudah setel komputer guna mendapatkan algoritma replikasi. Jadi pada prinsipnya maka analisa tensor algoritma yang kita lakukan adalah secara bentuk geometri.
 
 ====Branching====
 

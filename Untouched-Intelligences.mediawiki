@@ -57,6 +57,8 @@ Sistem DNA adalah salah satu sistem yang tidak mentolerir kesalahan. Anda bayang
 
 [[https://user-images.githubusercontent.com/36441664/81181797-2a619400-8fd7-11ea-8462-9e1aab20c709.jpg]]
 
+[[https://user-images.githubusercontent.com/36441664/96919622-3930fa00-14d6-11eb-86d9-ef60643ed7e5.png]]
+
 Dia itu persis seperti angka². Jika kita salah hitung maka sudah pasti bukan angkanya yang salah melainkan rumus atau kalkulator yang digunakan. Jadi algoritmanya adalah sistem gugur.
 
 [[https://user-images.githubusercontent.com/36441664/101093483-6ac8d500-35ed-11eb-92d1-e264d22b341f.jpg]]
@@ -99,7 +101,9 @@ Dengan kata lain pola duabelas (12) akan kembali '''menjadi unit''' ke angka sat
 
 ====Shape====
 ====Profile====
+
 [[https://user-images.githubusercontent.com/36441664/91654837-66fd5200-ead6-11ea-885f-26660998c1ac.png]]
+[[https://user-images.githubusercontent.com/36441664/90345471-118f6280-e04b-11ea-8e7f-d59def796a32.jpg]]
 
 ===Node===
 
@@ -144,6 +148,8 @@ Angka 1000 ini juga tentunya tidak semua orang akan sepaham. Yang sepaham itu ad
 [[<img src=https://user-images.githubusercontent.com/36441664/90888069-be693700-e3df-11ea-8504-4733f56f8ab4.jpeg>|https://id.wikipedia.org/wiki/Ekuivalensi_massa%E2%80%93energi]]
 
 Disini cahaya berlipat diri jadi pangkat dua (2) atau '''kuardrat''' dari nilai aslinya. Maka kita akan tiba di cara perhitungan atau metoda untuk menentukan '''akar (root)''' dengan tensorflow.
+
+[[https://user-images.githubusercontent.com/36441664/104077748-9f175d00-524d-11eb-9c6d-6c0c4ee1fd93.gif]]
 
 ==Konsep==
 
@@ -267,9 +273,12 @@ Dengan setelan yang kita siapkan pada duabelas (12) drive di komputer maka dari 
 
 ====Package====
 
+[[https://user-images.githubusercontent.com/8466209/90985852-ca542500-e5a8-11ea-9027-9bfdcbe37966.jpg]]
+
 ====Updating====
 
 [[https://user-images.githubusercontent.com/36441664/84944177-94f60b80-b10f-11ea-8231-1771beb89122.jpg]]
+[[https://user-images.githubusercontent.com/36441664/88452109-31859900-ce86-11ea-813a-7efd9aae7d26.jpg]]
 
 ===Delivery===
 

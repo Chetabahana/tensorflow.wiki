@@ -47,7 +47,7 @@ Dari halaman yang sama maka yang akan kita jadikan '''dataset''' terkandung dala
 
 Dengan modal dataset ini maka cara yang akan kita tempuh adalah via integrasi matriks dari tensorflow. Bagaimana matriksnya bisa ditentukan?
 
-[[https://user-images.githubusercontent.com/36441664/71659208-5515b480-2d79-11ea-859f-a20dea0cf680.jpg]]
+[[<img src=https://user-images.githubusercontent.com/36441664/71659208-5515b480-2d79-11ea-859f-a20dea0cf680.jpg>|https://mixomicsteam.github.io/Bookdown/intro.html]]
 
 Disini hasil akhir yang benarnya kita tahu. Yang jadi persoalan adalah bagaimana agar dalam tiap langkahnya itu cara dan input/outputnya benar. Itu yang akan kita ulas detilnya.
 

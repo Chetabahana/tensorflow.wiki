@@ -312,7 +312,7 @@ tags: [7,16,32,33,36,50,52]
 ---
 ```
 
-Alasan sampai ke id dan gradien ini panjang ceritanya, singkatnya ini merupakan ''[[daur ulang|https://github.com/chetabahana/tensorflow/wiki/Untouched-Intelligences#umum]]'' yang bisa saya dapatkan sebagai pengecualian dari keterbatasan tensorflow yaitu jika dia juga bisa mengadopsi solusi dari '''tujuh (7) kasus''' yang namanya ''[[The Seven Millenium Prize Problems|https://github.com/chetabahana/chetabahana.github.io/wiki/Package#Collections#Destinasi]]''.
+Alasan sampai ke id dan gradien ini panjang ceritanya, singkatnya ini merupakan ''[[daur ulang|https://github.com/chetabahana/tensorflow/wiki/Untouched-Intelligences#umum]]'' yang bisa saya asymsikan sebagai pengecualian dari keterbatasan tensorflow yaitu jika dia juga bisa mengadopsi solusi dari '''tujuh (7) kasus''' yang namanya ''[[The Seven Millenium Prize Problems|https://github.com/chetabahana/chetabahana.github.io/wiki/Package#Collections#Destinasi]]''.
 
 [[<img src=https://user-images.githubusercontent.com/36441664/88532912-903a4680-d02f-11ea-90f8-f26f972daf9e.jpg width=400>|https://github.com/chetabahana/chetabahana.github.io/wiki/Package#formasi]]
 

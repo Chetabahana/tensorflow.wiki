@@ -159,7 +159,6 @@ Disini cahaya berlipat diri jadi pangkat dua (2) atau '''kuardrat''' dari nilai 
 ====Khusus====
 ===System===
 
-[[https://user-images.githubusercontent.com/36441664/84944177-94f60b80-b10f-11ea-8231-1771beb89122.jpg]]
 [[https://user-images.githubusercontent.com/36441664/100724943-01cb3c80-33f6-11eb-8564-c5a9ced2b668.png]]
 
 ====Filosofi====
@@ -271,6 +270,8 @@ Disini angka sepuluh (10) terhadap lima (5) menjadi dua (2) dialokasikan dari an
 [[https://user-images.githubusercontent.com/36441664/105645302-53abb280-5ecd-11eb-9f2d-5bb6417ffff4.png]]
 
 Dengannya maka kedua Drive A: dan B: bisa kembali melakukan proses berulang secara terus menerus ''[[via 10 titik|https://github.com/chetabahana/tensorflow/wiki/Modul-Interface#manuscript]]'' ini.
+
+[[https://user-images.githubusercontent.com/36441664/84944177-94f60b80-b10f-11ea-8231-1771beb89122.jpg]]
 
 [[<img src=https://user-images.githubusercontent.com/36441664/99020210-96c5dd00-2590-11eb-8201-7590eb31ac59.jpg>|https://github.com/chetabahana/tensorflow/wiki/Untouched-Intelligences#pola]]
 

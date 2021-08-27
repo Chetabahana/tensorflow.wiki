@@ -162,7 +162,6 @@ Disini cahaya berlipat diri jadi pangkat dua (2) atau '''kuardrat''' dari nilai 
 [[https://user-images.githubusercontent.com/36441664/123187010-84ffcd00-d4c3-11eb-8aad-6c40553b752b.png]]
 
 ===Logics===
-====Umum====
 
 [[<img width=200 src=https://user-images.githubusercontent.com/36441664/97512721-d3081380-19bc-11eb-9778-96bba45c7e74.png>]]
 
@@ -174,17 +173,13 @@ Disini cahaya berlipat diri jadi pangkat dua (2) atau '''kuardrat''' dari nilai 
 
 [[https://user-images.githubusercontent.com/36441664/128803827-0277d0c9-eda8-4ace-8678-ef3c17a6f507.png]]
 
-====Khusus====
-===System===
+====Umum====
 
 [[https://user-images.githubusercontent.com/36441664/83518525-bd251e00-a504-11ea-8cad-6428cb69bf28.jpg]]
 
 [[https://user-images.githubusercontent.com/36441664/84944411-ebfbe080-b10f-11ea-9e4b-2e59f3c45858.jpg]]
 
-====Filosofi====
-====Analogi====
-
-===Pattern===
+====Khusus====
 
 Berikut saya uraikan konsepnya hingga menjadi '''5 vs 12''' tahapan proses.
 
@@ -204,16 +199,12 @@ Pada komputer dengan sistem Windows yang di pertama booting adalah Drive C:\, se
 
 Disini caranya kita bisa toleransi karena itu pikiran saya dari referensi². Jadi bisa salah bisa benar. Namun hasil defaultnya tidak ada toleransi. Dia harus benar karena ikut Sistem DNA.
 
-====Outlook====
-====Scheme====
-
-==Realisasi==
+===System===
 
 [[https://user-images.githubusercontent.com/36441664/128030733-1b940632-8b07-4ab8-bad0-656fb6e7521f.png]]
 [[https://user-images.githubusercontent.com/36441664/105896273-2b48c300-6049-11eb-91c5-5267c6d05c8d.png]]
 
-===Korelasi===
-====Grounds====
+====Filosofi====
 
 [[<img width=60% src=https://user-images.githubusercontent.com/36441664/128025898-187ba576-795f-4578-af71-ff02a8b682b1.png>]]
 
@@ -264,7 +255,7 @@ layer| 1st |       2nd       |                3rd                |∑(2,3)
      |-- {12¨} --|
 ```
 
-====Diagram====
+====Analogi====
 
 [[Home|<img width=40% src=https://user-images.githubusercontent.com/36441664/100963132-4d95f700-3558-11eb-906f-78feb82a20af.jpg>]]
 
@@ -272,7 +263,7 @@ layer| 1st |       2nd       |                3rd                |∑(2,3)
 
 [[https://user-images.githubusercontent.com/36441664/90983338-96bccf00-e597-11ea-9f81-9a3847c0be27.jpg]]
 
-===Template===
+===Pattern===
 
 [[https://user-images.githubusercontent.com/36441664/84945795-e43d3b80-b111-11ea-900a-f0b9236d7e69.png]]
 
@@ -282,16 +273,20 @@ layer| 1st |       2nd       |                3rd                |∑(2,3)
 
 Dengan setelan yang kita siapkan pada duabelas (12) drive di komputer maka dari seratus (100) projek yang dipilih ini akan diperas lagi ke akar (root) atau ''[[base pairs|https://github.com/chetabahana/tensorflow/wiki/Untouched-Intelligences#pola]]'' nya yaitu sepuluh (10).
 
-====Package====
+====Outlook====
 
 [[https://user-images.githubusercontent.com/8466209/90985852-ca542500-e5a8-11ea-9027-9bfdcbe37966.jpg]]
 
-====Updating====
+====Scheme====
+
+==Realisasi==
+
+===Korelasi===
 
 [[https://user-images.githubusercontent.com/36441664/88452109-31859900-ce86-11ea-813a-7efd9aae7d26.jpg]]
 [[https://user-images.githubusercontent.com/36441664/84944177-94f60b80-b10f-11ea-8231-1771beb89122.jpg]]
 
-===Delivery===
+====Grounds====
 
 Disini angka sepuluh (10) terhadap lima (5) menjadi dua (2) dialokasikan dari angka sembilan (9) berkumpul di dua titik yaitu 9 dan 10 sehingga algoritmanya keduanya persis ''[[Drive A: dan B:|https://github.com/chetabahana/tensorflow/wiki/Untouched-Intelligences#Pola]]''.
 
@@ -307,7 +302,13 @@ Jadi proses ino betlangsung terus-menerus layaknya Sistem DNA yang dikenal denga
 
 Sampai disini kita sudah setel komputer guna mendapatkan algoritma replikasi. Jadi prinsipnya analisa tensor dari algoritma yang kita lakukan ini adalah secara bentuk geometri.
 
-====Branching====
+====Diagram====
+
+===Template===
+
+====Package====
+
+====Updating====
 
 Setelah itu akan ada hal lain yang baru. Yaitu bahwa walaupun proses terus jalan namun dalam [[realisasi|https://github.com/chetabahana/tensorflow/wiki/Untouched-Intelligences#realisasi]] menjadi satu (1) unit dia akan mencapai kondisi yang saya sebut dengan '''stop point'''.
 
@@ -329,9 +330,11 @@ Menurut saya ini sudah diluar batas kemampuan tensorflow karena dia hanya menamp
 
 [[<img src=https://user-images.githubusercontent.com/36441664/130899101-671bc0ca-29c4-405c-8588-303cfc56ebab.png>|https://chetabahana.github.io/feed.json]]
 
+===Delivery===
+
 Sebagai penutup berikut alokasi vektor untuk tensorflow dalam ''[[struktur projek|https://chetabahana.github.io/feed.json]]'' yang ditempatkan pada ''id: 68'' dimana gradiennya dimulai di angka '''7 ke 16''' dan berujung di angka 52.
 
-====Manuscript====
+====Branching====
 
 Alasan sampai ke id dan gradien ini panjang ceritanya, singkatnya ini merupakan ''[[daur ulang|https://github.com/chetabahana/tensorflow/wiki/Untouched-Intelligences#umum]]'' yang bisa saya asumsikan sebagai pengecualian dari keterbatasan tensorflow. 
 
@@ -375,6 +378,8 @@ Algoritma | Riemann Hypothesis (Bilangan)    | P vs NP Problem (Kerumitan) | 2
 Yang sudah solve ini memakai metoda ''Ricci Flow'' sekarang dia sudah ''[[dikembangkan|http://engine.scichina.com/publisher/scp/journal/SCIS/62/9/10.1007/s11432-018-9702-7]]'' bukan hanya bentuk geometris melainkan juga sampai konversi bentuk² wajah dalam tiga (3) dimensi ke data komputer. Suatu loncatan besar di bidang ''[[Artificial-Intelligence|AI]]''. Tak heran sekarang semua ilmu mengarah kesitu.
 
 [[https://user-images.githubusercontent.com/36441664/84187330-17515080-aabc-11ea-8e53-47f12a248d4c.jpg]]
+
+====Manuscript====
 
 Jadi yang kita sudah bahas di wiki ini seluruhnya tak lain adalah pengejawantahan dari ''Poincare Conjecture'' yang sudah solve ini. Dia ini yang ''[[ditempatkan|https://github.com/chetabahana/tensorflow/wiki/Untouched-Intelligences#Delivery]]'' dengan id: 10 (sepuluh) yang kemudian berujung di angka lima (5) ke dua (2). Nah jika mereka digabung maka jadinya angka 52 tadi.
 

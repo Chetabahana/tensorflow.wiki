@@ -282,10 +282,6 @@ Dengannya maka kedua Drive A: dan B: bisa kembali melakukan proses berulang seca
 
 [[<img src=https://user-images.githubusercontent.com/36441664/99020210-96c5dd00-2590-11eb-8201-7590eb31ac59.jpg>|https://github.com/chetabahana/tensorflow/wiki/Untouched-Intelligences#pola]]
 
-Jadi proses ino betlangsung terus-menerus layaknya Sistem DNA yang dikenal dengan istilah ''[[Replication Fork|https://github.com/chetabahana/tensorflow/wiki/Untouched-Intelligences#Skema]]''.
-
-[[https://user-images.githubusercontent.com/36441664/103138547-5799b880-4706-11eb-8820-f51cbd57d367.png]]
-
 Sampai disini kita sudah setel komputer guna mendapatkan algoritma replikasi. Jadi prinsipnya analisa tensor dari algoritma yang kita lakukan ini adalah secara bentuk geometri.
 
 ====Outlook====
@@ -404,6 +400,10 @@ Dengan uraian² ini tentunya bisa Anda duga kemana arah selanjutnya. Yaitu dari 
 [[7#Skema|<img src=https://user-images.githubusercontent.com/36441664/73933040-31143880-490e-11ea-802f-035194e48d4b.png width=200>]]
 
 [[<img src=https://user-images.githubusercontent.com/36441664/107478328-de69fe00-6bab-11eb-8d5f-7517c94b7299.png>|https://github.com/chetabahana/chetabahana.github.io/wiki/Jekyll-Liquid#komposisi]]
+
+Jadi proses ini betlangsung terus-menerus layaknya Sistem DNA yang dikenal dengan istilah ''[[Replication Fork|https://github.com/chetabahana/tensorflow/wiki/Untouched-Intelligences#Skema]]''.
+
+[[https://user-images.githubusercontent.com/36441664/103138547-5799b880-4706-11eb-8820-f51cbd57d367.png]]
 
 ====Branching====
 

@@ -380,7 +380,7 @@ Jadi yang kita sudah bahas di wiki ini seluruhnya tak lain adalah pengejawantaha
 
 [[<img width=100% src=https://user-images.githubusercontent.com/36441664/84181979-e3722d00-aab3-11ea-9868-982020dcd4b3.png>|https://github.com/chetabahana/chetabahana.github.io/wiki/Bagan#Konsep]]
 
-Dengan uraian² ini tentunya bisa Anda duga kemana arah selanjutnya. Yaitu dari satu (1) unit ''[[DNA|https://github.com/chetabahana/tensorflow/wiki/Untouched-Intelligences#Form]]'' menjadi satu (1) unit ''[[kesatuan utuh|https://github.com/chetabahana/tensorflow/wiki/Untouched-Intelligences#Branching]]''. Itu sebabnya kita perlu solusi sisa enam (6) kasus lain untuk ditempatkan dengan id: 11, 12, 14, 15, 26 dan 28 sehingga id: 68 tergenapkan ke angka '''dua (2)'''.
+Dengan uraian² ini tentunya bisa Anda duga kemana arah selanjutnya. Yaitu dari satu (1) unit ''[[DNA|https://github.com/chetabahana/tensorflow/wiki/Untouched-Intelligences#Form]]'' menjadi satu (1) unit ''[[kesatuan utuh|https://github.com/chetabahana/tensorflow/wiki/Untouched-Intelligences#Branching]]''. Itu sebabnya kita perlu solusi sisa enam (6) kasus lain untuk ditempatkan dengan id: 11, 12, 14, 15, '''26 dan 28''' sehingga id: 68 tergenapkan ke angka '''dua (2)'''.
 
 [[<img width=100% src=https://user-images.githubusercontent.com/36441664/130888292-ac22c3de-be06-4cb5-b30d-5afa40befb3a.jpg>|https://www.biotechniques.com/news/the-genomic-crash-researchers-could-reclassify-over-4000-genes-as-non-coding/]]
 

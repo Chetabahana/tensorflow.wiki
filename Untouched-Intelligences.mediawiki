@@ -395,10 +395,6 @@ Dengan uraian² ini tentunya bisa Anda duga kemana arah selanjutnya. Yaitu dari 
 
 [[https://user-images.githubusercontent.com/36441664/84902414-fe0d5d00-b0d6-11ea-917b-26ad8f0cf154.png]]
 
-Dengan modal dataset ini maka cara yang akan kita tempuh adalah via integrasi matriks dari tensorflow. Bagaimana matriksnya bisa ditentukan?
-
-[[<img src=https://user-images.githubusercontent.com/36441664/71659208-5515b480-2d79-11ea-859f-a20dea0cf680.jpg>|https://mixomicsteam.github.io/Bookdown/intro.html]]
-
 ```json
      |         1st (Form)          |         2nd (Route)         |         3rd (Channel)         |
 -----+----+----+----+----+----+----+----+----+----+----+----+----+----+----+-----+-----+----+----+
@@ -532,6 +528,10 @@ True Prime Vektors ζ(s):
 ```
 
 [[https://user-images.githubusercontent.com/36441664/84623744-1b410080-af0a-11ea-978b-e1fd1961985d.jpg]]
+
+Dengan modal dataset ini maka cara yang akan kita tempuh adalah via integrasi matriks dari tensorflow. Bagaimana matriksnya bisa ditentukan?
+
+[[<img src=https://user-images.githubusercontent.com/36441664/71659208-5515b480-2d79-11ea-859f-a20dea0cf680.jpg>|https://mixomicsteam.github.io/Bookdown/intro.html]]
 
 Jadi daur-ulang terjadi seperti proses replikasi. Masalahnya sekarang bagaimana ini bisa berhenti. Dari referensi lain² yang saya dapat, tensor algoritma stop point bukan lagi hanya bolak-balik seperti ''5' to 3' direction'' ke ''3' to 5' direction'' melainkan juga berpilin seperti ''[[bentuk trifoil|https://github.com/chetabahana/chetabahana.github.io/wiki/Skema#Desain]]'':
 

@@ -372,17 +372,28 @@ Dengan uraian² ini tentunya bisa Anda duga kemana arah selanjutnya. Yaitu dari 
 
 ====Grounds====
 
+[[https://user-images.githubusercontent.com/36441664/85223584-39b56900-b3ee-11ea-9fb8-94ccf6d62009.jpg]]
+
 ====Diagram====
+
+[[https://user-images.githubusercontent.com/36441664/85226186-768a5b80-b400-11ea-8cf5-fcd57291ae81.jpg]]
 
 ===Template===
 
 ====Package====
 
+[[https://user-images.githubusercontent.com/36441664/85411658-d0bb2600-b592-11ea-9e0d-c51c1c38fdbc.gif]]
+
 ====Updating====
+
+[[https://user-images.githubusercontent.com/36441664/85907724-ae4c3580-b83c-11ea-85c5-c9c20e13bd08.png]]
+[[https://user-images.githubusercontent.com/36441664/85888653-3538e800-b814-11ea-85ba-23a56243e9e0.jpg]]
 
 ===Delivery===
 
 ====Branching====
+
+[[https://user-images.githubusercontent.com/36441664/84902414-fe0d5d00-b0d6-11ea-917b-26ad8f0cf154.png]]
 
 Dengan modal dataset ini maka cara yang akan kita tempuh adalah via integrasi matriks dari tensorflow. Bagaimana matriksnya bisa ditentukan?
 
@@ -519,6 +530,8 @@ True Prime Vektors ζ(s):
 |         102 -› 29:18| 50  | 50(68) ---------> Δ                             |
 ----------------------+-----+
 ```
+
+[[https://user-images.githubusercontent.com/36441664/84623744-1b410080-af0a-11ea-978b-e1fd1961985d.jpg]]
 
 Jadi daur-ulang terjadi seperti proses replikasi. Masalahnya sekarang bagaimana ini bisa berhenti. Dari referensi lain² yang saya dapat, tensor algoritma stop point bukan lagi hanya bolak-balik seperti ''5' to 3' direction'' ke ''3' to 5' direction'' melainkan juga berpilin seperti ''[[bentuk trifoil|https://github.com/chetabahana/chetabahana.github.io/wiki/Skema#Desain]]'':
 

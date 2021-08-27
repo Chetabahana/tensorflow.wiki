@@ -57,6 +57,8 @@ Sistem DNA adalah salah satu sistem yang tidak mentolerir kesalahan. Anda bayang
 
 [[https://user-images.githubusercontent.com/36441664/81181797-2a619400-8fd7-11ea-8462-9e1aab20c709.jpg]]
 
+Itu karena Sistem DNA ini berlaku seragam (uniform) pada seluruh unit sel manusia. Dia membangun unit yang namanya kromosom, sekalinya dia salah maka seluruh tubuh akan berdampak.
+
 [[https://user-images.githubusercontent.com/36441664/96919622-3930fa00-14d6-11eb-86d9-ef60643ed7e5.png]]
 
 Dia itu persis seperti angka². Jika kita salah hitung maka sudah pasti bukan angkanya yang salah melainkan rumus atau kalkulator yang digunakan. Jadi algoritmanya adalah sistem gugur.

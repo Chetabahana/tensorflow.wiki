@@ -327,7 +327,7 @@ Menurut saya ini sudah diluar batas kemampuan tensorflow karena dia hanya menamp
 
 [[<img src=https://user-images.githubusercontent.com/36441664/130899101-671bc0ca-29c4-405c-8588-303cfc56ebab.png>|https://chetabahana.github.io/feed.json]]
 
-Sebagai penutup berikut ini alokasi vektor untuk tensorflow dalam ''[[struktur projek|https://chetabahana.github.io/feed.json]]'' yang ditempatkan di ''id: 68'' dimana gradiennya dimulai di angka '''7 ke 16''' dan berujung di angka 52.
+Sebagai penutup berikut alokasi vektor untuk tensorflow dalam ''[[struktur projek|https://chetabahana.github.io/feed.json]]'' yang ditempatkan pada ''id: 68'' dimana gradiennya dimulai di angka '''7 ke 16''' dan berujung di angka 52.
 
 ====Manuscript====
 

@@ -333,11 +333,6 @@ Menurut saya ini sudah diluar batas kemampuan tensorflow karena dia hanya menamp
 Sebagai penutup berikut alokasi vektor untuk tensorflow dalam ''[[struktur projek|https://chetabahana.github.io/feed.json]]'' yang ditempatkan pada ''id: 68'' dimana gradiennya dimulai di angka '''7 ke 16''' dan berujung di angka 52.
 
 
-[[<img src=https://user-images.githubusercontent.com/36441664/130899101-671bc0ca-29c4-405c-8588-303cfc56ebab.png>|https://chetabahana.github.io/feed.json]]
-====Branching====
-
-Alasan sampai ke id dan gradien ini panjang ceritanya, singkatnya ini merupakan ''[[daur ulang|https://github.com/chetabahana/tensorflow/wiki/Untouched-Intelligences#umum]]'' yang bisa saya asumsikan sebagai pengecualian dari keterbatasan tensorflow. 
-
 ```json
 ---
 myId: 68
@@ -350,6 +345,12 @@ pairs: [1,30,100,30,40]
 tags: [7,16,32,33,36,50,52]
 ---
 ```
+
+Alasan sampai ke id dan gradien ini panjang ceritanya, singkatnya ini merupakan ''[[daur ulang|https://github.com/chetabahana/tensorflow/wiki/Untouched-Intelligences#umum]]'' yang bisa saya asumsikan sebagai pengecualian dari keterbatasan tensorflow. 
+
+[[<img src=https://user-images.githubusercontent.com/36441664/130899101-671bc0ca-29c4-405c-8588-303cfc56ebab.png>|https://chetabahana.github.io/feed.json]]
+
+====Branching====
 
 Yaitu jika dia juga bisa mengadopsi solusi dari '''tujuh (7)''' kasus besar dalam dunia matematik yang dikenal luas dengan nama ''[[The Seven Millenium Prize Problems|https://github.com/chetabahana/chetabahana.github.io/wiki/Package#Collections#Destinasi]]''.
 

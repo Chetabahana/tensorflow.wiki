@@ -403,11 +403,11 @@ Dengan uraian² ini tentunya bisa Anda duga kemana arah selanjutnya. Yaitu dari 
 
 [[7#Skema|<img src=https://user-images.githubusercontent.com/36441664/73933040-31143880-490e-11ea-802f-035194e48d4b.png width=200>]]
 
+[[<img src=https://user-images.githubusercontent.com/36441664/107478328-de69fe00-6bab-11eb-8d5f-7517c94b7299.png>|https://github.com/chetabahana/chetabahana.github.io/wiki/Jekyll-Liquid#komposisi]]
+
 ====Branching====
 
 [[https://user-images.githubusercontent.com/36441664/84902414-fe0d5d00-b0d6-11ea-917b-26ad8f0cf154.png]]
-
-[[<img src=https://user-images.githubusercontent.com/36441664/107478328-de69fe00-6bab-11eb-8d5f-7517c94b7299.png>|https://github.com/chetabahana/chetabahana.github.io/wiki/Jekyll-Liquid#komposisi]]
 
 ```json
      |         1st (Form)          |         2nd (Route)         |         3rd (Channel)         |

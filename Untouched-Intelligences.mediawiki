@@ -374,8 +374,6 @@ Jadi yang kita sudah bahas di wiki ini seluruhnya tak lain adalah pengejawantaha
 
 Dengan uraian² ini tentunya bisa Anda duga kemana arah selanjutnya. Yaitu dari satu (1) unit ''[[DNA|https://github.com/chetabahana/tensorflow/wiki/Untouched-Intelligences#Form]]'' menjadi satu (1) unit ''[[kesatuan utuh|https://github.com/chetabahana/tensorflow/wiki/Untouched-Intelligences#Branching]]''. Itu sebabnya kita perlu solusi sisa enam (6) kasus lain untuk ditempatkan dengan id: 11, 12, 14, 15, '''26 dan 28''' sehingga id: 68 tergenapkan ke angka '''dua (2)'''.
 
-[[<img width=100% src=https://user-images.githubusercontent.com/36441664/130888292-ac22c3de-be06-4cb5-b30d-5afa40befb3a.jpg>|https://www.biotechniques.com/news/the-genomic-crash-researchers-could-reclassify-over-4000-genes-as-non-coding/]]
-
 ====Grounds====
 
 [[https://user-images.githubusercontent.com/36441664/85223584-39b56900-b3ee-11ea-9fb8-94ccf6d62009.jpg]]
@@ -387,6 +385,8 @@ Dengan uraian² ini tentunya bisa Anda duga kemana arah selanjutnya. Yaitu dari 
 ===Template===
 
 [[https://user-images.githubusercontent.com/36441664/85040788-5e71cc80-b1b3-11ea-962f-cf26ee3419e2.jpg]]
+
+[[<img width=100% src=https://user-images.githubusercontent.com/36441664/130888292-ac22c3de-be06-4cb5-b30d-5afa40befb3a.jpg>|https://www.biotechniques.com/news/the-genomic-crash-researchers-could-reclassify-over-4000-genes-as-non-coding/]]
 
 ====Package====
 

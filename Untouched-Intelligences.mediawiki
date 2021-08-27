@@ -97,29 +97,23 @@ Dengan kata lain pola duabelas (12) akan kembali '''menjadi unit''' ke angka sat
 
 ====Frame====
 
-===Form===
-
 [[https://user-images.githubusercontent.com/36441664/101231659-56fd9b80-36df-11eb-87a2-6b4b211a6334.gif]]
 [[https://user-images.githubusercontent.com/36441664/100724931-fe37b580-33f5-11eb-9569-87292bb2c90a.png]]
 [[https://user-images.githubusercontent.com/36441664/129665290-97caf1d4-06c0-420b-8568-18469a919635.png]]
 
-====Shape====
-====Profile====
+===Form===
 
 [[https://user-images.githubusercontent.com/36441664/91654837-66fd5200-ead6-11ea-885f-26660998c1ac.png]]
 [[https://user-images.githubusercontent.com/36441664/90345471-118f6280-e04b-11ea-8e7f-d59def796a32.jpg]]
 
-===Node===
-
-====Theory====
+====Shape====
 
 [[https://user-images.githubusercontent.com/36441664/101198661-63113b00-3696-11eb-8d08-95b4c6b5e2b5.jpg]]
 [[<img width=100% src=https://user-images.githubusercontent.com/36441664/101198653-5f7db400-3696-11eb-976d-7ca73857a9ee.jpg>|http://sites.science.oregonstate.edu/~hadlekat/COURSES/ph207/spectroscopy207/hydrogen-spectrum.html]]
 
 [[https://user-images.githubusercontent.com/36441664/126891094-707b46b2-beef-4196-8395-a505f9653bac.png]]
 
-
-====Outline====
+====Profile====
 
 Cara perhitungan hari perbulan itu bisa lain². Otomatis jumlah hari pertahunpun juga lain². Itu semua tergantung siapa atau kelompok mana yang memakai. 
 
@@ -157,11 +151,11 @@ Disini cahaya berlipat diri jadi pangkat dua (2) atau '''kuardrat''' dari nilai 
 
 <blockquote>'''''It will leave untouched'''''.</blockquote>
 
-==Konsep==
+===Node===
 
 [[https://user-images.githubusercontent.com/36441664/123187010-84ffcd00-d4c3-11eb-8aad-6c40553b752b.png]]
 
-===Logics===
+====Theory====
 
 [[<img width=200 src=https://user-images.githubusercontent.com/36441664/97512721-d3081380-19bc-11eb-9778-96bba45c7e74.png>]]
 
@@ -173,13 +167,13 @@ Disini cahaya berlipat diri jadi pangkat dua (2) atau '''kuardrat''' dari nilai 
 
 [[https://user-images.githubusercontent.com/36441664/128803827-0277d0c9-eda8-4ace-8678-ef3c17a6f507.png]]
 
-====Umum====
+====Outline====
 
 [[https://user-images.githubusercontent.com/36441664/83518525-bd251e00-a504-11ea-8cad-6428cb69bf28.jpg]]
 
 [[https://user-images.githubusercontent.com/36441664/84944411-ebfbe080-b10f-11ea-9e4b-2e59f3c45858.jpg]]
 
-====Khusus====
+==Konsep==
 
 Berikut saya uraikan konsepnya hingga menjadi '''5 vs 12''' tahapan proses.
 
@@ -199,12 +193,12 @@ Pada komputer dengan sistem Windows yang di pertama booting adalah Drive C:\, se
 
 Disini caranya kita bisa toleransi karena itu pikiran saya dari referensi². Jadi bisa salah bisa benar. Namun hasil defaultnya tidak ada toleransi. Dia harus benar karena ikut Sistem DNA.
 
-===System===
+===Logics===
 
 [[https://user-images.githubusercontent.com/36441664/128030733-1b940632-8b07-4ab8-bad0-656fb6e7521f.png]]
 [[https://user-images.githubusercontent.com/36441664/105896273-2b48c300-6049-11eb-91c5-5267c6d05c8d.png]]
 
-====Filosofi====
+====Umum====
 
 [[<img width=60% src=https://user-images.githubusercontent.com/36441664/128025898-187ba576-795f-4578-af71-ff02a8b682b1.png>]]
 
@@ -255,7 +249,7 @@ layer| 1st |       2nd       |                3rd                |∑(2,3)
      |-- {12¨} --|
 ```
 
-====Analogi====
+====Khusus====
 
 [[Home|<img width=40% src=https://user-images.githubusercontent.com/36441664/100963132-4d95f700-3558-11eb-906f-78feb82a20af.jpg>]]
 
@@ -263,7 +257,7 @@ layer| 1st |       2nd       |                3rd                |∑(2,3)
 
 [[https://user-images.githubusercontent.com/36441664/90983338-96bccf00-e597-11ea-9f81-9a3847c0be27.jpg]]
 
-===Pattern===
+===System===
 
 [[https://user-images.githubusercontent.com/36441664/84945795-e43d3b80-b111-11ea-900a-f0b9236d7e69.png]]
 
@@ -273,20 +267,16 @@ layer| 1st |       2nd       |                3rd                |∑(2,3)
 
 Dengan setelan yang kita siapkan pada duabelas (12) drive di komputer maka dari seratus (100) projek yang dipilih ini akan diperas lagi ke akar (root) atau ''[[base pairs|https://github.com/chetabahana/tensorflow/wiki/Untouched-Intelligences#pola]]'' nya yaitu sepuluh (10).
 
-====Outlook====
+====Filosofi====
 
 [[https://user-images.githubusercontent.com/8466209/90985852-ca542500-e5a8-11ea-9027-9bfdcbe37966.jpg]]
 
-====Scheme====
-
-==Realisasi==
-
-===Korelasi===
+====Analogi====
 
 [[https://user-images.githubusercontent.com/36441664/88452109-31859900-ce86-11ea-813a-7efd9aae7d26.jpg]]
 [[https://user-images.githubusercontent.com/36441664/84944177-94f60b80-b10f-11ea-8231-1771beb89122.jpg]]
 
-====Grounds====
+===Pattern===
 
 Disini angka sepuluh (10) terhadap lima (5) menjadi dua (2) dialokasikan dari angka sembilan (9) berkumpul di dua titik yaitu 9 dan 10 sehingga algoritmanya keduanya persis ''[[Drive A: dan B:|https://github.com/chetabahana/tensorflow/wiki/Untouched-Intelligences#Pola]]''.
 
@@ -302,13 +292,7 @@ Jadi proses ino betlangsung terus-menerus layaknya Sistem DNA yang dikenal denga
 
 Sampai disini kita sudah setel komputer guna mendapatkan algoritma replikasi. Jadi prinsipnya analisa tensor dari algoritma yang kita lakukan ini adalah secara bentuk geometri.
 
-====Diagram====
-
-===Template===
-
-====Package====
-
-====Updating====
+====Outlook====
 
 Setelah itu akan ada hal lain yang baru. Yaitu bahwa walaupun proses terus jalan namun dalam [[realisasi|https://github.com/chetabahana/tensorflow/wiki/Untouched-Intelligences#realisasi]] menjadi satu (1) unit dia akan mencapai kondisi yang saya sebut dengan '''stop point'''.
 
@@ -327,6 +311,22 @@ Demikian juga semua mahluk hidup seperti manusia dari embrio kemudian bayi dan j
 [[Tensor-Kit#Manuscript|<img src=https://user-images.githubusercontent.com/36441664/128795186-6f58dbf1-b148-4fc0-b0e1-d79a01ac2e07.png>]]
 
 Menurut saya ini sudah diluar batas kemampuan tensorflow karena dia hanya menampung solusi matematik sampai ''Metoda Newton'' dll untuk tensor dari akar (root) dan vektor gradien.
+
+====Scheme====
+
+==Realisasi==
+
+===Korelasi===
+
+====Grounds====
+
+====Diagram====
+
+===Template===
+
+====Package====
+
+====Updating====
 
 ===Delivery===
 

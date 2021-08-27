@@ -380,6 +380,7 @@ Dengan uraian² ini tentunya bisa Anda duga kemana arah selanjutnya. Yaitu dari 
 
 ===Delivery===
 
+```json
      |         1st (Form)          |         2nd (Route)         |         3rd (Channel)         |
 -----+----+----+----+----+----+----+----+----+----+----+----+----+----+----+-----+-----+----+----+
   1  | 19 |  - | 31 | 37 |  - |  - |  - |  - |  - |  - |  - |  - |  - |  - | 103 |  -  |  - |  - |
@@ -424,6 +425,8 @@ Dengan uraian² ini tentunya bisa Anda duga kemana arah selanjutnya. Yaitu dari 
 |--------------------------------------- 136 (Δ10) ----|
 |---------------- 126 (Δ5) --------|
 |-121(Δ2)-|
+```
+
 ====Branching====
 
 Dengan modal dataset ini maka cara yang akan kita tempuh adalah via integrasi matriks dari tensorflow. Bagaimana matriksnya bisa ditentukan?

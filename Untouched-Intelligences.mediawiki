@@ -328,12 +328,12 @@ Demikian juga semua mahluk hidup seperti manusia dari embrio kemudian bayi dan j
 
 Menurut saya ini sudah diluar batas kemampuan tensorflow karena dia hanya menampung solusi matematik sampai ''Metoda Newton'' dll untuk tensor dari akar (root) dan vektor gradien.
 
-[[<img src=https://user-images.githubusercontent.com/36441664/130899101-671bc0ca-29c4-405c-8588-303cfc56ebab.png>|https://chetabahana.github.io/feed.json]]
-
 ===Delivery===
 
 Sebagai penutup berikut alokasi vektor untuk tensorflow dalam ''[[struktur projek|https://chetabahana.github.io/feed.json]]'' yang ditempatkan pada ''id: 68'' dimana gradiennya dimulai di angka '''7 ke 16''' dan berujung di angka 52.
 
+
+[[<img src=https://user-images.githubusercontent.com/36441664/130899101-671bc0ca-29c4-405c-8588-303cfc56ebab.png>|https://chetabahana.github.io/feed.json]]
 ====Branching====
 
 Alasan sampai ke id dan gradien ini panjang ceritanya, singkatnya ini merupakan ''[[daur ulang|https://github.com/chetabahana/tensorflow/wiki/Untouched-Intelligences#umum]]'' yang bisa saya asumsikan sebagai pengecualian dari keterbatasan tensorflow. 

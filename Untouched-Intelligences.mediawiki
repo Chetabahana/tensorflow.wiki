@@ -372,26 +372,26 @@ Dengan uraian² ini tentunya bisa Anda duga kemana arah selanjutnya. Yaitu dari 
 
 ====Grounds====
 
-[[https://user-images.githubusercontent.com/36441664/85223584-39b56900-b3ee-11ea-9fb8-94ccf6d62009.jpg]]
+[[<img src=https://user-images.githubusercontent.com/36441664/85223584-39b56900-b3ee-11ea-9fb8-94ccf6d62009.jpg>|https://github.com/chetabahana/attribute/wiki]]
 
 ====Diagram====
 
-[[https://user-images.githubusercontent.com/36441664/85226186-768a5b80-b400-11ea-8cf5-fcd57291ae81.jpg]]
+[[<img src=https://user-images.githubusercontent.com/36441664/85226186-768a5b80-b400-11ea-8cf5-fcd57291ae81.jpg>|https://github.com/chetabahana/artifacts/wiki]]
 
 ===Template===
 
-[[https://user-images.githubusercontent.com/36441664/85040788-5e71cc80-b1b3-11ea-962f-cf26ee3419e2.jpg]]
+[[<img src=https://user-images.githubusercontent.com/36441664/85040788-5e71cc80-b1b3-11ea-962f-cf26ee3419e2.jpg]]
 
 [[<img width=100% src=https://user-images.githubusercontent.com/36441664/130888292-ac22c3de-be06-4cb5-b30d-5afa40befb3a.jpg>|https://www.biotechniques.com/news/the-genomic-crash-researchers-could-reclassify-over-4000-genes-as-non-coding/]]
 
 ====Package====
 
-[[https://user-images.githubusercontent.com/36441664/85411658-d0bb2600-b592-11ea-9e0d-c51c1c38fdbc.gif]]
+[[<img src=https://user-images.githubusercontent.com/36441664/85411658-d0bb2600-b592-11ea-9e0d-c51c1c38fdbc.gif>|https://github.com/chetabahana/method/wiki]]
 
 ====Updating====
 
-[[https://user-images.githubusercontent.com/36441664/85907724-ae4c3580-b83c-11ea-85c5-c9c20e13bd08.png]]
-[[https://user-images.githubusercontent.com/36441664/85888653-3538e800-b814-11ea-85ba-23a56243e9e0.jpg]]
+[[<img src=https://user-images.githubusercontent.com/36441664/85907724-ae4c3580-b83c-11ea-85c5-c9c20e13bd08.png>|https://github.com/chetabahana/method/wiki]]
+[[<img src=https://user-images.githubusercontent.com/36441664/85888653-3538e800-b814-11ea-85ba-23a56243e9e0.jpg>|https://github.com/chetabahana/model/wiki]]
 
 ===Delivery===
 
@@ -409,7 +409,7 @@ Jadi proses ini berlangsung terus-menerus layaknya Sistem DNA yang dikenal denga
 
 ====Branching====
 
-[[https://user-images.githubusercontent.com/36441664/84902414-fe0d5d00-b0d6-11ea-917b-26ad8f0cf154.png]]
+[[<img src=https://user-images.githubusercontent.com/36441664/84902414-fe0d5d00-b0d6-11ea-917b-26ad8f0cf154.png>|]]
 
 ```json
      |         1st (Form)          |         2nd (Route)         |         3rd (Channel)         |
@@ -549,7 +549,7 @@ Dengan modal dataset ini maka cara yang akan kita tempuh adalah via integrasi ma
 
 Jadi daur-ulang terjadi seperti proses replikasi. Masalahnya sekarang bagaimana ini bisa berhenti. 
 
-[[https://user-images.githubusercontent.com/36441664/84623744-1b410080-af0a-11ea-978b-e1fd1961985d.jpg]]
+[[<img src=https://user-images.githubusercontent.com/36441664/84623744-1b410080-af0a-11ea-978b-e1fd1961985d.jpg>|]]
 
 Nah perihal ini jika menjadi tema bahasan tentu detilnya jauh lebih rumit lagi. Karena jika memang bisa dijalankan di sistem komputer kita tidak tahu bakal seperti apa dan kapan bisa berhentinya.
 

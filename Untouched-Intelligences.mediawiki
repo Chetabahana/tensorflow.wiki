@@ -384,7 +384,7 @@ Dengan uraian² ini tentunya bisa Anda duga kemana arah selanjutnya. Yaitu dari 
 
 [[<img width=100% src=https://user-images.githubusercontent.com/36441664/130888292-ac22c3de-be06-4cb5-b30d-5afa40befb3a.jpg>|https://www.biotechniques.com/news/the-genomic-crash-researchers-could-reclassify-over-4000-genes-as-non-coding/]]
 
-Jadi daur-ulang terjadi seperti proses replikasi. Masalahnya sekarang bagaimana bisa berhenti. Dari referensi lain² yang saya dapat, tensor algoritma stop point bukan lagi hanya bolak-balik seperti ''5' to 3' direction'' ke ''3' to 5' direction'' melainkan juga berpilin seperti ''[[bentuk trifoil|https://github.com/chetabahana/chetabahana.github.io/wiki/Skema#Desain]]'':
+Jadi daur-ulang terjadi seperti proses replikasi. Masalahnya sekarang bagaimana ini bisa berhenti. Dari referensi lain² yang saya dapat, tensor algoritma stop point bukan lagi hanya bolak-balik seperti ''5' to 3' direction'' ke ''3' to 5' direction'' melainkan juga berpilin seperti ''[[bentuk trifoil|https://github.com/chetabahana/chetabahana.github.io/wiki/Skema#Desain]]'':
 
 [[<img width=100% src=https://user-images.githubusercontent.com/36441664/89131380-98661a80-d536-11ea-8879-1e1311edba95.png>|https://github.com/chetabahana/chetabahana.github.io/wiki/Skema#Desain]]
 

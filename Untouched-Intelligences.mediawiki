@@ -331,12 +331,6 @@ Filosofi ini kita berlakukan pada pola angka enam (6) dimana kita setel process 
 
 ====Analogi====
 
-[[https://user-images.githubusercontent.com/36441664/88452109-31859900-ce86-11ea-813a-7efd9aae7d26.jpg]]
-[[https://user-images.githubusercontent.com/36441664/84944177-94f60b80-b10f-11ea-8231-1771beb89122.jpg]]
-[[https://user-images.githubusercontent.com/36441664/84532586-b2daff00-ad10-11ea-9880-ff7e97858cd3.gif]]
-
-===Pattern===
-
 Dengan setelan yang kita siapkan pada duabelas (12) drive di komputer maka dari seratus (100) projek yang dipilih ini akan diperas lagi ke akar (root) atau ''[[base pairs|https://github.com/chetabahana/tensorflow/wiki/Untouched-Intelligences#pola]]'' nya yaitu sepuluh (10).
 
 [[<img width=100% src=https://user-images.githubusercontent.com/36441664/99020210-96c5dd00-2590-11eb-8201-7590eb31ac59.jpg>|https://github.com/chetabahana/tensorflow/wiki/Untouched-Intelligences#pola]]
@@ -350,6 +344,12 @@ Dengannya maka kedua Drive A: dan B: bisa kembali melakukan proses berulang seca
 [[https://user-images.githubusercontent.com/8466209/90985852-ca542500-e5a8-11ea-9027-9bfdcbe37966.jpg]]
 
 Sampai disini kita sudah setel komputer guna mendapatkan algoritma replikasi. Jadi prinsipnya analisa tensor dari algoritma yang kita lakukan ini adalah secara bentuk geometri.
+
+===Pattern===
+
+[[https://user-images.githubusercontent.com/36441664/88452109-31859900-ce86-11ea-813a-7efd9aae7d26.jpg]]
+[[https://user-images.githubusercontent.com/36441664/84944177-94f60b80-b10f-11ea-8231-1771beb89122.jpg]]
+[[https://user-images.githubusercontent.com/36441664/84532586-b2daff00-ad10-11ea-9880-ff7e97858cd3.gif]]
 
 ====Outlook====
 

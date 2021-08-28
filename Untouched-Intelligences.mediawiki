@@ -104,8 +104,6 @@ Dengan kata lain pola duabelas (12) akan kembali '''menjadi unit''' ke angka sat
 
 ====Shape====
 
-[[https://user-images.githubusercontent.com/36441664/101198661-63113b00-3696-11eb-8d08-95b4c6b5e2b5.jpg]]
-
 Sistem DNA terdiri dari unit atom². Dalam ''[[mekanika kuantum|https://id.m.wikipedia.org/wiki/Mekanika_kuantum]]'', bilangan kuantum diperlukan untuk menggambarkan distribusi elektron dalam atom hidrogen dan atom-atom lain.
 
 ''<blockquote>
@@ -113,11 +111,11 @@ Sistem DNA terdiri dari unit atom². Dalam ''[[mekanika kuantum|https://id.m.wik
 * Dua elektron dalam atom yang sama tidak dapat memiliki '''empat bilangan kuantum''' yang sama, sesuai prinsip pengecualian Pauli.
 </blockquote>''
 
-[[<img width=500 src=https://user-images.githubusercontent.com/36441664/101198661-63113b00-3696-11eb-8d08-95b4c6b5e2b5.jpg>|http://sites.science.oregonstate.edu/~hadlekat/COURSES/ph207/spectroscopy207/hydrogen-spectrum.html]]
+[[<img width=600 src=https://user-images.githubusercontent.com/36441664/101201569-8ccc6100-369a-11eb-8c42-4d75f5f464ee.jpg>|http://opencourse.uoregon.edu/pub/astr122/emission.html]]
 
 Konfigurasi ini akan selalu memunculkan angka '''empat (4)''' sebagai batas akhir baik digambarkan berupa lingkaran maupun tingkatan energi. Ini yang jarang diulas secara detil.
 
-[[<img width=600 src=https://user-images.githubusercontent.com/36441664/101201569-8ccc6100-369a-11eb-8c42-4d75f5f464ee.jpg>|http://opencourse.uoregon.edu/pub/astr122/emission.html]]
+[[https://user-images.githubusercontent.com/36441664/101198661-63113b00-3696-11eb-8d08-95b4c6b5e2b5.jpg]]
 
 Yang menjadi pertanyaan adalah mengapa di angka '''empat (4)'''? Kenapa tidak dia itu di angka dua (2), tiga (3) atau lima (5)? Bagaimana penjelasan logisnya.
 

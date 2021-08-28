@@ -181,11 +181,6 @@ Disini cahaya berlipat diri jadi pangkat dua (2) atau '''kuardrat''' dari nilai 
 
 ====Outline====
 
-[[https://user-images.githubusercontent.com/36441664/123187877-33f0d880-d4c5-11eb-9556-6ab79f69dc45.png]]
-[[https://user-images.githubusercontent.com/36441664/123187010-84ffcd00-d4c3-11eb-8aad-6c40553b752b.png]]
-
-==Konsep==
-
 Berikut saya uraikan konsepnya hingga menjadi '''5 vs 12''' tahapan proses.
 
 [[<img src=https://user-images.githubusercontent.com/36441664/101999470-f50ce980-3d0f-11eb-9861-8a466e7ce2a5.jpg>|https://www.google.com/search?q=chromosome+mutation&tbm=isch]]
@@ -203,6 +198,11 @@ Pada komputer dengan sistem Windows yang di pertama booting adalah Drive C:\, se
 [[Op-System#Profile|<img src=https://user-images.githubusercontent.com/36441664/129665988-9fe96ac1-423e-4225-a1e4-7e966bdd8195.jpg>]]
 
 Disini caranya kita bisa toleransi karena itu pikiran saya dari referensi². Jadi bisa salah bisa benar. Namun hasil defaultnya tidak ada toleransi. Dia harus benar karena ikut Sistem DNA.
+
+==Konsep==
+
+[[https://user-images.githubusercontent.com/36441664/123187877-33f0d880-d4c5-11eb-9556-6ab79f69dc45.png]]
+[[https://user-images.githubusercontent.com/36441664/123187010-84ffcd00-d4c3-11eb-8aad-6c40553b752b.png]]
 
 ===Logics===
 

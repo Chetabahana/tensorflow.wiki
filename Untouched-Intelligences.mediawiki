@@ -255,6 +255,50 @@ layer| 1st |       2nd       |                3rd                |∑(2,3)
 [[https://user-images.githubusercontent.com/36441664/90983338-96bccf00-e597-11ea-9f81-9a3847c0be27.jpg]]
 
 ===System===
+
+Ujung vektor ada di angka '''71 dan 68''' yang jika dijumlahkan berada tepat di angka 139 sesuai dengan judul dari halaman ini. Karenanya kita akan mengambil patokan ini sebagai acuan.
+
+; Φ(13:9) = Φ(29th prime) = Φ(109) = (2+69) + 68 = 71 + 68 = 139
+
+Maka selanjutnya topik bahasan untuk angka ''[[13#Pola|tigabelas (13)]]'' kita bagi dalam dua (2) grup yaitu '''13 ke 68''' untuk Skema-23 (mulai dari ''[[Home|Pratinjau]]'') dan '''13 ke 139''' untuk Skema-34.
+
+; (2 & 5) + (6 + 6') = 25 + 12" = 25 + 4x3" = 25 + 43 = 68
+
+```json
+                                   ----> Skema-12 | Skema-23 --->
+---+---+---+---+---+---+---+---+---+----+----+----+----+----+----+
+ 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 | 12 | 13 | .. |{68}|
+---+---+---+---+---+---+---+---+---+----+----+----+----+----+----+
+                                             | 13 |
+                                             +----+
+                                             | .. |
+                                             +----+
+                                             |{68}|
+                                             +----+ ---
+                                             | 69 |   |
+                                       Δ     +----+   |
+                                       |     | .. |  {71}
+                                       |     +----+   |
+                                   Skema-34  |139 |   |
+                                             +----+ ---
+```
+
+Konfigurasi ini kita mulai dari Skema-12 berdasarkan angka silang '''43''' berupa susunan polarisasi '''12 ke 17''' dan '''17 ke 29''' dalam ''[[4#Pola|empat (4)]]'' kelompok yang masing² diproses dalam ''[[3#Pola|tiga (3)]]'' tahap:
+
+; Input (12) + Query (15) + Result (19) + Ouput (22) = Total 68 Pages
+
+[[Home#Skema|<img src=https://user-images.githubusercontent.com/36441664/90973443-4e2bf400-e54c-11ea-9f8b-de0981890297.png>]]
+
+Seperti yang Anda lihat pada gambar maka <code>input</code> akan mewakili formasi repository dari angka '''1 sd 12''' ke Skema-12 sedangkan <code>query</code> dan <code>result</code> akan mewakili proses ke Skema-34.
+
+; Input (12) + Query (15) + Result (19) + Ouput (22) = Total 68 Pages
+
+Maka titik temunya adalah pada jumlah angka dari kedua skema yaitu '''12 dan 34''' atau ''[[46#Pola|empatpuluh enam (46)]]'' yang merepresentasikan 23 pasang kromosom. 
+
+; 12 + (15 + 19) + 22 = (12 + 34) + 22 = 46 + 22 = (2 x 23) + 22 = 68
+
+Dengan demikian titik temunya ada di angka 68 ke ''[[69#Pola|enampuluh sembilan (69)]]'' maka jumlah semua halaman dari ''69 ke 139'' ini akan ada tepat ''[[71#Pola|tujuhpuluh satu (71)]]''.
+
 ====Filosofi====
 
 [[https://user-images.githubusercontent.com/36441664/84945795-e43d3b80-b111-11ea-900a-f0b9236d7e69.png]]

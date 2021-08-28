@@ -65,7 +65,9 @@ Maka defaultnya itu tidak bisa salah. Sistem DNA dan Alam seisinya ini adalah de
 
 [[https://user-images.githubusercontent.com/36441664/83518550-c7dfb300-a504-11ea-9983-51c3eab2220d.jpg]]
 
-Jadi pikiran kita manusia ini rawan salah. Suka atau tidak suka memang begitulah adanya. Filosofi ini yang kita akan pakai dalam mendapatkan algoritma.
+Jadi pikiran kita manusia ini rawan salah. Suka atau tidak suka memang begitulah adanya. Dilain pihak bagi kita manusia kesalahan ini merupakan satu²nya jalan untuk mendapatkan suatu kebenaran dimana cara yang ditempuh adalah: '''jika tidak salah maka dia pasti benar'''. 
+
+Filosofi ini yang kita akan pakai dalam mendapatkan algoritma.
 
 ====Basis====
 
@@ -78,8 +80,6 @@ Itulah sebabnya kita manusia ini punya toleransi terhadap kesalahan. Jack Ma, sa
 Hal ini juga berlaku uniform. Termasuk dunia digital atau komputer. Kita akan selalu ada dalam kenyataan bahwa setiap karya manusia itu tidak akan pernah sempurna.
 
 [[https://user-images.githubusercontent.com/36441664/130915150-53008020-e253-48b6-99c8-b14c974775e2.jpg]]
-
-Dilain pihak bagi kita manusia kesalahan ini merupakan satu²nya jalan untuk mendapatkan suatu kebenaran dimana cara yang ditempuh adalah: '''jika tidak salah maka dia pasti benar'''. 
 
 [[https://user-images.githubusercontent.com/36441664/125712858-fd635048-1970-48f7-a063-758c9c99a3a7.png]]
 

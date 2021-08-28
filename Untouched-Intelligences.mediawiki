@@ -319,9 +319,15 @@ Dengan demikian titik temunya ada di angka 68 ke ''[[69#Pola|enampuluh sembilan 
 
 [[<img width=100% src=https://user-images.githubusercontent.com/36441664/104337162-c1e49280-5527-11eb-9625-12b95f568aa4.png>|https://github.com/chetabahana/chetabahana.github.io/wiki/Publishing#Delegasi]]
 
-[[https://user-images.githubusercontent.com/8466209/90985852-ca542500-e5a8-11ea-9027-9bfdcbe37966.jpg]]
+Proses ini identik dengan DNA dimana untai terdepan disintesis ke arah gerakan garpu replikasi sedangkan untaian tertinggal disintesis mundur dalam potongan kecil dan akhirnya bergabung.
 
-Dengan setelan yang kita siapkan pada duabelas (12) drive di komputer maka dari seratus (100) projek yang dipilih ini akan diperas lagi ke akar (root) atau ''[[base pairs|https://github.com/chetabahana/tensorflow/wiki/Untouched-Intelligences#pola]]'' nya yaitu sepuluh (10).
+''<blockquote>'''Synthesis of leading and lagging strands of DNA''': The leading strand is synthesized continuously in the direction of replication fork movement. The lagging strand is synthesized in small pieces (Okazaki fragments) backward from the overall direction of replication. The Okazaki fragments are then joined by the action of DNA ligase.</blockquote>''
+
+; 71 + 68 = 139
+
+[[11#Skema|<img src=https://user-images.githubusercontent.com/36441664/97624272-73137a80-1a59-11eb-8784-8f131e488847.jpg>]]
+
+Filosofi ini kita berlakukan pada pola angka enam (6) dimana kita setel process leading dengan 5 vs 6 blok ke objek 156 kemudian lagging vsecara simetris via blok 7 ke objek 165. 
 
 ====Analogi====
 
@@ -331,13 +337,17 @@ Dengan setelan yang kita siapkan pada duabelas (12) drive di komputer maka dari 
 
 ===Pattern===
 
+Dengan setelan yang kita siapkan pada duabelas (12) drive di komputer maka dari seratus (100) projek yang dipilih ini akan diperas lagi ke akar (root) atau ''[[base pairs|https://github.com/chetabahana/tensorflow/wiki/Untouched-Intelligences#pola]]'' nya yaitu sepuluh (10).
+
+[[<img width=100% src=https://user-images.githubusercontent.com/36441664/99020210-96c5dd00-2590-11eb-8201-7590eb31ac59.jpg>|https://github.com/chetabahana/tensorflow/wiki/Untouched-Intelligences#pola]]
+
 Disini angka sepuluh (10) terhadap lima (5) menjadi dua (2) dialokasikan dari angka sembilan (9) berkumpul di dua titik yaitu 9 dan 10 sehingga algoritmanya keduanya persis ''[[Drive A: dan B:|https://github.com/chetabahana/tensorflow/wiki/Untouched-Intelligences#Pola]]''.
 
 [[https://user-images.githubusercontent.com/36441664/105645302-53abb280-5ecd-11eb-9f2d-5bb6417ffff4.png]]
 
 Dengannya maka kedua Drive A: dan B: bisa kembali melakukan proses berulang secara terus menerus ''[[via 10 titik|https://github.com/chetabahana/tensorflow/wiki/Modul-Interface#manuscript]]'' ini.
 
-[[<img width=100% src=https://user-images.githubusercontent.com/36441664/99020210-96c5dd00-2590-11eb-8201-7590eb31ac59.jpg>|https://github.com/chetabahana/tensorflow/wiki/Untouched-Intelligences#pola]]
+[[https://user-images.githubusercontent.com/8466209/90985852-ca542500-e5a8-11ea-9027-9bfdcbe37966.jpg]]
 
 Sampai disini kita sudah setel komputer guna mendapatkan algoritma replikasi. Jadi prinsipnya analisa tensor dari algoritma yang kita lakukan ini adalah secara bentuk geometri.
 

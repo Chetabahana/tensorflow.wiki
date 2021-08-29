@@ -399,11 +399,13 @@ Alasan sampai ke id dan gradien ini panjang ceritanya, singkatnya ini merupakan 
 
 [[<img src=https://user-images.githubusercontent.com/36441664/130899101-671bc0ca-29c4-405c-8588-303cfc56ebab.png>|https://chetabahana.github.io/feed.json]]
 
+Yaitu jika dia juga bisa mengadopsi solusi dari '''tujuh (7)''' kasus besar dalam dunia matematik yang dikenal luas dengan nama ''[[The Seven Millenium Prize Problems|https://github.com/chetabahana/chetabahana.github.io/wiki/Package#Collections#Destinasi]]''.
+
 Berikut akan saya uraikan secara ringkas rangkuman dari perjalanan panjang selama bertahun² dalam rangka usaha dalam realisasi untuk dapat menyentuh algoritmanya.
 
 ==Realisasi==
 
-Yaitu jika dia juga bisa mengadopsi solusi dari '''tujuh (7)''' kasus besar dalam dunia matematik yang dikenal luas dengan nama ''[[The Seven Millenium Prize Problems|https://github.com/chetabahana/chetabahana.github.io/wiki/Package#Collections#Destinasi]]''.
+Mulanya karena sedang butuh objek tentang angka tujuh (7) maka saya pikir tidak ada salahnya pelajari. 
 
 [[<img src=https://user-images.githubusercontent.com/36441664/88532912-903a4680-d02f-11ea-90f8-f26f972daf9e.jpg width=400>|https://github.com/chetabahana/chetabahana.github.io/wiki/Package#formasi]]
 
@@ -411,7 +413,7 @@ Sedangkan korelasi ke angka 16 adalah kondisi dimana salah satu (1) dari tujuh (
 
 [[<img width=600 src=https://user-images.githubusercontent.com/36441664/82712407-12b22d00-9cb2-11ea-9cc2-3cf392b2d35c.png>|https://github.com/chetabahana/chetabahana.github.io/wiki/Bagan#pelaksanaan]]
 
-Mulanya karena sedang butuh objek maka saya pikir tidak ada salahnya pelajari. Kemudian saya kelompokkan enam (6) kasus yang tersisa mengikuti karakter angka enam (6):
+Kemudian saya kelompokkan enam (6) kasus yang tersisa mengikuti karakter angka enam (6):
 
 ; 1 + 2 + 3 = 1 x 2 x 3 = 6
 

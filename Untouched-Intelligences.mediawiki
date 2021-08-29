@@ -403,7 +403,7 @@ Yaitu jika dia juga bisa mengadopsi solusi dari '''tujuh (7)''' kasus besar dala
 
 [[<img src=https://user-images.githubusercontent.com/36441664/83953381-322c8680-a86a-11ea-8716-b48801ff169c.png>|https://www.claymath.org/millennium-problems]]
 
-Berikut akan saya uraikan secara ringkas rangkuman dari perjalanan panjang selama bertahun² dalam rangka usaha dalam realisasi untuk dapat menyentuh algoritmanya.
+Berikut akan saya uraikan secara ringkas rangkuman dari perjalanan panjang selama bertahun² dalam rangka usaha menuju realisasi untuk dapat menyentuh algoritmanya.
 
 ==Realisasi==
 

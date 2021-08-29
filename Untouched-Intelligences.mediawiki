@@ -67,7 +67,7 @@ Maka defaultnya itu tidak bisa salah. Sistem DNA dan Alam seisinya ini adalah de
 
 Jadi pikiran kita manusia ini rawan salah. Suka atau tidak suka memang begitulah adanya. Dilain pihak bagi kita manusia kesalahan ini merupakan satu²nya jalan untuk mendapatkan suatu kebenaran dimana cara yang ditempuh adalah: '''jika tidak salah maka dia pasti benar'''. 
 
-Masalahnya adalah yang sudah pasti benar itu juga belum tentu benar. Maka jalan keluarnya adalah dengan mengambil kaidah bahwa yang benar itu adalah sejauh oleransi atau tensor dari kesalahannya itu masih bisa diterima. 
+Masalahnya adalah yang sudah pasti benar itu juga belum tentu benar karena itu hasil pikiran manusia. Maka jalan keluarnya adalah dengan mengambil kaidah bahwa yang benar itu adalah sejauh oleransi atau tensor dari kesalahannya itu masih bisa diterima. 
 
 Filosofi ini yang kita akan pakai dalam mendapatkan algoritma.
 

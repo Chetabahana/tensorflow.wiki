@@ -399,6 +399,8 @@ Alasan sampai ke id dan gradien ini panjang ceritanya, singkatnya ini merupakan 
 
 [[<img src=https://user-images.githubusercontent.com/36441664/130899101-671bc0ca-29c4-405c-8588-303cfc56ebab.png>|https://chetabahana.github.io/feed.json]]
 
+Berikut akan saya uraikan secara ringkas rangkuman dari perjalanan panjang selama bertahun² dalam rangka usaha dalam realisasi untuk dapat menyentuh algoritmanya.
+
 ==Realisasi==
 
 Yaitu jika dia juga bisa mengadopsi solusi dari '''tujuh (7)''' kasus besar dalam dunia matematik yang dikenal luas dengan nama ''[[The Seven Millenium Prize Problems|https://github.com/chetabahana/chetabahana.github.io/wiki/Package#Collections#Destinasi]]''.

@@ -623,7 +623,11 @@ Dengan modal dataset ini maka cara yang akan kita tempuh adalah via integrasi ma
 
 [[<img src=https://user-images.githubusercontent.com/36441664/71659208-5515b480-2d79-11ea-859f-a20dea0cf680.jpg>|https://mixomicsteam.github.io/Bookdown/intro.html]]
 
-Jadi daur-ulang terjadi seperti proses replikasi. Masalahnya sekarang bagaimana ini bisa berhenti atau setidaknya bisa dipastikan dia akan bethenti. Nah bicara soal ini maka kita kembali ke cara dari ''[[pola pemecahan|https://github.com/chetabahana/tensorflow/wiki/Untouched-Intelligences#Pola]]'' yang sudah diuraikan di atas.
+Jadi daur-ulang terjadi seperti proses replikasi. Masalahnya sekarang bagaimana ini bisa berhenti atau setidaknya bisa dipastikan dia akan berhenti.
+
+''<blockquote>If it is easy to check that a solution to a problem is correct, is it also easy to solve the problem? This is the essence of '''[[Collections#kelompok|the P vs NP question]]'''. Typical of the NP problems is that of the Hamiltonian Path Problem: given N cities to visit, how can one do this without visiting a city twice? If you give me a solution, I can easily check that it is correct. But I cannot so easily find a solution.</blockquote>''
+
+Nah bicara soal ini maka kita kembali ke cara dari ''[[pola pemecahan|https://github.com/chetabahana/tensorflow/wiki/Untouched-Intelligences#Pola]]'' yang sudah diuraikan di atas.
 
 [[<img src=https://user-images.githubusercontent.com/36441664/84623744-1b410080-af0a-11ea-978b-e1fd1961985d.jpg>|https://github.com/chetabahana/track/wiki]]
 

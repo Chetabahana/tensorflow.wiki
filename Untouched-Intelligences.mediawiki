@@ -405,7 +405,7 @@ Berikut akan saya uraikan secara ringkas rangkuman dari perjalanan panjang selam
 
 ==Realisasi==
 
-Mulanya karena sedang butuh objek tentang angka tujuh (7) maka saya pikir tidak ada salahnya pelajari. 
+Mulanya karena sedang butuh objek tentang angka tujuh (7) maka saya pikir tidak ada salahnya pelajari. Patokan pertama tentu adalah refleksi dari 7 ke 16 dimana angka 7 tergenapkan dengan jumlah kasusnya.
 
 [[<img src=https://user-images.githubusercontent.com/36441664/88532912-903a4680-d02f-11ea-90f8-f26f972daf9e.jpg width=400>|https://github.com/chetabahana/chetabahana.github.io/wiki/Package#formasi]]
 

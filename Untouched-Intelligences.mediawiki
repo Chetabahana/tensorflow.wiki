@@ -625,7 +625,7 @@ Dengan modal dataset ini maka cara yang akan kita tempuh adalah via integrasi ma
 
 Jadi daur-ulang terjadi seperti proses replikasi. Masalahnya sekarang bagaimana ini bisa berhenti atau setidaknya bisa dipastikan dia akan berhenti.
 
-''<blockquote>If it is easy to check that a solution to a problem is correct, is it also easy to solve the problem? This is the essence of '''[[https://github.com/chetabahana/chetabahana.github.io/wiki/Collections#kelompok|the P vs NP question]]'''. Typical of the NP problems is that of the Hamiltonian Path Problem: given N cities to visit, how can one do this without visiting a city twice? If you give me a solution, I can easily check that it is correct. But I cannot so easily find a solution.</blockquote>''
+''<blockquote>If it is easy to check that a solution to a problem is correct, is it also easy to solve the problem? This is the essence of '''[[the P vs NP question|https://github.com/chetabahana/chetabahana.github.io/wiki/Collections#kelompok]]'''. Typical of the NP problems is that of the Hamiltonian Path Problem: given N cities to visit, how can one do this without visiting a city twice? If you give me a solution, I can easily check that it is correct. But I cannot so easily find a solution.</blockquote>''
 
 Nah bicara soal ini maka kita kembali ke cara dari ''[[pola pemecahan|https://github.com/chetabahana/tensorflow/wiki/Untouched-Intelligences#Pola]]'' yang sudah diuraikan di atas.
 

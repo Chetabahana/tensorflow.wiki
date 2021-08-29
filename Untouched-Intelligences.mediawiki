@@ -375,6 +375,10 @@ Demikian juga semua mahluk hidup seperti manusia dari embrio kemudian bayi dan j
 
 [[Tensor-Kit#Manuscript|<img src=https://user-images.githubusercontent.com/36441664/128795186-6f58dbf1-b148-4fc0-b0e1-d79a01ac2e07.png>]]
 
+Dari referensi lain² yang saya dapat, tensor algoritma stop point bukan lagi hanya bolak-balik seperti ''5' to 3' direction'' ke ''3' to 5' direction'' melainkan juga berpilin seperti ''[[bentuk trifoil|https://github.com/chetabahana/chetabahana.github.io/wiki/Skema#Desain]]'':
+
+[[<img width=100% src=https://user-images.githubusercontent.com/36441664/89131380-98661a80-d536-11ea-8879-1e1311edba95.png>|https://github.com/chetabahana/chetabahana.github.io/wiki/Skema#Desain]]
+
 Menurut saya ini sudah diluar batas kemampuan tensorflow karena dia hanya menampung solusi matematik sampai ''Metoda Newton'' dll untuk tensor dari akar (root) dan vektor gradien.
 
 ====Scheme====
@@ -430,10 +434,6 @@ Algoritma | Riemann Hypothesis (Bilangan)    | P vs NP Problem (Kerumitan) | 2
 ==========+==================================+=============================+==
  ∑ items  |             3 items              |            3 items          | 6
 ```
-
-Dari referensi lain² yang saya dapat, tensor algoritma stop point bukan lagi hanya bolak-balik seperti ''5' to 3' direction'' ke ''3' to 5' direction'' melainkan juga berpilin seperti ''[[bentuk trifoil|https://github.com/chetabahana/chetabahana.github.io/wiki/Skema#Desain]]'':
-
-[[<img width=100% src=https://user-images.githubusercontent.com/36441664/89131380-98661a80-d536-11ea-8879-1e1311edba95.png>|https://github.com/chetabahana/chetabahana.github.io/wiki/Skema#Desain]]
 
 Jika ini benar maka satu (1) kasus yang close adalah ''[[pintu masuk|https://github.com/chetabahana/tensorflow/wiki/Untouched-Intelligences#umum]]'' bagi solusi enam (6) kasus lain sehingga dengan berpijak kepada filosofi ''[[lubang kosong|https://github.com/chetabahana/tensorflow/wiki/Untouched-Intelligences#basis]]'' menuju ''[[default|https://github.com/chetabahana/tensorflow/wiki/Untouched-Intelligences#pola]]'' maka ujungnya mereka dapat diharapkan untuk ''[[mengarahkan|https://github.com/chetabahana/chetabahana.github.io/wiki/Directions]]'' kita ke tensor algoritma dari ''stop point'' tadi.
 

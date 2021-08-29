@@ -107,6 +107,8 @@ Dengan kata lain pola duabelas (12) akan kembali '''menjadi unit''' ke angka sat
 
 [[https://user-images.githubusercontent.com/36441664/91654837-66fd5200-ead6-11ea-885f-26660998c1ac.png]]
 [[https://user-images.githubusercontent.com/36441664/90345471-118f6280-e04b-11ea-8e7f-d59def796a32.jpg]]
+[[https://user-images.githubusercontent.com/36441664/84944411-ebfbe080-b10f-11ea-9e4b-2e59f3c45858.jpg]]
+
 
 ====Shape====
 
@@ -227,8 +229,6 @@ Alokasi 6,36,72 angka ini dilakukan dengan memakai sifat dari tiga (3) pasang bi
 <br>[[<img src=https://user-images.githubusercontent.com/36441664/90720864-ab703d00-e2e1-11ea-99c5-70405c78b6e0.jpg>|https://github.com/chetabahana/chetabahana.github.io/wiki/Program#konsep]]
 
 [[https://user-images.githubusercontent.com/36441664/83518525-bd251e00-a504-11ea-8cad-6428cb69bf28.jpg]]
-
-[[https://user-images.githubusercontent.com/36441664/84944411-ebfbe080-b10f-11ea-9e4b-2e59f3c45858.jpg]]
 
 ====Outline====
 

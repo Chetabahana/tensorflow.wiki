@@ -111,6 +111,8 @@ Dengan kata lain pola duabelas (12) akan kembali '''menjadi unit''' ke angka sat
 
 ===Form===
 
+Begitu siklus ini selesai maka dia akan membuat membuat unit yang persis sama lagi. Jadi disini sudah barang tentu ada algoritmanya sehingga mampu berduplikasi secara default.
+
 [[https://user-images.githubusercontent.com/36441664/91654837-66fd5200-ead6-11ea-885f-26660998c1ac.png]]
 [[https://user-images.githubusercontent.com/36441664/129665290-97caf1d4-06c0-420b-8568-18469a919635.png]]
 [[https://user-images.githubusercontent.com/36441664/90345471-118f6280-e04b-11ea-8e7f-d59def796a32.jpg]]

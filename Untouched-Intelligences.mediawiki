@@ -107,7 +107,7 @@ Pada uraian ''[[Tensor-Kit#Korelasi|Tensor Kit]]'' sudah dijelaskan bahwa kita m
 
 Jadi jika baik simulasi, tpu, gpu, program dan juga ''[[Tensor-Kit#Package|epoch]]'' benar maka pada saatnya mereka akan membentuk pola '''5' to 3' direction''' sehingga sistem masuk seluruhnya ke floppy drive A: dan B: 
 
-[[https://user-images.githubusercontent.com/36441664/123183813-90032f00-d4bc-11eb-8419-22ed4fb182f6.png]]
+[[https://user-images.githubusercontent.com/36441664/131354376-2e99a7bf-0e69-45eb-95a1-26c139d7d344.png]]
 
 Dengan kata lain pola duabelas (12) akan kembali '''menjadi unit''' ke angka satu (1) dan (2).
 

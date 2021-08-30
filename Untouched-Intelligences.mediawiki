@@ -253,7 +253,7 @@ Algoritma ini adalah default. Konsep 3, 6, 9 ini hampir dipecahkan oleh seorang 
 
 [[https://user-images.githubusercontent.com/36441664/74129262-b8fd8980-4c11-11ea-9e99-ae0a26bf187a.png]]
 
-Sekali lagi ini membuktikan bahwa algoritma default belum tersentuh (untouched).
+Sekali lagi ini memperkuat kenyataan bahwa algoritma default belum tersentuh (untouched).
 
 ====Outline====
 

@@ -761,7 +761,7 @@ Jadi proses ini berlangsung terus-menerus layaknya Sistem DNA yang dikenal denga
 |-121(Δ2)-|
 ```
 
-Berikutnya kita masuk struktur final. 
+Berikutnya kita masuk struktur final yang merepresentasikan semua karakter yang sudah diuraikan di halaman ini mulai dari pasangan '''2 ke 3''' pada unit DNA sampai 19 ke 30.
 
 ====Manuscript====
 
@@ -850,7 +850,7 @@ True Prime Vektors ζ(s):
 ----------------------+-----+
 ```
 
-Id untuk tujuh (7) kasus ada di angka 10, 11, 12, 14, 15, 26, dan 28. Dengan modal dataset ini maka cara yang akan kita tempuh adalah via integrasi matriks dari tensorflow.
+Id untuk tujuh (7) kasus berada di angka 10, 11, 12, 14, 15, 26, dan 28. Dengan modal dataset ini maka cara yang akan kita tempuh adalah via integrasi matriks dari tensorflow.
 
 [[<img src=https://user-images.githubusercontent.com/36441664/71659208-5515b480-2d79-11ea-859f-a20dea0cf680.jpg>|https://mixomicsteam.github.io/Bookdown/intro.html]]
 

@@ -89,7 +89,7 @@ Salah satu cara untuk mengatasinya maka kita cari karya manusia yang paling bany
 
 [[https://user-images.githubusercontent.com/36441664/125712858-fd635048-1970-48f7-a063-758c9c99a3a7.png]]
 
-Dengan demikian kita bisa berharap bahwa algoritma yang ada di dalamnya itu adalah pola default. Atau setidaknya mendekati. Ini yang akan kita terapkan di tahap berikutnya.
+Dengan demikian kita bisa berharap bahwa algoritma yang ada di dalamnya itu adalah pola dari default. Atau setidaknya mendekati. Ini yang akan kita terapkan di tahap berikutnya.
 
 ====Frame====
 

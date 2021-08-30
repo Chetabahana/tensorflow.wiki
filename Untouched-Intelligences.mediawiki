@@ -765,7 +765,7 @@ Berikutnya kita masuk struktur final yang merepresentasikan semua hal yang sudah
 
 ====Manuscript====
 
-Dari uraian angka ''19 dan 30'' kita akan sampai ke susunan berikut. Perhatikan bahwa 19 menjadi 20 digabung dengan 30 menjadi 50 ke 68 dimana selisihnya yang 18 akan menjadi 19 lagi.
+Dari uraian angka ''19 dan 30'' kita akan sampai ke susunan berikut. Perhatikan bahwa 19 menjadi 20 digabung dengan 30 menjadi 50 ke 68 dimana selisihnya yang 18 akan berulang ke 19 lagi.
 
 ```json
 True Prime Pairs:

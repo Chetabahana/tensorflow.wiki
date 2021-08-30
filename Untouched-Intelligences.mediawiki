@@ -247,7 +247,7 @@ Pemetaan ini bisa dilakukan jika ada konfigurasi angka² yang memenuhi skema uru
 * skema angka² harus mewakili urutan '''6, 36, dan 72'''.
 </blockquote>''
 
-Detilnya saya bahas pada bagaian lain dimana kita akan sampai ke suatu algoritma daru DNA berupa konsep 3, 6, 9 yang jumlahnya 18, dia ini dikenal dengan istilah '''palindrome'''.
+Detilnya saya bahas pada bagaian lain dimana kita akan sampai ke suatu algoritma dari Sistem DNA berupa konsep 3, 6, 9 yang jumlahnya 18, dia ini dikenal dengan istilah '''palindrome'''.
 
 [[https://user-images.githubusercontent.com/36441664/83518525-bd251e00-a504-11ea-8cad-6428cb69bf28.jpg]]
 

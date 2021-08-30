@@ -255,7 +255,9 @@ Algoritma 18 ini adalah default. Konsep 3, 6, 9 ini hampir dipecahkan oleh seora
 
 [[https://user-images.githubusercontent.com/36441664/74129262-b8fd8980-4c11-11ea-9e99-ae0a26bf187a.png]]
 
-Banyak orang yang penasaran untuk meneruskannya namun berujung hanya dianggap lelucon oleh dunia pengetahuan. Sekali lagi ini memperkuat kenyataan bahwa algoritma default belum tersentuh (untouched).
+Karena ini adalah salah satu femomena alam maka banyak orang yang penasaran untuk meneruskannya namun tak kunjung terbukti sehingga ujungnya hanya dianggap lelucon oleh dunia pengetahuan.
+
+Sekali lagi ini memperkuat kenyataan bahwa algoritma default belum tersentuh (untouched).
 
 ====Outline====
 

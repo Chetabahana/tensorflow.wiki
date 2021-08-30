@@ -761,7 +761,7 @@ Jadi proses ini berlangsung terus-menerus layaknya Sistem DNA yang dikenal denga
 |-121(Δ2)-|
 ```
 
-Berikutnya kita masuk struktur final yang merepresentasikan semua karakter yang sudah diuraikan di halaman ini mulai dari pasangan '''2 ke 3''' pada unit DNA sampai 19 ke 30.
+Berikutnya kita masuk struktur final yang merepresentasikan semua hal yang sudah diuraikan di halaman ini mulai dari pasangan '''2 dan 3''' pada unit DNA sampai 19 dan 30.
 
 ====Manuscript====
 

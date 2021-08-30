@@ -127,6 +127,8 @@ Pada bagian lain sudah diuraikan bahwa algoritmanya berupa suatu bentuk susunan 
 [[https://user-images.githubusercontent.com/36441664/90345471-118f6280-e04b-11ea-8e7f-d59def796a32.jpg]]
 [[https://user-images.githubusercontent.com/36441664/84944411-ebfbe080-b10f-11ea-9e4b-2e59f3c45858.jpg]]
 
+Dengan demikian untuk sampai ke susunan ini kita harus masuk lebih dalam lagi. Disini kita akan bahas mengenai struktur atom² yang membentuk unit DNA ini.
+
 ====Shape====
 
 Sistem DNA terdiri dari unit atom². Dalam ''[[mekanika kuantum|https://id.m.wikipedia.org/wiki/Mekanika_kuantum]]'', bilangan kuantum diperlukan untuk menggambarkan distribusi elektron dalam atom hidrogen dan atom-atom lain.

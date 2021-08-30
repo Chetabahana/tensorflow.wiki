@@ -854,7 +854,7 @@ Id untuk tujuh (7) kasus berada di angka 10, 11, 12, 14, 15, 26, dan 28. Dengan 
 
 [[<img src=https://user-images.githubusercontent.com/36441664/71659208-5515b480-2d79-11ea-859f-a20dea0cf680.jpg>|https://mixomicsteam.github.io/Bookdown/intro.html]]
 
-Jadi daur-ulang terjadi seperti proses replikasi lanjut ke kromosom, sel dst. Masalahnya bagaimana ini bisa berhenti atau setidaknya bisa dipastikan dia akan berhenti di unit kesatuan.
+Jadi daur-ulang terjadi seperti proses replikasi lanjut ke kromosom, sel, jaringan, organ dst. Masalahnya bagaimana ini bisa berhenti atau setidaknya dipastikan dia berhenti di unit kesatuan.
 
 ''<blockquote>If it is easy to check that a solution to a problem is correct, is it also easy to solve the problem? This is the essence of '''[[the P vs NP question|https://github.com/chetabahana/chetabahana.github.io/wiki/Collections#kelompok]]'''. Typical of the NP problems is that of the Hamiltonian Path Problem: given N cities to visit, how can one do this without visiting a city twice? If you give me a solution, I can easily check that it is correct. But I cannot so easily find a solution.</blockquote>''
 

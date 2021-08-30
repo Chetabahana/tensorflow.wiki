@@ -93,7 +93,7 @@ Dengan demikian kita bisa berharap bahwa algoritma yang ada di dalamnya itu adal
 
 ====Frame====
 
-Untuk simulasinya maka untuk memulainya kita akan bergerak bukan dari simulasi embrio atau gumpalan darah. Disini kita harus pilih satuan DNA terkecil yang uniform di seluruh sel.
+Untuk simulasinya maka untuk memulainya kita akan bergerak bukan dari simulasi embrio atau gumpalan darah. Disini kita pilih satuan DNA terkecil yang berlaku uniform di seluruh sel tubuh.
 
 [[https://user-images.githubusercontent.com/36441664/101231659-56fd9b80-36df-11eb-87a2-6b4b211a6334.gif]]
 [[https://user-images.githubusercontent.com/36441664/100724931-fe37b580-33f5-11eb-9569-87292bb2c90a.png]]

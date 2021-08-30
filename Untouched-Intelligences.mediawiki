@@ -249,7 +249,11 @@ Pemetaan ini bisa dilakukan jika ada konfigurasi angka² yang memenuhi skema uru
 
 [[https://user-images.githubusercontent.com/36441664/83518525-bd251e00-a504-11ea-8cad-6428cb69bf28.jpg]]
 
+Algoritma ini adalah default. Konsep 3, 6, 9 ini hampir dipecahkan oleh seorang ilmuwan jenius bernama Tesla, namun dia tak dapat membuktikan sampai akhir hayatnya.
+
 [[https://user-images.githubusercontent.com/36441664/74129262-b8fd8980-4c11-11ea-9e99-ae0a26bf187a.png]]
+
+Sekali lagi ini membuktikan bahwa algoritma default belum tersentuh (untouched).
 
 ====Outline====
 

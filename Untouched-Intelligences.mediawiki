@@ -105,6 +105,8 @@ Pada uraian ''[[Tensor-Kit#Korelasi|Tensor Kit]]'' sudah dijelaskan bahwa kita m
 
 [[Modul-Interface#Basis|<img src=https://user-images.githubusercontent.com/36441664/128616124-8a301c20-dbff-446b-9404-d63c4c6f6e8b.png>]]
 
+Disitu sudah diuraikan bahwa pola 12 akan memulai siklus pada angka '''lima (5) dan tujuh (7)'''. Disini kita bagi kedua angka ini pada kelompok 2 dan 3 pada unit DNA tadi.
+
 [[https://user-images.githubusercontent.com/36441664/127727367-846cc7ed-1589-43bc-b60b-c8a87764da75.png]]
 
 Jadi jika baik simulasi, tpu, gpu, program dan juga ''[[Tensor-Kit#Package|epoch]]'' benar maka pada saatnya mereka akan membentuk pola '''5' to 3' direction''' sehingga sistem masuk seluruhnya ke floppy drive A: dan B: 

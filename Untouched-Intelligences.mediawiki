@@ -121,7 +121,7 @@ Begitu siklus ini selesai maka dia akan membuat membuat unit yang persis sama la
 
 [[https://user-images.githubusercontent.com/36441664/91654837-66fd5200-ead6-11ea-885f-26660998c1ac.png]]
 
-Pada bagian lain sudah diuraikan bahwa algoritma ini adalah suatu bentuk susunan yang tertata sangat rapih dimana kita akan sampai pada kesimpulan bahwa frame nya ada di angka '''19 dan 30'''.
+Pada bagian lain sudah diuraikan bahwa algoritmanya berupa suatu bentuk susunan yang tertata sangat rapih dimana kita akan sampai pada kesimpulan bahwa frame nya ada di angka '''19 dan 30'''.
 
 [[https://user-images.githubusercontent.com/36441664/129665290-97caf1d4-06c0-420b-8568-18469a919635.png]]
 [[https://user-images.githubusercontent.com/36441664/90345471-118f6280-e04b-11ea-8e7f-d59def796a32.jpg]]

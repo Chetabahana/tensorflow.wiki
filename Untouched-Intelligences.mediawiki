@@ -97,7 +97,7 @@ Untuk simulasinya maka untuk memulainya kita akan bergerak bukan dari simulasi e
 
 [[https://user-images.githubusercontent.com/36441664/101231659-56fd9b80-36df-11eb-87a2-6b4b211a6334.gif]]
 
-Gambarbini adalah unit terkecil yang dimaksud. Ini berlaku default. Jadi hal yang pertam² dijadikan patokan adalah bahwasanya unit terkecil ini berpasangan antara angka dua (2) dan tiga (3).
+Gambar ini adalah unit terkecil yang dimaksud. Ini berlaku default. Jadi hal yang utama sebagai patokan adalah bahwasanya unit terkecil ini berpasangan antara angka dua (2) dan tiga (3).
 
 [[https://user-images.githubusercontent.com/36441664/100724931-fe37b580-33f5-11eb-9569-87292bb2c90a.png]]
 

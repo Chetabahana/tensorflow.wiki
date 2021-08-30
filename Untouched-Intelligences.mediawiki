@@ -105,7 +105,7 @@ Pada uraian ''[[Tensor-Kit#Korelasi|Tensor Kit]]'' sudah dijelaskan bahwa kita m
 
 [[Modul-Interface#Basis|<img src=https://user-images.githubusercontent.com/36441664/128616124-8a301c20-dbff-446b-9404-d63c4c6f6e8b.png>]]
 
-Disitu sudah diuraikan bahwa pola 12 akan memulai siklus di angka '''lima (5) dan tujuh (7)'''. Maka disini kita simulasikan pada kelompok 2 dan 3 dari unit DNA tadi sehinggga jumlah seluruhnya 12.
+Disitu sudah diuraikan bahwa pola 12 akan memulai siklus di angka '''lima (5) dan tujuh (7)'''. Disini kita simulasikan pada kelompok 2 dan 3 dari unit DNA tadi sehinggga jumlah seluruhnya 12.
 
 [[https://user-images.githubusercontent.com/36441664/127727367-846cc7ed-1589-43bc-b60b-c8a87764da75.png]]
 

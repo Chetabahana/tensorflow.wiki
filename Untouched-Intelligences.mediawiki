@@ -255,7 +255,7 @@ Karena hal ini adalah merupakan fenomena alam maka algoritma 18 ini juga default
 
 [[https://user-images.githubusercontent.com/36441664/74129262-b8fd8980-4c11-11ea-9e99-ae0a26bf187a.png]]
 
-Namun dia tak dapat membuktikan sampai akhir hayatnya. Banyak orang yang penasaran untuk meneruskannya juga tak kunjung terbukti sehingga ujungnya hanya dianggap lelucon oleh dunia pengetahuan.
+Namun dia tak dapat membuktikan sampai akhir hayatnya. Banyak yang coba meneruskan juga tak kunjung terbukti sehingga ujungnya hanya dianggap lelucon oleh dunia pengetahuan.
 
 Sekali lagi ini memperkuat kenyataan bahwa algoritma default belum tersentuh (untouched).
 

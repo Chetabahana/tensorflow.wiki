@@ -200,19 +200,6 @@ Disini cahaya berlipat diri jadi pangkat dua (2) atau '''kuardrat''' dari nilai 
 
 ====Theory====
 
-Kuncinya disini adalah cara untuk mengatur formasi objek yang kita ambil. Formasi objek ini diatur sedemikian sehingga konfigurasinya mengikuti skema '''in-out''' dari sistem bilangan.
-
-[[<img src=https://user-images.githubusercontent.com/36441664/92217447-e5d10100-eec1-11ea-9953-2dd2122f4bf3.png width=400>|https://github.com/chetabahana/chetabahana.github.io/wiki#Prinsip]]
-
-Pemetaan ini bisa dilakukan jika ada konfigurasi angka² yang memenuhi skema urutan proses dari '''in (joint)''' ke '''out (product)''' dengan kriteria seperti ini:
-
-''<blockquote>
-* distribusinya terdiri dari hanya '''enam (6) angka''',
-* '''penjumlahan di urutan pertama''' harus enam (6),
-* '''perkalian kedua angka di urutan akhir''' harus 114,
-* skema angka² harus mewakili urutan '''6, 36, dan 72'''.
-</blockquote>''
-
 Berikutnya saya petakan konfigurasi ini dalam '''tiga (3) layar''' sesuai ulasan tentang pemetaan yang sudah dijelaskan sebelumnya. Maka ketemu skema angka² seperti ini:
 
 ; out (product) = in (joint) x out (last) = (1 + 5) x 19 = 6 x 19 = 114
@@ -243,7 +230,20 @@ Distribusi dari bilangan² ini memiliki hubungan simetris bilateral dengan forma
 
 Alokasi 6,36,72 angka ini dilakukan dengan memakai sifat dari tiga (3) pasang bilangan prima yang dikenal sebagai '''bilangan prima kembar''' yaitu bilangan prima dengan selisih dua (2):
 
-<br>[[<img src=https://user-images.githubusercontent.com/36441664/90720864-ab703d00-e2e1-11ea-99c5-70405c78b6e0.jpg>|https://github.com/chetabahana/chetabahana.github.io/wiki/Program#konsep]]
+<br>[[<img width=250 src=https://user-images.githubusercontent.com/36441664/90720864-ab703d00-e2e1-11ea-99c5-70405c78b6e0.jpg>|https://github.com/chetabahana/chetabahana.github.io/wiki/Program#konsep]]
+
+Kuncinya disini adalah cara untuk mengatur formasi objek yang kita ambil. Formasi objek ini diatur sedemikian sehingga konfigurasinya mengikuti skema '''in-out''' dari sistem bilangan.
+
+[[<img src=https://user-images.githubusercontent.com/36441664/92217447-e5d10100-eec1-11ea-9953-2dd2122f4bf3.png width=400>|https://github.com/chetabahana/chetabahana.github.io/wiki#Prinsip]]
+
+Pemetaan ini bisa dilakukan jika ada konfigurasi angka² yang memenuhi skema urutan proses dari '''in (joint)''' ke '''out (product)''' dengan kriteria seperti ini:
+
+''<blockquote>
+* distribusinya terdiri dari hanya '''enam (6) angka''',
+* '''penjumlahan di urutan pertama''' harus enam (6),
+* '''perkalian kedua angka di urutan akhir''' harus 114,
+* skema angka² harus mewakili urutan '''6, 36, dan 72'''.
+</blockquote>''
 
 [[https://user-images.githubusercontent.com/36441664/83518525-bd251e00-a504-11ea-8cad-6428cb69bf28.jpg]]
 

@@ -799,6 +799,8 @@ Dari urutan ketujuh kasus ini saya melihat adanya korelasi dengan kelanjutan ''P
 
 [[<img width=200 src=https://user-images.githubusercontent.com/36441664/97512721-d3081380-19bc-11eb-9778-96bba45c7e74.png>]]
 
+Korelasi ini adalah berdasarkan asumsi bahwa pola dari materi menjadi Unit DNA adalah identik dengan pola dari Unit DNA menjadi Kromosom. Hal sama berlaku sampai tingkat unit yang lebih besar.
+
 [[<img src=https://user-images.githubusercontent.com/36441664/87265280-9b985880-c4ec-11ea-8af1-403fe5648fc5.gif>|https://github.com/chetabahana/chetabahana.github.io/wiki/Skema#formasi]]
 
 Dari uraian angka ''19 dan 30'' kita akan sampai ke susunan berikut. Perhatikan bahwa 19 menjadi 20 digabung dengan 30 menjadi 50 ke 68 dimana selisihnya yang 18 berulang jadi 19 ke 20 lagi.

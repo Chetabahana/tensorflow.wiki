@@ -53,10 +53,6 @@ Sistem DNA adalah salah satu sistem yang tidak mentolerir kesalahan. Anda bayang
 
 [[https://user-images.githubusercontent.com/36441664/81181797-2a619400-8fd7-11ea-8462-9e1aab20c709.jpg]]
 
-Itu karena Sistem DNA ini berlaku seragam (uniform) dalam membangun unit (kromosom), jadi dia tidak boleh salah bangun, sekalinya salah maka seluruh tubuh berdampak.
-
-[[https://user-images.githubusercontent.com/36441664/96919622-3930fa00-14d6-11eb-86d9-ef60643ed7e5.png]]
-
 Dia itu persis seperti angka². Jika kita salah hitung maka sudah pasti bukan angkanya yang salah melainkan rumus atau kalkulator yang digunakan. Demikian juga dengan algoritma dari distribusi bilangan² prima yang sampai saat ini belum juga bisa ditembus dalam dunia matematika.
 
 [[https://user-images.githubusercontent.com/36441664/101093483-6ac8d500-35ed-11eb-92d1-e264d22b341f.jpg]]
@@ -100,6 +96,10 @@ Untuk memulai simulasinya maka kita akan bergerak bukan dari simulasi embrio ata
 Gambar ini adalah unit terkecil yang dimaksud. Ini berlaku default. Jadi hal yang utama sebagai patokan adalah bahwasanya unit terkecil ini ada pasangan antara angka '''dua (2) dan tiga (3)'''.
 
 [[https://user-images.githubusercontent.com/36441664/101231659-56fd9b80-36df-11eb-87a2-6b4b211a6334.gif]]
+
+Itu karena Sistem DNA ini berlaku seragam (uniform) dalam membangun unit (kromosom), entah kebetulan atau tidak kromosom manusia jumlahnya adalah gabungan angka 2 dan 3 yaitu 23.
+
+[[https://user-images.githubusercontent.com/36441664/96919622-3930fa00-14d6-11eb-86d9-ef60643ed7e5.png]]
 
 Pada uraian ''[[Tensor-Kit#Korelasi|Tensor Kit]]'' sudah dijelaskan bahwa kita menyetel dua (2) floppy dan tiga (3) hardisk. Ini adalah langkah awal untuk mensimulasi angka duabelas (12) ke pola '''3' to 5' direction''':
 

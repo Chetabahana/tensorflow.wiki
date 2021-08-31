@@ -27,7 +27,7 @@ __TOC__
 
 Kita awali dengan Sistem DNA yang merupakan sistem alam yang sudah ada dari sedia kala. Pada sistem ini tengah diketahui adanya suatu skema yang namanya replikasi.
 
-[[Tensor-Kit#Realisasi|<img src=https://user-images.githubusercontent.com/36441664/76159498-b1b79600-6153-11ea-91e4-bc312f9456ac.png>]]
+[[Tensor-Kit#Realisasi|<img src=https://user-images.githubusercontent.com/36441664/74346402-2102ca00-4de2-11ea-896f-3a161b0a571d.png>]]
 
 Namun sampai saat ini dunia pengetahuan belum sampai ke algoritma nya:
 

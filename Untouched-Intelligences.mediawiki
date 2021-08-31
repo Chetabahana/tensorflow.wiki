@@ -188,7 +188,7 @@ Disini cahaya berlipat diri jadi pangkat dua (2) atau '''kuardrat''' dari nilai 
 
 [[https://user-images.githubusercontent.com/36441664/104077748-9f175d00-524d-11eb-9c6d-6c0c4ee1fd93.gif]]
 
-Jadi tidak ada materi bisa tembus disitu. Dia berlaku seperti suatu batas. Dengan demikian pusat ini adalah merupakan batas dimana teori ini berlalu.
+Jadi tidak ada materi bisa tembus disitu. Dia berlaku seperti suatu batas. Dengan demikian pusat ini adalah merupakan batas dimana teori ini tidak berlaku lagi.
 
 <blockquote>'''''It will leave untouched'''''.</blockquote>
 

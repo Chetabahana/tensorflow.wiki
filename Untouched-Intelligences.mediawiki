@@ -797,6 +797,8 @@ Dengan modal dataset ini maka cara yang akan kita tempuh adalah via integrasi ma
 
 ''<blockquote>If it is easy to check that a solution to a problem is correct, is it also easy to solve the problem? This is the essence of '''[[the P vs NP question|https://github.com/chetabahana/chetabahana.github.io/wiki/Collections#kelompok]]'''. Typical of the NP problems is that of the Hamiltonian Path Problem: given N cities to visit, how can one do this without visiting a city twice? If you give me a solution, I can easily check that it is correct. But I cannot so easily find a solution.</blockquote>''
 
+Algoritmanya saya bahas ''[[terpisah|https://github.com/chetabahana/chetabahana.github.io/wiki/Package#weights]]'' pada bagian lain dimana kita akan sampai pada kesimpulan jika solusinya ada pada Sistem DNA.
+
 [[<img src=https://user-images.githubusercontent.com/36441664/84623744-1b410080-af0a-11ea-978b-e1fd1961985d.jpg>|https://github.com/chetabahana/track/wiki]]
 
 Berikutnya kita masuk struktur final yang merepresentasikan semua hal yang sudah diuraikan di halaman ini mulai dari pasangan '''2 dan 3''' pada unit DNA sampai 19 dan 30.

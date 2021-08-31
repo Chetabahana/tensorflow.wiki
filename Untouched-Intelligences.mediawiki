@@ -53,7 +53,7 @@ Sistem DNA adalah salah satu sistem yang tidak mentolerir kesalahan. Anda bayang
 
 [[<img width=600 src=https://user-images.githubusercontent.com/36441664/81013452-54a33c80-8e85-11ea-88c8-97a63b7817e1.png>|https://github.com/chetabahana/chetabahana.github.io/wiki/Program#diagram]]
 
-Maka defaultnya itu tidak bisa salah. Sistem DNA dan Alam seisinya ini adalah default. Yang tidak ikut default adalah pikiran kita atau apapun hasil dibuat itu berasal dari akal pikiran manusia. Tak heran jika justeru algoritma default ini yang belum bisa digapai oleh dunia pengetahuan.
+Maka defaultnya itu '''tidak bisa salah'''. Sistem DNA dan Alam seisinya ini adalah default. Yang tidak ikut default adalah pikiran kita atau apapun hasil dibuat itu berasal dari akal pikiran manusia. Tak heran jika justeru algoritma default ini yang belum bisa digapai oleh dunia pengetahuan.
 
 [[https://user-images.githubusercontent.com/36441664/83518550-c7dfb300-a504-11ea-9983-51c3eab2220d.jpg]]
 

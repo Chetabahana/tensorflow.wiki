@@ -871,7 +871,9 @@ True Prime Vektors ζ(s):
 ----------------------+-----+
 ```
 
-Id untuk tujuh (7) kasus berada di angka 10, 11, 12, 14, 15, 26 dan berujung di angka 28 dimana akar digitalnya adalah sepuluh (10) karenanya dengan berpijak kepada filosofi ''[[lubang kosong|https://github.com/chetabahana/tensorflow/wiki/Untouched-Intelligences#basis]]'' maka ujungnya mereka dapat diharapkan untuk ''[[mengarahkan|https://github.com/chetabahana/chetabahana.github.io/wiki/Directions]]'' kita ke tensor algoritma dari ''stop point'' tadi.
+Id untuk tujuh (7) kasus berada di angka 10, 11, 12, 14, 15, 26 dan berujung di angka 28 dimana akar digitalnya adalah sepuluh (10) seperti halnya kasus pertama..
+
+Karenanya dengan berpijak kepada filosofi ''[[lubang kosong|https://github.com/chetabahana/tensorflow/wiki/Untouched-Intelligences#basis]]'' maka ujungnya mereka dapat diharapkan untuk ''[[mengarahkan|https://github.com/chetabahana/chetabahana.github.io/wiki/Directions]]'' kita ke tensor algoritma dari ''stop point'' tadi.
 
 [[<img src=https://user-images.githubusercontent.com/36441664/83422576-efc30e00-a453-11ea-9609-4e22a747dd59.jpeg>|https://github.com/chetabahana/chetabahana.github.io/wiki/Directions#Definisi]]
 

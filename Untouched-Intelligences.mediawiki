@@ -109,19 +109,19 @@ Jadi jika baik simulasi, tpu, gpu, program dan juga ''[[Tensor-Kit#Package|epoch
 
 [[https://user-images.githubusercontent.com/36441664/131354376-2e99a7bf-0e69-45eb-95a1-26c139d7d344.png]]
 
+Begitu siklus ini selesai maka dia akan membuat membuat unit yang persis sama lagi. Jadi disini sudah barang tentu ada algoritmanya sehingga mampu berduplikasi secara default.
+
 Dengan kata lain pola duabelas (12) akan kembali '''menjadi unit''' ke angka satu (1) dan (2).
 
 ===Form===
 
-Begitu siklus ini selesai maka dia akan membuat membuat unit yang persis sama lagi. Jadi disini sudah barang tentu ada algoritmanya sehingga mampu berduplikasi secara default.
+Pada bagian lain sudah diuraikan bahwa algoritmanya berupa suatu bentuk susunan yang tertata sangat rapih dimana kita akan sampai pada kesimpulan frame nya itu ada di angka '''19 dan 30'''.
 
 [[https://user-images.githubusercontent.com/36441664/91654837-66fd5200-ead6-11ea-885f-26660998c1ac.png]]
 
-Pada bagian lain sudah diuraikan bahwa algoritmanya berupa suatu bentuk susunan yang tertata sangat rapih dimana kita akan sampai pada kesimpulan frame nya itu ada di angka '''19 dan 30'''.
+Pada komputer kita harus simulasikan 12 ke 19 dengan '''tujuh (7)''' unit diluar 12 komponen storage maka disini kita ambil folder default. Kebetulan di Windows 10 jumlahnya persis tujuh (7).
 
 [[https://user-images.githubusercontent.com/36441664/129665290-97caf1d4-06c0-420b-8568-18469a919635.png]]
-
-Pada komputer kita harus simulasikan 12 ke 19 dengan '''tujuh (7)''' unit diluar 12 komponen storage maka disini kita ambil folder default. Kebetulan di Windows 10 jumlahnya persis tujuh (7).
 
 Dari tujuh (7) folder ini kita alokasikan 3 folder ke 2 floppy dan 4 folder ke hardisk maka jumlahnya menjadi 5 dan 7 dimana 3 kali 4 juga 12 kemudian kita transpose menjadi empat (4) kelompok sehingga urutan mereka secara jumlah adalah (3, 4, 6, 6) total 19.
 

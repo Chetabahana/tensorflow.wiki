@@ -445,8 +445,6 @@ Sampai disini kita sudah setel komputer guna mendapatkan algoritma replikasi. Ja
 [[https://user-images.githubusercontent.com/36441664/84944177-94f60b80-b10f-11ea-8231-1771beb89122.jpg]]
 [[https://user-images.githubusercontent.com/36441664/84532586-b2daff00-ad10-11ea-9880-ff7e97858cd3.gif]]
 
-Dia itu persis seperti angka². Jika kita salah hitung maka sudah pasti bukan angkanya yang salah melainkan rumus atau kalkulator yang digunakan. Demikian juga dengan algoritma dari distribusi bilangan² prima yang sampai saat ini belum juga bisa ditembus dalam dunia matematika.
-
 ====Outlook====
 
 Setelah itu akan ada hal lain yang baru. Yaitu bahwa walaupun proses terus jalan namun dalam [[realisasi|https://github.com/chetabahana/tensorflow/wiki/Untouched-Intelligences#realisasi]] menjadi satu (1) unit dia akan mencapai kondisi yang saya sebut dengan '''stop point'''.
@@ -524,6 +522,7 @@ Algoritma | Riemann Hypothesis (Bilangan)    | P vs NP Problem (Kerumitan) | 2
 ==========+==================================+=============================+==
  ∑ items  |             3 items              |            3 items          | 6
 ```
+
 Jika semua uraian ini benar maka satu (1) kasus yang close adalah ''[[pintu masuk|https://github.com/chetabahana/tensorflow/wiki/Untouched-Intelligences#umum]]'' bagi solusi enam (6) kasus lainnya. Berikut kita ulas bagaimana korelasinya.
 
 ===Korelasi===
@@ -764,9 +763,11 @@ Jadi proses ini berlangsung terus-menerus layaknya Sistem DNA yang dikenal denga
 |-121(Δ2)-|
 ```
 
-Jadi daur-ulang diawali pembentukan atom², lanjut proses replikasi, lanjut kromosom, sel, organ dst. Lalu bagaimana dia bisa berhenti atau setidaknya dipastikan dia berhenti di unit kesatuan?
+Dia itu persis seperti angka². Jika kita salah hitung maka sudah pasti bukan angkanya yang salah melainkan rumus atau kalkulator yang digunakan. Demikian juga dengan algoritma dari distribusi bilangan² prima yang sampai saat ini belum juga bisa ditembus dalam dunia matematika.
 
 ====Branching====
+
+Jadi daur-ulang diawali pembentukan atom², lanjut proses replikasi, lanjut kromosom, sel, organ dst. Lalu bagaimana dia bisa berhenti atau setidaknya dipastikan dia berhenti di unit kesatuan?
 
 [[https://user-images.githubusercontent.com/36441664/81181797-2a619400-8fd7-11ea-8462-9e1aab20c709.jpg]]
 

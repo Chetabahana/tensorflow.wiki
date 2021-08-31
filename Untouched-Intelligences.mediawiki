@@ -718,6 +718,8 @@ Pola seperti ini dilakukan secara  mirror '''17 via 29''' urutan formasi (1,2,3)
 
 [[<img src=https://user-images.githubusercontent.com/36441664/84902414-fe0d5d00-b0d6-11ea-917b-26ad8f0cf154.png>|https://github.com/chetabahana/trace/wiki]]
 
+''<blockquote>If it is easy to check that a solution to a problem is correct, is it also easy to solve the problem? This is the essence of '''[[the P vs NP question|https://github.com/chetabahana/chetabahana.github.io/wiki/Collections#kelompok]]'''. Typical of the NP problems is that of the Hamiltonian Path Problem: given N cities to visit, how can one do this without visiting a city twice? If you give me a solution, I can easily check that it is correct. But I cannot so easily find a solution.</blockquote>''
+
 Jadi proses ini berlangsung terus-menerus layaknya Sistem DNA yang dikenal dengan istilah ''[[Replication Fork|https://github.com/chetabahana/tensorflow/wiki/Untouched-Intelligences#Skema]]''.
 
 ====Branching====
@@ -871,8 +873,6 @@ Id untuk tujuh (7) kasus berada di angka 10, 11, 12, 14, 15, 26, dan 28. Dengan 
 [[<img src=https://user-images.githubusercontent.com/36441664/71659208-5515b480-2d79-11ea-859f-a20dea0cf680.jpg>|https://mixomicsteam.github.io/Bookdown/intro.html]]
 
 Jadi daur-ulang diawali pembentukan atom², lanjut proses replikasi, lanjut kromosom, sel, organ dst. Lalu bagaimana dia bisa berhenti atau setidaknya dipastikan dia berhenti di unit kesatuan?
-
-''<blockquote>If it is easy to check that a solution to a problem is correct, is it also easy to solve the problem? This is the essence of '''[[the P vs NP question|https://github.com/chetabahana/chetabahana.github.io/wiki/Collections#kelompok]]'''. Typical of the NP problems is that of the Hamiltonian Path Problem: given N cities to visit, how can one do this without visiting a city twice? If you give me a solution, I can easily check that it is correct. But I cannot so easily find a solution.</blockquote>''
 
 Nah perihal ini jika menjadi tema bahasan tentu detilnya jauh lebih rumit lagi. Karena jika memang bisa dijalankan di sistem komputer kita tidak tahu bakal seperti apa dan kapan bisa berhentinya.
 

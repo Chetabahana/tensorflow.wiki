@@ -533,7 +533,7 @@ Algoritma | Riemann Hypothesis (Bilangan)    | P vs NP Problem (Kerumitan) | 2
  ∑ items  |             3 items              |            3 items          | 6
 ```
 
-Jika semua uraian ini benar maka satu (1) kasus yang close adalah ''[[pintu masuk|https://github.com/chetabahana/tensorflow/wiki/Untouched-Intelligences#umum]]'' bagi solusi enam (6) kasus lainnya. Alasannya sederhana yaitu karena dia sudah meretas salah satu bagian dari algoritma default. Maka didalamnya ada kisi² ke algoritma lainnya.
+Jika semua uraian ini benar maka satu (1) kasus yang close adalah ''[[pintu masuk|https://github.com/chetabahana/tensorflow/wiki/Untouched-Intelligences#umum]]'' bagi solusi enam (6) kasus lainnya. Alasannya sederhana yaitu karena dia sudah meretas salah satu bagian dari algoritma default. Maka harusnya di dalam solusinya itu ada kisi² ke algoritma default lainnya.
 
 Berikut kita ulas bagaimana korelasinya.
 

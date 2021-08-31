@@ -121,7 +121,7 @@ Pada bagian lain sudah diuraikan bahwa algoritmanya berupa suatu bentuk susunan 
 
 [[https://user-images.githubusercontent.com/36441664/129665290-97caf1d4-06c0-420b-8568-18469a919635.png]]
 
-Pada komputer betbasis Windows kita harus simulasikan 12 ke 19 dengan '''tujuh (7)''' unit diluar komponen maka disini kita ambil folder default. Kebetulan di Windows 10 jumlahnya persis tujuh (7).
+Pada komputer kita harus simulasikan 12 ke 19 dengan '''tujuh (7)''' unit diluar komponen storage maka disini kita ambil folder default. Kebetulan di Windows 10 jumlahnya persis tujuh (7).
 
 [[https://user-images.githubusercontent.com/36441664/90345471-118f6280-e04b-11ea-8e7f-d59def796a32.jpg]]
 

@@ -781,7 +781,7 @@ Jadi daur-ulang diawali pembentukan atom², lanjut proses replikasi, lanjut krom
 
 [[https://user-images.githubusercontent.com/36441664/81181797-2a619400-8fd7-11ea-8462-9e1aab20c709.jpg]]
 
-Dengan modal dataset ini maka cara yang akan kita tempuh adalah via integrasi matriks dengan tensorflow yang ditempatkan pada posisi ujung yaitu '''[[id: 68|https://github.com/chetabahana/tensorflow/wiki/Untouched-Intelligences#system]]'''.
+Dengan modal dataset ini maka cara yang akan kita tempuh adalah via integrasi matriks dengan tensorflow yang ditempatkan pada posisi ujung ke titik balik yaitu di '''''[[id: 68|https://github.com/chetabahana/tensorflow/wiki/Untouched-Intelligences#system]]'''''.
 
 [[<img src=https://user-images.githubusercontent.com/36441664/71659208-5515b480-2d79-11ea-859f-a20dea0cf680.jpg>|https://mixomicsteam.github.io/Bookdown/intro.html]]
 

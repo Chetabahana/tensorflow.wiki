@@ -795,9 +795,9 @@ Bicara soal ini maka kita kembali lagi ke cara dari ''[[pola pemecahan|https://g
 
 ''<blockquote>If it is easy to check that a solution to a problem is correct, is it also easy to solve the problem? This is the essence of '''[[the P vs NP question|https://github.com/chetabahana/chetabahana.github.io/wiki/Collections#kelompok]]'''. Typical of the NP problems is that of the Hamiltonian Path Problem: given N cities to visit, how can one do this without visiting a city twice? If you give me a solution, I can easily check that it is correct. But I cannot so easily find a solution.</blockquote>''
 
-Algoritmanya saya bahas ''[[terpisah|https://github.com/chetabahana/chetabahana.github.io/wiki/Package#weights]]'' pada bagian lain dimana kita akan sampai pada kesimpulan jika solusinya ada pada Sistem DNA.
-
 [[<img src=https://user-images.githubusercontent.com/36441664/84623744-1b410080-af0a-11ea-978b-e1fd1961985d.jpg>|https://github.com/chetabahana/track/wiki]]
+
+Algoritmanya saya bahas ''[[terpisah|https://github.com/chetabahana/chetabahana.github.io/wiki/Package#weights]]'' pada bagian lain dimana kita akan sampai pada kesimpulan jika solusinya ada pada Sistem DNA.
 
 [[https://user-images.githubusercontent.com/36441664/100724943-01cb3c80-33f6-11eb-8564-c5a9ced2b668.png]]
 
@@ -806,7 +806,6 @@ Berikutnya kita masuk struktur final yang merepresentasikan semua hal yang sudah
 ====Manuscript====
 
 Dari urutan ketujuh kasus ini saya melihat adanya korelasi dengan kelanjutan ''Proses Replikasi'' dari Unit DNA ke ''[[Proses Rekombinasi|https://github.com/chetabahana/chetabahana.github.io/wiki/Skema#formasi]]'' dari Unit Kromosom. Silahkan ikuti penjelasannya dibawah ini:
-
 
 [[<img src=https://user-images.githubusercontent.com/36441664/87265280-9b985880-c4ec-11ea-8af1-403fe5648fc5.gif>|https://github.com/chetabahana/chetabahana.github.io/wiki/Skema#formasi]]
 

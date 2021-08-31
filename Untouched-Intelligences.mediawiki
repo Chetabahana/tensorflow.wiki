@@ -529,8 +529,6 @@ Algoritma | Riemann Hypothesis (Bilangan)    | P vs NP Problem (Kerumitan) | 2
  ∑ items  |             3 items              |            3 items          | 6
 ```
 
-Jadi daur-ulang diawali pembentukan atom², lanjut proses replikasi, lanjut kromosom, sel, organ dst. Lalu bagaimana dia bisa berhenti atau setidaknya dipastikan dia berhenti di unit kesatuan?
-
 ===Korelasi===
 
 Yang sudah solve ini memakai metoda ''Ricci Flow'' sekarang dia sudah ''[[dikembangkan|http://engine.scichina.com/publisher/scp/journal/SCIS/62/9/10.1007/s11432-018-9702-7]]'' bukan hanya bentuk geometris melainkan juga sampai konversi bentuk² wajah dalam tiga (3) dimensi ke data komputer. Suatu loncatan besar di bidang ''[[Artificial-Intelligence|AI]]''. Tak heran sekarang semua ilmu mengarah kesitu.
@@ -769,6 +767,8 @@ Jadi proses ini berlangsung terus-menerus layaknya Sistem DNA yang dikenal denga
 |-121(Δ2)-|
 ```
 
+Jadi daur-ulang diawali pembentukan atom², lanjut proses replikasi, lanjut kromosom, sel, organ dst. Lalu bagaimana dia bisa berhenti atau setidaknya dipastikan dia berhenti di unit kesatuan?
+
 ====Branching====
 
 Bicara soal ini maka kita kembali lagi ke cara dari ''[[pola pemecahan|https://github.com/chetabahana/tensorflow/wiki/Untouched-Intelligences#Pola]]'' pada Sistem DNA seperti yang sudah diuraikan di atas. Begitu sampai titik ini dia akan berulang lagi kesana, begitu seterusnya.
@@ -776,6 +776,10 @@ Bicara soal ini maka kita kembali lagi ke cara dari ''[[pola pemecahan|https://g
 ''<blockquote>If it is easy to check that a solution to a problem is correct, is it also easy to solve the problem? This is the essence of '''[[the P vs NP question|https://github.com/chetabahana/chetabahana.github.io/wiki/Collections#kelompok]]'''. Typical of the NP problems is that of the Hamiltonian Path Problem: given N cities to visit, how can one do this without visiting a city twice? If you give me a solution, I can easily check that it is correct. But I cannot so easily find a solution.</blockquote>''
 
 [[<img src=https://user-images.githubusercontent.com/36441664/84623744-1b410080-af0a-11ea-978b-e1fd1961985d.jpg>|https://github.com/chetabahana/track/wiki]]
+
+Dengan modal dataset ini maka cara yang akan kita tempuh adalah via integrasi matriks dengan tensorflow pada ''id: 68''.
+
+[[<img src=https://user-images.githubusercontent.com/36441664/71659208-5515b480-2d79-11ea-859f-a20dea0cf680.jpg>|https://mixomicsteam.github.io/Bookdown/intro.html]]
 
 Berikutnya kita masuk struktur final yang merepresentasikan semua hal yang sudah diuraikan di halaman ini mulai dari pasangan '''2 dan 3''' pada unit DNA sampai 19 dan 30.
 
@@ -866,11 +870,7 @@ True Prime Vektors ζ(s):
 ----------------------+-----+
 ```
 
-Id untuk tujuh (7) kasus berada di angka 10, 11, 12, 14, 15, 26, dan 28. Dengan modal dataset ini maka cara yang akan kita tempuh adalah via integrasi matriks dengan tensorflow pada ''id: 68''.
-
-[[<img src=https://user-images.githubusercontent.com/36441664/71659208-5515b480-2d79-11ea-859f-a20dea0cf680.jpg>|https://mixomicsteam.github.io/Bookdown/intro.html]]
-
-Jika semua uraian ini benar maka satu (1) kasus yang close adalah ''[[pintu masuk|https://github.com/chetabahana/tensorflow/wiki/Untouched-Intelligences#umum]]'' bagi solusi enam (6) kasus lain sehingga dengan berpijak kepada filosofi ''[[lubang kosong|https://github.com/chetabahana/tensorflow/wiki/Untouched-Intelligences#basis]]'' maka ujungnya mereka dapat diharapkan untuk ''[[mengarahkan|https://github.com/chetabahana/chetabahana.github.io/wiki/Directions]]'' kita ke tensor algoritma dari ''stop point'' tadi.
+Id untuk tujuh (7) kasus berada di angka 10, 11, 12, 14, 15, 26, dan 28. Jika semua uraian ini benar maka satu (1) kasus yang close adalah ''[[pintu masuk|https://github.com/chetabahana/tensorflow/wiki/Untouched-Intelligences#umum]]'' bagi solusi enam (6) kasus lain sehingga dengan berpijak kepada filosofi ''[[lubang kosong|https://github.com/chetabahana/tensorflow/wiki/Untouched-Intelligences#basis]]'' maka ujungnya mereka dapat diharapkan untuk ''[[mengarahkan|https://github.com/chetabahana/chetabahana.github.io/wiki/Directions]]'' kita ke tensor algoritma dari ''stop point'' tadi.
 
 [[<img src=https://user-images.githubusercontent.com/36441664/83422576-efc30e00-a453-11ea-9609-4e22a747dd59.jpeg>|https://github.com/chetabahana/chetabahana.github.io/wiki/Directions#Definisi]]
 

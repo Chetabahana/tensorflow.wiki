@@ -529,7 +529,7 @@ Algoritma | Riemann Hypothesis (Bilangan)    | P vs NP Problem (Kerumitan) | 2
  ∑ items  |             3 items              |            3 items          | 6
 ```
 
-Jika ini benar maka satu (1) kasus yang close adalah ''[[pintu masuk|https://github.com/chetabahana/tensorflow/wiki/Untouched-Intelligences#umum]]'' bagi solusi enam (6) kasus lain sehingga dengan berpijak kepada filosofi ''[[lubang kosong|https://github.com/chetabahana/tensorflow/wiki/Untouched-Intelligences#basis]]'' menuju ''[[default|https://github.com/chetabahana/tensorflow/wiki/Untouched-Intelligences#pola]]'' maka ujungnya mereka dapat diharapkan untuk ''[[mengarahkan|https://github.com/chetabahana/chetabahana.github.io/wiki/Directions]]'' kita ke tensor algoritma dari ''stop point'' tadi.
+Jadi daur-ulang diawali pembentukan atom², lanjut proses replikasi, lanjut kromosom, sel, organ dst. Lalu bagaimana dia bisa berhenti atau setidaknya dipastikan dia berhenti di unit kesatuan?
 
 ===Korelasi===
 
@@ -872,11 +872,11 @@ Id untuk tujuh (7) kasus berada di angka 10, 11, 12, 14, 15, 26, dan 28. Dengan 
 
 [[<img src=https://user-images.githubusercontent.com/36441664/71659208-5515b480-2d79-11ea-859f-a20dea0cf680.jpg>|https://mixomicsteam.github.io/Bookdown/intro.html]]
 
-Jadi daur-ulang diawali pembentukan atom², lanjut proses replikasi, lanjut kromosom, sel, organ dst. Lalu bagaimana dia bisa berhenti atau setidaknya dipastikan dia berhenti di unit kesatuan?
-
-Nah perihal ini jika menjadi tema bahasan tentu detilnya jauh lebih rumit lagi. Karena jika memang bisa dijalankan di sistem komputer kita tidak tahu bakal seperti apa dan kapan bisa berhentinya.
+Jika ini benar maka satu (1) kasus yang close adalah ''[[pintu masuk|https://github.com/chetabahana/tensorflow/wiki/Untouched-Intelligences#umum]]'' bagi solusi enam (6) kasus lain sehingga dengan berpijak kepada filosofi ''[[lubang kosong|https://github.com/chetabahana/tensorflow/wiki/Untouched-Intelligences#basis]]'' menuju ''[[default|https://github.com/chetabahana/tensorflow/wiki/Untouched-Intelligences#pola]]'' maka ujungnya mereka dapat diharapkan untuk ''[[mengarahkan|https://github.com/chetabahana/chetabahana.github.io/wiki/Directions]]'' kita ke tensor algoritma dari ''stop point'' tadi.
 
 [[<img src=https://user-images.githubusercontent.com/36441664/83422576-efc30e00-a453-11ea-9609-4e22a747dd59.jpeg>|https://github.com/chetabahana/chetabahana.github.io/wiki/Directions#Definisi]]
+
+Nah perihal ini jika menjadi tema bahasan tentu detilnya jauh lebih rumit lagi. Karena jika memang bisa dijalankan di sistem komputer kita tidak tahu bakal seperti apa dan kapan bisa berhentinya.
 
 Tak lupa saya haturkan terimakasih atas waktunya.
 

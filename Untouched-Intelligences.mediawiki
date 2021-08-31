@@ -123,7 +123,7 @@ Pada bagian lain sudah diuraikan bahwa algoritmanya berupa suatu bentuk susunan 
 
 Pada komputer kita harus simulasikan 12 ke 19 dengan '''tujuh (7)''' unit diluar 12 komponen storage maka disini kita ambil folder default. Kebetulan di Windows 10 jumlahnya persis tujuh (7).
 
-Dari tujuh (7) folder ini kita alokasikan 3 folder ke 2 floppy dan 4 folder ke hardiak sehingga jumlahnya menjadi 5 dan 7 dimana 3 kali 4 juga 12 kemudian kita transpose menjadi empat (4) kelompok sehingga urutan mereka secara jumlah adalah (3, 4, 6, 6) total 19.
+Dari tujuh (7) folder ini kita alokasikan 3 folder ke 2 floppy dan 4 folder ke hardisk maka jumlahnya menjadi 5 dan 7 dimana 3 kali 4 juga 12 kemudian kita transpose menjadi empat (4) kelompok sehingga urutan mereka secara jumlah adalah (3, 4, 6, 6) total 19.
 
 [[https://user-images.githubusercontent.com/36441664/90345471-118f6280-e04b-11ea-8e7f-d59def796a32.jpg]]
 

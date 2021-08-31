@@ -253,13 +253,11 @@ Karena hal ini adalah merupakan fenomena alam maka algoritma 18 ini juga default
 
 [[https://user-images.githubusercontent.com/36441664/74129262-b8fd8980-4c11-11ea-9e99-ae0a26bf187a.png]]
 
-Dia diyakini pernah menyatakan sebuah kalimat yang masih menjadi misteri:
+Dia diyakini pernah menyatakan sebuah kalimat yang masih menjadi misteri karena dia sendiri tak dapat membuktikan sampai akhir hayatnya. 
 
 <blockquote>If you knew the magnificence of 3, 6, 9 you would have a key to the universe.</blockquote>
 
-Namun dia tak dapat membuktikan sampai akhir hayatnya. Banyak yang coba meneruskan juga tak kunjung terbukti sehingga ujungnya hanya dianggap lelucon oleh dunia pengetahuan.
-
-Padahal mereka sama saja, kenyataannya algoritma default belum tersentuh (untouched).
+Banyak yang coba meneruskan juga tak kunjung terbukti sehingga ujungnya hanya dianggap lelucon oleh dunia pengetahuan. Padahal sebenarnya mereka sama saja, kenyataannya algoritma default belum tersentuh (untouched).
 
 ====Outline====
 

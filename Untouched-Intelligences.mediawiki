@@ -773,6 +773,10 @@ Jadi proses ini berlangsung terus-menerus layaknya Sistem DNA yang dikenal denga
 |-121(Δ2)-|
 ```
 
+Bicara soal ini maka kita kembali lagi ke cara dari ''[[pola pemecahan|https://github.com/chetabahana/tensorflow/wiki/Untouched-Intelligences#Pola]]'' pada Sistem DNA seperti yang sudah diuraikan di atas. Begitu sampai titik ini dia akan berulang lagi kesana, begitu seterusnya.
+
+[[<img src=https://user-images.githubusercontent.com/36441664/84623744-1b410080-af0a-11ea-978b-e1fd1961985d.jpg>|https://github.com/chetabahana/track/wiki]]
+
 Berikutnya kita masuk struktur final yang merepresentasikan semua hal yang sudah diuraikan di halaman ini mulai dari pasangan '''2 dan 3''' pada unit DNA sampai 19 dan 30.
 
 ====Manuscript====
@@ -869,10 +873,6 @@ Id untuk tujuh (7) kasus berada di angka 10, 11, 12, 14, 15, 26, dan 28. Dengan 
 Jadi daur-ulang diawali pembentukan atom², lanjut proses replikasi, lanjut kromosom, sel, organ dst. Lalu bagaimana dia bisa berhenti atau setidaknya dipastikan dia berhenti di unit kesatuan?
 
 ''<blockquote>If it is easy to check that a solution to a problem is correct, is it also easy to solve the problem? This is the essence of '''[[the P vs NP question|https://github.com/chetabahana/chetabahana.github.io/wiki/Collections#kelompok]]'''. Typical of the NP problems is that of the Hamiltonian Path Problem: given N cities to visit, how can one do this without visiting a city twice? If you give me a solution, I can easily check that it is correct. But I cannot so easily find a solution.</blockquote>''
-
-Bicara soal ini maka kita kembali lagi ke cara dari ''[[pola pemecahan|https://github.com/chetabahana/tensorflow/wiki/Untouched-Intelligences#Pola]]'' pada Sistem DNA seperti yang sudah diuraikan di atas. Begitu sampai titik ini dia akan berulang lagi kesana, begitu seterusnya.
-
-[[<img src=https://user-images.githubusercontent.com/36441664/84623744-1b410080-af0a-11ea-978b-e1fd1961985d.jpg>|https://github.com/chetabahana/track/wiki]]
 
 Nah perihal ini jika menjadi tema bahasan tentu detilnya jauh lebih rumit lagi. Karena jika memang bisa dijalankan di sistem komputer kita tidak tahu bakal seperti apa dan kapan bisa berhentinya.
 

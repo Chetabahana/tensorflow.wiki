@@ -51,7 +51,7 @@ Disini hasil akhir yang benarnya kita tahu. Yang jadi persoalan adalah bagaimana
 
 Sistem DNA adalah salah satu sistem yang tidak mentolerir kesalahan. Anda bayangkan saja jika ada toleransi terhadap kesalahan. Apa jadinya sel² dalam tubuh kita ini. Minimal kanker.
 
-[[https://user-images.githubusercontent.com/36441664/81013452-54a33c80-8e85-11ea-88c8-97a63b7817e1.png]]
+[[<img width=600 src=https://user-images.githubusercontent.com/36441664/81013452-54a33c80-8e85-11ea-88c8-97a63b7817e1.png>|https://github.com/chetabahana/chetabahana.github.io/wiki/Program#diagram]]
 
 Dia itu persis seperti angka². Jika kita salah hitung maka sudah pasti bukan angkanya yang salah melainkan rumus atau kalkulator yang digunakan. Demikian juga dengan algoritma dari distribusi bilangan² prima yang sampai saat ini belum juga bisa ditembus dalam dunia matematika.
 

@@ -611,7 +611,7 @@ Seperti sudah dijelaskan diatas, angka 5 pada sistem 12 menyebabkan kekosongan s
 
 Tensor mereka akan kita simulasikan dengan ''[[Untouched-Intelligences#Skema|Sistem DNA]]'' yang secara default akan melakukan replikasi untuk mengisi kekosongan ini supaya penuh kembali.
 
-[[Untouched-Intelligences#Skema|<img width=600 src=https://user-images.githubusercontent.com/36441664/76159498-b1b79600-6153-11ea-91e4-bc312f9456ac.png>]]
+[[Untouched-Intelligences#Skema|<img width=600 src=https://user-images.githubusercontent.com/36441664/74346402-2102ca00-4de2-11ea-896f-3a161b0a571d.png>]]
 
 Begitu penuh muncul angka 12. Dimana angka ini terdiri dari angka 1 dan 2 yang akan diwakili lagi oleh drive A: dan B: sehingga sistem balik dari angka 2 dan 3 ke angka 5 dan 7. Begitu seterusnya.
 

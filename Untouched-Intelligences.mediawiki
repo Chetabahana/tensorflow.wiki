@@ -198,7 +198,9 @@ Jadi tidak ada materi bisa tembus disitu. Dia berlaku seperti suatu batas. Denga
 
 <blockquote>'''''It will leave untouched'''''.</blockquote>
 
-Karena fungsi kuardrat maka kita akan tiba di cara perhitungan atau metoda untuk menentukan '''akar (root)''' dengan tensorflow.
+Dengan uraian di atas maka kita tiba pada kesimpulan bahwa awal kejadian manusia atau spesies lain itu bukan berasal dari air, tanah atau materi lainnya melainkan betul² tercipta dari tidak ada.
+
+Entah dari mana materi itu muncul sehingga menjadi Unit DNA.
 
 ===Node===
 
@@ -297,6 +299,8 @@ Disini caranya kita bisa toleransi karena itu pikiran saya dari referensi². Jad
 [[https://user-images.githubusercontent.com/36441664/123187010-84ffcd00-d4c3-11eb-8aad-6c40553b752b.png]]
 
 ===Logics===
+
+Karena fungsi kuardrat maka kita akan tiba di cara perhitungan atau metoda untuk menentukan '''akar (root)''' dengan tensorflow.
 
 [[https://user-images.githubusercontent.com/36441664/128030733-1b940632-8b07-4ab8-bad0-656fb6e7521f.png]]
 [[https://user-images.githubusercontent.com/36441664/105896273-2b48c300-6049-11eb-91c5-5267c6d05c8d.png]]

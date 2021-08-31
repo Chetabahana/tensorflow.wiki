@@ -182,13 +182,15 @@ Angka 1000 ini juga tentunya tidak semua orang akan sepaham. Yang sepaham itu ad
 
 [[<img src=https://user-images.githubusercontent.com/36441664/90888069-be693700-e3df-11ea-8504-4733f56f8ab4.jpeg>|https://id.wikipedia.org/wiki/Ekuivalensi_massa%E2%80%93energi]]
 
-Disini cahaya berlipat diri jadi pangkat dua (2) atau '''kuardrat''' dari nilai aslinya. Maka kita akan tiba di cara perhitungan atau metoda untuk menentukan '''akar (root)''' dengan tensorflow.
+Disini cahaya berlipat diri jadi pangkat dua (2) atau '''kuardrat''' dari nilai aslinya. Teori ini diklaim berlaku untuk alam semesta. Namun ditemukan bahwa cahaya akan terhempas balik di pusatnya yang dinamakan ''Black Hole''.
 
 [[https://user-images.githubusercontent.com/36441664/104077748-9f175d00-524d-11eb-9c6d-6c0c4ee1fd93.gif]]
 
-Teori ini diklaim berlaku untuk alam semesta. Namun ditemukan bahwa cahaya akan terhempas balik di pusatnya yang dinamakan ''Black Hole''. Jadi tidak ada materi bisa tembus disitu.
+Jadi tidak ada materi bisa tembus disitu. Dia berlaku seperti suatu batas. Dengan demikian pusat ini adalah merupakan batas dimana teori ini berlalu.
 
 <blockquote>'''''It will leave untouched'''''.</blockquote>
+
+Karena fungsi kuardrat maka kita akan tiba di cara perhitungan atau metoda untuk menentukan '''akar (root)''' dengan tensorflow.
 
 ===Node===
 

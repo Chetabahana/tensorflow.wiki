@@ -99,6 +99,8 @@ Itu karena Sistem DNA ini berlaku seragam (uniform) dalam membangun unit (kromos
 
 Pada uraian ''[[Tensor-Kit#Korelasi|Tensor Kit]]'' sudah dijelaskan bahwa kita menyetel dua (2) floppy dan tiga (3) hardisk. Ini adalah langkah awal untuk mensimulasi angka duabelas (12) ke pola '''3' to 5' direction''':
 
+[[https://user-images.githubusercontent.com/36441664/126632746-73c3bd1a-375a-4725-8688-373be48a88a0.png]]
+
 Disitu sudah diuraikan bahwa pola 12 akan memulai siklus di angka '''lima (5) dan tujuh (7)'''. Disini kita simulasikan pada pasangan 2 dan 3 dari unit DNA tadi sehingga jumlah seluruhnya 12.
 
 [[https://user-images.githubusercontent.com/36441664/127727367-846cc7ed-1589-43bc-b60b-c8a87764da75.png]]

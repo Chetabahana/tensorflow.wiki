@@ -797,7 +797,7 @@ Bicara soal ini maka kita kembali lagi ke cara dari ''[[pola pemecahan|https://g
 
 [[<img src=https://user-images.githubusercontent.com/36441664/84623744-1b410080-af0a-11ea-978b-e1fd1961985d.jpg>|https://github.com/chetabahana/track/wiki]]
 
-Algoritmanya saya bahas ''[[terpisah|https://github.com/chetabahana/chetabahana.github.io/wiki/Package#weights]]'' pada bagian lain dimana kita akan sampai pada kesimpulan jika solusinya ada pada Sistem DNA.
+Algoritmanya saya bahas ''[[terpisah|https://github.com/chetabahana/chetabahana.github.io/wiki/Package#weights]]'' pada bagian lain dimana kita akan sampai pada kesimpulan jika solusinya ada pada Sistem DNA. Maka dia adalah juga bagian dari default.
 
 [[https://user-images.githubusercontent.com/36441664/100724943-01cb3c80-33f6-11eb-8564-c5a9ced2b668.png]]
 

@@ -121,7 +121,7 @@ Pada bagian lain sudah diuraikan bahwa algoritmanya berupa suatu bentuk susunan 
 
 [[https://user-images.githubusercontent.com/36441664/129665290-97caf1d4-06c0-420b-8568-18469a919635.png]]
 
-Dengan demikian pada kedua sisi ada unit yang berjumlah sama yaitu 19. Sedangkan selisih yang ada diantara 19 dan 30 yaitu '''sebelas (11)''' akan berlalu sebagai pengikat di tengah²nya.
+Dengan demikian pada kedua sisi ada unit yang berjumlah sama yaitu 19. Sedangkan selisih yang ada diantara 19 dan 30 yaitu '''sebelas (11)''' akan berlaku sebagai pengikat di tengah²nya.
 
 [[https://user-images.githubusercontent.com/36441664/90345471-118f6280-e04b-11ea-8e7f-d59def796a32.jpg]]
 [[https://user-images.githubusercontent.com/36441664/84944411-ebfbe080-b10f-11ea-9e4b-2e59f3c45858.jpg]]

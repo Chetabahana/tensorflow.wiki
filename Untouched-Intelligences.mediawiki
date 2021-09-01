@@ -541,10 +541,10 @@ Algoritma | Riemann Hypothesis (Bilangan)    | P vs NP Problem (Kerumitan) | 2
  ∑ items  |             3 items              |            3 items          | 6
 ```
 
-Jika semua uraian ini benar maka satu (1) kasus yang close adalah ''[[pintu masuk|https://github.com/chetabahana/tensorflow/wiki/Untouched-Intelligences#umum]]'' bagi solusi enam (6) kasus lainnya. Alasannya sederhana yaitu karena dia merupakan salah satu bagian dari algoritma default.
+Jika semua uraian ini benar maka satu (1) kasus yang close adalah ''[[pintu masuk|https://github.com/chetabahana/tensorflow/wiki/Untouched-Intelligences#umum]]'' bagi solusi enam (6) kasus lainnya. Alasannya sederhana yaitu karena dia merupakan salah satu bagian dari algoritma default dimana karakter angka enam (6) terpenuhi olrh yang belum solve.
 
 
-Sedangkan algoritma default itu saling terikat satu sama lain maka harusnya di dalam solusi yang sudah solve ini ada kisi² untuk enam (6) algoritma default lainnya.
+Sedangkan algoritma default itu saling terikat satu sama lain maka harusnya di dalam solusi yang sudah solve ini ada kisi² untuk enam (6) algoritma default lainnya. Filosofi ini yang dimaksud dengan gradien '''7 ke 16''.
 
 Berikut kita ulas bagaimana korelasinya.
 

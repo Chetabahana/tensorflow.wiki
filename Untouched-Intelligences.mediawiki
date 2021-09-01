@@ -455,13 +455,25 @@ Disini angka sepuluh (10) terhadap lima (5) menjadi dua (2) dialokasikan dari an
 
 ===Pattern===
 
-Dengannya maka kedua Drive A: dan B: bisa kembali melakukan proses berulang secara terus menerus ''[[via 10 titik|https://github.com/chetabahana/tensorflow/wiki/Modul-Interface#manuscript]]'' ini.
+Metoda ini adalah cara mengatur jumlah objek '''''6, 36, dan 72''''' dimana 6 berlaku sebagai subjek: 
+
+; 6 x (1 + 6 + (6 + 6)) = 6 + 36 + 72 = 114
+
+[[<img src=https://user-images.githubusercontent.com/36441664/89107164-49968300-d459-11ea-8816-7f13d5a1c2ea.png>|https://github.com/chetabahana/chetabahana.github.io/wiki#Realisasi]]
+
+<br>Penguraian subjek ini kita akan lakukan secara identik dengan metoda ''[[mind mapping|https://thesweetsetup.com/apps/best-mind-mapping-app/]]'' dimana subjek terbagi enam (6) bagian, setiap bagian terbagi lagi menjadi dua (2) sub² bagian.
+
+[[<img src=https://user-images.githubusercontent.com/36441664/72317825-1236d380-36cd-11ea-9533-cf8d02b52c23.png width=500>|https://github.com/chetabahana/chetabahana.github.io/wiki#Finalisasi]]
+
+Pada 10 baris pertama mewakili prinsip dasar dari projek. Skemanya diambil berdasarkan DOM Object via code html pada halaman dari repository utama yaitu angka satu (1) dan dua (2).
 
 [[https://user-images.githubusercontent.com/8466209/90985852-ca542500-e5a8-11ea-9027-9bfdcbe37966.jpg]]
 
-Sampai disini kita sudah setel komputer guna mendapatkan algoritma replikasi. Jadi prinsipnya analisa tensor dari algoritma yang kita lakukan ini adalah secara bentuk geometri.
+Dengannya maka kedua Drive A: dan B: bisa kembali melakukan proses berulang secara terus menerus ''[[via 10 titik|https://github.com/chetabahana/tensorflow/wiki/Modul-Interface#manuscript]]'' ini.
 
 [[https://user-images.githubusercontent.com/36441664/84944177-94f60b80-b10f-11ea-8231-1771beb89122.jpg]]
+
+Sampai disini kita sudah setel komputer guna mendapatkan algoritma replikasi. Jadi prinsipnya analisa tensor dari algoritma yang kita lakukan ini adalah secara bentuk geometri.
 
 ====Outlook====
 

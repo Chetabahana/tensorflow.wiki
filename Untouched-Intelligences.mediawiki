@@ -543,6 +543,8 @@ Algoritma | Riemann Hypothesis (Bilangan)    | P vs NP Problem (Kerumitan) | 2
 
 Jika semua uraian ini benar maka satu (1) kasus yang close adalah ''[[pintu masuk|https://github.com/chetabahana/tensorflow/wiki/Untouched-Intelligences#umum]]'' bagi solusi enam (6) kasus lainnya. Alasannya sederhana yaitu karena dia merupakan salah satu algoritma default.
 
+[[https://user-images.githubusercontent.com/36441664/83422567-ecc81d80-a453-11ea-880c-1a9dff069339.jpeg]]
+
 Sedangkan algoritma default itu saling terikat satu sama lain dimana karakter angka enam (6) terpenuhi oleh yang belum solve maka harusnya di dalam solusi yang sudah solve ini ada kisi² untuk enam (6) algoritma default lainnya. 
 
 Filosofi ini yang dimaksud dengan gradien '''7 ke 16''.<br>

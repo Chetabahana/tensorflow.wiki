@@ -525,7 +525,7 @@ Sedangkan korelasi ke angka 16 adalah kondisi dimana salah satu (1) dari tujuh (
 
 [[<img width=600 src=https://user-images.githubusercontent.com/36441664/82712407-12b22d00-9cb2-11ea-9cc2-3cf392b2d35c.png>|https://github.com/chetabahana/chetabahana.github.io/wiki/Bagan#pelaksanaan]]
 
-Kemudian saya kelompokkan enam (6) kasus yang tersisa mengikuti karakter angka enam (6):
+Jadi disini realisasinya kita mulai dari angka tujuh (7) persis seperti halnya pada unit DNA. Nah kemudian kelompokkan enam (6) kasus yang tersisa tadi mengikuti karakter angka enam (6):
 
 ; 1 + 2 + 3 = 1 x 2 x 3 = 6
 

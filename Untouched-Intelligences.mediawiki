@@ -55,11 +55,11 @@ Sistem DNA adalah salah satu sistem yang tidak mentolerir kesalahan. Anda bayang
 
 Maka defaultnya itu '''tidak bisa salah'''. Sistem DNA dan Alam seisinya ini adalah default. Yang tidak ikut default adalah pikiran kita atau apapun hasil dibuat itu berasal dari akal pikiran manusia. Tak heran jika justeru algoritma default ini yang belum bisa digapai oleh dunia pengetahuan.
 
-[[https://user-images.githubusercontent.com/36441664/83518550-c7dfb300-a504-11ea-9983-51c3eab2220d.jpg]]
+[[<img src=https://user-images.githubusercontent.com/36441664/131234282-9b1a289e-f3ed-4899-be16-22f88dbe05c4.jpeg>|https://www.educba.com/fault-tolerance/]]
 
 Jadi pikiran kita manusia ini rawan salah. Suka atau tidak suka memang begitulah adanya. Dilain pihak bagi kita manusia kesalahan ini merupakan satu²nya jalan untuk mendapatkan suatu kebenaran dimana cara yang ditempuh adalah: '''jika tidak salah maka dia pasti benar'''. 
 
-[[<img src=https://user-images.githubusercontent.com/36441664/131234282-9b1a289e-f3ed-4899-be16-22f88dbe05c4.jpeg>|https://www.educba.com/fault-tolerance/]]
+[[https://user-images.githubusercontent.com/36441664/83518550-c7dfb300-a504-11ea-9983-51c3eab2220d.jpg]]
 
 Masalahnya adalah bahwa yang sudah pasti benar itu juga belum tentu benar karena dia itu hasil buah pikiran manusia. Maka jalan keluarnya adalah dengan mengambil kaidah bahwa yang benar itu adalah sejauh toleransi atau tensor dari kesalahannya itu masih dalam batas bisa diterima. 
 
@@ -81,7 +81,11 @@ Salah satu cara untuk mengatasinya maka kita cari karya manusia yang paling bany
 
 [[https://user-images.githubusercontent.com/36441664/125712858-fd635048-1970-48f7-a063-758c9c99a3a7.png]]
 
-Dengan demikian kita bisa berharap bahwa algoritma yang ada di dalamnya itu adalah pola dari default. Atau setidaknya mendekati. Ini yang sudah kita bahas detil pada sesi² sebelumnya.
+Disini kita bisa berharap bahwa algoritma yang ada di dalamnya itu adalah pola dari default. Atau setidaknya mendekati. Ini yang sudah kita bahas detil pada sesi² sebelumnya.
+
+[[https://user-images.githubusercontent.com/36441664/84944411-ebfbe080-b10f-11ea-9e4b-2e59f3c45858.jpg]]
+
+Dengan demikian untuk sampai ke susunan ini kita harus masuk lebih dalam lagi. Disini kita akan bahas mengenai struktur atom² yang membentuk unit DNA ini.
 
 [[https://user-images.githubusercontent.com/36441664/100724931-fe37b580-33f5-11eb-9569-87292bb2c90a.png]]
 
@@ -132,10 +136,6 @@ Kemudian kita ''transpose'' menjadi empat (4) kelompok maka urutan mereka secara
 [[https://user-images.githubusercontent.com/36441664/90345471-118f6280-e04b-11ea-8e7f-d59def796a32.jpg]]
 
 Dengan demikian pada kedua sisi ada unit yang berjumlah sama yaitu 19. Sedangkan selisih yang ada diantara 19 dan 30 yaitu '''sebelas (11)''' akan berlaku sebagai pengikat di tengah²nya. Ini yang akan kita ambil dari sumbermya diluar komputer (internet).
-
-[[https://user-images.githubusercontent.com/36441664/84944411-ebfbe080-b10f-11ea-9e4b-2e59f3c45858.jpg]]
-
-Dengan demikian untuk sampai ke susunan ini kita harus masuk lebih dalam lagi. Disini kita akan bahas mengenai struktur atom² yang membentuk unit DNA ini.
 
 ====Shape====
 

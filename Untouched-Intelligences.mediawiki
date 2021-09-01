@@ -131,7 +131,7 @@ Dari 7 folder ini kita alokasikan 3 folder ke 2 floppy dan 4 folder ke 3 hardisk
 
 [[https://user-images.githubusercontent.com/36441664/129665290-97caf1d4-06c0-420b-8568-18469a919635.png]]
 
-Kemudian kita ''transpose'' menjadi empat (4) kelompok maka urutan mereka secara jumlah adalah (3, 4, 6, 6) total 19. Ini yang akan menjadi ''Prime DNA''.
+Kemudian agar busa dipasang²kan maka kita ''transpose'' di garis tengah sehingga menjadi empat (4) kelompok maka urutan mereka secara jumlah adalah (3, 4, 6, 6) total 19. Ini yang akan menjadi ''Prime DNA''.
 
 [[https://user-images.githubusercontent.com/36441664/90345471-118f6280-e04b-11ea-8e7f-d59def796a32.jpg]]
 

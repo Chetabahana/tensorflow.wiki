@@ -119,50 +119,6 @@ Dengan kata lain pola duabelas (12) akan kembali '''menjadi unit''' ke angka sat
 
 ===Form===
 
-Pada bagian lain sudah diuraikan bahwa algoritmanya berupa suatu bentuk susunan yang tertata sangat rapih dimana kita akan sampai pada kesimpulan frame nya itu ada di angka '''19 dan 30'''.
-
-[[https://user-images.githubusercontent.com/36441664/91654837-66fd5200-ead6-11ea-885f-26660998c1ac.png]]
-
-Pada komputer kita harus simulasikan ''12 ke 19'' dengan '''tujuh (7)''' unit diluar 12 komponen storage maka disini kita ambil folder default. Kebetulan di Windows 10 jumlahnya persis tujuh (7).
-
-[[Modul-Interface#Basis|<img src=https://user-images.githubusercontent.com/36441664/128616124-8a301c20-dbff-446b-9404-d63c4c6f6e8b.png>]]
-
-Dari 7 folder ini kita alokasikan 3 folder ke 2 floppy dan 4 folder ke 3 hardisk sehingga jumlah per unitnya menjadi 5 dan 7, maka totalnya yang 12 berlaku simetris karena 3 kali 4 juga 12. 
-
-[[https://user-images.githubusercontent.com/36441664/129665290-97caf1d4-06c0-420b-8568-18469a919635.png]]
-
-Kemudian agar antar pasangan²nya bisa diidentifikasi maka susunannya kita buat dalam bentuk matriks dengan mengambil garis tengah menjadi ''[[Modul-Interface#skema|empat (4) domain]]'' sehingga urutan secara jumlah adalah (3, 4, 6, 6) dengan total 19. Ini yang akan menjadi template dari ''Prime DNA''.
-
-[[https://user-images.githubusercontent.com/36441664/90345471-118f6280-e04b-11ea-8e7f-d59def796a32.jpg]]
-
-Dengan demikian pada kedua sisi ada unit yang berjumlah sama yaitu 19. Sedangkan selisih yang ada diantara 19 dan 30 yaitu '''sebelas (11)''' akan berlaku sebagai pengikat di tengah²nya. 
-
-[[https://user-images.githubusercontent.com/36441664/95028019-445aec00-06c7-11eb-8d41-101dd4cc6d09.jpg]]
-
-Kenyataannya hal yang sama berlaku pada unit kromosom. Sesisih antara '''12 ke 23''' adalah juga sebelas (11). Ini yang akan kita ambil algoritmanya dari diluar komputer (internet).
-
-====Shape====
-
-Sistem DNA terdiri dari unit atom². Dalam ''[[mekanika kuantum|https://id.m.wikipedia.org/wiki/Mekanika_kuantum]]'', bilangan kuantum diperlukan untuk menggambarkan distribusi elektron dalam atom hidrogen dan atom-atom lain.
-
-''<blockquote>
-* Terdapat seperangkat [[bilangan kuantum|https://id.wikipedia.org/wiki/Bilangan_kuantum_utama]] yang terkait dengan keadaan energi atom. '''Empat bilangan''' kuantum n, ℓ, m, dan s menentukan keadaan kuantum elektron tunggal yang unik dan lengkap dalam sebuah atom, yang disebut fungsi gelombang atau orbital.
-* Dua elektron dalam atom yang sama tidak dapat memiliki '''empat bilangan kuantum''' yang sama, sesuai prinsip pengecualian Pauli.
-</blockquote>''
-
-[[<img width=600 src=https://user-images.githubusercontent.com/36441664/101201569-8ccc6100-369a-11eb-8c42-4d75f5f464ee.jpg>|http://opencourse.uoregon.edu/pub/astr122/emission.html]]
-
-Konfigurasi ini akan selalu memunculkan angka '''empat (4)''' sebagai batas akhir baik digambarkan berupa lingkaran maupun tingkatan energi. Ini yang jarang diulas secara detil.
-
-[[https://user-images.githubusercontent.com/36441664/101198661-63113b00-3696-11eb-8d08-95b4c6b5e2b5.jpg]]
-
-Yang menjadi pertanyaan adalah mengapa di angka '''empat (4)'''? Kenapa tidak dia itu di angka dua (2), tiga (3) atau lima (5)? Bagaimana penjelasan logisnya.
-
-[[<img width=100% src=https://user-images.githubusercontent.com/36441664/101198653-5f7db400-3696-11eb-976d-7ca73857a9ee.jpg>|http://sites.science.oregonstate.edu/~hadlekat/COURSES/ph207/spectroscopy207/hydrogen-spectrum.html]]
-
-[[https://user-images.githubusercontent.com/36441664/126891094-707b46b2-beef-4196-8395-a505f9653bac.png]]
-
-====Profile====
 
 Cara perhitungan hari perbulan itu bisa lain². Otomatis jumlah hari pertahunpun juga lain². Itu semua tergantung siapa atau kelompok mana yang memakai. 
 
@@ -207,6 +163,51 @@ Maka kita tiba pada kesimpulan bahwa awal kejadian manusia atau spesies lain seb
 [[<img width=100% src=https://user-images.githubusercontent.com/36441664/88452109-31859900-ce86-11ea-813a-7efd9aae7d26.jpg>|https://github.com/chetabahana/tensorflow/wiki/Untouched-Intelligences#frame]]
 
 Melainkan betul² dia itu tercipta dari tidak ada. Entah dengan cara apa materinya itu bermunculan sebagai atom² kemudian tahu² menjelma menjadi ''Unit DNA''. Algoritma awal kejadian ini sangat penting agar dapat kita simulasi namun tak ada dijelaskan di ''[[Wikipedia|https://en.m.wikipedia.org/wiki/DNA]]'' atau referensi lain.
+
+====Shape====
+
+Sistem DNA terdiri dari unit atom². Dalam ''[[mekanika kuantum|https://id.m.wikipedia.org/wiki/Mekanika_kuantum]]'', bilangan kuantum diperlukan untuk menggambarkan distribusi elektron dalam atom hidrogen dan atom-atom lain.
+
+''<blockquote>
+* Terdapat seperangkat [[bilangan kuantum|https://id.wikipedia.org/wiki/Bilangan_kuantum_utama]] yang terkait dengan keadaan energi atom. '''Empat bilangan''' kuantum n, ℓ, m, dan s menentukan keadaan kuantum elektron tunggal yang unik dan lengkap dalam sebuah atom, yang disebut fungsi gelombang atau orbital.
+* Dua elektron dalam atom yang sama tidak dapat memiliki '''empat bilangan kuantum''' yang sama, sesuai prinsip pengecualian Pauli.
+</blockquote>''
+
+[[<img width=600 src=https://user-images.githubusercontent.com/36441664/101201569-8ccc6100-369a-11eb-8c42-4d75f5f464ee.jpg>|http://opencourse.uoregon.edu/pub/astr122/emission.html]]
+
+Konfigurasi ini akan selalu memunculkan angka '''empat (4)''' sebagai batas akhir baik digambarkan berupa lingkaran maupun tingkatan energi. Ini yang jarang diulas secara detil.
+
+[[https://user-images.githubusercontent.com/36441664/101198661-63113b00-3696-11eb-8d08-95b4c6b5e2b5.jpg]]
+
+Yang menjadi pertanyaan adalah mengapa di angka '''empat (4)'''? Kenapa tidak dia itu di angka dua (2), tiga (3) atau lima (5)? Bagaimana penjelasan logisnya.
+
+[[<img width=100% src=https://user-images.githubusercontent.com/36441664/101198653-5f7db400-3696-11eb-976d-7ca73857a9ee.jpg>|http://sites.science.oregonstate.edu/~hadlekat/COURSES/ph207/spectroscopy207/hydrogen-spectrum.html]]
+
+[[https://user-images.githubusercontent.com/36441664/126891094-707b46b2-beef-4196-8395-a505f9653bac.png]]
+
+====Profile====
+
+Pada bagian lain sudah diuraikan bahwa algoritmanya berupa suatu bentuk susunan yang tertata sangat rapih dimana kita akan sampai pada kesimpulan frame nya itu ada di angka '''19 dan 30'''.
+
+[[https://user-images.githubusercontent.com/36441664/91654837-66fd5200-ead6-11ea-885f-26660998c1ac.png]]
+
+Pada komputer kita harus simulasikan ''12 ke 19'' dengan '''tujuh (7)''' unit diluar 12 komponen storage maka disini kita ambil folder default. Kebetulan di Windows 10 jumlahnya persis tujuh (7).
+
+[[Modul-Interface#Basis|<img src=https://user-images.githubusercontent.com/36441664/128616124-8a301c20-dbff-446b-9404-d63c4c6f6e8b.png>]]
+
+Dari 7 folder ini kita alokasikan 3 folder ke 2 floppy dan 4 folder ke 3 hardisk sehingga jumlah per unitnya menjadi 5 dan 7, maka totalnya yang 12 berlaku simetris karena 3 kali 4 juga 12. 
+
+[[https://user-images.githubusercontent.com/36441664/129665290-97caf1d4-06c0-420b-8568-18469a919635.png]]
+
+Kemudian agar antar pasangan²nya bisa diidentifikasi maka susunannya kita buat dalam bentuk matriks dengan mengambil garis tengah menjadi ''[[Modul-Interface#skema|empat (4) domain]]'' sehingga urutan secara jumlah adalah (3, 4, 6, 6) dengan total 19. Ini yang akan menjadi template dari ''Prime DNA''.
+
+[[https://user-images.githubusercontent.com/36441664/90345471-118f6280-e04b-11ea-8e7f-d59def796a32.jpg]]
+
+Dengan demikian pada kedua sisi ada unit yang berjumlah sama yaitu 19. Sedangkan selisih yang ada diantara 19 dan 30 yaitu '''sebelas (11)''' akan berlaku sebagai pengikat di tengah²nya. 
+
+[[https://user-images.githubusercontent.com/36441664/95028019-445aec00-06c7-11eb-8d41-101dd4cc6d09.jpg]]
+
+Kenyataannya hal yang sama berlaku pada unit kromosom. Sesisih antara '''12 ke 23''' adalah juga sebelas (11). Ini yang akan kita ambil algoritmanya dari diluar komputer (internet).
 
 ===Node===
 

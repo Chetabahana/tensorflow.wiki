@@ -818,7 +818,7 @@ Disini angka 57 dibangun dari '''5 dan 7''' maka kita kembali ke jumlahnya yaitu
 |-121(Δ2)-|
 ```
 
-Dia itu persis seperti angka². Jika kita salah hitung maka sudah pasti bukan angkanya yang salah melainkan rumus atau kalkulator yang digunakan.
+Jadi dia itu tak ada batas karema selalu berulang, persis seperti berulangnya proses pada Sistem DNA. Jika ditemukan batas maka sudah pasti bukan angka primanya yang habis melainkan kalkulator atau komputer yang digunakan yang habis kemampuan hitungnya.
 
 [[<img src=https://user-images.githubusercontent.com/36441664/84902414-fe0d5d00-b0d6-11ea-917b-26ad8f0cf154.png>|https://github.com/chetabahana/trace/wiki]]
 

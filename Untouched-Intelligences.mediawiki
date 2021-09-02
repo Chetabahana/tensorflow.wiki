@@ -836,11 +836,11 @@ Jadi daur-ulang diawali pembentukan atom², lanjut proses replikasi, lanjut krom
 
 [[<img src=https://user-images.githubusercontent.com/36441664/84623744-1b410080-af0a-11ea-978b-e1fd1961985d.jpg>|https://github.com/chetabahana/track/wiki]]
 
-Dengan modal dataset ini maka cara yang akan kita tempuh adalah via integrasi matriks dengan tensorflow yang ditempatkan pada posisi ujung ke titik balik yaitu di '''''[[id: 68|https://github.com/chetabahana/tensorflow/wiki/Untouched-Intelligences#system]]'''''.
+Algoritmanya saya bahas ''[[terpisah|https://github.com/chetabahana/chetabahana.github.io/wiki/Package#weight]]'' dimana kita akan sampai pada kesimpulan jika hal ini justeru adalah rutinitas kerja dari Sistem DNA. Maka dia adalah juga bagian dari default.
 
 [[<img src=https://user-images.githubusercontent.com/36441664/71659208-5515b480-2d79-11ea-859f-a20dea0cf680.jpg>|https://mixomicsteam.github.io/Bookdown/intro.html]]
 
-Algoritmanya saya bahas ''[[terpisah|https://github.com/chetabahana/chetabahana.github.io/wiki/Package#weight]]'' dimana kita akan sampai pada kesimpulan jika hal ini justeru adalah rutinitas kerja dari Sistem DNA. Maka dia adalah juga bagian dari default.
+Dengan modal dataset ini maka cara yang akan kita tempuh adalah via integrasi matriks dengan tensorflow yang ditempatkan pada posisi ujung ke titik balik yaitu di '''''[[id: 68|https://github.com/chetabahana/tensorflow/wiki/Untouched-Intelligences#system]]'''''.
 
 [[https://user-images.githubusercontent.com/36441664/100724943-01cb3c80-33f6-11eb-8564-c5a9ced2b668.png]]
 

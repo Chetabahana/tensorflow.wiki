@@ -826,15 +826,15 @@ Karena algoritma default dari bilangan² prima ini belum juga bisa ditembus maka
 
 ====Branching====
 
-Jadi daur-ulang diawali pembentukan atom², lanjut proses replikasi, lanjut kromosom, sel, organ dst. Lalu bagaimana dia bisa berhenti atau setidaknya dipastikan dia berhenti di unit kesatuan?
+Bicara soal ini maka kita kembali lagi ke cara dari ''[[pola pemecahan|https://github.com/chetabahana/tensorflow/wiki/Untouched-Intelligences#Pola]]'' pada Sistem DNA seperti yang sudah diuraikan di atas. Begitu sampai titik ini dia akan berulang lagi kesana, begitu seterusnya.
 
 [[https://user-images.githubusercontent.com/36441664/81181797-2a619400-8fd7-11ea-8462-9e1aab20c709.jpg]]
 
-Dengan modal dataset ini maka cara yang akan kita tempuh adalah via integrasi matriks dengan tensorflow yang ditempatkan pada posisi ujung ke titik balik yaitu di '''''[[id: 68|https://github.com/chetabahana/tensorflow/wiki/Untouched-Intelligences#system]]'''''.
+Jadi daur-ulang diawali pembentukan atom², lanjut proses replikasi, lanjut kromosom, sel, organ dst. Lalu bagaimana dia bisa berhenti atau setidaknya dipastikan dia berhenti di unit kesatuan?
 
 [[<img src=https://user-images.githubusercontent.com/36441664/71659208-5515b480-2d79-11ea-859f-a20dea0cf680.jpg>|https://mixomicsteam.github.io/Bookdown/intro.html]]
 
-Bicara soal ini maka kita kembali lagi ke cara dari ''[[pola pemecahan|https://github.com/chetabahana/tensorflow/wiki/Untouched-Intelligences#Pola]]'' pada Sistem DNA seperti yang sudah diuraikan di atas. Begitu sampai titik ini dia akan berulang lagi kesana, begitu seterusnya.
+Dengan modal dataset ini maka cara yang akan kita tempuh adalah via integrasi matriks dengan tensorflow yang ditempatkan pada posisi ujung ke titik balik yaitu di '''''[[id: 68|https://github.com/chetabahana/tensorflow/wiki/Untouched-Intelligences#system]]'''''.
 
 ''<blockquote>If it is easy to check that a solution to a problem is correct, is it also easy to solve the problem? This is the essence of '''[[the P vs NP question|https://github.com/chetabahana/chetabahana.github.io/wiki/Collections#kelompok]]'''. Typical of the NP problems is that of the Hamiltonian Path Problem: given N cities to visit, how can one do this without visiting a city twice? If you give me a solution, I can easily check that it is correct. But I cannot so easily find a solution.</blockquote>''
 

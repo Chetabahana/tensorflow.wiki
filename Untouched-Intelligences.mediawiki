@@ -822,7 +822,7 @@ Jadi dia itu tak ada batas karena selalu berulang, persis seperti berulangnya pr
 
 [[<img src=https://user-images.githubusercontent.com/36441664/84902414-fe0d5d00-b0d6-11ea-917b-26ad8f0cf154.png>|https://github.com/chetabahana/trace/wiki]]
 
-Demikian juga dengan algoritma dari distribusi bilangan² prima yang sampai saat ini belum juga bisa ditembus dalam dunia matematika.
+Kesimpulannya kemajuan dunia ilmu pengetahuan yang ada saat ini belum ada di dalam koridor yang benar. Utamanya karena algoritma bilangan² prima ini belum juga bisa ditembus dunia matematika.
 
 ====Branching====
 

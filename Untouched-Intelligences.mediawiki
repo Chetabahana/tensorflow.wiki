@@ -89,11 +89,11 @@ Untuk memulai simulasinya maka kita akan bergerak bukan dari simulasi embrio, gu
 
 ====Frame====
 
-Gambar ini adalah unit terkecil yang dimaksud. Ini berlaku default. Jadi hal yang utama sebagai patokan adalah bahwasanya unit terkecil ini ada pasangan antara angka '''dua (2) dan tiga (3)'''.
+Gambar ini adalah unit terkecil yang dimaksud. Ini berlaku default. Jadi hal yang utama sebagai patokan adalah bahwasanya unit terkecil ini ada pasangan antara angka '''dua (2)''' dan '''tiga (3)'''.
 
 [[<img width=500 src=https://user-images.githubusercontent.com/36441664/131957473-5a815492-a5f6-49be-9762-9a8921d95dc2.png>|http://www.discoveryandinnovation.com/BIOL202/notes/lecture9.html]]
 
-Itu karena Sistem DNA ini berlaku seragam (uniform) dalam membangun unit (kromosom), entah kebetulan atau tidak kromosom manusia jumlahnya adalah gabungan angka 2 dan 3 yaitu 23.
+Itu karena Sistem DNA ini berlaku seragam (uniform) dalam membangun unit (kromosom), entah kebetulan atau tidak kromosom manusia jumlahnya adalah gabungan angka 2 dan 3 yaitu '''23'''.
 
 [[https://user-images.githubusercontent.com/36441664/96919622-3930fa00-14d6-11eb-86d9-ef60643ed7e5.png]]
 

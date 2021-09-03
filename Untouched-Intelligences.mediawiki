@@ -83,10 +83,6 @@ Salah satu cara untuk mengatasinya maka kita cari karya manusia yang paling bany
 
 Disini kita bisa berharap bahwa algoritma yang ada di dalamnya itu adalah pola dari default. Atau setidaknya mendekati. Ini yang sudah kita bahas detil pada sesi² sebelumnya.
 
-[[https://user-images.githubusercontent.com/36441664/84944411-ebfbe080-b10f-11ea-9e4b-2e59f3c45858.jpg]]
-
-Dengan demikian untuk sampai ke susunan ini kita harus masuk lebih dalam lagi. Disini kita akan bahas mengenai struktur atom² yang membentuk unit DNA ini.
-
 [[https://user-images.githubusercontent.com/36441664/100724931-fe37b580-33f5-11eb-9569-87292bb2c90a.png]]
 
 Untuk memulai simulasinya maka kita akan bergerak bukan dari simulasi embrio atau gumpalan darah. Disini kita pilih satuan DNA terkecil yang berlaku uniform di seluruh sel tubuh.
@@ -118,7 +114,6 @@ Begitu siklus ini selesai maka dia akan membuat membuat unit yang persis sama la
 Dengan kata lain pola duabelas (12) akan kembali '''menjadi unit''' ke angka satu (1) dan (2).
 
 ===Form===
-
 
 Cara perhitungan hari perbulan itu bisa lain². Otomatis jumlah hari pertahunpun juga lain². Itu semua tergantung siapa atau kelompok mana yang memakai. 
 
@@ -163,6 +158,10 @@ Maka kita tiba pada kesimpulan bahwa awal kejadian manusia atau spesies lain seb
 [[<img width=100% src=https://user-images.githubusercontent.com/36441664/88452109-31859900-ce86-11ea-813a-7efd9aae7d26.jpg>|https://github.com/chetabahana/tensorflow/wiki/Untouched-Intelligences#frame]]
 
 Melainkan betul² dia itu tercipta dari tidak ada. Entah dengan cara apa materinya itu bermunculan sebagai atom² kemudian tahu² menjelma menjadi ''Unit DNA''. Algoritma awal kejadian ini sangat penting agar dapat kita simulasi namun tak ada dijelaskan di ''[[Wikipedia|https://en.m.wikipedia.org/wiki/DNA]]'' atau referensi lain.
+
+[[https://user-images.githubusercontent.com/36441664/84944411-ebfbe080-b10f-11ea-9e4b-2e59f3c45858.jpg]]
+
+Dengan demikian untuk sampai ke susunan ini kita harus masuk lebih dalam lagi. Disini kita akan bahas mengenai struktur atom² yang membentuk unit DNA ini.
 
 ====Shape====
 

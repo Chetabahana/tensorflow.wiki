@@ -85,7 +85,7 @@ Disini kita bisa berharap bahwa algoritma yang ada di dalamnya itu adalah pola d
 
 [[https://user-images.githubusercontent.com/36441664/100724931-fe37b580-33f5-11eb-9569-87292bb2c90a.png]]
 
-Untuk memulai simulasinya maka kita akan bergerak bukan dari simulasi embrio, gumpalan darah atau sperma. Disini kita pilih satuan DNA terkecil yang berlaku uniform di seluruh sel tubuh.
+Untuk memulai simulasinya maka kita akan bergerak bukan dari simulasi embrio, gumpalan darah ataupun sperma. Disini kita pilih satuan DNA terkecil yang berlaku uniform di seluruh sel tubuh.
 
 ====Frame====
 

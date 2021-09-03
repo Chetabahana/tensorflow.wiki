@@ -105,13 +105,13 @@ Disitu sudah diuraikan bahwa pola 12 akan memulai siklus di angka '''lima (5) da
 
 [[https://user-images.githubusercontent.com/36441664/127727367-846cc7ed-1589-43bc-b60b-c8a87764da75.png]]
 
-Jadi jika baik simulasi, tpu, gpu, program dan juga ''[[Tensor-Kit#Package|epoch]]'' benar maka pada saatnya mereka akan membentuk pola '''5' to 3' direction''' sehingga sistem masuk seluruhnya ke floppy drive A: dan B: 
-
-[[https://user-images.githubusercontent.com/36441664/131354376-2e99a7bf-0e69-45eb-95a1-26c139d7d344.png]]
-
 Begitu siklus ini selesai maka dia akan membuat membuat unit yang persis sama lagi. Jadi sudah barang tentu ada algoritmanya sehingga mampu berduplikasi secara default. Disini pola duabelas (12) kembali '''menjadi unit''' ke angka satu (1) dan (2).
 
 [[<img width=100% src=https://user-images.githubusercontent.com/36441664/131932135-edb03e70-218b-4d4c-b373-ddb9e687a79a.jpg>|https://github.com/chetabahana/chetabahana.github.io/wiki/12]]
+
+Jadi jika baik simulasi, tpu, gpu, program dan juga ''[[Tensor-Kit#Package|epoch]]'' benar maka pada saatnya mereka akan membentuk pola '''5' to 3' direction''' sehingga sistem masuk seluruhnya ke floppy drive A: dan B: 
+
+[[https://user-images.githubusercontent.com/36441664/131354376-2e99a7bf-0e69-45eb-95a1-26c139d7d344.png]]
 
 Maka salah satu kuncinya ada di angka 12 ini. Dari berbagai referensi fungsi utamanya ternyata adalah dalam perhitungan waktu. Berikutnya kita bahas fungsinya mulai dari sistem tata surya.
 

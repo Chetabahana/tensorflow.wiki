@@ -111,6 +111,8 @@ Jadi jika baik simulasi, tpu, gpu, program dan juga ''[[Tensor-Kit#Package|epoch
 
 Begitu siklus ini selesai maka dia akan membuat membuat unit yang persis sama lagi. Jadi disini sudah barang tentu ada algoritmanya sehingga mampu berduplikasi secara default.
 
+[[<img width=100% src=https://user-images.githubusercontent.com/36441664/131932135-edb03e70-218b-4d4c-b373-ddb9e687a79a.jpg>|https://github.com/chetabahana/chetabahana.github.io/wiki/12]]
+
 Disini pola duabelas (12) kembali '''menjadi unit''' ke angka satu (1) dan (2). Maka kuncinya ada di angka 12 ini. Dari berbagai referensi fungsi utamanya ternyata adalah dalam perhitungan waktu.
 
 ===Form===

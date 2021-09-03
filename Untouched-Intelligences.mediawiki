@@ -282,11 +282,9 @@ Dengan demikian pada kedua sisi ada unit yang berjumlah sama yaitu 19. Sedangkan
 
 [[https://user-images.githubusercontent.com/36441664/95028019-445aec00-06c7-11eb-8d41-101dd4cc6d09.jpg]]
 
-Kenyataannya hal yang sama berlaku pada unit kromosom. Sesisih antara '''12 ke 23''' adalah juga sebelas (11). Ini yang akan kita ambil algoritmanya dari diluar komputer (internet).
+Kenyataannya hal yang sama berlaku pada unit kromosom. Sesisih antara '''12 ke 23''' adalah juga sebelas (11). Berikut saya uraikan konsepnya hingga menjadi '''5 vs 12''' tahapan proses.
 
 ====Theory====
-
-Berikut saya uraikan konsepnya hingga menjadi '''5 vs 12''' tahapan proses.
 
 [[<img src=https://user-images.githubusercontent.com/36441664/101999470-f50ce980-3d0f-11eb-9861-8a466e7ce2a5.jpg>|https://www.google.com/search?q=chromosome+mutation&tbm=isch]]
 
@@ -322,6 +320,8 @@ True Prime Pairs:
 [[https://user-images.githubusercontent.com/36441664/86317857-ad5f3d80-bc5a-11ea-9b79-2584bf576096.jpg]]
 
 [[https://user-images.githubusercontent.com/36441664/128803827-0277d0c9-eda8-4ace-8678-ef3c17a6f507.png]]
+
+Ini yang akan kita ambil algoritmanya dari diluar komputer (internet).
 
 ==Konsep==
 

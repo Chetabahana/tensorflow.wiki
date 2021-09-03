@@ -119,9 +119,11 @@ Maka salah satu kuncinya ada di angka 12. Dari berbagai referensi fungsi utamany
 
 Cara perhitungan hari perbulan itu bisa lain². Otomatis jumlah hari pertahunpun juga lain². Semua itu tergantung siapa atau kelompok mana yang memakai. 
 
-[[https://user-images.githubusercontent.com/36441664/85060684-db12a400-b1cf-11ea-8f37-6b9b3bcab2f2.gif]]
+[[https://user-images.githubusercontent.com/36441664/93136038-7a7b0080-f705-11ea-8e8e-f426fb71e1d8.jpeg]]
 
 Namun ada hal yang sepaham yaitu bahwa satu (1) kali bumi beredar mengelilingi matahari maka bulan mengelilingi bumi sebanyak '''duabelas (12)''' kali. Mau ambil metode manapun akan sama.
+
+[[https://user-images.githubusercontent.com/36441664/85060684-db12a400-b1cf-11ea-8f37-6b9b3bcab2f2.gif]]
 
 Dalam artikel ''[[Dunia Internet|https://github.com/chetabahana/chetabahana.github.io/wiki/Dunia-Internet#Kabel_Optik]]'' disebut bahwa [[laju cahaya|https://id.wikipedia.org/wiki/Laju_cahaya]] sama dengan 300,000 km/detik. Ini adalah pendekatan. Nilai presisi nya adalah 299,792 km/detik. Jika dihitung justeru yang genap adalah jarak tempuh cahaya dalam 1 hari adalah jarak tempuh bulan selama '''1000 (seribu)''' tahun:
 

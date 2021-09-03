@@ -117,7 +117,7 @@ Maka salah satu kuncinya ada di angka 12. Dari berbagai referensi fungsi utamany
 
 ===Form===
 
-Cara perhitungan hari perbulan itu bisa lain². Otomatis jumlah hari pertahunpun juga lain². Itu semua tergantung siapa atau kelompok mana yang memakai. 
+Cara perhitungan hari perbulan itu bisa lain². Otomatis jumlah hari pertahunpun juga lain². Semua itu tergantung siapa atau kelompok mana yang memakai. 
 
 [[https://user-images.githubusercontent.com/36441664/85060684-db12a400-b1cf-11ea-8f37-6b9b3bcab2f2.gif]]
 

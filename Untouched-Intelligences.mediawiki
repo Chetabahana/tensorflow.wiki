@@ -119,7 +119,7 @@ Maka salah satu kuncinya ada di angka 12. Dari berbagai referensi fungsi utamany
 
 Cara perhitungan hari perbulan itu bisa lain². Otomatis jumlah hari pertahunpun juga lain². Semua itu tergantung siapa atau kelompok mana yang memakai. 
 
-[[https://user-images.githubusercontent.com/36441664/93136038-7a7b0080-f705-11ea-8e8e-f426fb71e1d8.jpeg]]
+[[<img src=https://user-images.githubusercontent.com/36441664/93136038-7a7b0080-f705-11ea-8e8e-f426fb71e1d8.jpeg>|https://github.com/chetabahana/chetabahana.github.io/wiki#metode]]
 
 Namun ada hal yang sepaham yaitu bahwa satu (1) kali bumi beredar mengelilingi matahari maka bulan mengelilingi bumi sebanyak '''duabelas (12)''' kali. Mau ambil metode manapun akan sama.
 

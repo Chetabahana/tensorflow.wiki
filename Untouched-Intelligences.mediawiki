@@ -198,7 +198,8 @@ Untuk simulasinya di Windows kita akan bebankan ini sebagai transformasi pola du
 
 ====Profile====
 
-Format (1,2,3) ini saya petakan konfigurasi ini dalam '''tiga (3) layar''' sesuai ulasan tentang ''Teori 12'' yang sudah dijelaskan sebelumnya dimana akan ketemu skema angka² seperti ini:
+Sesuai ulasan tentang ''[[Teori 12|https://github.com/chetabahana/tensorflow/wiki/Untouched-Intelligences#form]]'' yang sudah dijelaskan sebelumnya maka 
+format (1,2,3) ini saya petakan konfigurasi ini dalam '''tiga (3) layar''' dimana akan ketemu skema angka² seperti ini:
 
 ; out (product) = in (joint) x out (last) = (1 + 5) x 19 = 6 x 19 = 114
 

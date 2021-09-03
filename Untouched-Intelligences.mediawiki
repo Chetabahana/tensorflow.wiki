@@ -113,7 +113,7 @@ Jadi jika baik simulasi, tpu, gpu, program dan juga ''[[Tensor-Kit#Package|epoch
 
 [[<img width=100% src=https://user-images.githubusercontent.com/36441664/131932135-edb03e70-218b-4d4c-b373-ddb9e687a79a.jpg>|https://github.com/chetabahana/chetabahana.github.io/wiki/12]]
 
-Maka salah satu kuncinya ada di angka 12 ini. Dari berbagai referensi fungsi utamanya ternyata adalah dalam perhitungan waktu. Berikutnya kita bahas fungsinya mulai dari sistem tata surya.
+Maka salah satu kuncinya ada di angka 12. Dari berbagai referensi fungsi utamanya ternyata adalah dalam hal perhitungan waktu. Berikutnya kita bahas fungsinya mulai dari sistem tata surya.
 
 ===Form===
 

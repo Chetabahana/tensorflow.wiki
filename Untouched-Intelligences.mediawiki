@@ -194,6 +194,8 @@ Perihal ini saya bahas ''[[terpisah|https://github.com/chetabahana/chetabahana.g
 
 [[https://user-images.githubusercontent.com/36441664/126891094-707b46b2-beef-4196-8395-a505f9653bac.png]]
 
+Untuk simulasinya di Windows kita akan bebankan sebagai transformasi pola dua (2) floppy ke tiga (3) hardisk sehingga terbentuk format (1,2,3). Berikut akan saya uraikan prinsip dasarnya.
+
 ====Profile====
 
 [[https://user-images.githubusercontent.com/36441664/86317848-aafce380-bc5a-11ea-8d14-dda6ea27daea.png]]

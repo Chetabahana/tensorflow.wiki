@@ -964,7 +964,7 @@ True Prime Vektors ζ(s):
 ----------------------+-----+
 ```
 
-Dengan modal uraian² ini cara yang akan ditempuh adalah via ''[[integrasi matriks|https://github.com/chetabahana/tensorflow/wiki/Untouched-Intelligences#profile]]'' dari tensorflow yang ditempatkan pada posisi ujung ke titik balik ''[[100 vs 50|https://github.com/chetabahana/tensorflow/wiki/Untouched-Intelligences#template]]'' ke format (2,3) yaitu di '''''[[id: 68|https://github.com/chetabahana/tensorflow/wiki/Untouched-Intelligences#scheme]]'''''.
+Dengan modal uraian² ini cara yang akan ditempuh adalah via ''[[integrasi matriks|https://github.com/chetabahana/tensorflow/wiki/Untouched-Intelligences#profile]]'' dari tensorflow yang ditempatkan pada posisi ujung ke titik balik ''[[100 vs 50|https://github.com/chetabahana/tensorflow/wiki/Untouched-Intelligences#template]]'' ke ''[[format (2,3)|https://github.com/chetabahana/tensorflow/wiki/Untouched-Intelligences#frame]]'' yaitu di '''''[[id: 68|https://github.com/chetabahana/tensorflow/wiki/Untouched-Intelligences#scheme]]'''''.
 
 [[<img src=https://user-images.githubusercontent.com/36441664/71659208-5515b480-2d79-11ea-859f-a20dea0cf680.jpg>|https://mixomicsteam.github.io/Bookdown/intro.html]]
 

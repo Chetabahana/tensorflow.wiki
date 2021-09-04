@@ -968,7 +968,7 @@ Dengan modal uraian² ini cara yang akan ditempuh adalah via ''[[integrasi matri
 
 [[<img src=https://user-images.githubusercontent.com/36441664/71659208-5515b480-2d79-11ea-859f-a20dea0cf680.jpg>|https://mixomicsteam.github.io/Bookdown/intro.html]]
 
-Id untuk tujuh (7) kasus berada di angka 10, 11, 12, 14, 15, 26 dan berujung di angka 28 dimana akar digitalnya adalah sepuluh (10) seperti halnya kasus pertama. Maka disini ketemu korelasi antara pasangan angka ''2 dan 3'' dengan ''20 dan 30'' via 10 sebagai akar (root) dari 100.
+Id untuk tujuh (7) kasus berada di angka 10, 11, 12, 14, 15, 26 dan berujung di angka 28 dimana akar digitalnya adalah sepuluh (10) seperti halnya [[kasus pertama|https://github.com/chetabahana/tensorflow/wiki/Untouched-Intelligences#korelasi]]. Maka disini ketemu korelasi antara pasangan angka ''2 dan 3'' dengan ''20 dan 30'' via 10 sebagai akar (root) dari 100.
 
 [[<img width=100% src=https://user-images.githubusercontent.com/36441664/99020210-96c5dd00-2590-11eb-8201-7590eb31ac59.jpg>|https://github.com/chetabahana/tensorflow/wiki/Untouched-Intelligences#pola]]
 

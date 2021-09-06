@@ -684,7 +684,6 @@ client = Client(account, token)
 
 TWILIO_ACCOUNT_SID and TWILIO_AUTH_TOKEN
 
-
 [[<img src=https://user-images.githubusercontent.com/36441664/132147546-57fbc210-0574-4b14-935d-ba30a1c6fc04.png>|https://www.youtube.com/watch?v=98OewpG8-yw&t=0m0s]]
 [[https://user-images.githubusercontent.com/36441664/132158556-793e4ebf-4851-42aa-8c82-8c0a64e0be1f.png]]
 [[https://user-images.githubusercontent.com/36441664/132157429-f65625a5-bd48-4a8c-a78a-d7e0cbf123fc.png]]
@@ -715,6 +714,7 @@ client.messages.create(body='Ahoy World!',
 [[https://user-images.githubusercontent.com/36441664/132158960-b2807549-0f11-44c8-a9a3-d6f986febdfa.png]]
 [[<img src=https://user-images.githubusercontent.com/36441664/132147538-5178834e-caa7-4104-b0df-709d4700186a.png>|https://www.youtube.com/watch?v=98OewpG8-yw&t=03m06s]]
 [[https://user-images.githubusercontent.com/36441664/132167180-cdcb38c8-a97c-42ee-aaaf-82df0e783a2a.png]]
+[[https://user-images.githubusercontent.com/36441664/132169319-93bac72a-5984-4823-b578-c0c3811da1eb.png]]
 
 ==Realisasi==
 ===Korelasi===

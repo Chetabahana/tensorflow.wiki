@@ -628,8 +628,9 @@ Nah setelah beres kita tos dulu sama ''Mister'' yang di Youtube.<br>Jangan lupa 
 
 * [[How to send WhatsApp Message with Python - Youtube|https://youtu.be/98OewpG8-yw]]
 
-[[<img src=https://user-images.githubusercontent.com/36441664/132147554-6fb7f168-3c00-495c-99c5-d1f5d8971aee.png>|https://www.youtube.com/watch?v=98OewpG8-yw&t=0m0s]]
 [[<img src=https://user-images.githubusercontent.com/36441664/132147558-326c7c58-d50d-4641-9055-77dbeb739e57.png>|https://www.youtube.com/watch?v=98OewpG8-yw&t=0m0s]]
+[[<img src=https://user-images.githubusercontent.com/36441664/132148463-8d9dad11-9c80-4785-a5e6-d59db3c52f75.png>|https://github.com/twilio]]
+[[<img src=https://user-images.githubusercontent.com/36441664/132147554-6fb7f168-3c00-495c-99c5-d1f5d8971aee.png>|https://www.youtube.com/watch?v=98OewpG8-yw&t=0m0s]]
 
 ===Logics===
 
@@ -643,13 +644,10 @@ Nah setelah beres kita tos dulu sama ''Mister'' yang di Youtube.<br>Jangan lupa 
 
 ====Khusus====
 
-[[<img src=https://user-images.githubusercontent.com/36441664/132147543-39c591cf-3702-4f9a-a738-82ebb78e869a.png>|https://www.youtube.com/watch?v=98OewpG8-yw&t=0m0s]]
-[[<img src=https://user-images.githubusercontent.com/36441664/132147541-41ca8aab-95f5-4832-9d70-4f45b4ac69e8.png>|https://www.youtube.com/watch?v=98OewpG8-yw&t=0m0s]]
-
 ===System===
 
-[[<img src=https://user-images.githubusercontent.com/36441664/132147538-5178834e-caa7-4104-b0df-709d4700186a.png>|https://www.youtube.com/watch?v=98OewpG8-yw&t=03m06s]]
-[[<img src=>|https://www.youtube.com/watch?v=98OewpG8-yw&t=0m0s]]
+[[<img src=https://github.com/twilio>|https://www.youtube.com/watch?v=98OewpG8-yw&t=0m0s]]
+
 
 ====Filosofi====
 
@@ -668,13 +666,14 @@ Nah setelah beres kita tos dulu sama ''Mister'' yang di Youtube.<br>Jangan lupa 
 
 ====Outlook====
 
-[[<img src=>|https://www.youtube.com/watch?v=98OewpG8-yw&t=0m0s]]
-[[<img src=>|https://www.youtube.com/watch?v=98OewpG8-yw&t=0m0s]]
+[[<img src=https://user-images.githubusercontent.com/36441664/132147543-39c591cf-3702-4f9a-a738-82ebb78e869a.png>|https://www.youtube.com/watch?v=98OewpG8-yw&t=0m0s]]
+[[<img src=https://user-images.githubusercontent.com/36441664/132147541-41ca8aab-95f5-4832-9d70-4f45b4ac69e8.png>|https://www.youtube.com/watch?v=98OewpG8-yw&t=0m0s]]
 
 ====Scheme====
 
+[[<img src=https://user-images.githubusercontent.com/36441664/132147538-5178834e-caa7-4104-b0df-709d4700186a.png>|https://www.youtube.com/watch?v=98OewpG8-yw&t=03m06s]]
 [[<img src=>|https://www.youtube.com/watch?v=98OewpG8-yw&t=0m0s]]
-[[<img src=>|https://www.youtube.com/watch?v=98OewpG8-yw&t=0m0s]]
+
 
 ==Realisasi==
 ===Korelasi===

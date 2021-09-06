@@ -634,29 +634,30 @@ Nah setelah beres kita tos dulu sama ''Mister'' yang di Youtube.<br>Jangan lupa 
 
 ===Logics===
 
-[[<img src=https://user-images.githubusercontent.com/36441664/132147553-6e04f3be-2987-4074-aeaf-672687131483.png>|https://www.youtube.com/watch?v=98OewpG8-yw&t=0m0s]]
-[[<img src=https://user-images.githubusercontent.com/36441664/132147548-9e4d8371-b7df-48c9-a834-e06d7c5c667e.png>|https://www.youtube.com/watch?v=98OewpG8-yw&t=0m14s]]
+[[<img src=https://user-images.githubusercontent.com/36441664/132148462-aced316d-580b-436a-a20b-d30df191dda3.png>|https://github.com/twilio/twilio-python]]
 
 ====Umum====
+
+[[https://user-images.githubusercontent.com/36441664/132148459-399aee8f-b495-4c84-bbfb-8cc48a854ab7.png]]
+[[https://user-images.githubusercontent.com/36441664/132148458-7320b6be-95fa-46ac-aa17-84f1b483ce9f.png]]
+
+====Khusus====
+
+[[https://user-images.githubusercontent.com/36441664/132148457-613a1da1-439a-4de0-bfe5-9b5bd3caa04f.png]]
+[[<img src=https://user-images.githubusercontent.com/36441664/132148456-23200e31-669b-4ca7-a2e6-bae295736c9b.png>|https://github.com/chetabahana/twilio]]
+
+===System===
+
+[[<img src=https://user-images.githubusercontent.com/36441664/132147553-6e04f3be-2987-4074-aeaf-672687131483.png>|https://www.youtube.com/watch?v=98OewpG8-yw&t=0m0s]]
+[[<img src=https://user-images.githubusercontent.com/36441664/132147548-9e4d8371-b7df-48c9-a834-e06d7c5c667e.png>|https://www.youtube.com/watch?v=98OewpG8-yw&t=0m14s]]
+====Filosofi====
+
 
 [[<img src=https://user-images.githubusercontent.com/36441664/132147546-57fbc210-0574-4b14-935d-ba30a1c6fc04.png>|https://www.youtube.com/watch?v=98OewpG8-yw&t=0m0s]]
 [[<img src=https://user-images.githubusercontent.com/36441664/132147545-cad5f2d2-b486-4008-9d11-f65c21cc2287.png>|https://www.youtube.com/watch?v=98OewpG8-yw&t=0m0s]]
 
-====Khusus====
-
-===System===
-
-[[<img src=https://github.com/twilio>|https://www.youtube.com/watch?v=98OewpG8-yw&t=0m0s]]
-
-
-====Filosofi====
-
-[[<img src=>|https://www.youtube.com/watch?v=98OewpG8-yw&t=0m0s]]
-[[<img src=>|https://www.youtube.com/watch?v=98OewpG8-yw&t=0m0s]]
-
 ====Analogi====
 
-[[<img src=>|https://www.youtube.com/watch?v=98OewpG8-yw&t=0m0s]]
 [[<img src=>|https://www.youtube.com/watch?v=98OewpG8-yw&t=0m0s]]
 
 ===Pattern===

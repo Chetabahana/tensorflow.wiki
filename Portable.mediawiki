@@ -715,6 +715,7 @@ client.messages.create(body='Ahoy World!',
 [[<img src=https://user-images.githubusercontent.com/36441664/132147538-5178834e-caa7-4104-b0df-709d4700186a.png>|https://www.youtube.com/watch?v=98OewpG8-yw&t=03m06s]]
 [[https://user-images.githubusercontent.com/36441664/132167180-cdcb38c8-a97c-42ee-aaaf-82df0e783a2a.png]]
 [[https://user-images.githubusercontent.com/36441664/132169323-050aa6bf-9317-40b5-95bc-93f9fa5f8c9a.png]]
+[[https://user-images.githubusercontent.com/36441664/132171476-06f88ddd-56de-4e99-96ef-d61fe201a672.jpg]]
 
 ==Realisasi==
 ===Korelasi===

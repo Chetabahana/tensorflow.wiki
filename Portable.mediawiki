@@ -673,9 +673,11 @@ from twilio.rest import Client
 
 client = Client()
 from_whatsapp_number='whatsapp:+1455238886'
-to_whatsapp_number='whatsapp' + os.environt['MY_PHONE_NUMBER']
+to_whatsapp_number='whatsapp' + os.environ['MY_PHONE_NUMBER']
 
-
+client.message.create(body='Ahoy World!',
+                      from=from_whatsapp_number,
+                      to=to_whatsapp_number)
 ```
 
 [[<img src=https://user-images.githubusercontent.com/36441664/132147545-cad5f2d2-b486-4008-9d11-f65c21cc2287.png>|https://www.youtube.com/watch?v=98OewpG8-yw&t=0m0s]]

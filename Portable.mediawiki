@@ -662,6 +662,18 @@ Nah setelah beres kita tos dulu sama ''Mister'' yang di Youtube.<br>Jangan lupa 
 
 ===Pattern===
 
+```txt
+import os
+from twilio.rest import Client
+
+account = "ACXXXXXXXXXXXXXXXXX"
+token = "YYYYYYYYYYYYYYYYYY"
+client = Client(account, token)
+```
+
+TWILIO_ACCOUNT_SID and TWILIO_AUTH_TOKEN
+
+
 [[<img src=https://user-images.githubusercontent.com/36441664/132147546-57fbc210-0574-4b14-935d-ba30a1c6fc04.png>|https://www.youtube.com/watch?v=98OewpG8-yw&t=0m0s]]
 
 ====Outlook====

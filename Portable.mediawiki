@@ -9,7 +9,7 @@ __TOC__
 [[Tensor-Kit#Package|<img src=https://user-images.githubusercontent.com/36441664/125876123-5f13051e-d4f0-4af6-b5c5-b49d5551fa28.jpg>]]
 
 Kita awali dengan sistem operasi dari '''Android'''.<br>
-Untuk membuat program Android ini kita akan gunakan modul '''kivy''':<br><br>
+Untuk membuat program Android ini kita akan gunakan modul '''kivy''':
 
 ```dos
 $ conda info --envs

@@ -635,30 +635,41 @@ Nah setelah beres kita tos dulu sama ''Mister'' yang di Youtube.<br>Jangan lupa 
 ===Logics===
 
 [[<img src=https://user-images.githubusercontent.com/36441664/132148462-aced316d-580b-436a-a20b-d30df191dda3.png>|https://github.com/twilio/twilio-python]]
-
-====Umum====
-
 [[https://user-images.githubusercontent.com/36441664/132148459-399aee8f-b495-4c84-bbfb-8cc48a854ab7.png]]
 [[https://user-images.githubusercontent.com/36441664/132148458-7320b6be-95fa-46ac-aa17-84f1b483ce9f.png]]
 
-====Khusus====
+====Umum====
 
 [[https://user-images.githubusercontent.com/36441664/132148457-613a1da1-439a-4de0-bfe5-9b5bd3caa04f.png]]
 [[<img src=https://user-images.githubusercontent.com/36441664/132148456-23200e31-669b-4ca7-a2e6-bae295736c9b.png>|https://github.com/chetabahana/twilio]]
-
-===System===
+====Khusus====
 
 [[<img src=https://user-images.githubusercontent.com/36441664/132148451-15ab30ac-40db-4d0a-943b-f59d4b5c237d.png>|https://github.com/twilio/twilio-python#installation]]
-
-====Filosofi====
 
 [[<img src=https://user-images.githubusercontent.com/36441664/132147553-6e04f3be-2987-4074-aeaf-672687131483.png>|https://www.youtube.com/watch?v=98OewpG8-yw&t=0m0s]]
 [[<img src=>|https://www.youtube.com/watch?v=98OewpG8-yw&t=0m0s]]
 [[<img src=>|https://www.youtube.com/watch?v=98OewpG8-yw&t=0m0s]]
+[[<img src=https://user-images.githubusercontent.com/36441664/132147548-9e4d8371-b7df-48c9-a834-e06d7c5c667e.png>|https://www.youtube.com/watch?v=98OewpG8-yw&t=0m14s]]
+
+===System===
+
+[[https://user-images.githubusercontent.com/36441664/132157468-227981ad-2e5b-47f6-9c08-32140ae22143.png]]
+[[https://user-images.githubusercontent.com/36441664/132157466-9b4a3510-c368-4269-be92-0126e0b28f18.png]]
+[[https://user-images.githubusercontent.com/36441664/132157465-e00a21ca-c5b7-4c5e-b5f9-12a40e9ae675.png]]
+[[https://user-images.githubusercontent.com/36441664/132157461-1c6dbfb9-0e48-4c43-8c2f-24be7408f9ee.png]]
+
+====Filosofi====
+
+[[https://user-images.githubusercontent.com/36441664/132157460-09adddb3-d59d-4144-be0e-607987ae1b9b.png]]
+[[https://user-images.githubusercontent.com/36441664/132157456-f73426d1-aad8-4888-a211-d84bc0accdba.png]]
+[[https://user-images.githubusercontent.com/36441664/132157452-f62e0ea0-4c42-476e-8850-d573952c11ae.png]]
 
 ====Analogi====
 
-[[<img src=https://user-images.githubusercontent.com/36441664/132147548-9e4d8371-b7df-48c9-a834-e06d7c5c667e.png>|https://www.youtube.com/watch?v=98OewpG8-yw&t=0m14s]]
+[[https://user-images.githubusercontent.com/36441664/132157445-5345fed6-fe9a-445c-bc9b-9f13b5c5f13a.png]]
+[[https://user-images.githubusercontent.com/36441664/132157443-bc91bc5f-ef3c-45ad-beff-42b807ba65e7.png]]
+[[https://user-images.githubusercontent.com/36441664/132157437-c7eec492-7ffd-4d75-b4a6-87a3bed6c864.png]]
+[[https://user-images.githubusercontent.com/36441664/132157429-f65625a5-bd48-4a8c-a78a-d7e0cbf123fc.png]]
 
 ===Pattern===
 

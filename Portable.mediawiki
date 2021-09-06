@@ -714,7 +714,7 @@ client.messages.create(body='Ahoy World!',
 [[<img width=400 src=https://user-images.githubusercontent.com/36441664/132162360-a46c8e1e-5142-4598-a5fc-5dbb45d541ad.gif>|https://github.com/chetabahana/tensorflow/wiki/Portable#konsep]]
 [[https://user-images.githubusercontent.com/36441664/132158960-b2807549-0f11-44c8-a9a3-d6f986febdfa.png]]
 [[<img src=https://user-images.githubusercontent.com/36441664/132147538-5178834e-caa7-4104-b0df-709d4700186a.png>|https://www.youtube.com/watch?v=98OewpG8-yw&t=03m06s]]
-[[https://user-images.githubusercontent.com/36441664/132167180-cdcb38c8-a97c-42ee-aaaf-82df0e783a2a.png>]]
+[[https://user-images.githubusercontent.com/36441664/132167180-cdcb38c8-a97c-42ee-aaaf-82df0e783a2a.png]]
 
 ==Realisasi==
 ===Korelasi===

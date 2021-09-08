@@ -780,13 +780,19 @@ Tutorial di atas kita lakukan via standard nomer akun di Twilio. Jika ingin mema
 
 [[https://user-images.githubusercontent.com/36441664/132157445-5345fed6-fe9a-445c-bc9b-9f13b5c5f13a.png]]
 
+Kemudian kita buat di akun:
 
 [[https://user-images.githubusercontent.com/36441664/132157443-bc91bc5f-ef3c-45ad-beff-42b807ba65e7.png]]
+
+Setelan ini berlaku sementara, jadi bisa kita distribusikan secara aman.
+
 [[https://user-images.githubusercontent.com/36441664/132157437-c7eec492-7ffd-4d75-b4a6-87a3bed6c864.png]]
+
+Berikut akan dibahas pengembangan dari sumber kodenya.
 
 ====Outlook====
 
-Sumber kodenya juga tersedia di GitHub. 
+Sumber kodenya ini juga tersedia di GitHub. 
 
 [[<img src=https://user-images.githubusercontent.com/36441664/132148463-8d9dad11-9c80-4785-a5e6-d59db3c52f75.png>|https://github.com/twilio]]
 

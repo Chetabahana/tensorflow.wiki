@@ -633,11 +633,14 @@ Sistem portable berkembang dari kebutuhan manusia untuk berkomunikasi secara mud
 
 <br>[[<img src=https://user-images.githubusercontent.com/36441664/132147554-6fb7f168-3c00-495c-99c5-d1f5d8971aee.png>|https://www.youtube.com/watch?v=98OewpG8-yw&t=0m0s]]
 
-Kita dapat membuat pesan Whatsapp secara otomatis dengan menggunakan akun online. Salah satunya adalah menggunakan akun '''[[Twilio|https://twilio.com]]'''. Untuk itu kita ambil tutorial di ''[[Youtube|https://youtu.be/98OewpG8-yw]]''.
+Kita dapat membuat pesan Whatsapp secara otomatis dengan menggunakan akun online. Salah satunya adalah menggunakan akun '''[[Twilio|https://twilio.com]]''' yang juga tersedia di GitHub. 
 
 [[<img src=https://user-images.githubusercontent.com/36441664/132147558-326c7c58-d50d-4641-9055-77dbeb739e57.png>|https://www.youtube.com/watch?v=98OewpG8-yw&t=0m0s]]
 
+Untuk itu kita ambil tutorial di ''[[Youtube|https://youtu.be/98OewpG8-yw]]''.
+
 [[<img src=https://user-images.githubusercontent.com/36441664/132148463-8d9dad11-9c80-4785-a5e6-d59db3c52f75.png>|https://github.com/twilio]]
+
 ===Logics===
 
 [[<img src=https://user-images.githubusercontent.com/36441664/132148462-aced316d-580b-436a-a20b-d30df191dda3.png>|https://github.com/twilio/twilio-python]]

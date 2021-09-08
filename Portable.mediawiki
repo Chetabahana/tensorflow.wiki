@@ -6,10 +6,11 @@ __TOC__
 
 * [[Android App Development in Python wih Kivy - Youtube|https://youtu.be/6gNpSuE01qE]]
 
+Seperti halnya komputer dekstop maka sistem portable dibuat oleh banyak sistem operasi. Untuk saat ini maka '''OS Android''' yang dikembangkan oleh Google memiliki pengguna terbanyak.
+
 [[Tensor-Kit#Package|<img src=https://user-images.githubusercontent.com/36441664/125876123-5f13051e-d4f0-4af6-b5c5-b49d5551fa28.jpg>]]
 
-Kita awali dengan sistem operasi dari '''Android'''.<br>
-Untuk membuat program Android ini kita akan gunakan modul '''kivy''':
+Kita akan bahas bagaimana cara membuat aplikasi yang dapat dijalankan di smartphone. Untuk membuat program Android ini kita akan gunakan modul '''kivy''':
 
 ```dos
 $ conda info --envs

@@ -665,10 +665,6 @@ Setelah itu kita dapat mengaktifkan akun:
 
 [[https://user-images.githubusercontent.com/36441664/132157456-f73426d1-aad8-4888-a211-d84bc0accdba.png]]
 
-Untuk memulainya kita tes terlebih dahulu dengan cara kirim Whatsapp ke Twilio:
-
-[[https://user-images.githubusercontent.com/36441664/132157452-f62e0ea0-4c42-476e-8850-d573952c11ae.png]]
-
 Berikutnya kita akan gunakan programnya di komputer.
 
 ====Khusus====
@@ -716,7 +712,7 @@ Jika sudah masuk maka kita bisa abaikan setelan akun di python.
 
 ====Filosofi====
 
-Untuk kode python bisa dicopas berikut ini:
+Untuk kode python bisa dicopas seperti berikut ini. Kode ini bebas saja nama file nya. Disini kita gunakan '''Whatsapp.py'. 
 
 ```py
 import os
@@ -732,7 +728,7 @@ client.messages.create(body='Ahoy World!',
                        to=to_whatsapp_number)
 ```
 
-Kode ini terdiri dari tiga bagian. Pertama import cilent.
+Dia terdiri dari tiga bagian. Pertama import cilent.
 
 [[<img src=https://user-images.githubusercontent.com/36441664/132147545-cad5f2d2-b486-4008-9d11-f65c21cc2287.png>|https://www.youtube.com/watch?v=98OewpG8-yw&t=0m0s]]
 
@@ -744,7 +740,9 @@ Kemudian kode untuk kirim pesan:
 
 [[<img src=https://user-images.githubusercontent.com/36441664/132147541-41ca8aab-95f5-4832-9d70-4f45b4ac69e8.png>|https://www.youtube.com/watch?v=98OewpG8-yw&t=0m0s]]
 
-Kode ini bebas saja nama file nya. Disini kita gunakan '''Whatsapp.py'''
+Untuk memulainya kita tes terlebih dahulu dengan cara kirim Whatsapp ke Twilio:
+
+[[https://user-images.githubusercontent.com/36441664/132157452-f62e0ea0-4c42-476e-8850-d573952c11ae.png]]
 
 ====Analogi====
 

@@ -732,6 +732,12 @@ client.messages.create(body='Ahoy World!',
 
 ===Pattern===
 
+[[https://user-images.githubusercontent.com/36441664/132157445-5345fed6-fe9a-445c-bc9b-9f13b5c5f13a.png]]
+[[https://user-images.githubusercontent.com/36441664/132157443-bc91bc5f-ef3c-45ad-beff-42b807ba65e7.png]]
+[[https://user-images.githubusercontent.com/36441664/132157437-c7eec492-7ffd-4d75-b4a6-87a3bed6c864.png]]
+
+====Outlook====
+
 Sumber kodenya juga tersedia di GitHub. 
 
 [[<img src=https://user-images.githubusercontent.com/36441664/132148463-8d9dad11-9c80-4785-a5e6-d59db3c52f75.png>|https://github.com/twilio]]
@@ -748,9 +754,9 @@ Dalam sekejap masuk ke akun kita:
 
 [[https://user-images.githubusercontent.com/36441664/132148458-7320b6be-95fa-46ac-aa17-84f1b483ce9f.png]]
 
-====Outlook====
+====Scheme====
 
-Demgan cara ini kita bisa ubah namanya suka² kita:
+Dengan cara ini kita bisa ubah namanya suka² kita:
 
 [[https://user-images.githubusercontent.com/36441664/132148457-613a1da1-439a-4de0-bfe5-9b5bd3caa04f.png]]
 
@@ -761,12 +767,6 @@ Berikut penampakan layar setelah ubah nama:
 Dari sini kita bisa kontribusi atau kembangkan sendiri.
 
 [[<img src=https://user-images.githubusercontent.com/36441664/132148451-15ab30ac-40db-4d0a-943b-f59d4b5c237d.png>|https://github.com/twilio/twilio-python#installation]]
-
-====Scheme====
-
-[[https://user-images.githubusercontent.com/36441664/132157445-5345fed6-fe9a-445c-bc9b-9f13b5c5f13a.png]]
-[[https://user-images.githubusercontent.com/36441664/132157443-bc91bc5f-ef3c-45ad-beff-42b807ba65e7.png]]
-[[https://user-images.githubusercontent.com/36441664/132157437-c7eec492-7ffd-4d75-b4a6-87a3bed6c864.png]]
 
 ==Realisasi==
 ===Korelasi===

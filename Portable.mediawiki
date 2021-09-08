@@ -766,6 +766,14 @@ Berikut penampakan layar setelah ubah nama:
 
 Dari sini kita bisa kontribusi atau kembangkan sendiri.
 
+```
+$ conda.bat activate tf250
+(tf250)$ pip uninstall twilio
+(tf250)$ pip install git+https://github.com/chetabahana/twilio.git
+(tf250)$ conda deactivate
+$ exit
+```
+
 [[<img src=https://user-images.githubusercontent.com/36441664/132148451-15ab30ac-40db-4d0a-943b-f59d4b5c237d.png>|https://github.com/twilio/twilio-python#installation]]
 
 ==Realisasi==

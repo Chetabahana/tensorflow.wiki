@@ -637,7 +637,11 @@ Kita dapat membuat pesan Whatsapp secara otomatis dengan menggunakan akun online
 
 [[<img src=https://user-images.githubusercontent.com/36441664/132148463-8d9dad11-9c80-4785-a5e6-d59db3c52f75.png>|https://github.com/twilio]]
 
+Dia dikembangkan dengan berbagai bahasa pemrograman. Disini kita pilih python.
+
 ===Logics===
+
+Berikut penampakan layar repository nya di GitHub:
 
 [[<img src=https://user-images.githubusercontent.com/36441664/132148462-aced316d-580b-436a-a20b-d30df191dda3.png>|https://github.com/twilio/twilio-python]]
 [[https://user-images.githubusercontent.com/36441664/132148459-399aee8f-b495-4c84-bbfb-8cc48a854ab7.png]]

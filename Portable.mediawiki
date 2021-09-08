@@ -764,8 +764,12 @@ Jika semua setelan benar maka pesannya akan muncul di Smarphone:
 
 [[https://user-images.githubusercontent.com/36441664/132167180-cdcb38c8-a97c-42ee-aaaf-82df0e783a2a.png]]
 
+Untuk kirim ke nomer lain maka kita ikuti prosedur ''participants'':
 
 [[https://user-images.githubusercontent.com/36441664/132169323-050aa6bf-9317-40b5-95bc-93f9fa5f8c9a.png]]
+
+Pesan akan muncul setelah nomernya masuk ''participants list'':
+
 [[https://user-images.githubusercontent.com/36441664/132171476-06f88ddd-56de-4e99-96ef-d61fe201a672.jpg]]
 
 ===Pattern===

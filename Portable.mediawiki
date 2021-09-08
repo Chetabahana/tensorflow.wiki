@@ -764,7 +764,7 @@ Jika semua setelan benar maka pesannya akan muncul di Smarphone:
 
 [[https://user-images.githubusercontent.com/36441664/132167180-cdcb38c8-a97c-42ee-aaaf-82df0e783a2a.png]]
 
-Untuk kirim ke nomer lain maka kita ikuti prosedur ''participants'':
+Untuk kirim ke nomer lain maka kita ikuti prosedur '''Sandbox Participants''':
 
 [[https://user-images.githubusercontent.com/36441664/132169323-050aa6bf-9317-40b5-95bc-93f9fa5f8c9a.png]]
 

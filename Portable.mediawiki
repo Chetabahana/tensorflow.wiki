@@ -754,8 +754,6 @@ Dalam sekejap masuk ke akun kita:
 
 [[https://user-images.githubusercontent.com/36441664/132148458-7320b6be-95fa-46ac-aa17-84f1b483ce9f.png]]
 
-[[<img src=https://user-images.githubusercontent.com/36441664/132148451-15ab30ac-40db-4d0a-943b-f59d4b5c237d.png>|https://github.com/twilio/twilio-python#installation]]
-
 ====Scheme====
 
 Demgan cara ini kita bisa ubah namanya suka² kita:
@@ -767,6 +765,8 @@ Berikut penampakan layar setelah ubah nama:
 [[<img src=https://user-images.githubusercontent.com/36441664/132148456-23200e31-669b-4ca7-a2e6-bae295736c9b.png>|https://github.com/chetabahana/twilio]]
 
 Dari sini kita bisa kontribusi atau kembangkan sendiri.
+
+[[<img src=https://user-images.githubusercontent.com/36441664/132148451-15ab30ac-40db-4d0a-943b-f59d4b5c237d.png>|https://github.com/twilio/twilio-python#installation]]
 
 ==Realisasi==
 ===Korelasi===

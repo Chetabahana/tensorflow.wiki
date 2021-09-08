@@ -658,6 +658,22 @@ Kita dapat membuat pesan Whatsapp secara otomatis dengan menggunakan akun online
 
 ===System===
 
+Instalasinya bisa gunakan pip:
+
+[[<img src=https://user-images.githubusercontent.com/36441664/132148451-15ab30ac-40db-4d0a-943b-f59d4b5c237d.png>|https://github.com/twilio/twilio-python#installation]]
+
+Berikut penampakan layar saat instalasi:
+
+[[https://user-images.githubusercontent.com/36441664/132160703-5c914db6-ba60-45ed-962f-9b8bfba3ec2e.png]]
+
+Untuk itu kita ambil tutorial di ''[[Youtube|https://youtu.be/98OewpG8-yw]]''.
+
+[[<img src=https://user-images.githubusercontent.com/36441664/132147558-326c7c58-d50d-4641-9055-77dbeb739e57.png>|https://www.youtube.com/watch?v=98OewpG8-yw&t=0m0s]]
+
+Berikut kita ulas step²nya.
+
+====Filosofi====
+
 ```txt
 import os
 from twilio.rest import Client
@@ -672,22 +688,6 @@ TWILIO_ACCOUNT_SID and TWILIO_AUTH_TOKEN
 [[<img src=https://user-images.githubusercontent.com/36441664/132147546-57fbc210-0574-4b14-935d-ba30a1c6fc04.png>|https://www.youtube.com/watch?v=98OewpG8-yw&t=0m0s]]
 [[https://user-images.githubusercontent.com/36441664/132158556-793e4ebf-4851-42aa-8c82-8c0a64e0be1f.png]]
 [[https://user-images.githubusercontent.com/36441664/132157429-f65625a5-bd48-4a8c-a78a-d7e0cbf123fc.png]]
-
-====Filosofi====
-
-Instalasinya bisa gunakan pip:
-
-[[<img src=https://user-images.githubusercontent.com/36441664/132148451-15ab30ac-40db-4d0a-943b-f59d4b5c237d.png>|https://github.com/twilio/twilio-python#installation]]
-
-Berikut penampakan layar saat instalasi:
-
-[[https://user-images.githubusercontent.com/36441664/132160703-5c914db6-ba60-45ed-962f-9b8bfba3ec2e.png]]
-
-Untuk itu kita ambil tutorial di ''[[Youtube|https://youtu.be/98OewpG8-yw]]''.
-
-[[<img src=https://user-images.githubusercontent.com/36441664/132147558-326c7c58-d50d-4641-9055-77dbeb739e57.png>|https://www.youtube.com/watch?v=98OewpG8-yw&t=0m0s]]
-
-Berikut kita ulas step²nya.
 
 ====Analogi====
 

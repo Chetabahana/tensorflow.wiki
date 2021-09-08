@@ -644,7 +644,13 @@ Dia dikembangkan dengan berbagai bahasa pemrograman. Disini kita pilih python.
 Berikut penampakan layar repository nya di GitHub:
 
 [[<img src=https://user-images.githubusercontent.com/36441664/132148462-aced316d-580b-436a-a20b-d30df191dda3.png>|https://github.com/twilio/twilio-python]]
+
+Kita bisa ambil secara fork:
+
 [[https://user-images.githubusercontent.com/36441664/132148459-399aee8f-b495-4c84-bbfb-8cc48a854ab7.png]]
+
+Dalam sekejap masuk ke akun kita:
+
 [[https://user-images.githubusercontent.com/36441664/132148458-7320b6be-95fa-46ac-aa17-84f1b483ce9f.png]]
 
 ====Umum====

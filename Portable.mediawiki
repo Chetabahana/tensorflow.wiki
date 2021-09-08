@@ -637,36 +637,6 @@ Kita dapat membuat pesan Whatsapp secara otomatis dengan menggunakan akun online
 
 ===Logics===
 
-Sumber kodenya juga tersedia di GitHub. 
-
-[[<img src=https://user-images.githubusercontent.com/36441664/132148463-8d9dad11-9c80-4785-a5e6-d59db3c52f75.png>|https://github.com/twilio]]
-
-Dia dikembangkan dengan berbagai bahasa pemrograman. Disini kita pilih python. Berikut penampakan layar repository nya di GitHub:
-
-[[<img src=https://user-images.githubusercontent.com/36441664/132148462-aced316d-580b-436a-a20b-d30df191dda3.png>|https://github.com/twilio/twilio-python]]
-
-Kita bisa ambil secara fork:
-
-[[https://user-images.githubusercontent.com/36441664/132148459-399aee8f-b495-4c84-bbfb-8cc48a854ab7.png]]
-
-Dalam sekejap masuk ke akun kita:
-
-[[https://user-images.githubusercontent.com/36441664/132148458-7320b6be-95fa-46ac-aa17-84f1b483ce9f.png]]
-
-====Umum====
-
-Demgan cara ini kita bisa ubah namanya suka² kita:
-
-[[https://user-images.githubusercontent.com/36441664/132148457-613a1da1-439a-4de0-bfe5-9b5bd3caa04f.png]]
-
-Berikut penampakan layar setelah ubah nama:
-
-[[<img src=https://user-images.githubusercontent.com/36441664/132148456-23200e31-669b-4ca7-a2e6-bae295736c9b.png>|https://github.com/chetabahana/twilio]]
-
-Dari sini kita bisa kontribusi atau kembangkan sendiri.
-
-====Khusus====
-
 Instalasinya bisa gunakan pip:
 
 [[<img src=https://user-images.githubusercontent.com/36441664/132148451-15ab30ac-40db-4d0a-943b-f59d4b5c237d.png>|https://github.com/twilio/twilio-python#installation]]
@@ -675,20 +645,20 @@ Berikut penampakan layar saat instalasi:
 
 [[https://user-images.githubusercontent.com/36441664/132160703-5c914db6-ba60-45ed-962f-9b8bfba3ec2e.png]]
 
-===System===
+====Umum====
 
 [[https://user-images.githubusercontent.com/36441664/132157468-227981ad-2e5b-47f6-9c08-32140ae22143.png]]
 [[https://user-images.githubusercontent.com/36441664/132157466-9b4a3510-c368-4269-be92-0126e0b28f18.png]]
 [[https://user-images.githubusercontent.com/36441664/132157465-e00a21ca-c5b7-4c5e-b5f9-12a40e9ae675.png]]
 [[https://user-images.githubusercontent.com/36441664/132157461-1c6dbfb9-0e48-4c43-8c2f-24be7408f9ee.png]]
 
-====Filosofi====
+====Khusus====
 
 [[https://user-images.githubusercontent.com/36441664/132157460-09adddb3-d59d-4144-be0e-607987ae1b9b.png]]
 [[https://user-images.githubusercontent.com/36441664/132157456-f73426d1-aad8-4888-a211-d84bc0accdba.png]]
 [[https://user-images.githubusercontent.com/36441664/132157452-f62e0ea0-4c42-476e-8850-d573952c11ae.png]]
 
-====Analogi====
+===System===
 
 [[https://user-images.githubusercontent.com/36441664/132172393-068a1078-3e39-45ad-a188-bd73ca613bb4.png]]
 [[https://user-images.githubusercontent.com/36441664/132157445-5345fed6-fe9a-445c-bc9b-9f13b5c5f13a.png]]
@@ -701,7 +671,7 @@ Untuk itu kita ambil tutorial di ''[[Youtube|https://youtu.be/98OewpG8-yw]]''.
 
 Berikut kita ulas step²nya.
 
-===Pattern===
+====Filosofi====
 
 ```txt
 import os
@@ -718,7 +688,7 @@ TWILIO_ACCOUNT_SID and TWILIO_AUTH_TOKEN
 [[https://user-images.githubusercontent.com/36441664/132158556-793e4ebf-4851-42aa-8c82-8c0a64e0be1f.png]]
 [[https://user-images.githubusercontent.com/36441664/132157429-f65625a5-bd48-4a8c-a78a-d7e0cbf123fc.png]]
 
-====Outlook====
+====Analogi====
 
 ```py
 import os
@@ -738,7 +708,7 @@ client.messages.create(body='Ahoy World!',
 [[<img src=https://user-images.githubusercontent.com/36441664/132147543-39c591cf-3702-4f9a-a738-82ebb78e869a.png>|https://www.youtube.com/watch?v=98OewpG8-yw&t=0m0s]]
 [[<img src=https://user-images.githubusercontent.com/36441664/132147541-41ca8aab-95f5-4832-9d70-4f45b4ac69e8.png>|https://www.youtube.com/watch?v=98OewpG8-yw&t=0m0s]]
 
-====Scheme====
+===Pattern===
 
 [[<img width=400 src=https://user-images.githubusercontent.com/36441664/132162360-a46c8e1e-5142-4598-a5fc-5dbb45d541ad.gif>|https://github.com/chetabahana/tensorflow/wiki/Portable#konsep]]
 [[https://user-images.githubusercontent.com/36441664/132158960-b2807549-0f11-44c8-a9a3-d6f986febdfa.png]]
@@ -746,6 +716,36 @@ client.messages.create(body='Ahoy World!',
 [[https://user-images.githubusercontent.com/36441664/132167180-cdcb38c8-a97c-42ee-aaaf-82df0e783a2a.png]]
 [[https://user-images.githubusercontent.com/36441664/132169323-050aa6bf-9317-40b5-95bc-93f9fa5f8c9a.png]]
 [[https://user-images.githubusercontent.com/36441664/132171476-06f88ddd-56de-4e99-96ef-d61fe201a672.jpg]]
+
+====Outlook====
+
+Sumber kodenya juga tersedia di GitHub. 
+
+[[<img src=https://user-images.githubusercontent.com/36441664/132148463-8d9dad11-9c80-4785-a5e6-d59db3c52f75.png>|https://github.com/twilio]]
+
+Dia dikembangkan dengan berbagai bahasa pemrograman. Disini kita pilih python. Berikut penampakan layar repository nya di GitHub:
+
+[[<img src=https://user-images.githubusercontent.com/36441664/132148462-aced316d-580b-436a-a20b-d30df191dda3.png>|https://github.com/twilio/twilio-python]]
+
+Kita bisa ambil secara fork:
+
+[[https://user-images.githubusercontent.com/36441664/132148459-399aee8f-b495-4c84-bbfb-8cc48a854ab7.png]]
+
+Dalam sekejap masuk ke akun kita:
+
+[[https://user-images.githubusercontent.com/36441664/132148458-7320b6be-95fa-46ac-aa17-84f1b483ce9f.png]]
+
+====Scheme====
+
+Demgan cara ini kita bisa ubah namanya suka² kita:
+
+[[https://user-images.githubusercontent.com/36441664/132148457-613a1da1-439a-4de0-bfe5-9b5bd3caa04f.png]]
+
+Berikut penampakan layar setelah ubah nama:
+
+[[<img src=https://user-images.githubusercontent.com/36441664/132148456-23200e31-669b-4ca7-a2e6-bae295736c9b.png>|https://github.com/chetabahana/twilio]]
+
+Dari sini kita bisa kontribusi atau kembangkan sendiri.
 
 ==Realisasi==
 ===Korelasi===

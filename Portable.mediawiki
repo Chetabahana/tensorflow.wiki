@@ -641,6 +641,8 @@ Untuk itu kita ambil tutorial di ''[[Youtube|https://youtu.be/98OewpG8-yw]]''.
 
 [[<img src=https://user-images.githubusercontent.com/36441664/132147558-326c7c58-d50d-4641-9055-77dbeb739e57.png>|https://www.youtube.com/watch?v=98OewpG8-yw&t=0m0s]]
 
+Berikut kita ulas step²nya.
+
 ===Logics===
 
 [[<img src=https://user-images.githubusercontent.com/36441664/132148462-aced316d-580b-436a-a20b-d30df191dda3.png>|https://github.com/twilio/twilio-python]]

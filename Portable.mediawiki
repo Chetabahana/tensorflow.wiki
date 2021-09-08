@@ -633,15 +633,15 @@ Sistem portable berkembang dari kebutuhan manusia untuk berkomunikasi secara mud
 
 <br>[[<img src=https://user-images.githubusercontent.com/36441664/132147554-6fb7f168-3c00-495c-99c5-d1f5d8971aee.png>|https://www.youtube.com/watch?v=98OewpG8-yw&t=0m0s]]
 
-Kita dapat membuat pesan Whatsapp secara otomatis dengan menggunakan akun online. Salah satunya adalah menggunakan akun '''[[Twilio|https://twilio.com]]''' yang juga tersedia di GitHub. 
-
-[[<img src=https://user-images.githubusercontent.com/36441664/132148463-8d9dad11-9c80-4785-a5e6-d59db3c52f75.png>|https://github.com/twilio]]
-
-Dia dikembangkan dengan berbagai bahasa pemrograman. Disini kita pilih python.
+Kita dapat membuat pesan Whatsapp secara otomatis dengan menggunakan akun online. Salah satunya adalah menggunakan akun '''[[Twilio|https://twilio.com]]'''.
 
 ===Logics===
 
-Berikut penampakan layar repository nya di GitHub:
+Sumber kodenya juga tersedia di GitHub. 
+
+[[<img src=https://user-images.githubusercontent.com/36441664/132148463-8d9dad11-9c80-4785-a5e6-d59db3c52f75.png>|https://github.com/twilio]]
+
+Dia dikembangkan dengan berbagai bahasa pemrograman. Disini kita pilih python. Berikut penampakan layar repository nya di GitHub:
 
 [[<img src=https://user-images.githubusercontent.com/36441664/132148462-aced316d-580b-436a-a20b-d30df191dda3.png>|https://github.com/twilio/twilio-python]]
 
@@ -673,10 +673,6 @@ Instalasinya bisa gunakan pip:
 
 Berikut penampakan layar saat instalasi:
 
-[[<img src=https://user-images.githubusercontent.com/36441664/132147553-6e04f3be-2987-4074-aeaf-672687131483.png>|https://www.youtube.com/watch?v=98OewpG8-yw&t=0m0s]]
-[[<img src=>|https://www.youtube.com/watch?v=98OewpG8-yw&t=0m0s]]
-[[<img src=>|https://www.youtube.com/watch?v=98OewpG8-yw&t=0m0s]]
-[[<img src=https://user-images.githubusercontent.com/36441664/132147548-9e4d8371-b7df-48c9-a834-e06d7c5c667e.png>|https://www.youtube.com/watch?v=98OewpG8-yw&t=0m14s]]
 [[https://user-images.githubusercontent.com/36441664/132160703-5c914db6-ba60-45ed-962f-9b8bfba3ec2e.png]]
 
 ===System===

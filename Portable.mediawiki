@@ -633,14 +633,22 @@ Sistem portable berkembang dari kebutuhan manusia untuk berkomunikasi secara mud
 
 <br>[[<img src=https://user-images.githubusercontent.com/36441664/132147554-6fb7f168-3c00-495c-99c5-d1f5d8971aee.png>|https://www.youtube.com/watch?v=98OewpG8-yw&t=0m0s]]
 
-Kita dapat membuat pesan Whatsapp secara otomatis dengan menggunakan akun online. Salah satunya adalah menggunakan akun '''[[Twilio|https://twilio.com]]'''.
+Kita dapat membuat pesan Whatsapp secara otomatis dengan menggunakan akun online. Salah satunya adalah debgan daftar akun '''[[Twilio|https://twilio.com]]'''.
 
 [[https://user-images.githubusercontent.com/36441664/132157468-227981ad-2e5b-47f6-9c08-32140ae22143.png]]
 
 ===Logics===
 
+Pertama kali kitabakan diminta untuk verifikasi email:
+
 [[https://user-images.githubusercontent.com/36441664/132157466-9b4a3510-c368-4269-be92-0126e0b28f18.png]]
+
+Kemudian nomer Whatsapp yang akan kita gunakan:
+
 [[https://user-images.githubusercontent.com/36441664/132157465-e00a21ca-c5b7-4c5e-b5f9-12a40e9ae675.png]]
+
+Seyelah itu kita akan menerima konfirmasinya:
+
 [[https://user-images.githubusercontent.com/36441664/132157461-1c6dbfb9-0e48-4c43-8c2f-24be7408f9ee.png]]
 
 ====Umum====

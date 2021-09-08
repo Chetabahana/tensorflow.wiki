@@ -772,6 +772,8 @@ Pesan akan muncul setelah nomernya masuk ''participants list'':
 
 [[https://user-images.githubusercontent.com/36441664/132171476-06f88ddd-56de-4e99-96ef-d61fe201a672.jpg]]
 
+Sampai disini aplikasi selesai kita tes.
+
 ===Pattern===
 
 [[https://user-images.githubusercontent.com/36441664/132157445-5345fed6-fe9a-445c-bc9b-9f13b5c5f13a.png]]

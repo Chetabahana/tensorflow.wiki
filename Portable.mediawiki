@@ -657,7 +657,6 @@ Berikutnya kita setel akun untuk kirim pesan dengan Whatsapp.
 
 ====Umum====
 
-[[https://user-images.githubusercontent.com/36441664/132172393-068a1078-3e39-45ad-a188-bd73ca613bb4.png]]
 [[https://user-images.githubusercontent.com/36441664/132157445-5345fed6-fe9a-445c-bc9b-9f13b5c5f13a.png]]
 [[https://user-images.githubusercontent.com/36441664/132157443-bc91bc5f-ef3c-45ad-beff-42b807ba65e7.png]]
 [[https://user-images.githubusercontent.com/36441664/132157437-c7eec492-7ffd-4d75-b4a6-87a3bed6c864.png]]
@@ -704,6 +703,7 @@ client = Client(account, token)
 TWILIO_ACCOUNT_SID and TWILIO_AUTH_TOKEN
 
 [[<img src=https://user-images.githubusercontent.com/36441664/132147546-57fbc210-0574-4b14-935d-ba30a1c6fc04.png>|https://www.youtube.com/watch?v=98OewpG8-yw&t=0m0s]]
+[[https://user-images.githubusercontent.com/36441664/132172393-068a1078-3e39-45ad-a188-bd73ca613bb4.png]]
 [[https://user-images.githubusercontent.com/36441664/132158556-793e4ebf-4851-42aa-8c82-8c0a64e0be1f.png]]
 [[https://user-images.githubusercontent.com/36441664/132157429-f65625a5-bd48-4a8c-a78a-d7e0cbf123fc.png]]
 

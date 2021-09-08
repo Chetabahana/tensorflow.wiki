@@ -657,6 +657,13 @@ Berikutnya kita setel akun untuk kirim pesan dengan Whatsapp.
 
 ====Umum====
 
+[[https://user-images.githubusercontent.com/36441664/132172393-068a1078-3e39-45ad-a188-bd73ca613bb4.png]]
+[[https://user-images.githubusercontent.com/36441664/132157445-5345fed6-fe9a-445c-bc9b-9f13b5c5f13a.png]]
+[[https://user-images.githubusercontent.com/36441664/132157443-bc91bc5f-ef3c-45ad-beff-42b807ba65e7.png]]
+[[https://user-images.githubusercontent.com/36441664/132157437-c7eec492-7ffd-4d75-b4a6-87a3bed6c864.png]]
+
+====Khusus====
+
 Disini kita akan diminta untuk mengisi form seperti ini:
 
 [[https://user-images.githubusercontent.com/36441664/132157460-09adddb3-d59d-4144-be0e-607987ae1b9b.png]]
@@ -668,13 +675,6 @@ Untuk memulainya kita tes terlebih dahulu dengan cara kirim Whatsapp ke Twilio:
 Setelah itu kita dapat mengaktifkan akun:
 
 [[https://user-images.githubusercontent.com/36441664/132157456-f73426d1-aad8-4888-a211-d84bc0accdba.png]]
-
-====Khusus====
-
-[[https://user-images.githubusercontent.com/36441664/132172393-068a1078-3e39-45ad-a188-bd73ca613bb4.png]]
-[[https://user-images.githubusercontent.com/36441664/132157445-5345fed6-fe9a-445c-bc9b-9f13b5c5f13a.png]]
-[[https://user-images.githubusercontent.com/36441664/132157443-bc91bc5f-ef3c-45ad-beff-42b807ba65e7.png]]
-[[https://user-images.githubusercontent.com/36441664/132157437-c7eec492-7ffd-4d75-b4a6-87a3bed6c864.png]]
 
 ===System===
 

@@ -716,6 +716,8 @@ Jika sudah masuk maka kita bisa abaikan setelan akun di python.
 
 ====Filosofi====
 
+Untuk kode python bisa dicopas berikut ini:
+
 ```py
 import os
 from twilio.rest import Client
@@ -730,9 +732,19 @@ client.messages.create(body='Ahoy World!',
                        to=to_whatsapp_number)
 ```
 
+Kode ini terdiri dari tiga bagian. Pertama import cilent.
+
 [[<img src=https://user-images.githubusercontent.com/36441664/132147545-cad5f2d2-b486-4008-9d11-f65c21cc2287.png>|https://www.youtube.com/watch?v=98OewpG8-yw&t=0m0s]]
+
+Kedua setel nomer Whatsapp:
+
 [[<img src=https://user-images.githubusercontent.com/36441664/132147543-39c591cf-3702-4f9a-a738-82ebb78e869a.png>|https://www.youtube.com/watch?v=98OewpG8-yw&t=0m0s]]
+
+Kemudian kode untuk kirim pesan:
+
 [[<img src=https://user-images.githubusercontent.com/36441664/132147541-41ca8aab-95f5-4832-9d70-4f45b4ac69e8.png>|https://www.youtube.com/watch?v=98OewpG8-yw&t=0m0s]]
+
+Kode ini bebas saja nama file nya. Disini kita gunakan '''Whatsapp.py'''
 
 ====Analogi====
 

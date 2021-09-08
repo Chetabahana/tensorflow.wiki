@@ -776,7 +776,11 @@ Sampai disini aplikasi selesai kita tes.
 
 ===Pattern===
 
+Tutorial di atas kita lakukan via standard nomer akun di Twilio. Jika ingin memakai nomor komersil maka kita harus beli nomor dan yang akan digunakan dengan API Key.
+
 [[https://user-images.githubusercontent.com/36441664/132157445-5345fed6-fe9a-445c-bc9b-9f13b5c5f13a.png]]
+
+
 [[https://user-images.githubusercontent.com/36441664/132157443-bc91bc5f-ef3c-45ad-beff-42b807ba65e7.png]]
 [[https://user-images.githubusercontent.com/36441664/132157437-c7eec492-7ffd-4d75-b4a6-87a3bed6c864.png]]
 

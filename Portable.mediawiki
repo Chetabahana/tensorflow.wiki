@@ -680,11 +680,7 @@ Berikutnya kita akan gunakan programnya di komputer.
 
 ===System===
 
-Instalasinya bisa gunakan pip:
-
-[[<img src=https://user-images.githubusercontent.com/36441664/132148451-15ab30ac-40db-4d0a-943b-f59d4b5c237d.png>|https://github.com/twilio/twilio-python#installation]]
-
-Berikut penampakan layar saat instalasi:
+Instalasinya bisa gunakan pip. Berikut penampakan layar saat instalasi:
 
 [[https://user-images.githubusercontent.com/36441664/132160703-5c914db6-ba60-45ed-962f-9b8bfba3ec2e.png]]
 
@@ -757,6 +753,8 @@ Kita bisa ambil secara fork:
 Dalam sekejap masuk ke akun kita:
 
 [[https://user-images.githubusercontent.com/36441664/132148458-7320b6be-95fa-46ac-aa17-84f1b483ce9f.png]]
+
+[[<img src=https://user-images.githubusercontent.com/36441664/132148451-15ab30ac-40db-4d0a-943b-f59d4b5c237d.png>|https://github.com/twilio/twilio-python#installation]]
 
 ====Scheme====
 

@@ -657,16 +657,15 @@ Berikutnya kita setel akun untuk kirim pesan dengan Whatsapp.
 
 ====Umum====
 
-Disini kita akan diminta untuk mengisi form seperti ini:
-
-[[https://user-images.githubusercontent.com/36441664/132157460-09adddb3-d59d-4144-be0e-607987ae1b9b.png]]
+[[https://user-images.githubusercontent.com/36441664/132157452-f62e0ea0-4c42-476e-8850-d573952c11ae.png]]
 
 Setelah itu kita dapat mengaktifkan akun:
 
 [[https://user-images.githubusercontent.com/36441664/132157456-f73426d1-aad8-4888-a211-d84bc0accdba.png]]
 
+Disini kita akan diminta untuk mengisi form seperti ini:
 
-[[https://user-images.githubusercontent.com/36441664/132157452-f62e0ea0-4c42-476e-8850-d573952c11ae.png]]
+[[https://user-images.githubusercontent.com/36441664/132157460-09adddb3-d59d-4144-be0e-607987ae1b9b.png]]
 
 ====Khusus====
 

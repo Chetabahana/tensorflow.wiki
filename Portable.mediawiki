@@ -776,7 +776,7 @@ Sampai disini aplikasi selesai kita tes.
 
 ===Pattern===
 
-Tutorial di atas kita lakukan via standard yang dikirim dari Twilio. Bila pakai nomor lain misalnya untuk tujuan komersil maka kita harus beli nomor dan yang akan digunakan dengan API Key.
+Tutorial di atas kita lakukan via standard yang dikirim dari Twilio. Bila pakai nomor lain misalnya untuk tujuan komersil maka kita harus beli nomor dan digunakan dengan API Key.
 
 [[https://user-images.githubusercontent.com/36441664/132157445-5345fed6-fe9a-445c-bc9b-9f13b5c5f13a.png]]
 

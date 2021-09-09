@@ -734,15 +734,15 @@ client.messages.create(body='Ahoy World!',
 
 Kode terdiri dari tiga bagian penting. Pertama '''import cilent''' yaitu class python yang berfungsi intuk dioperasikan di komputer dalam menyampaikan pesan.
 
-[[<img src=https://user-images.githubusercontent.com/36441664/132147545-cad5f2d2-b486-4008-9d11-f65c21cc2287.png>|https://www.youtube.com/watch?v=98OewpG8-yw&t=0m0s]]
+[[<img src=https://user-images.githubusercontent.com/36441664/132147545-cad5f2d2-b486-4008-9d11-f65c21cc2287.png>|https://www.youtube.com/watch?v=98OewpG8-yw&t=2m43s]]
 
 Berikutnya adalah kode untuk setelan nomer Whatsapp yang digunakan. Cara ini berlaku sama untuk mengirim pesan ke nomer² lain:
 
-[[<img src=https://user-images.githubusercontent.com/36441664/132147543-39c591cf-3702-4f9a-a738-82ebb78e869a.png>|https://www.youtube.com/watch?v=98OewpG8-yw&t=0m0s]]
+[[<img src=https://user-images.githubusercontent.com/36441664/132147543-39c591cf-3702-4f9a-a738-82ebb78e869a.png>|https://www.youtube.com/watch?v=98OewpG8-yw&t=2m46s]]
 
-Kemudian terakhir adalah kode untuk kirim pesan. Disini bisa Anda ubah pesannya sesuai kebutuhan yang Anda inginkan:
+Kemudian terakhir adalah kode untuk kirim pesan. Disini pesannya: '''Ahoy World!'''. Anda ubah saja pesannya ini sesuai yang Anda inginkan:
 
-[[<img src=https://user-images.githubusercontent.com/36441664/132147541-41ca8aab-95f5-4832-9d70-4f45b4ac69e8.png>|https://www.youtube.com/watch?v=98OewpG8-yw&t=0m0s]]
+[[<img src=https://user-images.githubusercontent.com/36441664/132147541-41ca8aab-95f5-4832-9d70-4f45b4ac69e8.png>|https://www.youtube.com/watch?v=98OewpG8-yw&t=2m49s]]
 
 Untuk memulainya kita tes terlebih dahulu dengan cara kirim Whatsapp ke Twilio. Hal ini juga akan berlaku sama untuk nomer lain yang akan kita kirimkan pesan:
 

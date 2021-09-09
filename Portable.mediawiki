@@ -633,11 +633,11 @@ Sistem portable berkembang dari kebutuhan manusia untuk berkomunikasi secara mud
 
 <br>[[<img src=https://user-images.githubusercontent.com/36441664/132147554-6fb7f168-3c00-495c-99c5-d1f5d8971aee.png>|https://www.youtube.com/watch?v=98OewpG8-yw&t=0m0s]]
 
-Kita dapat membuat pesan Whatsapp secara otomatis dengan menggunakan akun online.
+Kita dapat membuat pesan Whatsapp secara otomatis baik ke nomer kita sendiri maupun ke nomer lainnya. Caranya adalah dengan menggunakan akun online yang melayani pengiriman pesan².
 
 [[https://user-images.githubusercontent.com/36441664/132157468-227981ad-2e5b-47f6-9c08-32140ae22143.png]]
 
-Salah satunya adalah debgan daftar akun '''[[Twilio|https://twilio.com]]'''.
+Salah satunya adalah dengan daftar akun '''[[Twilio|https://twilio.com]]'''.<br>Berikut kita bahas step²nya.
 
 ===Logics===
 

@@ -661,7 +661,7 @@ Disini kita akan diminta untuk mengisi form. Untuk amannya Anda isi saja formnya
 
 [[https://user-images.githubusercontent.com/36441664/132157460-09adddb3-d59d-4144-be0e-607987ae1b9b.png]]
 
-Setelah itu kita dapat mengaktifkan akun:
+Setelah itu kita dapat mengaktifkan fasilitas pengiriman pesan. Disini istilahnya adalah '''SandBox'''. Anda bisa cek di akun seperti tampak pada gambar berikut ini:
 
 [[https://user-images.githubusercontent.com/36441664/132157456-f73426d1-aad8-4888-a211-d84bc0accdba.png]]
 

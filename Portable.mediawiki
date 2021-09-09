@@ -629,7 +629,7 @@ Nah setelah beres kita tos dulu sama ''Mister'' yang di Youtube.<br>Jangan lupa 
 
 * [[How to send WhatsApp Message with Python - Youtube|https://youtu.be/98OewpG8-yw]]
 
-Sistem portable berkembang dari kebutuhan manusia untuk berkomunikasi secara mudah. Saat ini aplikasi '''Whatsapp''' menduduki peringkat tertinggi dalam.jumlah pengguna.
+Sistem portable berkembang dari kebutuhan manusia untuk berkomunikasi secara mudah. Saat ini aplikasi '''Whatsapp''' menduduki peringkat tertinggi dalam jumlah pengguna.
 
 <br>[[<img src=https://user-images.githubusercontent.com/36441664/132147554-6fb7f168-3c00-495c-99c5-d1f5d8971aee.png>|https://www.youtube.com/watch?v=98OewpG8-yw&t=0m0s]]
 
@@ -696,11 +696,11 @@ Setelan ini bisa kita bypass. Caranya adalah masukkan ke '''Windows Environtment
 
 [[<img src=https://user-images.githubusercontent.com/36441664/132147546-57fbc210-0574-4b14-935d-ba30a1c6fc04.png>|https://www.youtube.com/watch?v=98OewpG8-yw&t=1m19s]]
 
-Untuk mengisi kode dari variabel ini kita ambil nilainya di akun Twilio. Anda bisa copas kodenya dari halaman '''Keys and Credentials''' seperti yang tampak pada berikut ini:
+Untuk mengisi kode dari variabel ini kita ambil nilainya di akun Twilio. Anda bisa copas kodenya dari halaman '''Keys and Credentials''' seperti yang tampak pada gambar berikut ini:
 
 [[https://user-images.githubusercontent.com/36441664/132172393-068a1078-3e39-45ad-a188-bd73ca613bb4.png]]
 
-Kemudian kita sematkan di Windows. Caranya dengan isikan setelan variabel di Windows seperti yang tampak pada gambar berikut ini:
+Kemudian kita simpan di Windows. Caranya dengan isikan setelan variabel di Windows seperti yang tampak pada gambar berikut ini:
 
 [[https://user-images.githubusercontent.com/36441664/132158556-793e4ebf-4851-42aa-8c82-8c0a64e0be1f.png]]
 
@@ -708,7 +708,7 @@ Hal sama kita lakukan juga untuk variabel nomor Whatsapp: '''MY_PHONE_NUMBER'''
 
 [[https://user-images.githubusercontent.com/36441664/132158960-b2807549-0f11-44c8-a9a3-d6f986febdfa.png]]
 
-Untuk tes nya kita gunakan cmd. Caranya masukan perintah: '''set'''. Kemudian pastikan nama variabel tersimpan di Windows dimana mereka muncul seperti ini:
+Untuk tes nya kita gunakan '''cmd'''. Caranya masukan perintah: <code>set</code>. Kemudian pastikan nama variabel tersimpan di Windows dimana mereka muncul seperti ini:
 
 [[https://user-images.githubusercontent.com/36441664/132157429-f65625a5-bd48-4a8c-a78a-d7e0cbf123fc.png]]
 
@@ -740,7 +740,7 @@ Berikutnya adalah kode untuk setelan nomer Whatsapp yang digunakan. Cara ini ber
 
 [[<img src=https://user-images.githubusercontent.com/36441664/132147543-39c591cf-3702-4f9a-a738-82ebb78e869a.png>|https://www.youtube.com/watch?v=98OewpG8-yw&t=2m46s]]
 
-Kemudian terakhir adalah kode untuk kirim pesan. Disini pesannya: '''Ahoy World!'''. Anda ubah saja pesannya ini sesuai yang Anda inginkan:
+Kemudian terakhir adalah kode untuk kirim pesan. Disini pesannya: <code>Ahoy world!</code>. Anda ubah saja pesannya ini sesuai yang Anda inginkan:
 
 [[<img src=https://user-images.githubusercontent.com/36441664/132147541-41ca8aab-95f5-4832-9d70-4f45b4ac69e8.png>|https://www.youtube.com/watch?v=98OewpG8-yw&t=2m49s]]
 
@@ -756,7 +756,7 @@ Setelah kirim pesan ke Twilio pastikan bahwa kita akan terima konfirmasi di nome
 
 [[<img width=400 src=https://user-images.githubusercontent.com/36441664/132162360-a46c8e1e-5142-4598-a5fc-5dbb45d541ad.gif>|https://github.com/chetabahana/tensorflow/wiki/Portable#konsep]]
 
-Drngan konfitmasi ini maka kita bisa langsung jalankan kode python. Dalam prose ini dia akan mengirimkan sinyal dari komputer ke Twilio via internet:
+Dengan konfitmasi ini maka kita bisa langsung jalankan kode python. Dalam proses ini dia akan mengirimkan sinyal dari komputer ke Twilio via internet:
 
 [[<img src=https://user-images.githubusercontent.com/36441664/132147538-5178834e-caa7-4104-b0df-709d4700186a.png>|https://www.youtube.com/watch?v=98OewpG8-yw&t=03m06s]]
 
@@ -796,7 +796,7 @@ Sumber kodenya ini juga tersedia di GitHub.
 
 [[<img src=https://user-images.githubusercontent.com/36441664/132148463-8d9dad11-9c80-4785-a5e6-d59db3c52f75.png>|https://github.com/twilio]]
 
-Dia dikembangkan dengan berbagai bahasa pemrograman. Disini kita pilih python. Gamabat berikut adalah penampakan layar repository nya di GitHub:
+Dia dikembangkan dengan berbagai bahasa pemrograman. Disini kita pilih python. Gambar berikut adalah penampakan layar repository nya di GitHub:
 
 [[<img src=https://user-images.githubusercontent.com/36441664/132148462-aced316d-580b-436a-a20b-d30df191dda3.png>|https://github.com/twilio/twilio-python]]
 
@@ -820,7 +820,7 @@ Berikut penampakan layar setelah ubah nama:
 
 [[<img src=https://user-images.githubusercontent.com/36441664/132148456-23200e31-669b-4ca7-a2e6-bae295736c9b.png>|https://github.com/chetabahana/twilio]]
 
-Untuk instalasinya kita lepas dulu aplikasi yang sudah terpasang, kemudian ambil sumber kode dari akun kita sendiri. Semua ini bisa dilakukan dengan menggunakan ''pip''.
+Untuk instalasinya kita lepas dulu aplikasi yang sudah terpasang. Kemudian ambil sumber kode dari akun kita sendiri. Semua ini bisa dilakukan dengan menggunakan ''pip'':
 
 ```
 $ conda.bat activate tf250
@@ -830,11 +830,11 @@ $ conda.bat activate tf250
 $ exit
 ```
 
-Dengan demikian aplikasi yang terpasang sekarang bisa kita setel sesuai tujuan.
+Dengan demikian aplikasi yang terpasang sekarang bebas untuk disetel sesuai tujuan.
 
 [[<img src=https://user-images.githubusercontent.com/36441664/132148451-15ab30ac-40db-4d0a-943b-f59d4b5c237d.png>|https://github.com/twilio/twilio-python#installation]]
 
-Dari sini kita bisa kontribusi atau kembangkan sendiri.
+Dari sini selanjutnya kita bisa kontribusi atau kembangkan sendiri.
 
 ==Realisasi==
 ===Korelasi===

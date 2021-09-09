@@ -708,11 +708,11 @@ Hal sama kita lakukan juga untuk variabel nomor Whatsapp: '''MY_PHONE_NUMBER'''
 
 [[https://user-images.githubusercontent.com/36441664/132158960-b2807549-0f11-44c8-a9a3-d6f986febdfa.png]]
 
-Untuk tes nya kita gunakan cmd. Caranya masukan perintah: '''set''' seperti ini:
+Untuk tes nya kita gunakan cmd. Caranya masukan perintah: '''set'''. Kemudian pastikan nama variabel tersimpan di Windows dimana mereka muncul seperti ini:
 
 [[https://user-images.githubusercontent.com/36441664/132157429-f65625a5-bd48-4a8c-a78a-d7e0cbf123fc.png]]
 
-Jika sudah masuk maka kita bisa abaikan setelan akun di python.
+Jika sudah masuk maka selanjutnya kita bisa abaikan setelan akun di python.
 
 ====Filosofi====
 
@@ -760,7 +760,7 @@ Drngan konfitmasi ini maka kita bisa langsung jalankan kode python. Dalam prose 
 
 [[<img src=https://user-images.githubusercontent.com/36441664/132147538-5178834e-caa7-4104-b0df-709d4700186a.png>|https://www.youtube.com/watch?v=98OewpG8-yw&t=03m06s]]
 
-Sinyal ini akan diproses oleh server pengiriman pesan di Twilio.Jika semua setelan benar maka pesannya akan muncul di Smartphone.
+Sinyal ini akan diproses oleh server pengiriman pesan di Twilio. Jika semua setelan benar maka pesannya akan muncul di Smartphone.
 
 [[https://user-images.githubusercontent.com/36441664/132167180-cdcb38c8-a97c-42ee-aaaf-82df0e783a2a.png]]
 

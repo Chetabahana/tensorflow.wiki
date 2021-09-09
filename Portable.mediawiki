@@ -669,7 +669,7 @@ Berikutnya kita akan gunakan programnya di komputer.
 
 ====Khusus====
 
-Instalasinya mudah saja, kita bisa gunakan pip. Sejauh yang saya pantau tidak ada kendala sama sekali dalam pemasangan. Berikut penampakan layar saat instalasi:
+Instalasinya mudah saja, kita bisa gunakan '''pip'''. Sejauh yang saya pantau tidak ada kendala sama sekali dalam pemasangan. Berikut penampakan layar saat instalasi:
 
 [[https://user-images.githubusercontent.com/36441664/132160703-5c914db6-ba60-45ed-962f-9b8bfba3ec2e.png]]
 
@@ -820,7 +820,7 @@ Berikut penampakan layar setelah ubah nama:
 
 [[<img src=https://user-images.githubusercontent.com/36441664/132148456-23200e31-669b-4ca7-a2e6-bae295736c9b.png>|https://github.com/chetabahana/twilio]]
 
-Untuk instalasinya kita lepas dulu aplikasi yang sudah terpasang, kemudian ambil sumber kode dari akun kira sendiri, semua bisa dilakukan dengan menggunakan pip.
+Untuk instalasinya kita lepas dulu aplikasi yang sudah terpasang, kemudian ambil sumber kode dari akun kita sendiri. Semua ini bisa dilakukan dengan menggunakan ''pip''.
 
 ```
 $ conda.bat activate tf250

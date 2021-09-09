@@ -692,7 +692,7 @@ token = "YYYYYYYYYYYYYYYYYY"
 client = Client(account, token)
 ```
 
-Setelan ini bisa kita bypass. Caranya masukkan ke '''Windows Environtment''' dengan nama: '''TWILIO_ACCOUNT_SID''' dan '''TWILIO_AUTH_TOKEN'''. Untuk jelasnya bisa diikuti di bagian ini:
+Setelan ini bisa kita bypass. Caranya adalah masukkan ke '''Windows Environtment''' dengan nama: '''TWILIO_ACCOUNT_SID''' dan '''TWILIO_AUTH_TOKEN'''. Untuk jelasnya bisa diikuti di bagian ini:
 
 [[<img src=https://user-images.githubusercontent.com/36441664/132147546-57fbc210-0574-4b14-935d-ba30a1c6fc04.png>|https://www.youtube.com/watch?v=98OewpG8-yw&t=1m19s]]
 

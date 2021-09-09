@@ -677,11 +677,11 @@ Setelah itu kita akan coba mengetes pengiriman pesan via akun twilio di komputer
 
 [[<img src=https://user-images.githubusercontent.com/36441664/132147558-326c7c58-d50d-4641-9055-77dbeb739e57.png>|https://www.youtube.com/watch?v=98OewpG8-yw&t=0m0s]]
 
-Berikut kita ulas step²nya.
+Dengan tutorial ini kita bisa pahami cara kerjanya.<br>Berikut kita ulas step²nya.
 
 ===System===
 
-Setelan akun twilio di python adalah seperti kode berikut ini:
+Pada prinsipnya pengiriman pesan dilakukan oleh server di Twilio via otorisasi kode yang istilahnya '''token'''. Setelan kode ini di python adalah seperti berikut ini:
 
 ```txt
 import os
@@ -692,15 +692,15 @@ token = "YYYYYYYYYYYYYYYYYY"
 client = Client(account, token)
 ```
 
-Kita bisa bypass bila kita masukkan ke Windows dengan nama: '''TWILIO_ACCOUNT_SID''' dan '''TWILIO_AUTH_TOKEN'''. Untuk jelasnya bisa diikuti di bagian ini (klik gambarnya):
+Setelan ini bisa kita bypass bila dimasukkan ke '''Windows Environtment''' dengan nama: '''TWILIO_ACCOUNT_SID''' dan '''TWILIO_AUTH_TOKEN'''. Untuk jelasnya bisa diikuti di bagian ini (klik gambarnya):
 
 [[<img src=https://user-images.githubusercontent.com/36441664/132147546-57fbc210-0574-4b14-935d-ba30a1c6fc04.png>|https://www.youtube.com/watch?v=98OewpG8-yw&t=1m19s]]
 
-Variabel ini kita ambil di akun twilio:
+Untuk mengisi kode dari variabel ini kita ambil nilainya di akun twilio. Anda bisa copas kodenya dari halaman berikut ini:
 
 [[https://user-images.githubusercontent.com/36441664/132172393-068a1078-3e39-45ad-a188-bd73ca613bb4.png]]
 
-Kemudian kita sematkan di Windows:
+Kemudian kita sematkan di Windows. Caranya dengan isikan setelan variabel di Windows seperti yang tampak pada gambar berikut ini:
 
 [[https://user-images.githubusercontent.com/36441664/132158556-793e4ebf-4851-42aa-8c82-8c0a64e0be1f.png]]
 
@@ -716,7 +716,7 @@ Jika sudah masuk maka kita bisa abaikan setelan akun di python.
 
 ====Filosofi====
 
-Untuk kode python bisa dicopas seperti berikut ini. Kode ini bebas saja nama file nya. Disini kita gunakan '''Whatsapp.py'. 
+Untuk kode python bisa dicopas seperti berikut ini. Kode ini bebas saja nama file nya jadi tidak mengikat seperti yang dibahas di aplikasi ''kivy''. Disini kita beri nama '''Whatsapp.py'''. 
 
 ```py
 import os
@@ -732,23 +732,23 @@ client.messages.create(body='Ahoy World!',
                        to=to_whatsapp_number)
 ```
 
-Dia terdiri dari tiga bagian. Pertama import cilent.
+Kode terdiri dari tiga bagian penting. Pertama '''import cilent''' yaitu class python yang berfungsi intuk dioperasikan di komputer dalam menyampaikan pesan.
 
 [[<img src=https://user-images.githubusercontent.com/36441664/132147545-cad5f2d2-b486-4008-9d11-f65c21cc2287.png>|https://www.youtube.com/watch?v=98OewpG8-yw&t=0m0s]]
 
-Kedua setel nomer Whatsapp:
+Berikutnya adalah kode untuk setelan nomer Whatsapp yang digunakan. Cara ini berlaku sama untuk mengirim pesan ke nomer² lain:
 
 [[<img src=https://user-images.githubusercontent.com/36441664/132147543-39c591cf-3702-4f9a-a738-82ebb78e869a.png>|https://www.youtube.com/watch?v=98OewpG8-yw&t=0m0s]]
 
-Kemudian kode untuk kirim pesan:
+Kemudian terakhir adalah kode untuk kirim pesan. Disini bisa Anda ubah pesannya sesuai kebutuhan yang Anda inginkan:
 
 [[<img src=https://user-images.githubusercontent.com/36441664/132147541-41ca8aab-95f5-4832-9d70-4f45b4ac69e8.png>|https://www.youtube.com/watch?v=98OewpG8-yw&t=0m0s]]
 
-Untuk memulainya kita tes terlebih dahulu dengan cara kirim Whatsapp ke Twilio:
+Untuk memulainya kita tes terlebih dahulu dengan cara kirim Whatsapp ke Twilio. Hal ini juga akan betlaku sama untuk nomer lain yang akan kita kirimkan pesan:
 
 [[https://user-images.githubusercontent.com/36441664/132157452-f62e0ea0-4c42-476e-8850-d573952c11ae.png]]
 
-Setelah itu kita akan terima konfirmasi.
+Setelah itu kita akan terima konfirmasi di nomer Whatsapp yang didaftarkan.
 
 ====Analogi====
 

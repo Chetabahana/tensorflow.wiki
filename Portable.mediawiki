@@ -700,7 +700,7 @@ Untuk mengisi kode dari variabel ini kita ambil nilainya di akun Twilio. Anda bi
 
 [[https://user-images.githubusercontent.com/36441664/132172393-068a1078-3e39-45ad-a188-bd73ca613bb4.png]]
 
-Kemudian kita simpan di ''Environtment Windows''. Caranya dengan isikan setelan di '''System Variables''' di Windows seperti yang tampak pada gambar berikut ini:
+Kemudian kita simpan di ''Environtment Windows''. Caranya dengan simpan di setelan '''User Variables''' di Windows seperti yang tampak pada gambar berikut ini:
 
 [[https://user-images.githubusercontent.com/36441664/132158556-793e4ebf-4851-42aa-8c82-8c0a64e0be1f.png]]
 

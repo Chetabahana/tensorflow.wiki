@@ -657,7 +657,7 @@ Berikutnya kita setel akun untuk kirim pesan dengan Whatsapp.
 
 ====Umum====
 
-Disini kita akan diminta untuk mengisi form seperti ini:
+Disini kita akan diminta untuk mengisi form. Untuk amannya Anda isi saja formnya sesuai tujuan tutorial yang akan kita bahas seperti tampak pada gambar berikut ini:
 
 [[https://user-images.githubusercontent.com/36441664/132157460-09adddb3-d59d-4144-be0e-607987ae1b9b.png]]
 
@@ -669,11 +669,11 @@ Berikutnya kita akan gunakan programnya di komputer.
 
 ====Khusus====
 
-Instalasinya bisa gunakan pip. Berikut penampakan layar saat instalasi:
+Instalasinya mudah saja, kita bisa gunakan pip. Sejauh yang saya pantau tidak ada kendala sama sekali dalam pemasangan. Berikut penampakan layar saat instalasi:
 
 [[https://user-images.githubusercontent.com/36441664/132160703-5c914db6-ba60-45ed-962f-9b8bfba3ec2e.png]]
 
-Untuk tutorialnya kita ambil di ''[[Youtube|https://youtu.be/98OewpG8-yw]]''.
+Setelah itu kita akan coba mengetes pengiriman pesan via akun twilio di komputer. Untuk mudahnya kita ambil salah satu tutorialnya di ''Youtube'' (klik gambarnya).
 
 [[<img src=https://user-images.githubusercontent.com/36441664/132147558-326c7c58-d50d-4641-9055-77dbeb739e57.png>|https://www.youtube.com/watch?v=98OewpG8-yw&t=0m0s]]
 

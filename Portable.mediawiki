@@ -760,11 +760,11 @@ Drngan konfitmasi ini maka kita bisa langsung jalankan kode python. Dalam prose 
 
 [[<img src=https://user-images.githubusercontent.com/36441664/132147538-5178834e-caa7-4104-b0df-709d4700186a.png>|https://www.youtube.com/watch?v=98OewpG8-yw&t=03m06s]]
 
-Sinyal ini akan diproses oleh server pengiriman pesan di Twilio.Jika semua setelan benar maka pesannya akan muncul di Smartphone. Jika tidak muncul coba periksa lagi step² yang diuraikan di atas:
+Sinyal ini akan diproses oleh server pengiriman pesan di Twilio.Jika semua setelan benar maka pesannya akan muncul di Smartphone.
 
 [[https://user-images.githubusercontent.com/36441664/132167180-cdcb38c8-a97c-42ee-aaaf-82df0e783a2a.png]]
 
-Untuk kirim ke nomer lain maka kita ikuti prosedur '''Sandbox Participants''':
+Jika tidak muncul coba periksa lagi step² yang sudah diuraikan di atas. Jika berhasil maka kita coba kirim ke nomer lain. Caranya kita ikuti prosedur '''Sandbox Participants''':
 
 [[https://user-images.githubusercontent.com/36441664/132169323-050aa6bf-9317-40b5-95bc-93f9fa5f8c9a.png]]
 

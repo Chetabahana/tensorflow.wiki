@@ -768,7 +768,7 @@ Jika tidak muncul coba periksa lagi step² yang sudah diuraikan di atas. Jika be
 
 [[https://user-images.githubusercontent.com/36441664/132169323-050aa6bf-9317-40b5-95bc-93f9fa5f8c9a.png]]
 
-Pesan akan muncul setelah nomernya masuk ''participants list'':
+Pada nomer lain ini juga akan terima konfirmasi persis seperti halnya di nomer yang kita daftarkan sendiri, jadi pesan akan muncul setelah nomernya masuk ''participants list'':
 
 [[https://user-images.githubusercontent.com/36441664/132171476-06f88ddd-56de-4e99-96ef-d61fe201a672.jpg]]
 

@@ -25,7 +25,7 @@ __TOC__
 
 ==Skema==
 
-Kita awali dengan Sistem DNA yang merupakan sistem alam yang sudah ada dari sedia kala. Pada sistem ini tengah diketahui adanya suatu skema yang namanya replikasi.
+Pada sesi ini kita awali dengan Sistem DNA yang merupakan sistem alam yang sudah ada dari sedia kala. Pada sistem ini tengah diketahui adanya suatu skema yang namanya replikasi.
 
 [[Tensor-Kit#Realisasi|<img src=https://user-images.githubusercontent.com/36441664/74346402-2102ca00-4de2-11ea-896f-3a161b0a571d.png>]]
 

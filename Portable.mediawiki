@@ -776,11 +776,11 @@ Sampai disini aplikasi selesai kita tes.
 
 ===Pattern===
 
-Tutorial di atas kita lakukan via standard nomer akun di Twilio. Jika ingin memakai nomor komersil maka kita harus beli nomor dan yang akan digunakan dengan API Key.
+Tutorial di atas kita lakukan via standard yang dikirim dari Twilio. Jika ingin memakai nomor komersil maka kita harus beli nomor dan yang akan digunakan dengan API Key.
 
 [[https://user-images.githubusercontent.com/36441664/132157445-5345fed6-fe9a-445c-bc9b-9f13b5c5f13a.png]]
 
-Kemudian kita buat di akun:
+Setelah dapat konfirmasi maka kemudian kita buat token nya di akun:
 
 [[https://user-images.githubusercontent.com/36441664/132157443-bc91bc5f-ef3c-45ad-beff-42b807ba65e7.png]]
 
@@ -800,17 +800,19 @@ Dia dikembangkan dengan berbagai bahasa pemrograman. Disini kita pilih python. B
 
 [[<img src=https://user-images.githubusercontent.com/36441664/132148462-aced316d-580b-436a-a20b-d30df191dda3.png>|https://github.com/twilio/twilio-python]]
 
-Kita bisa ambil secara fork:
+Jika Anda punya akun di GitHub maka kita bisa ambil secara fork:
 
 [[https://user-images.githubusercontent.com/36441664/132148459-399aee8f-b495-4c84-bbfb-8cc48a854ab7.png]]
 
-Dalam sekejap masuk ke akun kita:
+Maka dalam sekejap semua kodenya akan masuk ke akun kita:
 
 [[https://user-images.githubusercontent.com/36441664/132148458-7320b6be-95fa-46ac-aa17-84f1b483ce9f.png]]
 
+Dengan cara ini kita bisa ubah namanya suka² kita:
+
 ====Scheme====
 
-Dengan cara ini kita bisa ubah namanya suka² kita:
+Caranya adalah dengan masuk ke halaman setelan repository:
 
 [[https://user-images.githubusercontent.com/36441664/132148457-613a1da1-439a-4de0-bfe5-9b5bd3caa04f.png]]
 
@@ -818,7 +820,7 @@ Berikut penampakan layar setelah ubah nama:
 
 [[<img src=https://user-images.githubusercontent.com/36441664/132148456-23200e31-669b-4ca7-a2e6-bae295736c9b.png>|https://github.com/chetabahana/twilio]]
 
-Dari sini kita bisa kontribusi atau kembangkan sendiri.
+Untuk instalasinya kita lepas dulu aplikasi yang sudah terpasang, kemudian ambil sumber kode dari akun kira sendiri, semua bisa dilakukan dengan menggunakan pip.
 
 ```
 $ conda.bat activate tf250
@@ -828,7 +830,11 @@ $ conda.bat activate tf250
 $ exit
 ```
 
+Dengan demikian aplikasi yang terpasang sekarang bisa kita setel sesuai tujuan.
+
 [[<img src=https://user-images.githubusercontent.com/36441664/132148451-15ab30ac-40db-4d0a-943b-f59d4b5c237d.png>|https://github.com/twilio/twilio-python#installation]]
+
+Dari sini kita bisa kontribusi atau kembangkan sendiri.
 
 ==Realisasi==
 ===Korelasi===

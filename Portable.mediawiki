@@ -696,7 +696,7 @@ Setelan ini bisa kita bypass. Caranya adalah masukkan ke '''Windows Environtment
 
 [[<img src=https://user-images.githubusercontent.com/36441664/132147546-57fbc210-0574-4b14-935d-ba30a1c6fc04.png>|https://www.youtube.com/watch?v=98OewpG8-yw&t=1m19s]]
 
-Untuk mengisi kode dari variabel ini kita ambil nilainya di akun twilio. Anda bisa copas kodenya dari halaman berikut ini:
+Untuk mengisi kode dari variabel ini kita ambil nilainya di akun Twilio. Anda bisa copas kodenya dari halaman '''Keys and Credentials''' seperti yang tampak pada berikut ini:
 
 [[https://user-images.githubusercontent.com/36441664/132172393-068a1078-3e39-45ad-a188-bd73ca613bb4.png]]
 

@@ -681,7 +681,7 @@ Dengan tutorial ini kita bisa pahami cara kerjanya.<br>Berikut kita ulas step²n
 
 ===System===
 
-Pada prinsipnya pengiriman pesan dilakukan oleh server di Twilio via otorisasi kode yang istilahnya '''token'''. Setelan kode ini di python adalah seperti berikut ini:
+Pada prinsipnya pengiriman pesan dilakukan oleh server di Twilio via otorisasi dengan kode yang istilahnya '''token'''. Setelan kode ini di python adalah seperti berikut ini:
 
 ```txt
 import os

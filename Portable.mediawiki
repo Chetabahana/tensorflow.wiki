@@ -792,11 +792,11 @@ Berikut akan dibahas pengembangan dari sumber kodenya.
 
 ====Outlook====
 
-Sumber kodenya ini juga tersedia di GitHub. 
+Sumber kodenya ini juga tersedia di GitHub dengan berbagai bahasa pemrograman.
 
 [[<img src=https://user-images.githubusercontent.com/36441664/132148463-8d9dad11-9c80-4785-a5e6-d59db3c52f75.png>|https://github.com/twilio]]
 
-Dia dikembangkan dengan berbagai bahasa pemrograman. Disini kita pilih python. Gambar berikut adalah penampakan layar repository nya di GitHub:
+Disini kita pilih python. Gambar berikut adalah penampakan layar repository nya di GitHub:
 
 [[<img src=https://user-images.githubusercontent.com/36441664/132148462-aced316d-580b-436a-a20b-d30df191dda3.png>|https://github.com/twilio/twilio-python]]
 

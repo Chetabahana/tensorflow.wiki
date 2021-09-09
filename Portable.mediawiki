@@ -744,23 +744,23 @@ Kemudian terakhir adalah kode untuk kirim pesan. Disini bisa Anda ubah pesannya 
 
 [[<img src=https://user-images.githubusercontent.com/36441664/132147541-41ca8aab-95f5-4832-9d70-4f45b4ac69e8.png>|https://www.youtube.com/watch?v=98OewpG8-yw&t=0m0s]]
 
-Untuk memulainya kita tes terlebih dahulu dengan cara kirim Whatsapp ke Twilio. Hal ini juga akan betlaku sama untuk nomer lain yang akan kita kirimkan pesan:
+Untuk memulainya kita tes terlebih dahulu dengan cara kirim Whatsapp ke Twilio. Hal ini juga akan berlaku sama untuk nomer lain yang akan kita kirimkan pesan:
 
 [[https://user-images.githubusercontent.com/36441664/132157452-f62e0ea0-4c42-476e-8850-d573952c11ae.png]]
 
-Setelah itu kita akan terima konfirmasi di nomer Whatsapp yang didaftarkan.
+Berikunya kita bahas cara menjalankan kode ini.
 
 ====Analogi====
 
-Berikut penampakan layar di smartphone:
+Setelah kirim pesan ke Twilio pastikan bahwa kita akan terima konfirmasi di nomer Whatsapp yang didaftarkan. Berikut penampakan layar di Smartphone:
 
 [[<img width=400 src=https://user-images.githubusercontent.com/36441664/132162360-a46c8e1e-5142-4598-a5fc-5dbb45d541ad.gif>|https://github.com/chetabahana/tensorflow/wiki/Portable#konsep]]
 
-Kemudian kita jalankan python:
+Drngan konfitmasi ini maka kita bisa langsung jalankan kode python. Dalam prose ini dia akan mengirimkan sinyal dari komputer ke Twilio via internet:
 
 [[<img src=https://user-images.githubusercontent.com/36441664/132147538-5178834e-caa7-4104-b0df-709d4700186a.png>|https://www.youtube.com/watch?v=98OewpG8-yw&t=03m06s]]
 
-Jika semua setelan benar maka pesannya akan muncul di Smarphone:
+Sinyal ini akan diproses oleh server pengiriman pesan di Twilio.Jika semua setelan benar maka pesannya akan muncul di Smartphone. Jika tidak muncul coba periksa lagi step² yang diuraikan di atas:
 
 [[https://user-images.githubusercontent.com/36441664/132167180-cdcb38c8-a97c-42ee-aaaf-82df0e783a2a.png]]
 

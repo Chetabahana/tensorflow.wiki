@@ -673,7 +673,7 @@ Instalasinya mudah saja, kita bisa gunakan '''pip'''. Sejauh yang saya pantau ti
 
 [[https://user-images.githubusercontent.com/36441664/132160703-5c914db6-ba60-45ed-962f-9b8bfba3ec2e.png]]
 
-Setelah itu kita akan coba mengetes pengiriman pesan dari komputer via akun kita di Twilio. Untuk mudahnya kita ambil salah satu tutorialnya di ''Youtube'' (klik gambarnya).
+Setelah itu kita coba mengetes pengiriman pesan dari komputer via akun kita di Twilio. Untuk mudahnya kita ambil salah satu tutorialnya di ''Youtube'' (klik gambarnya).
 
 [[<img src=https://user-images.githubusercontent.com/36441664/132147558-326c7c58-d50d-4641-9055-77dbeb739e57.png>|https://www.youtube.com/watch?v=98OewpG8-yw&t=0m0s]]
 

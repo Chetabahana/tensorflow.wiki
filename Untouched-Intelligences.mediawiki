@@ -258,7 +258,7 @@ Dia diyakini pernah menyatakan sebuah kalimat yang masih menjadi misteri karena 
 
 Banyak yang sudah coba meneruskan juga tak kunjung terbukti sehingga ujung²nya hanya dianggap lelucon oleh dunia pengetahuan. Padahal sebenarnya mereka semua sama saja.
 
-Kenyataannya algoritma default yang seharusnya menjadi pilar bidang masing² belum tersentuh (untouched).
+Kenyataannya algoritma default yang menjadi pilar bidang masing² belum tersentuh (''[[untouched|https://github.com/chetabahana/tensorflow/wiki/Untouched-Intelligences#delivery]]'').
 
 ===Node===
 

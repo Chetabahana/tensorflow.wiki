@@ -288,6 +288,8 @@ Berikut saya uraikan konsepnya hingga menjadi '''5 vs 12''' tahapan proses.
 
 ====Theory====
 
+Dalam tahapannya Sistem DNA melakukan suatu proses yang dinamakan mutasi. Mutasi ini terdiri dari lima (5) jenis seperti yang tampak pada gambar berikut ini:
+
 [[<img src=https://user-images.githubusercontent.com/36441664/101999470-f50ce980-3d0f-11eb-9861-8a466e7ce2a5.jpg>|https://www.google.com/search?q=chromosome+mutation&tbm=isch]]
 
 Cari sana-sini ahirnya ketemu cara yang menurut saya logis untuk diterapkan. Anda bisa dapatkan detilnya dengan kata kunci ''[[How to Create a Chromosome Map from Crossover Frequencies|https://www.google.com/search?q=How+to+Create+a+Chromosome+Map+from+Crossover+Frequencies&tbm=isch]]'':

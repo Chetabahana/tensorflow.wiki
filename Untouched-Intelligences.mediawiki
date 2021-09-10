@@ -597,7 +597,7 @@ Jika semua uraian ini benar maka satu (1) kasus yang close adalah ''[[pintu masu
 
 [[<img src=https://user-images.githubusercontent.com/36441664/83422567-ecc81d80-a453-11ea-880c-1a9dff069339.jpeg>|https://github.com/chetabahana/chetabahana.github.io/wiki/Collections#Delegasi]]
 
-Sedangkan algoritma default itu saling terikat satu sama lain sepanjang karakter angka enam (6) terpenuhi oleh yang belum solve maka harusnya di dalam salah satu (1) solusi yang sudah solve ini ada kisi² untuk enam (6) algoritma default lainnya. 
+Sedangkan algoritma default itu ''[[saling terikat|https://github.com/chetabahana/tensorflow/wiki/Untouched-Intelligences#outline]]'' satu sama lain sepanjang karakter angka enam (6) terpenuhi oleh yang belum solve maka harusnya di dalam salah satu (1) solusi yang sudah solve ini ada kisi² untuk enam (6) algoritma default lainnya. 
 
 Filosofi ini yang dimaksud dengan gradien '''7 ke 16''.<br>
 Berikut kita ulas bagaimana korelasinya.

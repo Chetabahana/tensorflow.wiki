@@ -312,7 +312,7 @@ Pada proses selanjutnya kita akan sampai ke tahapan anti paralel. Detilnya terla
 
 [[https://user-images.githubusercontent.com/36441664/86317848-aafce380-bc5a-11ea-8d14-dda6ea27daea.png]]
 
-Salah satu tonggak dari algoritma default ini adalah ''[[Konsep 3,6,9|https://github.com/chetabahana/tensorflow/wiki/Untouched-Intelligences#profile]]'' yang hampir dipecahkan oleh Tesla dimana sebenarnya dia ini adalah bagian dari ''Teori 12'' yang bermuara ''Tiga (3) Layar''' dengan enam (6) angka prima yang saya sudah jelaskan sebelumnya.
+Salah satu tonggak dari algoritma default ini adalah ''[[Konsep 3,6,9|https://github.com/chetabahana/tensorflow/wiki/Untouched-Intelligences#profile]]'' yang hampir dipecahkan oleh Tesla dimana sebenarnya dia ini adalah bagian dari ''Teori 12'' yang bermuara ''Tiga (3) Layar'' dengan enam (6) angka prima yang saya sudah jelaskan sebelumnya.
 
 ```json
 True Prime Pairs:
@@ -324,6 +324,8 @@ True Prime Pairs:
 +----+----+----+----+----+----+----+----+----+----+----+----+
 |----- 23 -----|--- 30 --|--------------- 139 --------------|
 ```
+
+Kesimpulannya algoritma dari Sistem DNA ini tidak berdiri sendiri. Dia tersangkut pada skema besar dari berbagai algorima default dari alam semesta. Dengan demikian algoritma anti paralel 5' dan 3' ke 3' dan 5' itu tidak hanya terjadi padanya melainkan keseluruhan, hanya saja kita tidak menyadarinya.
 
 [[https://user-images.githubusercontent.com/36441664/86317857-ad5f3d80-bc5a-11ea-9b79-2584bf576096.jpg]]
 

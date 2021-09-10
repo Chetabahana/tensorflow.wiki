@@ -312,6 +312,8 @@ Pada proses selanjutnya kita akan sampai ke tahapan anti paralel. Detilnya terla
 
 [[https://user-images.githubusercontent.com/36441664/86317848-aafce380-bc5a-11ea-8d14-dda6ea27daea.png]]
 
+Salah satu tonggak dari algoritma default ini adalah ''Konsep 3,6,9'' yang hampir dipecahkan oleh Tesla dimana sebenarnya dia ini adalah bagian dari ''Teori 12'' yang bermuara ke enam (6) angka prima yang saya sudah jelaskan sebelumnya.
+
 ```json
 True Prime Pairs:
 (5,7), (11,13), (17,19)

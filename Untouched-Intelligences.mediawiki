@@ -304,7 +304,9 @@ Seperti halnya Sistem DNA maka simulasinya harus berurut, analoginya pada komput
 
 [[Op-System#Profile|<img src=https://user-images.githubusercontent.com/36441664/129665988-9fe96ac1-423e-4225-a1e4-7e966bdd8195.jpg>]]
 
-Karena proses diawali dari titik terjauhnya maka kita setel di Drive D:\ dimana kita harus boot dia terlebih dahulu. Ini yang akan kita ambil algoritmanya dari diluar komputer (internet).
+Karena proses diawali dari titik terjauhnya maka kita setel di Drive D:\ dimana kita akan kumpulkan algorima default disitu jadi kita harus boot dia terlebih dahulu sebelum Drive C:\.
+
+Ini yang akan kita ambil algoritmanya dari diluar komputer (internet).
 
 ====Outline====
 

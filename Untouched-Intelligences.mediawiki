@@ -101,7 +101,7 @@ Di uraian ''[[Tensor-Kit#Korelasi|Tensor Kit]]'' sudah dijelaskan bahwa kita men
 
 [[https://user-images.githubusercontent.com/36441664/126632746-73c3bd1a-375a-4725-8688-373be48a88a0.png]]
 
-Disitu sudah diuraikan bahwa pola 12 akan memulai siklus di angka '''lima (5) dan tujuh (7)'''. Disini kita simulasikan pada pasangan 2 dan 3 dari unit DNA tadi sehingga masing² akan mengikat komponen lain sejumlah '''tiga (3) dan empat (4)''' dengan jumlah seluruhnya 12.
+Disitu sudah diuraikan bahwa pola 12 akan memulai siklus di angka '''lima (5) dan tujuh (7)'''. Disini kita simulasikan pada pasangan 2 dan 3 dari unit DNA tadi sehingga masing² akan mengikat komponen lain sejumlah '''tiga (3) dan empat (4)''' berlaku sinetris karena 3 x 4 juga 12.
 
 [[https://user-images.githubusercontent.com/36441664/127727367-846cc7ed-1589-43bc-b60b-c8a87764da75.png]]
 

@@ -101,7 +101,7 @@ Di uraian ''[[Tensor-Kit#Korelasi|Tensor Kit]]'' sudah dijelaskan bahwa kita men
 
 [[https://user-images.githubusercontent.com/36441664/126632746-73c3bd1a-375a-4725-8688-373be48a88a0.png]]
 
-Disitu sudah diuraikan bahwa pola 12 akan memulai siklus di angka '''lima (5) dan tujuh (7)'''. Disini kita simulasikan pada pasangan 2 dan 3 dari unit DNA tadi sehingga masing² akan mengikat komponen lain sejumlah '''tiga (3) dan empat (4)''' berlaku sinetris karena 3 x 4 juga 12.
+Disitu sudah diuraikan bahwa pola 12 akan memulai siklus di angka '''lima (5) dan tujuh (7)'''. Disini kita simulasikan pada pasangan 2 dan 3 dari unit DNA tadi sehingga masing² akan mengikat komponen lain sejumlah '''tiga (3) dan empat (4)''' dan berlaku simetris karena 3 x 4 juga 12.
 
 [[https://user-images.githubusercontent.com/36441664/127727367-846cc7ed-1589-43bc-b60b-c8a87764da75.png]]
 
@@ -270,7 +270,7 @@ Pada komputer kita harus simulasikan ''12 ke 19'' dengan '''tujuh (7)''' unit di
 
 [[Modul-Interface#Basis|<img src=https://user-images.githubusercontent.com/36441664/128616124-8a301c20-dbff-446b-9404-d63c4c6f6e8b.png>]]
 
-Dari 7 folder ini kita alokasikan 3 folder ke 2 floppy dan 4 folder ke 3 hardisk sehingga jumlah per unitnya menjadi 5 dan 7, maka totalnya yang 12 berlaku simetris karena 3 kali 4 juga 12. 
+Dari 7 folder ini kita alokasikan 3 folder ke 2 floppy dan 4 folder ke 3 hardisk sehingga jumlah per unitnya menjadi 5 dan 7, maka 12 berlaku simetris seperti yang sudah diuraikan sebelumnya. 
 
 [[https://user-images.githubusercontent.com/36441664/129665290-97caf1d4-06c0-420b-8568-18469a919635.png]]
 

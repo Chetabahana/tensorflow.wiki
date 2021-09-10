@@ -292,7 +292,7 @@ Dalam tahapannya Sistem DNA melakukan suatu proses yang dinamakan ''[[Mutasi DNA
 
 [[<img src=https://user-images.githubusercontent.com/36441664/101999470-f50ce980-3d0f-11eb-9861-8a466e7ce2a5.jpg>|https://www.google.com/search?q=chromosome+mutation&tbm=isch]]
 
-Cari sana-sini ahirnya ketemu cara simulasi yang menurut saya logis untuk diterapkan. Anda bisa dapatkan detilnya dengan kata kunci ''[[How to Create a Chromosome Map from Crossover Frequencies|https://www.google.com/search?q=How+to+Create+a+Chromosome+Map+from+Crossover+Frequencies&tbm=isch]]'':
+Cari sana-sini ahirnya ketemu cara simulasi yang menurut saya logis untuk diterapkan. Anda bisa dapatkan dengan kata kunci: ''[[How to Create a Chromosome Map from Crossover Frequencies|https://www.google.com/search?q=How+to+Create+a+Chromosome+Map+from+Crossover+Frequencies&tbm=isch]]'':
 
 [[<img src=https://user-images.githubusercontent.com/36441664/102439863-a6ce5200-4051-11eb-9ac0-5d375aea9011.jpg>|https://github.com/chetabahana/chetabahana.github.io/wiki/Flowchart#model]]
 

@@ -248,7 +248,7 @@ Detilnya saya bahas pada bagaian lain dimana kita akan sampai ke suatu algoritma
 
 [[https://user-images.githubusercontent.com/36441664/83518525-bd251e00-a504-11ea-8cad-6428cb69bf28.jpg]]
 
-Karena hal ini adalah merupakan fenomena alam maka algoritma 18 ini juga default. Konsep 3, 6, 9 ini adalah salah satu objek penelitian oleh seorang ilmuwan jenius bernama Tesla, 
+Karena hal ini adalah merupakan fenomena alam maka algoritma 18 ini juga default. Konsep 3, 6, 9 ini adalah salah satu objek penelitian oleh seorang ilmuwan jenius bernama ''Nicola Tesla''. 
 
 [[https://user-images.githubusercontent.com/36441664/74129262-b8fd8980-4c11-11ea-9e99-ae0a26bf187a.png]]
 
@@ -312,7 +312,7 @@ Pada proses selanjutnya kita akan sampai ke tahapan anti paralel. Detilnya terla
 
 [[https://user-images.githubusercontent.com/36441664/86317848-aafce380-bc5a-11ea-8d14-dda6ea27daea.png]]
 
-Salah satu tonggak dari algoritma default ini adalah ''Konsep 3,6,9'' yang hampir dipecahkan oleh Tesla dimana sebenarnya dia ini adalah bagian dari ''Teori 12'' yang bermuara ke enam (6) angka prima yang saya sudah jelaskan sebelumnya.
+Salah satu tonggak dari algoritma default ini adalah ''[[Konsep 3,6,9|https://github.com/chetabahana/tensorflow/wiki/Untouched-Intelligences#profile]]'' yang hampir dipecahkan oleh Tesla dimana sebenarnya dia ini adalah bagian dari ''Teori 12'' yang bermuara ke enam (6) angka prima yang saya sudah jelaskan sebelumnya.
 
 ```json
 True Prime Pairs:

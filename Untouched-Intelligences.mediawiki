@@ -300,11 +300,11 @@ Detilnya dibahas secara ''[[terpisah|https://github.com/chetabahana/chetabahana.
 
 [[Modul-Interface#Frame|<img src=https://user-images.githubusercontent.com/36441664/128732737-81762604-0ae0-4a90-b5a8-30921cf46efb.png>]]
 
-Pada komputer dengan sistem Windows yang di pertama booting adalah Drive C:\, sedangkan titik terjauhnya kita setel di Drive D:\, maka kita harus boot dia terlebih dahulu.
+Seperti halnya Sistem DNA maka simulasinya harus berurut. Pada komputer dengan sistem Windows yang di pertama booting adalah Drive A: dan B: baru kemudian Drive C:\.
 
 [[Op-System#Profile|<img src=https://user-images.githubusercontent.com/36441664/129665988-9fe96ac1-423e-4225-a1e4-7e966bdd8195.jpg>]]
 
-Dengan konsep ini maka kita akan mendapatkan '''sepuluh (10)''' tahap. Ini yang akan kita ambil algoritmanya dari diluar komputer (internet).
+Karena proses diawali dari titik terjauhnya maka kita setel di Drive D:\ dimana kita harus boot dia terlebih dahulu. Ini yang akan kita ambil algoritmanya dari diluar komputer (internet).
 
 ====Outline====
 

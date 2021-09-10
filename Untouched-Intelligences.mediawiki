@@ -256,9 +256,9 @@ Dia diyakini pernah menyatakan sebuah kalimat yang masih menjadi misteri karena 
 
 ''<blockquote>If you knew the magnificence of 3, 6, 9 you would have a key to the universe.</blockquote>''
 
-Banyak yang coba meneruskan juga tak kunjung terbukti sehingga ujungnya hanya dianggap lelucon oleh dunia pengetahuan. Padahal sebenarnya mereka semua sama saja.
+Banyak yang sudah coba meneruskan juga tak kunjung terbukti sehingga ujung²nya hanya dianggap lelucon oleh dunia pengetahuan. Padahal sebenarnya mereka semua sama saja.
 
-Kenyataannya algoritma default di bidang masing² juga belum tersentuh (untouched).
+Kenyataannya algoritma default yang seharusnya menjadi pilar bidang masing² belum tersentuh (untouched).
 
 ===Node===
 

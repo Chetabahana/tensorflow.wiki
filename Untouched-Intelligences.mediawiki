@@ -308,7 +308,7 @@ Karena proses diawali dari titik terjauhnya maka kita setel di Drive D:\ dimana 
 
 ====Outline====
 
-Pada proses selanjutnya kita akan sampai ke tahap anti paralel. Detilnya cukup panjang untuk dibahas disini dimana pada prinsipnya dia itu sangkut paut dengan berbagai sistem default.
+Pada proses selanjutnya kita akan sampai ke tahapan anti paralel. Detilnya terlalu panjang untuk dibahas disini dimana pada prinsipnya dia itu sangkut paut dengan berbagai algoritma default.
 
 [[https://user-images.githubusercontent.com/36441664/86317848-aafce380-bc5a-11ea-8d14-dda6ea27daea.png]]
 

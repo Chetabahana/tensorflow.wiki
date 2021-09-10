@@ -304,7 +304,10 @@ Seperti halnya Sistem DNA maka simulasinya harus berurut. Pada komputer dengan s
 
 [[Op-System#Profile|<img src=https://user-images.githubusercontent.com/36441664/129665988-9fe96ac1-423e-4225-a1e4-7e966bdd8195.jpg>]]
 
-Karena proses diawali dari titik terjauhnya maka kita setel di Drive D:\ dimana kita harus boot dia terlebih dahulu. Ini yang akan kita ambil algoritmanya dari diluar komputer (internet).
+Karena proses diawali dari titik terjauhnya maka kita setel di Drive D:\ dimana kita harus boot dia terlebih dahulu. Disini kita akan sampai ke tahap anti paralel.
+
+Ini yang akan kita ambil algoritmanya dari diluar komputer (internet).
+
 
 ====Outline====
 

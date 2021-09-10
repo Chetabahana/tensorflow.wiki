@@ -288,7 +288,7 @@ Berikut saya uraikan konsepnya hingga menjadi '''5 vs 12''' tahapan proses.
 
 ====Theory====
 
-Dalam tahapannya Sistem DNA melakukan suatu proses yang dinamakan ''[[Mutasi DNA|https://www.google.com/search?q=chromosome+mutation&tbm=isch]]''. Mutasi ini terdiri dari lima (5) jenis seperti yang tampak pada gambar berikut ini:
+Dalam tahapannya Sistem DNA melakukan suatu proses yang dinamakan ''[[Mutasi DNA|https://www.google.com/search?q=chromosome+mutation&tbm=isch]]''. Mutasi ini terdiri dari '''lima (5) jenis''' seperti yang tampak pada gambar berikut ini:
 
 [[<img src=https://user-images.githubusercontent.com/36441664/101999470-f50ce980-3d0f-11eb-9861-8a466e7ce2a5.jpg>|https://www.google.com/search?q=chromosome+mutation&tbm=isch]]
 
@@ -296,7 +296,7 @@ Cari sana-sini ahirnya ketemu cara yang menurut saya logis untuk diterapkan. And
 
 [[<img src=https://user-images.githubusercontent.com/36441664/102439863-a6ce5200-4051-11eb-9ac0-5d375aea9011.jpg>|https://github.com/chetabahana/chetabahana.github.io/wiki/Flowchart#model]]
 
-Detilnya dibahas secara ''[[terpisah|https://github.com/chetabahana/chetabahana.github.io/wiki/Flowchart]]'' dimana kita akan sampai pada bagan alir (flowchart) yang terdiri dari '''duabelas (12)''' alur dan '''sepuluh (10)''' tahap proses yang berfungsi untuk menjalankan program berupa ''Class'' di '''lima (5)''' partisi masing² mewakili skema mutasi tadi.
+Detilnya dibahas secara ''[[terpisah|https://github.com/chetabahana/chetabahana.github.io/wiki/Flowchart]]'' dimana kita akan sampai pada bagan alir (flowchart) yang terdiri dari '''duabelas (12)''' alur dan '''sepuluh (10)''' tahap proses yang berfungsi untuk menjalankan program berupa ''lima (5)'' partisi masing² mewakili skema mutasi tadi.
 
 [[Modul-Interface#Frame|<img src=https://user-images.githubusercontent.com/36441664/128732737-81762604-0ae0-4a90-b5a8-30921cf46efb.png>]]
 

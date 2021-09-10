@@ -312,7 +312,7 @@ Pada proses selanjutnya kita akan sampai ke tahapan anti paralel. Detilnya terla
 
 [[https://user-images.githubusercontent.com/36441664/86317848-aafce380-bc5a-11ea-8d14-dda6ea27daea.png]]
 
-Salah satu tonggak dari algoritma default ini adalah ''[[Konsep 3,6,9|https://github.com/chetabahana/tensorflow/wiki/Untouched-Intelligences#profile]]'' yang mungkin nyaris dipecahkan oleh Tesla dimana sebenarnya dia ini adalah bagian dari ''Teori 12'' yang bermuara ''Tiga (3) Layar'' dengan enam (6) angka prima yang saya sudah jelaskan sebelumnya.
+Salah satu tonggak dari algoritma default ini adalah ''[[Konsep 3,6,9|https://github.com/chetabahana/tensorflow/wiki/Untouched-Intelligences#profile]]'' yang mungkin nyaris dipecahkan oleh Tesla dimana sebenarnya dia ini adalah bagian dari ''[[Teori 12|https://github.com/chetabahana/tensorflow/wiki/Untouched-Intelligences#form]]'' yang bermuara ''Tiga (3) Layar'' dengan enam (6) angka prima yang saya sudah jelaskan sebelumnya.
 
 ```json
 True Prime Pairs:

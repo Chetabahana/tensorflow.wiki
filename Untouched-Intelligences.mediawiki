@@ -325,7 +325,7 @@ True Prime Pairs:
 |----- 23 -----|--- 30 --|--------------- 139 --------------|
 ```
 
-Kesimpulannya algoritma dari Sistem DNA ini tidak berdiri sendiri. Ini adalah bagian skema besar dari berbagai algorima default dari alam semesta. Algoritma anti paralel 5' dan 3' ke 3' dan 5' itu tidak hanya terjadi padanya melainkan secara keseluruhan, hanya saja kita tidak menyadarinya.
+Kesimpulannya algoritma dari Sistem DNA ini tidak berdiri sendiri. Ini adalah bagian skema besar dari berbagai algorima default dari alam semesta. Algoritma anti paralel [[5' dan 3' ke 3' dan 5'|https://github.com/chetabahana/tensorflow/wiki/Untouched-Intelligences#skema]] itu tidak hanya terjadi padanya melainkan secara keseluruhan, hanya saja kita tidak menyadarinya.
 
 [[https://user-images.githubusercontent.com/36441664/86317857-ad5f3d80-bc5a-11ea-9b79-2584bf576096.jpg]]
 

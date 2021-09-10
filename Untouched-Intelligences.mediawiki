@@ -333,7 +333,7 @@ Pada projek ini, sistem yang sudah sudah diuraikan di atas kita akan coba untuk 
 
 [[https://user-images.githubusercontent.com/36441664/128803827-0277d0c9-eda8-4ace-8678-ef3c17a6f507.png]]
 
-Disini caranya Anda bisa toleransi karena itu pikiran saya dari referensi². Jadi bisa salah bisa benar. Namun hasil defaultnya tidak ada toleransi. Dia harus benar karena ikut Sistem DNA.
+Disini caranya Anda bisa toleransi karena ini pikiran saya dari referensi². Jadi bisa salah bisa benar. Namun hasil defaultnya tidak ada toleransi. Dia harus benar karena ikut Sistem DNA.
 
 ==Konsep==
 

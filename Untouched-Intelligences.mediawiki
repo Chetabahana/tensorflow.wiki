@@ -300,7 +300,7 @@ Detilnya dibahas secara ''[[terpisah|https://github.com/chetabahana/chetabahana.
 
 [[Modul-Interface#Frame|<img src=https://user-images.githubusercontent.com/36441664/128732737-81762604-0ae0-4a90-b5a8-30921cf46efb.png>]]
 
-Seperti halnya Sistem DNA maka simulasinya harus berurut. Pada komputer dengan sistem Windows yang di pertama booting adalah Drive A: dan B: baru kemudian Drive C:\.
+Seperti halnya Sistem DNA maka simulasinya harus berurut. Simulasi pada komputer dengan sistem Windows yang di pertama booting adalah Drive A: dan B: baru kemudian Drive C:\ dst.
 
 [[Op-System#Profile|<img src=https://user-images.githubusercontent.com/36441664/129665988-9fe96ac1-423e-4225-a1e4-7e966bdd8195.jpg>]]
 

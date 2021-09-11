@@ -345,7 +345,7 @@ Intisari dari uraian yang saya sampaikan di atas adalah bahwasanya ada korelasi 
 
 [[emulator|<img src=https://user-images.githubusercontent.com/36441664/123187877-33f0d880-d4c5-11eb-9556-6ab79f69dc45.png>]]
 
-Fungsi emulator ini adalah membagi suatu unit kedalam 1000 sub-unit. Dimana angka 1000 ini berasal dari konversi antara pusaran bumi ke bulan dan matahari dalam satuan kecepatan cahaya.
+Fungsi emulator ini adalah membagi suatu unit kedalam 1000 sub-unit. Dimana angka 1000 ini berasal dari konversi satuan kecepatan cahaya antara pusaran bumi, bulan dan matahari.
 
 [[https://user-images.githubusercontent.com/36441664/123187010-84ffcd00-d4c3-11eb-8aad-6c40553b752b.png]]
 

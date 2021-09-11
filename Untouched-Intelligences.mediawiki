@@ -125,7 +125,7 @@ Namun ada hal yang sepaham yaitu bahwa satu (1) kali bumi beredar mengelilingi m
 
 [[<img src=https://user-images.githubusercontent.com/36441664/85060684-db12a400-b1cf-11ea-8f37-6b9b3bcab2f2.gif>|https://github.com/chetabahana/chetabahana.github.io/wiki#Metode]]
 
-Dalam artikel ''[[Dunia Internet|https://github.com/chetabahana/chetabahana.github.io/wiki/Dunia-Internet#Kabel_Optik]]'' disebut bahwa [[laju cahaya|https://id.wikipedia.org/wiki/Laju_cahaya]] sama dengan 300,000 km/detik. Ini adalah pendekatan. Nilai presisi nya adalah 299,792 km/detik. Jika dihitung justeru yang genap adalah jarak tempuh cahaya dalam 1 hari adalah jarak tempuh bulan selama '''1000 (seribu)''' tahun:
+Dalam artikel ''[[Dunia Internet|https://github.com/chetabahana/chetabahana.github.io/wiki/Dunia-Internet#Kabel_Optik]]'' disebut bahwa [[laju cahaya|https://id.wikipedia.org/wiki/Laju_cahaya]] sama dengan 300,000 km/detik. Ini adalah pendekatan. Nilai presisi nya adalah 299,792,458 m/detik. Jika dihitung justeru yang genap adalah jarak tempuh cahaya dalam 1 hari adalah jarak tempuh bulan selama '''1000 (seribu)''' tahun:
 
 ```
 1 year = 12 months
@@ -147,7 +147,7 @@ L = Ve x Tm = 3682,07 km/hours x cos 26,92848° x 655,71986 = 2152612.336257 km
 
 Angka 1000 ini juga tentunya tidak semua orang akan sepaham. Yang sepaham itu adalah bahwa nilai kecepatan inilah yang terbukti sebagai ''[[Fungsi Ekuvalensi|https://id.wikipedia.org/wiki/Ekuivalensi_massa%E2%80%93energi]]'' antara massa dan energi.
 
-[[<img src=https://user-images.githubusercontent.com/36441664/90888069-be693700-e3df-11ea-8504-4733f56f8ab4.jpeg>|https://id.wikipedia.org/wiki/Ekuivalensi_massa%E2%80%93energi]]
+[[<img src=https://user-images.githubusercontent.com/36441664/132945372-960f3ce0-5c48-42cd-968d-73b429fccaa5.jpg>|https://id.wikipedia.org/wiki/Ekuivalensi_massa%E2%80%93energi]]
 
 Teori Ekuivalensi ini diklaim berlaku untuk alam semesta. Karena ternyata yang genap itu jumlah bulannya (bukan kecepatan cahayanya) maka dia ini menyiratkan kekuatan angka 12 terhadap materi dan energi di seluruh alam. Disini saya cenderung menyebutnya sebagai ''[[Teori 12|https://github.com/chetabahana/chetabahana.github.io/wiki#Metode]]''.
 
@@ -350,6 +350,8 @@ Fungsi emulator ini adalah membagi suatu unit kedalam 1000 sub-unit. Dimana angk
 [[https://user-images.githubusercontent.com/36441664/123187010-84ffcd00-d4c3-11eb-8aad-6c40553b752b.png]]
 
 Disini cahaya berlipat diri jadi pangkat dua (2) atau '''kuardrat''' dari nilai aslinya. Karena dia fungsi kuardrat maka kita akan tiba di cara perhitungan atau metoda untuk menentukan '''akar (root)'''.
+
+[[Emulator|<ing src=https://user-images.githubusercontent.com/36441664/90888069-be693700-e3df-11ea-8504-4733f56f8ab4.jpeg>]]
 
 Nah sekarang coba Anda putar otak bagaima kita lakukan simulasinya di komputer?
 

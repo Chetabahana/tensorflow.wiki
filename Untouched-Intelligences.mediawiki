@@ -347,11 +347,11 @@ Intisari dari uraian yang saya sampaikan di atas adalah bahwasanya ada korelasi 
 
 Fungsi emulator ini adalah membagi suatu unit kedalam 1000 sub-unit. Dimana angka 1000 ini berasal dari ''[[konversi|https://github.com/chetabahana/tensorflow/wiki/Untouched-Intelligences#form]]'' satuan kecepatan cahaya antara pusaran bumi, bulan dan matahari.
 
-[[https://user-images.githubusercontent.com/36441664/123187010-84ffcd00-d4c3-11eb-8aad-6c40553b752b.png]]
+[[Emulator|<img src=https://user-images.githubusercontent.com/36441664/90888069-be693700-e3df-11ea-8504-4733f56f8ab4.jpeg>]]
 
 Disini cahaya berlipat diri jadi pangkat dua (2) atau '''kuardrat''' dari nilai aslinya. Karena dia fungsi kuardrat maka kita akan tiba di cara perhitungan atau metoda untuk menentukan '''akar (root)'''.
 
-[[Emulator|<img src=https://user-images.githubusercontent.com/36441664/90888069-be693700-e3df-11ea-8504-4733f56f8ab4.jpeg>]]
+[[https://user-images.githubusercontent.com/36441664/123187010-84ffcd00-d4c3-11eb-8aad-6c40553b752b.png]]
 
 Nah sekarang coba Anda putar otak bagaima kita lakukan simulasinya di komputer?
 

@@ -413,6 +413,8 @@ layer| 1st |       2nd       |                3rd                |∑(2,3)
      |-- {12¨} --|
 ```
 
+Dengan demikian tiap angka akan punya besaran vektor dan gradien. Dengan gradien ini kita dapat kelompokkan projek² di GitHub kemudian kita pilih yang paling mendekati.
+
 ====Khusus====
 
 [[Home|<img width=40% src=https://user-images.githubusercontent.com/36441664/100963132-4d95f700-3558-11eb-906f-78feb82a20af.jpg>]]

@@ -351,7 +351,7 @@ Fungsi emulator ini adalah membagi suatu unit kedalam 1000 sub-unit. Dimana angk
 
 Disini cahaya berlipat diri jadi pangkat dua (2) atau '''kuardrat''' dari nilai aslinya. Karena dia fungsi kuardrat maka kita akan tiba di cara perhitungan atau metoda untuk menentukan '''akar (root)'''.
 
-[[Emulator|<ing src=https://user-images.githubusercontent.com/36441664/90888069-be693700-e3df-11ea-8504-4733f56f8ab4.jpeg>]]
+[[Emulator|<img src=https://user-images.githubusercontent.com/36441664/90888069-be693700-e3df-11ea-8504-4733f56f8ab4.jpeg>]]
 
 Nah sekarang coba Anda putar otak bagaima kita lakukan simulasinya di komputer?
 

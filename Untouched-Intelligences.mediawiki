@@ -125,7 +125,7 @@ Namun ada hal yang sepaham yaitu bahwa satu (1) kali bumi beredar mengelilingi m
 
 [[<img src=https://user-images.githubusercontent.com/36441664/85060684-db12a400-b1cf-11ea-8f37-6b9b3bcab2f2.gif>|https://github.com/chetabahana/chetabahana.github.io/wiki#Metode]]
 
-Dalam artikel ''[[Dunia Internet|https://github.com/chetabahana/chetabahana.github.io/wiki/Dunia-Internet#Kabel_Optik]]'' disebut bahwa [[laju cahaya|https://id.wikipedia.org/wiki/Laju_cahaya]] sama dengan 300,000 km/detik. Ini adalah pendekatan. Nilai presisi nya adalah 299,792,458 m/detik. Jika dihitung justeru yang genap adalah jarak tempuh cahaya dalam 1 hari adalah jarak tempuh bulan selama '''1000 (seribu)''' tahun:
+Dalam artikel ''[[Dunia Internet|https://github.com/chetabahana/chetabahana.github.io/wiki/Dunia-Internet#Kabel_Optik]]'' disebut bahwa [[laju cahaya|https://id.wikipedia.org/wiki/Laju_cahaya]] sama dengan 300,000 km/detik. Ini adalah pendekatan. Nilai presisi nya adalah ''[[299.792,5 m/detik|https://github.com/chetabahana/chetabahana.github.io/files/7147781/001338399.pdf]]''. Jika dihitung justeru yang genap adalah jarak tempuh cahaya dalam 1 hari adalah jarak tempuh bulan selama '''1000 (seribu)''' tahun:
 
 ```
 1 year = 12 months

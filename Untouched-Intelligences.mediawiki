@@ -343,7 +343,8 @@ Dari sini kita akan masuk ke konsep sistem pemetaan Sistem DNA.
 
 Intisari dari uraian yang saya sampaikan di atas adalah bahwasanya ada korelasi signifikan antara ''Teori 12'' dengan angka 1000 yang akan kita simulasikan dengan menggunakan ''[[emulator]]''.
 
-[[https://user-images.githubusercontent.com/36441664/123187877-33f0d880-d4c5-11eb-9556-6ab79f69dc45.png]]
+[[emulator|<img src=https://user-images.githubusercontent.com/36441664/123187877-33f0d880-d4c5-11eb-9556-6ab79f69dc45.png>]]
+
 [[https://user-images.githubusercontent.com/36441664/123187010-84ffcd00-d4c3-11eb-8aad-6c40553b752b.png]]
 
 ===Logics===

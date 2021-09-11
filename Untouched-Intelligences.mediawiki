@@ -797,6 +797,8 @@ Permutations:
 
 Pola seperti ini dilakukan secara  mirror '''17 via 29''' urutan formasi (1,2,3) dari ''True Prime Pairs'' pada batas (7,13,19) dengan komposisi repository 2®+5®+6®+6® ke 43+48+48 atau 43+96.
 
+[[https://user-images.githubusercontent.com/36441664/85040570-25d1f300-b1b3-11ea-96c2-79edb258d898.jpg]]
+
 ===Delivery===
 
 <i>1/7 = 0,14<b>2857</b>14<b>2857</b>14<b>2857</b>14<b>2857</b>.. infinity</i>

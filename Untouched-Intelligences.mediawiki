@@ -360,7 +360,6 @@ Nah sekarang coba Anda putar otak bagaima kita lakukan simulasinya di komputer?
 ===Logics===
 
 [[https://user-images.githubusercontent.com/36441664/128030733-1b940632-8b07-4ab8-bad0-656fb6e7521f.png]]
-[[https://user-images.githubusercontent.com/36441664/105896273-2b48c300-6049-11eb-91c5-5267c6d05c8d.png]]
 
 Detilnya bisa Anda ikuti pada skema expansi ''[[hewan ternak|https://github.com/chetabahana/core/wiki/%23#korelasi]]'' di bahasan angka enam (6) tentang alokasi vektor 6x100 dari angka prima ke-114 yaitu '''619''' kedalam 3 layar via skema '''10³ vs 9³''':
 
@@ -431,6 +430,8 @@ Detilnya bisa Anda ikuti pada skema expansi ''[[hewan ternak|https://github.com/
 ```
 
 Dari angka 71 ini kita bisa lihat bahwa crossing terjadi via skema palindrom yang dilakukan secara silang pada '''[[0#Pola|5 vs 6]]''' titik pusaran yang ''membelah'' komposisi (2,3) sehingga berujung di '''30 ke 31'''.
+
+[[https://user-images.githubusercontent.com/36441664/105896273-2b48c300-6049-11eb-91c5-5267c6d05c8d.png]]
 
 ====Umum====
 

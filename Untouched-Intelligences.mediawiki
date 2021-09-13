@@ -83,7 +83,7 @@ Salah satu cara untuk mengatasinya maka kita cari karya manusia yang paling bany
 
 Disini kita bisa berharap bahwa algoritma yang ada di dalamnya itu adalah pola dari default. Atau setidaknya mendekati. Ini yang sudah kita bahas detil pada sesi² sebelumnya.
 
-[[https://user-images.githubusercontent.com/36441664/100724931-fe37b580-33f5-11eb-9569-87292bb2c90a.png]]
+[[<img src=https://user-images.githubusercontent.com/36441664/101109773-3c0d2780-360a-11eb-9f21-57e2707c7d1e.jpg>|https://github.com/chetabahana/chetabahana.github.io/wiki/6#profile]]
 
 Untuk memulai simulasinya maka kita akan bergerak bukan dari simulasi embrio, gumpalan darah ataupun sperma. Disini kita pilih satuan DNA terkecil yang berlaku uniform di seluruh sel tubuh.
 
@@ -171,7 +171,7 @@ Maka kita tiba pada kesimpulan bahwa awal mula kejadian manusia atau spesies seb
 
 Melainkan betul² dia itu tercipta dari tidak ada. Entah dengan cara apa materinya itu bermunculan sebagai atom² lalu ''ujug²'' menjadi ''[[Unit DNA|https://github.com/chetabahana/tensorflow/wiki/Untouched-Intelligences#frame]]''.
 
-[[<img src=https://user-images.githubusercontent.com/36441664/101109773-3c0d2780-360a-11eb-9f21-57e2707c7d1e.jpg>|https://github.com/chetabahana/chetabahana.github.io/wiki/6#profile]]
+[[https://user-images.githubusercontent.com/36441664/100724931-fe37b580-33f5-11eb-9569-87292bb2c90a.png]]
 
 Algoritma awal mula kejadian tiap manusia ini sangat penting agar dapat kita simulasi namun nyatanya tak ada ditemukan di ''[[Wikipedia|https://en.m.wikipedia.org/wiki/DNA]]'' atau sumber lain.
 

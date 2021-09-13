@@ -615,7 +615,7 @@ Pada 10 baris pertama mewakili prinsip dasar dari projek. Skemanya diambil berda
 
 Dengannya maka kedua Drive A: dan B: bisa kembali melakukan proses berulang secara terus menerus ''[[via 10 titik|https://github.com/chetabahana/tensorflow/wiki/Modul-Interface#manuscript]]'' ini.
 
-[[https://user-images.githubusercontent.com/36441664/84944177-94f60b80-b10f-11ea-8231-1771beb89122.jpg]]
+[[<img src=https://user-images.githubusercontent.com/36441664/84944177-94f60b80-b10f-11ea-8231-1771beb89122.jpg>|https://github.com/chetabahana/chetabahana.github.io/wiki#prinsip]]
 
 Sampai disini kita sudah setel komputer guna mendapatkan algoritma replikasi. Jadi prinsipnya analisa tensor dari algoritma yang kita lakukan ini adalah secara bentuk geometri.
 

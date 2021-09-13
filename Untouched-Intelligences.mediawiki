@@ -145,11 +145,11 @@ t = earth rotation (sinodik) = 24 hours = 24 x 3600 sec = 86164.0906 sec
 L = Ve x Tm = 3682,07 km/hours x cos 26,92848° x 655,71986 = 2152612.336257 km
 ```
 
-Angka 1000 ini juga tentunya tidak semua orang akan sepaham karena nilai kecepatan ini ditulis beda² angka dibelakang koma. Satuan kilometer atau detik itu buatan akan pikiran manusia. Jika mengambil satuan lain tentu bedallagi jalan ceritanya.
+Angka 1000 ini juga tentunya tidak semua orang akan sepaham karena nilai kecepatan ini ditulis beda² angka dibelakang koma. Satuan kilometer atau detik itu buatan akan pikiran manusia. Jika mengambil satuan lain tentu beda lagi jalan ceritanya.
 
 [[<img src=https://user-images.githubusercontent.com/36441664/83411016-a23da580-a441-11ea-8cf7-b6486c2fc6d2.jpeg>|https://github.com/chetabahana/chetabahana.github.io/wiki/Sizing]]
 
-Ini yang saya maksud bahwa apapun yang berasal dari pikiran manusia itu belum tentu benar. Namun ada yang sepaham yaitu adalah bahwa nilai kecepatan inilah yang terbukti sebagai ''[[Fungsi Ekuvalensi|https://id.wikipedia.org/wiki/Ekuivalensi_massa%E2%80%93energi]]'' antara massa dan energi.
+Hal seperti ini yang saya maksud bahwa apapun yang berasal dari pikiran manusia itu belum tentu benar. Namun ada yang sepaham yaitu adalah bahwa nilai kecepatan inilah yang terbukti sebagai ''[[Fungsi Ekuvalensi|https://id.wikipedia.org/wiki/Ekuivalensi_massa%E2%80%93energi]]'' antara massa dan energi.
 
 [[<img src=https://user-images.githubusercontent.com/36441664/132945372-960f3ce0-5c48-42cd-968d-73b429fccaa5.jpg>|https://id.wikipedia.org/wiki/Ekuivalensi_massa%E2%80%93energi]]
 

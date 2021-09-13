@@ -500,7 +500,7 @@ Detilnya bisa Anda ikuti pada skema expansi ''[[hewan ternak|https://github.com/
  3:4:9 |{30}|{71}= 68 + log 10³ <----  {10³} 1000  Δ600
 ```
 
-Dari angka 71 ini kita bisa lihat bahwa crossing terjadi via skema palindrom yang dilakukan secara silang pada '''[[0#Pola|5 vs 6]]''' titik pusaran yang ''membelah'' [[komposisi (2,3)|https://github.com/chetabahana/tensorflow/wiki/Untouched-Intelligences#frame]] sehingga berujung di '''30 ke 31'''.
+Dari angka 71 ini kita bisa lihat bahwa crossing terjadi via skema palindrom yang dilakukan secara silang pada '''[[0#Pola|5 vs 6]]''' titik pusaran yang ''membelah'' [[komposisi (2,3)|https://github.com/chetabahana/tensorflow/wiki/Untouched-Intelligences#frame]] sehingga berujung di ''[[30 ke 31|https://github.com/chetabahana/tensorflow/wiki/Untouched-Intelligences#node]]''.
 
 [[https://user-images.githubusercontent.com/36441664/105896273-2b48c300-6049-11eb-91c5-5267c6d05c8d.png]]
 

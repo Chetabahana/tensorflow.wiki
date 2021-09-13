@@ -353,7 +353,7 @@ Dilain pihak nilai konversi ini merupakan fungsi kesetaraan antar massa dan ener
 
 [[https://user-images.githubusercontent.com/36441664/123187010-84ffcd00-d4c3-11eb-8aad-6c40553b752b.png]]
 
-Kemudian kita terapkan via 12 alur dari ''[[flowchart|https://github.com/chetabahana/tensorflow/wiki/Untouched-Intelligences#theory]]'' yang kita sudah kita bahas sehingga persiklus identik dengan 1000 tahun atau 12.000 bulan maka iterasi peralur adalah '''seribu (1000) bulan'''.
+Kemudian kita terapkan via 12 alur dari ''[[flowchart|https://github.com/chetabahana/tensorflow/wiki/Untouched-Intelligences#theory]]'' yang kita sudah kita bahas sehingga persiklus identik dengan 1000 tahun atau 12.000 bulan. Jadi iterasi peralur adalah '''seribu (1000) bulan'''.
 
 Nah sekarang coba Anda putar otak bagaima kita lakukan simulasi logisnya di komputer?
 

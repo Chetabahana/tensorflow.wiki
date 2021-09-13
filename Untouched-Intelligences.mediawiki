@@ -432,7 +432,7 @@ Disini cahaya berlipat diri jadi pangkat dua (2) atau '''kuardrat''' dari nilai 
 
 [[Tensor-Kit#korelasi|<img width=60% src=https://user-images.githubusercontent.com/36441664/128025898-187ba576-795f-4578-af71-ff02a8b682b1.png>]]
 
-Detilnya bisa Anda ikuti pada skema expansi ''[[hewan ternak|https://github.com/chetabahana/core/wiki/%23#korelasi]]'' di bahasan angka enam (6) tentang alokasi vektor 6x100 dari angka prima ke-114 yaitu '''619''' kedalam 3 layar via skema '''10³ vs 9³''':
+Detilnya bisa Anda ikuti pada skema expansi ''[[hewan ternak|https://github.com/chetabahana/core/wiki/%23#korelasi]]'' di bahasan angka enam (6) tentang alokasi vektor 6x100 dari angka prima ke-114 yaitu '''619''' kedalam ''[[3 layar|https://github.com/chetabahana/tensorflow/wiki/Untouched-Intelligences#outline]]'' via skema '''10³ vs 9³''':
 
 ; Δ prime = 114th prime - 19 = (6 x 19)th prime - 19 = 619 - 19 = 600
 

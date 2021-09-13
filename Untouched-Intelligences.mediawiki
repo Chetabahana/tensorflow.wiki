@@ -371,6 +371,8 @@ Nah sekarang coba Anda putar otak bagaima kita lakukan simulasi logisnya di komp
 
 [[https://user-images.githubusercontent.com/36441664/90983338-96bccf00-e597-11ea-9f81-9a3847c0be27.jpg]]
 
+Pada uraian tentang ''[[Tensor-Kit#korelasi|Tensor-Kit]]'' sudah diulas bahwa fenomena ini berujung matrik 12x10 seperti berikit. Hal mana ini mewakili 12 alur verus 10 tahapan dari flowchart.
+
 ```json
 True Prime Pairs:
 (5,7), (11,13), (17,19)

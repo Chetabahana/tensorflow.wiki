@@ -367,6 +367,8 @@ Nah sekarang coba Anda putar otak bagaima kita lakukan simulasi logisnya di komp
 
 ===Logics===
 
+Menurut saya tidak ada yang lebih logis dari suatu bentuk yang diturunkan dari algoritma alam semesta dimana dia merupakan chart yang dapat di analisa oleh komputer.
+
 [[Tensor-Kit#korelasi|<img src=https://user-images.githubusercontent.com/36441664/128030733-1b940632-8b07-4ab8-bad0-656fb6e7521f.png>]]
 
 Berikut adalah chart yang dimaksud dimana basis dari penempatan angka²nya didapatkan berdasarkan ''[[astrologi|https://github.com/chetabahana/chetabahana.github.io/wiki#orientasi]]'' maka formasinya ini mewakili fenomena alam secara default.

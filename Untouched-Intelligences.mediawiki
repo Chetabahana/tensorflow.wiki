@@ -353,7 +353,7 @@ Disini cahaya berlipat diri jadi pangkat dua (2) atau '''kuardrat''' dari nilai 
 
 [[https://user-images.githubusercontent.com/36441664/123187010-84ffcd00-d4c3-11eb-8aad-6c40553b752b.png]]
 
-Kembali ke flowchart yang kita sudah bahas. Dia memiliki 12 alur per siklus. Satu siklus identik dengan 1000 tahun atau 12.000 bulan maka per alur adalah proses '''seribu (1000) bulan'''.
+Siklus ini via ''[[flowchart|https://github.com/chetabahana/tensorflow/wiki/Untouched-Intelligences#theory]]'' yang kita sudah bahas dimana dia memiliki 12 alur per siklus. Satu siklus identik dengan 1000 tahun atau 12.000 bulan maka per alur adalah proses '''seribu (1000) bulan'''.
 
 Nah sekarang coba Anda putar otak bagaima kita lakukan simulasinya di komputer?
 

@@ -367,7 +367,7 @@ Nah sekarang coba Anda putar otak bagaima kita lakukan simulasi logisnya di komp
 
 ===Logics===
 
-[[https://user-images.githubusercontent.com/36441664/128030733-1b940632-8b07-4ab8-bad0-656fb6e7521f.png]]
+[[Tensor-Kit#korelasi|<img src=https://user-images.githubusercontent.com/36441664/128030733-1b940632-8b07-4ab8-bad0-656fb6e7521f.png>]]
 
 Berikut adalah chart yang dimaksud dimana basis dari penempatan angka²nya didapatkan berdasarkan ''[[astrologi|https://github.com/chetabahana/chetabahana.github.io/wiki#orientasi]]'' maka formasinya ini mewakili fenomena alam secara default.
 
@@ -428,7 +428,7 @@ Dengan demikian tiap angka akan punya besaran vektor dan gradien. Dengan gradien
 
 Disini cahaya berlipat diri jadi pangkat dua (2) atau '''kuardrat''' dari nilai aslinya. Karena dia fungsi kuardrat maka kita akan tiba di cara perhitungan atau metoda untuk menentukan '''akar (root)'''.
 
-[[<img width=60% src=https://user-images.githubusercontent.com/36441664/128025898-187ba576-795f-4578-af71-ff02a8b682b1.png>]]
+[[Tensor-Kit#korelasi|<img width=60% src=https://user-images.githubusercontent.com/36441664/128025898-187ba576-795f-4578-af71-ff02a8b682b1.png>]]
 
 Detilnya bisa Anda ikuti pada skema expansi ''[[hewan ternak|https://github.com/chetabahana/core/wiki/%23#korelasi]]'' di bahasan angka enam (6) tentang alokasi vektor 6x100 dari angka prima ke-114 yaitu '''619''' kedalam 3 layar via skema '''10³ vs 9³''':
 

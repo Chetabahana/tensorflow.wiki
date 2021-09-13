@@ -145,7 +145,7 @@ t = earth rotation (sinodik) = 24 hours = 24 x 3600 sec = 86164.0906 sec
 L = Ve x Tm = 3682,07 km/hours x cos 26,92848° x 655,71986 = 2152612.336257 km
 ```
 
-Angka 1000 ini juga tentunya tidak semua orang akan sepaham. Yang sepaham itu adalah bahwa nilai kecepatan inilah yang terbukti sebagai ''[[Fungsi Ekuvalensi|https://id.wikipedia.org/wiki/Ekuivalensi_massa%E2%80%93energi]]'' antara massa dan energi. Namun sampai saat ini terapan ilmunya adalah perubahan massa ke energi. Untuk kebalikannya masih hampa.
+Angka 1000 ini juga tentunya tidak semua orang akan sepaham. Yang sepaham itu adalah bahwa nilai kecepatan inilah yang terbukti sebagai ''[[Fungsi Ekuvalensi|https://id.wikipedia.org/wiki/Ekuivalensi_massa%E2%80%93energi]]'' antara massa dan energi.
 
 [[<img src=https://user-images.githubusercontent.com/36441664/132945372-960f3ce0-5c48-42cd-968d-73b429fccaa5.jpg>|https://id.wikipedia.org/wiki/Ekuivalensi_massa%E2%80%93energi]]
 
@@ -153,7 +153,7 @@ Teori Ekuivalensi ini diklaim berlaku untuk alam semesta. Karena ternyata yang g
 
 [[<img width=100% src=https://user-images.githubusercontent.com/36441664/104078053-c6225e80-524e-11eb-9842-c24f11edb219.jpg>|https://en.m.wikipedia.org/wiki/Black_hole]]
 
-Namun telah ditemukan bahwa cahaya akan terhempas balik di pusatnya yang dinamakan ''Black Hole''. Jadi tak ada materi apapun yang bisa tembus disitu.
+Sampai saat ini terapan ilmunya adalah perubahan massa ke energi. Untuk kebalikannya masih belum tersentuh. Namun telah ditemukan bahwa cahaya akan terhempas balik di pusatnya yang dinamakan ''Black Hole''. Jadi tak ada materi apapun yang bisa tembus disitu.
 
 [[https://user-images.githubusercontent.com/36441664/104077748-9f175d00-524d-11eb-9c6d-6c0c4ee1fd93.gif]]
 

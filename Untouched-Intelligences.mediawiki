@@ -145,7 +145,7 @@ t = earth rotation (sinodik) = 24 hours = 24 x 3600 sec = 86164.0906 sec
 L = Ve x Tm = 3682,07 km/hours x cos 26,92848° x 655,71986 = 2152612.336257 km
 ```
 
-Angka 1000 ini juga tentunya tidak semua orang akan sepaham karena nilai kecepatan ini tertulis beda² angka dibelakang koma. Namun nyatanya satuan kilometer atau detik itu juga buatan akal pikiran sekelompok manusia. Jika mengambil satuan kelompok lain tentu beda lagi ceritanya.
+Angka 1000 ini juga tentunya tidak semua orang akan sepaham karena nilai kecepatan ini tertulis beda² angka dibelakang koma. Namun ternyata satuan kilometer atau detik itu juga buatan akal pikiran sekelompok manusia. Jika mengambil satuan kelompok lain tentu beda lagi ceritanya.
 
 [[<img src=https://user-images.githubusercontent.com/36441664/83411016-a23da580-a441-11ea-8cf7-b6486c2fc6d2.jpeg>|https://github.com/chetabahana/chetabahana.github.io/wiki/Sizing]]
 
@@ -169,7 +169,7 @@ Maka kita tiba pada kesimpulan bahwa awal mula kejadian manusia atau spesies seb
 
 [[<img width=100% src=https://user-images.githubusercontent.com/36441664/88452109-31859900-ce86-11ea-813a-7efd9aae7d26.jpg>|https://github.com/chetabahana/tensorflow/wiki/Untouched-Intelligences#frame]]
 
-Melainkan betul² dia itu tercipta dari tidak ada. Entah dengan cara apa materinya itu bermunculan sebagai atom² lalu ''ujug²'' menjadi ''[[Unit DNA|https://github.com/chetabahana/tensorflow/wiki/Untouched-Intelligences#frame]]''. Algoritma awal mula kejadian tiap manusia ini sangat penting agar dapat kita simulasi namun nyatanya tak ada dijelaskan di ''[[Wikipedia|https://en.m.wikipedia.org/wiki/DNA]]'' atau sumber lain.
+Melainkan betul² dia itu tercipta dari tidak ada. Entah dengan cara apa materinya itu bermunculan sebagai atom² lalu ''ujug²'' menjadi ''[[Unit DNA|https://github.com/chetabahana/tensorflow/wiki/Untouched-Intelligences#frame]]''. Algoritma awal mula kejadian tiap manusia ini sangat penting agar dapat kita simulasi namun nyatanya tak ada ditemukan di ''[[Wikipedia|https://en.m.wikipedia.org/wiki/DNA]]'' atau sumber lain.
 
 [[https://user-images.githubusercontent.com/36441664/84944411-ebfbe080-b10f-11ea-9e4b-2e59f3c45858.jpg]]
 

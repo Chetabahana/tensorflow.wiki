@@ -73,6 +73,10 @@ Itulah sebabnya kita manusia ini punya toleransi terhadap kesalahan. Jack Ma, sa
 
 <br>[[<img width=400 src=https://user-images.githubusercontent.com/36441664/130342612-3ea87362-04b0-4676-95f3-9a5a3b5320e1.png>|https://youtu.be/3MeMfg9_wgw]]
 
+Disini kita bisa berharap bahwa algoritma yang ada di dalamnya itu adalah pola dari default. Atau setidaknya mendekati. Ini yang sudah kita bahas detil pada sesi² sebelumnya.
+
+[[<img src=https://user-images.githubusercontent.com/36441664/101109773-3c0d2780-360a-11eb-9f21-57e2707c7d1e.jpg>|https://github.com/chetabahana/chetabahana.github.io/wiki/6#profile]]
+
 Hal ini juga berlaku uniform. Termasuk dunia digital atau komputer. Kita akan selalu berada dalam kenyataan bahwa setiap karya manusia itu bisa dipastikan belum tentu benar adanya.
 
 [[https://user-images.githubusercontent.com/36441664/130915150-53008020-e253-48b6-99c8-b14c974775e2.jpg]]
@@ -80,10 +84,6 @@ Hal ini juga berlaku uniform. Termasuk dunia digital atau komputer. Kita akan se
 Salah satu cara untuk mengatasinya maka kita cari karya manusia yang paling banyak digunakan secara global. Itu sebabnya salah pilih '''[[Windows|https://en.m.wikipedia.org/wiki/Microsoft_Windows]]'''. Sebuah karya dengan begitu banyak jam kerja pikiran otak manusia menjadikannya perangkat paling banyak digunakan di muka bumi ini.
 
 [[https://user-images.githubusercontent.com/36441664/125712858-fd635048-1970-48f7-a063-758c9c99a3a7.png]]
-
-Disini kita bisa berharap bahwa algoritma yang ada di dalamnya itu adalah pola dari default. Atau setidaknya mendekati. Ini yang sudah kita bahas detil pada sesi² sebelumnya.
-
-[[<img src=https://user-images.githubusercontent.com/36441664/101109773-3c0d2780-360a-11eb-9f21-57e2707c7d1e.jpg>|https://github.com/chetabahana/chetabahana.github.io/wiki/6#profile]]
 
 Untuk memulai simulasinya maka kita akan bergerak bukan dari simulasi embrio, gumpalan darah ataupun sperma. Disini kita pilih satuan DNA terkecil yang berlaku uniform di seluruh sel tubuh.
 

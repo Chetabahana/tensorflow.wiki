@@ -444,19 +444,19 @@ Disini calon penumpang itu tidak sama kekuatannya, ada yang muda, ada ibu² bawa
 
 [[<img src=https://user-images.githubusercontent.com/36441664/92025780-3ba28d80-ed8a-11ea-98ec-5dbd648c9939.jpg>|https://github.com/chetabahana/chetabahana.github.io/wiki#orientasi]]
 
+Seperti sudah dijelaskan setiap kemunculan atom merupakan fungsi laju cahaya yang berlipat diri jadi pangkat dua (2) atau '''kuardrat''' dari nilai aslinya. 
+
+Karena dia fungsi kuardrat maka gradien dari 114 angka pada matrik 12x10 kita hitung dengan tensorflow menggunakan metoda untuk menentukan '''akar (root)'''.
+
+[[Tensor-Kit#korelasi|<img src=https://user-images.githubusercontent.com/36441664/128624639-b5d8c73f-79af-4433-8b7b-28a35e331d21.png>|]]
+
 Dengan formasi ini maka tiap angka akan punya besaran vektor dan gradien. Dengan gradien ini kita bisa kelompokkan projek² di GitHub sebagai simulasi kemunculan atom².
 
 Berikut ini saya uraikan bagaimana korelasinya.
 
 ====Umum====
 
-Seperti sudah dijelaskan setiap kemunculan atom merupakan fungsi laju cahaya yang berlipat diri jadi pangkat dua (2) atau '''kuardrat''' dari nilai aslinya. 
-
 [[Tensor-Kit#korelasi|<img width=60% src=https://user-images.githubusercontent.com/36441664/128025898-187ba576-795f-4578-af71-ff02a8b682b1.png>]]
-
-Karena dia fungsi kuardrat maka gradien dari 114 angka pada matrik 12x10 kita hitung dengan tensorflow menggunakan metoda untuk menentukan '''akar (root)'''.
-
-[[Tensor-Kit#korelasi|<img src=https://user-images.githubusercontent.com/36441664/128624639-b5d8c73f-79af-4433-8b7b-28a35e331d21.png>|]]
 
 Detilnya bisa Anda ikuti pada skema expansi ''[[hewan ternak|https://github.com/chetabahana/core/wiki/%23#korelasi]]'' di bahasan angka enam (6) tentang alokasi vektor 6x100 dari angka prima ke-114 yaitu '''619''' kedalam ''[[3 layar|https://github.com/chetabahana/tensorflow/wiki/Untouched-Intelligences#outline]]'' via skema '''10³ vs 9³''':
 

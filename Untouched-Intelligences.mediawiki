@@ -379,7 +379,7 @@ Nah sekarang coba Anda putar otak bagaimana kita lakukan simulasi logisnya di ko
 
 ===Logics===
 
-Menurut saya tidak ada yang lebih logis daripada suatu Chart algoritma alam semesta dimana dia dapat dikonversikan sebagai bentuk simulasi munculnya atom² yang dapat di analisa oleh komputer.
+Menurut saya tidak ada yang lebih logis daripada suatu Chart algoritma alam semesta dimana dia dapat dikonversikan sebagai bentuk simulasi munculnya atom² yang dapat di analisa komputer.
 
 [[Tensor-Kit#korelasi|<img src=https://user-images.githubusercontent.com/36441664/128030733-1b940632-8b07-4ab8-bad0-656fb6e7521f.png>]]
 

@@ -387,7 +387,7 @@ Sejauh yang saya bisa dapatkan, berikut ini adalah chart yang saya pilih karena 
 
 [[<img src=https://user-images.githubusercontent.com/36441664/90983338-96bccf00-e597-11ea-9f81-9a3847c0be27.jpg>|https://github.com/chetabahana/chetabahana.github.io/wiki#orientasi]]
 
-Pada uraian tentang ''[[Tensor-Kit#korelasi|Tensor-Kit]]'' sudah diulas bahwa fenomena ini berujung matrik 12x10 seperti berikut. Hal mana ini mewakili 12 alur verus 10 tahapan dari ''[[flowchart|https://github.com/chetabahana/tensorflow/wiki/Untouched-Intelligences#theory]]''.
+Pada uraian tentang ''[[Tensor-Kit#korelasi|Tensor-Kit]]'' sudah diulas bahwa fenomena ini berujung formasi 114 angka dalam matrik 12x10 seperti berikut. Hal mana ini mewakili 12 alur verus 10 tahapan dari ''[[flowchart|https://github.com/chetabahana/tensorflow/wiki/Untouched-Intelligences#theory]]''.
 
 ```json
 True Prime Pairs:

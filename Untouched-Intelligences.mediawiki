@@ -294,7 +294,7 @@ Dengan demikian pada kedua sisi ada unit yang berjumlah sama yaitu 19. Sedangkan
 
 [[https://user-images.githubusercontent.com/36441664/95028019-445aec00-06c7-11eb-8d41-101dd4cc6d09.jpg]]
 
-Kenyataannya hal yang sama berlaku pada unit kromosom. Jumlah '''7 dan 23''' adalah 30. Sesisih antara '''12 ke 23''' adalah juga sebelas (11). Perhatikan bahwa yang 11 ini terdiri dari lima (5) grup.
+Kenyataannya hal yang sama berlaku pada unit kromosom. Jumlah '''7 dan 23''' adalah juga 30. Sesisih antara '''12 ke 23''' adalah juga 11. Perhatikan bahwa yang 11 ini terdiri dari lima (5) grup.
 
 Berikut saya uraikan konsepnya hingga menjadi '''5 vs 12''' tahapan proses.
 

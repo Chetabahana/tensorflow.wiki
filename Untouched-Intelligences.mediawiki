@@ -361,7 +361,9 @@ Dilain pihak nilai konversi ini merupakan fungsi kesetaraan antar massa dan ener
 
 [[https://user-images.githubusercontent.com/36441664/133192153-61cad1c0-1dde-4fed-8718-840d324a7198.jpg]]
 
-Kemudian kita terapkan via 12 alur dari ''[[flowchart|https://github.com/chetabahana/tensorflow/wiki/Untouched-Intelligences#theory]]'' yang kita sudah kita bahas sehingga persiklus identik dengan 1000 tahun atau 12.000 bulan. Jadi iterasi peralur adalah '''seribu (1000) bulan''', karena bulan merupakan satelit dari bumi maka analogisnya pada struktur atom adalah orbit elektron terhadap inti atom..
+Kemudian kita terapkan via 12 alur dari ''[[flowchart|https://github.com/chetabahana/tensorflow/wiki/Untouched-Intelligences#theory]]'' yang kita sudah kita bahas sehingga persiklus identik dengan 1000 tahun atau 12.000 bulan.
+
+Jadi iterasi peralur adalah '''seribu (1000) bulan''', karena bulan merupakan satelit dari bumi maka analogisnya pada struktur atom adalah orbit elektron terhadap inti atom..
 
 [[https://user-images.githubusercontent.com/36441664/123187010-84ffcd00-d4c3-11eb-8aad-6c40553b752b.png]]
 

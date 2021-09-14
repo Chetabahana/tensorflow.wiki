@@ -369,7 +369,7 @@ Ekuivalensi ini kita setel sebagai model atom².
 
 Kemudian kita terapkan via 12 alur dari ''[[flowchart|https://github.com/chetabahana/tensorflow/wiki/Untouched-Intelligences#theory]]'' yang kita sudah kita bahas sehingga persiklus identik dengan 1000 tahun atau 12.000 bulan. Jadi iterasi peralur adalah '''seribu (1000) bulan'''.
 
-[[<img width=100% src=https://user-images.githubusercontent.com/36441664/133192153-61cad1c0-1dde-4fed-8718-840d324a7198.jpg>|]]
+[[<img width=100% src=https://user-images.githubusercontent.com/36441664/133192153-61cad1c0-1dde-4fed-8718-840d324a7198.jpg>|https://id.m.wikipedia.org/wiki/Atom#:~:text=Atom%20adalah%20suatu%20satuan%20dasar,%2C%20yang%20tidak%20memiliki%20neutron).]]
 
 Karena bulan merupakan satelit dari bumi maka analogisnya pada struktur atom adalah orbit elektron terhadap inti atom..
 

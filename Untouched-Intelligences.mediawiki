@@ -367,11 +367,11 @@ Dia ini adalah perubahan materi menjadi energi. Bagaimana energi menjadi materi?
 
 [[<img width=100% src=https://user-images.githubusercontent.com/36441664/133193517-153cd43a-8397-42f8-92d1-fff8e0fed4b6.jpg>|https://www.toppr.com/guides/chemistry/structure-of-atom/atomic-number/]]
 
-Kemudian kita terapkan via 12 alur dari ''[[flowchart|https://github.com/chetabahana/tensorflow/wiki/Untouched-Intelligences#theory]]'' yang kita sudah kita bahas sehingga persiklus identik dengan 1000 tahun atau 12.000 bulan. Jadi iterasi peralur adalah '''seribu (1000) bulan'''.
+Karena bulan merupakan satelit dari bumi maka analogisnya pada struktur atom adalah orbit dari elektron terhadap inti atom. Jadi ini layaknya seperti alam semesta ada dalam suatu materi.
 
 [[<img width=100% src=https://user-images.githubusercontent.com/36441664/133192153-61cad1c0-1dde-4fed-8718-840d324a7198.jpg>|https://id.m.wikipedia.org/wiki/Atom#:~:text=Atom%20adalah%20suatu%20satuan%20dasar,%2C%20yang%20tidak%20memiliki%20neutron).]]
 
-Karena bulan merupakan satelit dari bumi maka analogisnya pada struktur atom adalah orbit dari elektron terhadap inti atom. Jadi ini layaknya seperti alam semesta ada dalam suatu materi.
+Kemudian kita terapkan via 12 alur dari ''[[flowchart|https://github.com/chetabahana/tensorflow/wiki/Untouched-Intelligences#theory]]'' yang kita sudah kita bahas sehingga persiklus identik dengan 1000 tahun atau 12.000 bulan. Jadi iterasi peralur adalah '''seribu (1000) bulan'''. Dengan demikian proses tiap booting dari emulator identik dengan satu (1) bulan.
 
 [[https://user-images.githubusercontent.com/36441664/123187010-84ffcd00-d4c3-11eb-8aad-6c40553b752b.png]]
 

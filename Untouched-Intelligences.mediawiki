@@ -367,7 +367,7 @@ Dilain pihak nilai konversi ini merupakan fungsi kesetaraan antar massa dan ener
 Rumus ini juga digunakan untuk mengukur besarnya energi yang dihasilkan dalam reaksi nuklir. Perubahan massa isotop sebelum dan sesudah reaksi nuklir diperhitungkan. Dimana jumlah massa yang hilang sesudah reaksi nuklir (Δm) dikalikan dengan kuadrat kecepatan cahaya, hasilnya sama dengan energi yang dilepaskan dalam reaksi nuklir tersebut. (''[[Wikipedia|https://id.wikipedia.org/wiki/Ekuivalensi_massa%E2%80%93energi]]'')
 </blockquote>
 
-Dia ini adalah perubahan materi menjadi energi. Bagaimana energi menjadi materi? Seperti sudah dijelaskan perihal ini masih merupakan misteri bagi ilmu pengetahuan. Jadi disini apa boleh buat kita ambil ekuivalensi ini sebagai model atom² yang muncul di bumi dari pusaran energi tata surya.
+Dia ini adalah perubahan materi menjadi energi. Bagaimana energi menjadi materi? Seperti sudah dijelaskan perihal ini masih merupakan misteri bagi ilmu pengetahuan. Jadi disini apa boleh buat kita ambil ekuivalensi ini sebagai model atom² yang muncul dari pusaran energi tata surya.
 
 [[<img width=100% src=https://user-images.githubusercontent.com/36441664/133193517-153cd43a-8397-42f8-92d1-fff8e0fed4b6.jpg>|https://www.toppr.com/guides/chemistry/structure-of-atom/atomic-number/]]
 

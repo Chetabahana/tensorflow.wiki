@@ -440,11 +440,11 @@ Detil sampai ke matriks ini bisa Anda ikuti di ''[[halaman muka|https://github.c
 
 [[https://user-images.githubusercontent.com/36441664/84390440-cbb8b700-ac21-11ea-8af2-17e339c06779.jpg]]
 
-Disini calon penumpang itu tidak sama kekuatannya, ada yang muda, ada ibu² bawa bayi, juga ada yang nenek², dan ada yang punya kemauan kuat untuk sejajar bangkunya sesuai chart.
+Disini calon penumpang itu tidak sama kekuatannya, ada yang muda, ada ibu² bawa bayi, juga ada yang nenek², dan ada yang punya kemauan kuat untuk sejajar bangkunya sesuai chart. Dengan demikian formasi akhir yaitu matrik 12x10 ini kita setel sebagai kemunculan atom².
 
 [[<img src=https://user-images.githubusercontent.com/36441664/92025780-3ba28d80-ed8a-11ea-98ec-5dbd648c9939.jpg>|https://github.com/chetabahana/chetabahana.github.io/wiki#orientasi]]
 
-Setiap kemunculan atom merupakan fungsi laju cahaya yang berlipat diri jadi pangkat dua (2) atau '''kuardrat''' dari nilai aslinya maka gradien dari 114 angka pada matrik 12x10 kita hitung dengan tensorflow menggunakan metoda untuk menentukan '''akar (root)'''.
+Setiap kemunculan atom merupakan fungsi laju cahaya yang berlipat diri jadi pangkat dua (2) atau '''kuardrat''' dari nilai aslinya maka gradien dari 114 angka pada matrik 12x10 ini kita hitung dengan tensorflow menggunakan metoda untuk menentukan '''akar (root)'''.
 
 [[Tensor-Kit#grounds|<img src=https://user-images.githubusercontent.com/36441664/128624639-b5d8c73f-79af-4433-8b7b-28a35e331d21.png>|]]
 

@@ -424,6 +424,10 @@ layer| 1st |       2nd       |                3rd                |∑(2,3)
      |-- {12¨} --|
 ```
 
+Detil sampai ke matriks ini bisa Anda ikuti di ''[[halaman muka|https://github.com/chetabahana/chetabahana.github.io/wiki#orientasi]]'' dari projek dengan kondisi  mengambil logika rebutan posisi bus mudik dimana penumpang itu tidak sama kekuatannya, ada yang muda, ada ibu² bawa bayi, juga yang nenek², dan ada yang punya kemauan kuat untuk sejajar bangkunya sesuai chart.
+
+[[<img src=https://user-images.githubusercontent.com/36441664/92025780-3ba28d80-ed8a-11ea-98ec-5dbd648c9939.jpg>|https://github.com/chetabahana/chetabahana.github.io/wiki#orientasi]]
+
 Dengan demikian tiap angka akan punya besaran vektor dan gradien. Dengan gradien ini kita bisa kelompokkan projek² di GitHub kemudian kita pilih yang paling mendekati.
 
 ====Umum====

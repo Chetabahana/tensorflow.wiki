@@ -272,11 +272,11 @@ Kenyataannya algoritma default yang menjadi pilar bidang masing² belum tersentu
 
 Pada bagian lain sudah diuraikan bahwa algoritmanya berupa suatu bentuk susunan yang tertata sangat rapih dimana kita akan sampai pada kesimpulan frame nya itu ada di angka '''19 dan 30'''.
 
+[[<img width=300 src=https://user-images.githubusercontent.com/36441664/93136038-7a7b0080-f705-11ea-8e8e-f426fb71e1d8.jpeg>|https://github.com/chetabahana/chetabahana.github.io/wiki#Properti]]
+
+Angka 30 ini menyiratkan lamanya bulan mengitari bumi dalam hitungan hari dimana hari adalah putaran bumi itu sendiri. Hal mana angka ini juga yang menjadi framing pada Sistem DNA.
+
 [[https://user-images.githubusercontent.com/36441664/91654837-66fd5200-ead6-11ea-885f-26660998c1ac.png]]
-
-Angka 30 ini menyiratkan lamanya bulan mengitari bumi dalam hitungan hari dimana hari adalah putaran bumi itu sendiri.
-
-[[<img width=300 src=https://user-images.githubusercontent.com/36441664/93136038-7a7b0080-f705-11ea-8e8e-f426fb71e1d8.jpeg>|]]
 
 Pada komputer kita harus simulasikan ''12 ke 19'' dengan '''tujuh (7)''' unit diluar 12 komponen storage maka disini kita ambil folder default. Kebetulan di Windows 10 jumlahnya persis tujuh (7).
 

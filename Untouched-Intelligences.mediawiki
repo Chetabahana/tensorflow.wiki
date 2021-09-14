@@ -353,7 +353,7 @@ Intisari dari uraian yang saya sampaikan di atas adalah bahwasanya ada korelasi 
 
 [[emulator|<img src=https://user-images.githubusercontent.com/36441664/123187877-33f0d880-d4c5-11eb-9556-6ab79f69dc45.png>]]
 
-Iterasi ini berfungsi sebagai ekuivalensi suatu unit kedalam 1000 sub-unit. Dimana angka 1000 ini berasal dari ''[[konversi|https://github.com/chetabahana/tensorflow/wiki/Untouched-Intelligences#form]]'' satuan kecepatan cahaya antara pusaran bumi, bulan dan matahari.
+Iterasi ini berfungsi sebagai ekuivalensi suatu unit kedalam booting 1000 sub-unit. Dimana angka 1000 ini berasal dari ''[[konversi|https://github.com/chetabahana/tensorflow/wiki/Untouched-Intelligences#form]]'' satuan kecepatan cahaya antara pusaran bumi, bulan dan matahari.
 
 [[<img src=https://user-images.githubusercontent.com/36441664/90888069-be693700-e3df-11ea-8504-4733f56f8ab4.jpeg>|https://github.com/chetabahana/tensorflow/wiki/Untouched-Intelligences#form]]
 

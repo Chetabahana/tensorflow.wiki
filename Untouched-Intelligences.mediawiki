@@ -276,6 +276,8 @@ Pada bagian lain sudah diuraikan bahwa algoritmanya berupa suatu bentuk susunan 
 
 Angka 30 ini menyiratkan lamanya bulan mengitari bumi dalam hitungan hari dimana hari adalah putaran bumi itu sendiri.
 
+[[<img width=300 src=https://user-images.githubusercontent.com/36441664/93136038-7a7b0080-f705-11ea-8e8e-f426fb71e1d8.jpeg>|]]
+
 Pada komputer kita harus simulasikan ''12 ke 19'' dengan '''tujuh (7)''' unit diluar 12 komponen storage maka disini kita ambil folder default. Kebetulan di Windows 10 jumlahnya persis tujuh (7).
 
 [[Modul-Interface#Basis|<img src=https://user-images.githubusercontent.com/36441664/128616124-8a301c20-dbff-446b-9404-d63c4c6f6e8b.png>]]

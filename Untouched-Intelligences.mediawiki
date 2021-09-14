@@ -383,7 +383,7 @@ Menurut saya tidak ada yang lebih logis daripada suatu Chart yang diturunkan dar
 
 [[Tensor-Kit#korelasi|<img src=https://user-images.githubusercontent.com/36441664/128030733-1b940632-8b07-4ab8-bad0-656fb6e7521f.png>]]
 
-Berikut adalah chart yang saya pilih dimana formasi angka²nya berdasarkan analisa ''[[astrologi|https://github.com/chetabahana/chetabahana.github.io/wiki#orientasi]]'' sehingga bisa dikatakan mewakili fenomena alam secara default.
+Sejauh yang saya bisa dapat, berikut ini adalah chart yang saya pilih karena formasi angka²nya berdasarkan analisa ''[[astrologi|https://github.com/chetabahana/chetabahana.github.io/wiki#orientasi]]'' sehingga bisa dikatakan mewakili fenomena alam secara default.
 
 [[<img src=https://user-images.githubusercontent.com/36441664/90983338-96bccf00-e597-11ea-9f81-9a3847c0be27.jpg>|https://github.com/chetabahana/chetabahana.github.io/wiki#orientasi]]
 

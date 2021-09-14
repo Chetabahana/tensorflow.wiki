@@ -444,7 +444,9 @@ Disini calon penumpang itu tidak sama kekuatannya, ada yang muda, ada ibu² bawa
 
 [[<img src=https://user-images.githubusercontent.com/36441664/92025780-3ba28d80-ed8a-11ea-98ec-5dbd648c9939.jpg>|https://github.com/chetabahana/chetabahana.github.io/wiki#orientasi]]
 
-Dengan formasi ini maka tiap angka akan punya besaran vektor dan gradien. Dengan gradien ini kita bisa kelompokkan projek² di GitHub kemudian kita pilih yang paling mendekati.
+Dengan formasi ini maka tiap angka akan punya besaran vektor dan gradien. Dengan gradien ini kita bisa kelompokkan projek² di GitHub sebagai simulasi kemunculan atom².
+
+Berikut ini saya uraikan bagaimana korelasinya.
 
 ====Umum====
 

@@ -1029,7 +1029,7 @@ Korelasi ini adalah berdasarkan asumsi bahwa pola dari materi menjadi Unit DNA a
 
 [[<img width=250 src=https://user-images.githubusercontent.com/36441664/97512721-d3081380-19bc-11eb-9778-96bba45c7e74.png>]]
 
-Dari format ''[[(2,3) ke (19,30)|https://github.com/chetabahana/tensorflow/wiki/Untouched-Intelligences#branching]]'' kita akan sampai ke susunan berikut. Perhatikan bahwa 19 menjadi 20 ke 3 berujung '''[[50 ke 68|https://github.com/chetabahana/tensorflow/wiki/Untouched-Intelligences#system]]''' dimana selisihnya yang 18 berulang jadi 19 ke 20 lagi. Skemanya dijalankan berdasarkan ''Teori 12'' terdiri dari sepasang angka 6 yang dihubungkan oleh 7 unit terdiri 2 dan 5.
+Dari format ''[[(2,3) ke (19,30)|https://github.com/chetabahana/tensorflow/wiki/Untouched-Intelligences#branching]]'' kita akan sampai ke susunan berikut. Perhatikan bahwa 19 menjadi 20 ke 3 berujung '''[[50 ke 68|https://github.com/chetabahana/tensorflow/wiki/Untouched-Intelligences#system]]''' dimana selisihnya yang 18 berulang jadi 19 ke 20 lagi. Ini dijalankan berdasarkan ''Teori 12'' terdiri dari sepasang angka 6 yang dihubungkan oleh 7 unit terdiri 2 dan 5.
 
 ```json
 True Prime Pairs:

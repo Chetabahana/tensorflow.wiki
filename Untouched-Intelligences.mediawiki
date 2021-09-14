@@ -450,9 +450,11 @@ Berikut ini saya uraikan bagaimana korelasinya.
 
 ====Umum====
 
-Disini cahaya berlipat diri jadi pangkat dua (2) atau '''kuardrat''' dari nilai aslinya. Karena dia fungsi kuardrat maka kita akan tiba di cara perhitungan atau metoda untuk menentukan '''akar (root)'''.
+Seperti sudah dijelaskan setiap kemunculan atom merupakan fungsi laju cahaya yang berlipat diri jadi pangkat dua (2) atau '''kuardrat''' dari nilai aslinya. 
 
 [[Tensor-Kit#korelasi|<img width=60% src=https://user-images.githubusercontent.com/36441664/128025898-187ba576-795f-4578-af71-ff02a8b682b1.png>]]
+
+Karena dia fungsi kuardrat maka gradien dari 114 angka pada matrik 12x10 kita hitung dengan tensorflow menggunakan metoda untuk menentukan '''akar (root)'''.
 
 Detilnya bisa Anda ikuti pada skema expansi ''[[hewan ternak|https://github.com/chetabahana/core/wiki/%23#korelasi]]'' di bahasan angka enam (6) tentang alokasi vektor 6x100 dari angka prima ke-114 yaitu '''619''' kedalam ''[[3 layar|https://github.com/chetabahana/tensorflow/wiki/Untouched-Intelligences#outline]]'' via skema '''10³ vs 9³''':
 

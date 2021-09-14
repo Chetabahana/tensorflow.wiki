@@ -448,7 +448,7 @@ Setiap kemunculan atom merupakan fungsi laju cahaya yang berlipat diri jadi pang
 
 [[Tensor-Kit#grounds|<img src=https://user-images.githubusercontent.com/36441664/128624639-b5d8c73f-79af-4433-8b7b-28a35e331d21.png>|]]
 
-Dengan formasi ini maka tiap angka akan punya besaran vektor dan gradien. Dengan gradien ini kita bisa kelompokkan projek² di GitHub sebagai simulasi kemunculan atom².
+Dengan formasi ini maka tiap angka akan punya besaran vektor dan gradien. Dengan gradien ini kita bisa kelompokkan projek² di GitHub untuk kita pilih sebagai simulasi kemunculan atom².
 
 Berikut ini saya uraikan bagaimana korelasinya.
 

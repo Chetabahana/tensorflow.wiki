@@ -456,6 +456,8 @@ Seperti sudah dijelaskan setiap kemunculan atom merupakan fungsi laju cahaya yan
 
 Karena dia fungsi kuardrat maka gradien dari 114 angka pada matrik 12x10 kita hitung dengan tensorflow menggunakan metoda untuk menentukan '''akar (root)'''.
 
+[[Tensor-Kit#korelasi|<img src=https://user-images.githubusercontent.com/36441664/128624639-b5d8c73f-79af-4433-8b7b-28a35e331d21.png>|]]
+
 Detilnya bisa Anda ikuti pada skema expansi ''[[hewan ternak|https://github.com/chetabahana/core/wiki/%23#korelasi]]'' di bahasan angka enam (6) tentang alokasi vektor 6x100 dari angka prima ke-114 yaitu '''619''' kedalam ''[[3 layar|https://github.com/chetabahana/tensorflow/wiki/Untouched-Intelligences#outline]]'' via skema '''10³ vs 9³''':
 
 ; Δ prime = 114th prime - 19 = (6 x 19)th prime - 19 = 619 - 19 = 600

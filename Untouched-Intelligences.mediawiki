@@ -339,7 +339,7 @@ True Prime Pairs:
 |----- 23 -----|--- 30 --|--------------- 139 --------------|
 ```
 
-Kesimpulannya algoritma Sistem DNA ini tidak berdiri sendiri. Dia adalah bagian dari skema besar berbagai algorima default pada alam semesta. Algoritma anti paralel ''[[5` dan 3` ke 3` dan 5`|https://github.com/chetabahana/tensorflow/wiki/Untouched-Intelligences#skema]]'' itu juga tidak hanya terjadi padanya melainkan secara keseluruhan, hanya saja kita tidak menyadarinya.
+Algoritma anti paralel ''[[5` dan 3` ke 3` dan 5`|https://github.com/chetabahana/tensorflow/wiki/Untouched-Intelligences#skema]]'' itu juga tidak hanya terjadi padanya melainkan secara keseluruhan, hanya saja kita tidak menyadarinya.
 
 [[https://user-images.githubusercontent.com/36441664/86317857-ad5f3d80-bc5a-11ea-9b79-2584bf576096.jpg]]
 
@@ -541,6 +541,8 @@ Dari angka 71 ini kita bisa lihat bahwa crossing terjadi via skema ''[[palindrom
 Karena bulan merupakan satelit dari bumi maka analogisnya pada struktur atom adalah orbit dari elektron terhadap inti atom yang mana tata surya kita ini sendiri muncul karena adanya pusaran energi lain lagi di alam semesta. Jadi ini layaknya seperti alam semesta dalam suatu materi.
 
 [[<img width=100% src=https://user-images.githubusercontent.com/36441664/133192153-61cad1c0-1dde-4fed-8718-840d324a7198.jpg>|https://id.m.wikipedia.org/wiki/Atom#:~:text=Atom%20adalah%20suatu%20satuan%20dasar,%2C%20yang%20tidak%20memiliki%20neutron).]]
+
+Kesimpulannya algoritma Sistem DNA itu tidak berdiri sendiri. Dia adalah bagian dari skema besar berbagai algorima default pada alam semesta.
 
 ====Khusus====
 

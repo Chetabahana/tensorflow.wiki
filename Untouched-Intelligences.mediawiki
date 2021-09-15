@@ -462,7 +462,7 @@ Berikut ini saya uraikan bagaimana korelasinya.
 
 ====Umum====
 
-Sesuai bahasan ''[[Tensor-Kit#korelasi|Tensor Kit]]'' dengan emulator ini akan dilakukannya penyortiran dalam dua tingkat sehingga per tingkatnya adalah satu per seribu (1/1000) atau akar kuardrat dari satu per sejuta. 
+Sesuai bahasan ''[[Tensor-Kit#korelasi|Tensor Kit]]'' maka dengan emulator ini akan dilakukan penyortiran dalam dua tingkat sehingga per tingkatnya adalah satu per seribu (1/1000) atau akar kuardrat dari satu per sejuta. 
 
 [[Tensor-Kit#korelasi|<img width=60% src=https://user-images.githubusercontent.com/36441664/128025898-187ba576-795f-4578-af71-ff02a8b682b1.png>]]
 

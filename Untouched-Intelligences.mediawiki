@@ -361,10 +361,6 @@ Iterasi ini berfungsi sebagai ekuivalensi suatu unit kedalam booting 1000 sub-un
 
 [[<img src=https://user-images.githubusercontent.com/36441664/90888069-be693700-e3df-11ea-8504-4733f56f8ab4.jpeg>|https://github.com/chetabahana/tensorflow/wiki/Untouched-Intelligences#form]]
 
-Karena bulan merupakan satelit dari bumi maka analogisnya pada struktur atom adalah orbit dari elektron terhadap inti atom yang mana tata surya kita ini sendiri muncul karena adanya pusaran energi lain lagi di alam semesta. Jadi ini layaknya seperti alam semesta dalam suatu materi.
-
-[[<img width=100% src=https://user-images.githubusercontent.com/36441664/133192153-61cad1c0-1dde-4fed-8718-840d324a7198.jpg>|https://id.m.wikipedia.org/wiki/Atom#:~:text=Atom%20adalah%20suatu%20satuan%20dasar,%2C%20yang%20tidak%20memiliki%20neutron).]]
-
 Dilain pihak nilai konversi ini merupakan fungsi kesetaraan antar massa dan energi dimana energi adalah massa dikalikan kuadrat dari nilai tersebut.
 
 <blockquote>
@@ -541,6 +537,10 @@ Detilnya bisa Anda ikuti pada skema expansi ''[[hewan ternak|https://github.com/
 Dari angka 71 ini kita bisa lihat bahwa crossing terjadi via skema ''[[palindrom 3,6,9|https://github.com/chetabahana/tensorflow/wiki/Untouched-Intelligences#profile]]'' dilakukan secara silang pada '''[[0#Pola|5 vs 6]]''' titik pusaran yang ''membelah'' [[komposisi (2,3)|https://github.com/chetabahana/tensorflow/wiki/Untouched-Intelligences#frame]] sehingga berujung di ''[[30 ke 31|https://github.com/chetabahana/tensorflow/wiki/Untouched-Intelligences#node]]''.
 
 [[https://user-images.githubusercontent.com/36441664/105896273-2b48c300-6049-11eb-91c5-5267c6d05c8d.png]]
+
+Karena bulan merupakan satelit dari bumi maka analogisnya pada struktur atom adalah orbit dari elektron terhadap inti atom yang mana tata surya kita ini sendiri muncul karena adanya pusaran energi lain lagi di alam semesta. Jadi ini layaknya seperti alam semesta dalam suatu materi.
+
+[[<img width=100% src=https://user-images.githubusercontent.com/36441664/133192153-61cad1c0-1dde-4fed-8718-840d324a7198.jpg>|https://id.m.wikipedia.org/wiki/Atom#:~:text=Atom%20adalah%20suatu%20satuan%20dasar,%2C%20yang%20tidak%20memiliki%20neutron).]]
 
 ====Khusus====
 

@@ -456,7 +456,7 @@ Dengan formasi ini maka tiap angka akan punya besaran vektor dan gradien. Dengan
 
 [[Tensor-Kit#grounds|<img src=https://user-images.githubusercontent.com/36441664/128624639-b5d8c73f-79af-4433-8b7b-28a35e331d21.png>|]]
 
-Berdasarkan 10 tahap ''flowchart'' kita pilih 100 projek ke '''matrik 10x10''' yang disetel via dua (2) akun user dan organisasi dengan algoritma Windows di 12 drive sehingga jumlah seluruhnya tepat 114.
+Berdasarkan 10 tahap ''flowchart'' kita pilih 100 projek ke '''matrik 10x10''' yang disetel via dua (2) akun '''[[user dan organisasi|https://github.com/chetabahana/tensorflow/wiki/Tensor-Kit#branching]]''' dengan algoritma Windows di 12 drive sehingga jumlah semuanya tepat 114.
 
 Berikut ini saya uraikan bagaimana korelasinya.
 
@@ -1122,7 +1122,7 @@ Jadi Id dari tujuh (7) kasus ada pada angka 10, 11, 12, 14, 15, 26 dan berujung 
 
 [[<img width=100% src=https://user-images.githubusercontent.com/36441664/99020210-96c5dd00-2590-11eb-8201-7590eb31ac59.jpg>|https://github.com/chetabahana/tensorflow/wiki/Untouched-Intelligences#pola]]
 
-Dengan mengambil pola 50 ke 52 sistem sampai di selisihnya yaitu di angka dua (2). Disini vektor dan gradien dari ''id: 68'' selesai dilakukan dimana kita sampai ke ujung dari layar kedua. Berikutnya kita pasangkan masing² kasus dengan pola antara akun '''[[user dan organisasi|https://github.com/chetabahana/tensorflow/wiki/Tensor-Kit#branching]]''' di GitHub.
+Dengan mengambil pola 50 ke 52 sistem sampai di selisihnya yaitu di angka dua (2). Disini vektor dan gradien dari ''id: 68'' selesai dilakukan dimana kita sampai ke ujung dari layar kedua. Berikutnya kita pasangkan masing² kasus dengan pola antara akun ''[[user dan organisasi|https://github.com/chetabahana/tensorflow/wiki/Untouched-Intelligences#logics ]]'' di GitHub.
 
 [[https://user-images.githubusercontent.com/36441664/127580784-fe20d28b-faf2-4928-b0ca-19591778a76a.png]]
 

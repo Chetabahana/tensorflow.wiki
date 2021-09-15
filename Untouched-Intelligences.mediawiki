@@ -442,11 +442,9 @@ layer| 1st |       2nd       |                3rd                |∑(2,3)
 
 Detil sampai ke matriks ini bisa Anda ikuti di ''[[halaman muka|https://github.com/chetabahana/chetabahana.github.io/wiki#orientasi]]'' dari projek yaitu dengan mengambil logika rebutan posisi bus mudik dimana kondisi akhir merupakan kondisi default.
 
-[[https://user-images.githubusercontent.com/36441664/84390440-cbb8b700-ac21-11ea-8af2-17e339c06779.jpg]]
+[[<img src=https://user-images.githubusercontent.com/36441664/92025780-3ba28d80-ed8a-11ea-98ec-5dbd648c9939.jpg>|https://github.com/chetabahana/chetabahana.github.io/wiki#orientasi]]
 
 Disini calon penumpang itu tidak sama kekuatannya, ada yang muda, ada ibu² bawa bayi, juga ada yang nenek², dan ada yang punya kemauan kuat untuk sejajar bangkunya sesuai chart. Dengan demikian formasi akhir yaitu matrik 12x10 ini kita setel sebagai kemunculan atom².
-
-[[<img src=https://user-images.githubusercontent.com/36441664/92025780-3ba28d80-ed8a-11ea-98ec-5dbd648c9939.jpg>|https://github.com/chetabahana/chetabahana.github.io/wiki#orientasi]]
 
 [[https://upload.wikimedia.org/wikipedia/commons/thumb/9/98/Periodic_table_%28polyatomic%29.svg/800px-Periodic_table_%28polyatomic%29.svg.png]]
 
@@ -455,6 +453,8 @@ Setiap kemunculan atom merupakan fungsi laju cahaya yang berlipat diri jadi pang
 [[Tensor-Kit#grounds|<img src=https://user-images.githubusercontent.com/36441664/128624639-b5d8c73f-79af-4433-8b7b-28a35e331d21.png>|]]
 
 Dengan formasi ini maka tiap angka akan punya besaran vektor dan gradien. Dengan gradien ini kita bisa kelompokkan projek² di GitHub untuk kita pilih sebagai simulasi kemunculan atom².
+
+[[https://user-images.githubusercontent.com/36441664/84390440-cbb8b700-ac21-11ea-8af2-17e339c06779.jpg]]
 
 Berikut ini saya uraikan bagaimana korelasinya.
 

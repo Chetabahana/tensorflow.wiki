@@ -450,11 +450,11 @@ Disini calon penumpang itu tidak sama kekuatannya, ada yang muda, ada ibu² bawa
 
 Setiap kemunculan atom merupakan fungsi laju cahaya yang berlipat diri jadi pangkat dua (2) atau '''kuardrat''' dari nilai aslinya maka gradien dari 114 angka pada matrik 12x10 ini kita hitung dengan tensorflow menggunakan metoda untuk menentukan '''akar (root)'''.
 
-[[Tensor-Kit#grounds|<img src=https://user-images.githubusercontent.com/36441664/128624639-b5d8c73f-79af-4433-8b7b-28a35e331d21.png>|]]
+[[https://user-images.githubusercontent.com/36441664/84390440-cbb8b700-ac21-11ea-8af2-17e339c06779.jpg]]
 
 Dengan formasi ini maka tiap angka akan punya besaran vektor dan gradien. Dengan gradien ini kita bisa kelompokkan projek² di GitHub untuk kita pilih sebagai simulasi kemunculan atom².
 
-[[https://user-images.githubusercontent.com/36441664/84390440-cbb8b700-ac21-11ea-8af2-17e339c06779.jpg]]
+[[Tensor-Kit#grounds|<img src=https://user-images.githubusercontent.com/36441664/128624639-b5d8c73f-79af-4433-8b7b-28a35e331d21.png>|]]
 
 Berikut ini saya uraikan bagaimana korelasinya.
 

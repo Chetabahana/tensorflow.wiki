@@ -456,7 +456,7 @@ Dengan formasi ini maka tiap angka akan punya besaran vektor dan gradien. Dengan
 
 [[Tensor-Kit#grounds|<img src=https://user-images.githubusercontent.com/36441664/128624639-b5d8c73f-79af-4433-8b7b-28a35e331d21.png>|]]
 
-Berdasarkan 10 tahap ''flowchart'' kita pilih 100 projek kedalam '''matrik 10x10''' yang disetel via 2 akun '''[[user dan organisasi|https://github.com/chetabahana/tensorflow/wiki/Tensor-Kit#branching]]''' dengan algoritma Windows di 12 drive sehingga jumlah semuanya tepat 114.
+Berdasarkan 10 tahap ''flowchart'' kita pilih 100 projek via '''matrik 10x10''' yang disetel dengan 2 akun '''[[user dan organisasi|https://github.com/chetabahana/tensorflow/wiki/Tensor-Kit#branching]]''' dan algoritma Windows di 12 drive sehingga jumlah semuanya tepat 114.
 
 Berikut ini saya uraikan bagaimana korelasinya.
 

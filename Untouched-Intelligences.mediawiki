@@ -456,7 +456,7 @@ Dengan formasi ini maka tiap angka akan punya besaran vektor dan gradien. Dengan
 
 [[Tensor-Kit#grounds|<img src=https://user-images.githubusercontent.com/36441664/128624639-b5d8c73f-79af-4433-8b7b-28a35e331d21.png>|]]
 
-Berdasarkan 10 tahapan pada ''flowchart'' kita akan pilih sebanyak seratus (100) projek dalam bentuk matrik 10x10 yang disetel via algoritma Windows yang tersimpan di Drive A: dan B:
+Berdasarkan 10 tahap pada ''flowchart'' kita akan pilih sebanyak seratus (100) projek dalam bentuk '''matrik 10x10''' yang disetel via algoritma Windows yang tersimpan di Drive A: dan B:
 
 Berikut ini saya uraikan bagaimana korelasi.
 

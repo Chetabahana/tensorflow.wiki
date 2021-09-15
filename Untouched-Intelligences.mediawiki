@@ -446,7 +446,7 @@ Detil sampai ke matriks ini bisa Anda ikuti di ''[[halaman muka|https://github.c
 
 Disini calon penumpang itu tidak sama kekuatannya, ada yang muda, ada ibu² bawa bayi, juga ada yang nenek², dan ada yang punya kemauan kuat untuk sejajar bangkunya sesuai chart. Dengan demikian formasi akhir yaitu matrik 12x10 ini kita setel sebagai kemunculan atom².
 
-[[https://upload.wikimedia.org/wikipedia/commons/thumb/9/98/Periodic_table_%28polyatomic%29.svg/800px-Periodic_table_%28polyatomic%29.svg.png]]
+[[<img src=https://upload.wikimedia.org/wikipedia/commons/thumb/9/98/Periodic_table_%28polyatomic%29.svg/800px-Periodic_table_%28polyatomic%29.svg.png>|https://id.m.wikipedia.org/wiki/Periode_tabel_periodik]]
 
 Setiap kemunculan atom merupakan fungsi laju cahaya yang berlipat diri jadi pangkat dua (2) atau '''kuardrat''' dari nilai aslinya maka gradien dari 114 angka pada matrik 12x10 ini kita hitung dengan tensorflow menggunakan metoda untuk menentukan '''akar (root)'''.
 

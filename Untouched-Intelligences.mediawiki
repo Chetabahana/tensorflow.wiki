@@ -462,7 +462,7 @@ Berikut ini saya uraikan bagaimana korelasinya.
 
 ====Umum====
 
-Skrmanya dilakukan via booting per iterasi yang identik dengan satu (1) bulan dimana frame dari kedua akun adalah 30 sehingga 100 projek yang kita ambil akan terbagi kedalam formasi (60,40).
+Skemanya dilakukan via iterasi. Dia identik dengan satu (1) bulan per booting dimana frame dari kedua akun adalah 30 sehingga 100 projek yang kita ambil akan terbagi kedalam formasi (60,40).
 
 [[Tensor-Kit#korelasi|<img width=60% src=https://user-images.githubusercontent.com/36441664/128025898-187ba576-795f-4578-af71-ff02a8b682b1.png>]]
 

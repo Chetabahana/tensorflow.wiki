@@ -436,6 +436,8 @@ layer| 1st |       2nd       |                3rd                |∑(2,3)
      |-- {12¨} --|
 ```
 
+Berdasarkan 10 tahap ''flowchart'' kita pilih 100 projek via '''matrik 10x10''' yang disetel dengan 2 akun '''[[user dan organisasi|https://github.com/chetabahana/tensorflow/wiki/Tensor-Kit#branching]]''' dan algoritma Windows di 12 drive sehingga jumlah semuanya tepat 114.
+
 Detil sampai ke matriks ini bisa Anda ikuti di ''[[halaman muka|https://github.com/chetabahana/chetabahana.github.io/wiki#orientasi]]'' dari projek yaitu dengan mengambil logika rebutan posisi bus mudik dimana kondisi akhir merupakan kondisi default.
 
 [[<img src=https://user-images.githubusercontent.com/36441664/92025780-3ba28d80-ed8a-11ea-98ec-5dbd648c9939.jpg>|https://github.com/chetabahana/chetabahana.github.io/wiki#orientasi]]
@@ -451,8 +453,6 @@ Dengan formasi ini maka tiap angka akan punya besaran vektor dan gradien. Dengan
 Setiap kemunculan atom merupakan fungsi laju cahaya yang berlipat diri jadi pangkat dua (2) atau '''kuardrat''' dari nilai aslinya maka gradien dari 114 angka pada matrik 12x10 ini kita hitung dengan tensorflow menggunakan metoda untuk menentukan '''akar (root)'''.
 
 [[Tensor-Kit#grounds|<img src=https://user-images.githubusercontent.com/36441664/128624639-b5d8c73f-79af-4433-8b7b-28a35e331d21.png>|]]
-
-Berdasarkan 10 tahap ''flowchart'' kita pilih 100 projek via '''matrik 10x10''' yang disetel dengan 2 akun '''[[user dan organisasi|https://github.com/chetabahana/tensorflow/wiki/Tensor-Kit#branching]]''' dan algoritma Windows di 12 drive sehingga jumlah semuanya tepat 114.
 
 Berikut ini saya uraikan bagaimana korelasinya.
 

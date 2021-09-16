@@ -480,7 +480,7 @@ Skemanya dilakukan via iterasi yang identik dengan satu (1) bulan per booting. K
 
 [[Tensor-Kit#korelasi|<img width=60% src=https://user-images.githubusercontent.com/36441664/128025898-187ba576-795f-4578-af71-ff02a8b682b1.png>]]
 
-Sesuai bahasan ''[[Tensor-Kit#korelasi|Tensor Kit]]'' maka dengan emulator ini akan dilakukan penyortiran dalam 2 tingkat sehingga per tingkatnya adalah satu per seribu (1/1000) atau akar kuardrat dari satu per sejuta. 
+Sesuai bahasan ''[[Tensor-Kit#korelasi|Tensor Kit]]'' maka penyortiran projek dengan emulator dilakukan dalam 2 tingkat sehingga per tingkatnya adalah satu per seribu (1/1000) atau akar kuardrat dari satu per sejuta. 
 
 [[Tensor-Kit#Grounds|<img width=400 src=https://user-images.githubusercontent.com/36441664/88867844-d1517700-d238-11ea-8cc0-68b0480c500c.jpg>]]
 

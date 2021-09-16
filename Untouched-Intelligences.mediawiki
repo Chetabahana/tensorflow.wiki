@@ -554,6 +554,8 @@ Kita awali dengan mengulas korelasi antara 100 ini dengan 2 akun (user dan organ
 
 Secara faktor dia memiliki keistimewan perkalian 2 dan 3 dengan 17 dimana angka ini adalah mirror dari angka 71.
 
+; 71 + 68 = 139
+
 [[<img width=70% src=https://user-images.githubusercontent.com/36441664/99129100-38a40300-263f-11eb-8715-a657fec3aaf1.jpg>]]
 
 ```json
@@ -630,8 +632,6 @@ Filosofi ini kita berlakukan pada pola angka enam (6) dimana kita setel process 
 Proses ini identik dengan DNA dimana untai terdepan disintesis ke arah gerakan garpu replikasi sedangkan untaian tertinggal disintesis mundur dalam potongan kecil dan akhirnya bergabung.
 
 ''<blockquote>'''Synthesis of leading and lagging strands of DNA''': The leading strand is synthesized continuously in the direction of replication fork movement. The lagging strand is synthesized in small pieces (Okazaki fragments) backward from the overall direction of replication. The Okazaki fragments are then joined by the action of DNA ligase.</blockquote>''
-
-; 71 + 68 = 139
 
 [[11#Skema|<img src=https://user-images.githubusercontent.com/36441664/97624272-73137a80-1a59-11eb-8784-8f131e488847.jpg>]]
 

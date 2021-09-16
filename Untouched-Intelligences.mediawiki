@@ -621,6 +621,22 @@ Proses ini identik dengan DNA dimana untai terdepan disintesis ke arah gerakan g
 
 ====Filosofi====
 
+Metoda ini adalah cara mengatur jumlah objek '''''6, 36, dan 72''''' dimana 6 berlaku sebagai subjek: 
+
+; 6 x (1 + 6 + (6 + 6)) = 6 + 36 + 72 = 114
+
+[[<img src=https://user-images.githubusercontent.com/36441664/89107164-49968300-d459-11ea-8816-7f13d5a1c2ea.png>|https://github.com/chetabahana/chetabahana.github.io/wiki#Realisasi]]
+
+<br>Penguraian subjek ini kita akan lakukan secara identik dengan metoda ''[[mind mapping|https://thesweetsetup.com/apps/best-mind-mapping-app/]]'' dimana subjek terbagi enam (6) bagian, setiap bagian terbagi lagi menjadi dua (2) sub² bagian.
+
+[[<img src=https://user-images.githubusercontent.com/36441664/72317825-1236d380-36cd-11ea-9533-cf8d02b52c23.png width=500>|https://github.com/chetabahana/chetabahana.github.io/wiki#Finalisasi]]
+
+Pada 10 baris pertama mewakili prinsip dasar dari projek. Skemanya diambil berdasarkan DOM Object via code html pada halaman dari repository utama yaitu angka satu (1) dan dua (2).
+
+[[<img src=https://user-images.githubusercontent.com/8466209/90985852-ca542500-e5a8-11ea-9027-9bfdcbe37966.jpg>|https://github.com/chetabahana/chetabahana.github.io/wiki#prinsip]]
+
+====Analogi====
+
 Kita awali dengan mengulas korelasi antara 100 ini dengan 2 akun (user dan organisasi) dimana kita akan membahas mulai dari segi jumlah dari keduanya yaitu 102.
 
 [[Home|<img width=40% src=https://user-images.githubusercontent.com/36441664/100963132-4d95f700-3558-11eb-906f-78feb82a20af.jpg>]]
@@ -648,22 +664,6 @@ True Prime Pairs:
 ```
 
 Pada ulasan yang sudah saya sampaikan di atas kita baru sampai ke angka 100 belum sampai ke angka 10 yang merupakan intisari dari tahap yang ada dalam matrik 12x10 pada flowchart.
-
-====Analogi====
-
-Metoda ini adalah cara mengatur jumlah objek '''''6, 36, dan 72''''' dimana 6 berlaku sebagai subjek: 
-
-; 6 x (1 + 6 + (6 + 6)) = 6 + 36 + 72 = 114
-
-[[<img src=https://user-images.githubusercontent.com/36441664/89107164-49968300-d459-11ea-8816-7f13d5a1c2ea.png>|https://github.com/chetabahana/chetabahana.github.io/wiki#Realisasi]]
-
-<br>Penguraian subjek ini kita akan lakukan secara identik dengan metoda ''[[mind mapping|https://thesweetsetup.com/apps/best-mind-mapping-app/]]'' dimana subjek terbagi enam (6) bagian, setiap bagian terbagi lagi menjadi dua (2) sub² bagian.
-
-[[<img src=https://user-images.githubusercontent.com/36441664/72317825-1236d380-36cd-11ea-9533-cf8d02b52c23.png width=500>|https://github.com/chetabahana/chetabahana.github.io/wiki#Finalisasi]]
-
-Pada 10 baris pertama mewakili prinsip dasar dari projek. Skemanya diambil berdasarkan DOM Object via code html pada halaman dari repository utama yaitu angka satu (1) dan dua (2).
-
-[[<img src=https://user-images.githubusercontent.com/8466209/90985852-ca542500-e5a8-11ea-9027-9bfdcbe37966.jpg>|https://github.com/chetabahana/chetabahana.github.io/wiki#prinsip]]
 
 ===Pattern===
 

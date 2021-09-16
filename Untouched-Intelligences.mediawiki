@@ -462,9 +462,11 @@ Detil sampai ke matriks ini bisa Anda ikuti di ''[[halaman muka|https://github.c
 
 Disini calon penumpang itu tidak sama kekuatannya, ada yang muda, ada ibu² bawa bayi, juga ada yang nenek², dan ada yang punya kemauan kuat untuk sejajar bangkunya sesuai chart. Dengan demikian formasi akhir yaitu matrik 12x10 ini kita setel sebagai kemunculan berbagai atom².
 
+[[https://user-images.githubusercontent.com/36441664/84390440-cbb8b700-ac21-11ea-8af2-17e339c06779.jpg]]
+
 Dengan formasi ini maka tiap angka akan punya besaran vektor dan gradien. Dengan gradien ini kita bisa kelompokkan projek² di GitHub untuk kita pilih sebagai simulasi kemunculan atom².
 
-[[https://user-images.githubusercontent.com/36441664/84390440-cbb8b700-ac21-11ea-8af2-17e339c06779.jpg]]
+[[https://user-images.githubusercontent.com/36441664/93027409-c6ab3f80-f636-11ea-928b-2048ccccd8c7.png]]
 
 Setiap kemunculan atom merupakan fungsi laju cahaya yang berlipat diri jadi pangkat dua (2) atau '''kuardrat''' dari nilai aslinya maka gradien dari 114 angka pada matrik 12x10 ini kita hitung dengan tensorflow menggunakan metoda untuk menentukan '''akar (root)'''.
 

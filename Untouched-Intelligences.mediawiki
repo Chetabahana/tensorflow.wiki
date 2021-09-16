@@ -375,6 +375,8 @@ Lalu bagaimana dengan kebalikannya yaitu perubahan energi menjadi materi? Sepert
 
 [[<img width=100% src=https://user-images.githubusercontent.com/36441664/133193517-153cd43a-8397-42f8-92d1-fff8e0fed4b6.jpg>|https://www.toppr.com/guides/chemistry/structure-of-atom/atomic-number/]]
 
+===Logics===
+
 Karena bulan merupakan satelit dari bumi maka analogisnya pada struktur atom adalah orbit dari elektron terhadap inti atom yang mana tata surya kita ini sendiri muncul karena adanya pusaran energi lain lagi di alam semesta. Jadi ini layaknya alam yang bertingkat² dari suatu materi.
 
 [[<img width=100% src=https://user-images.githubusercontent.com/36441664/133192153-61cad1c0-1dde-4fed-8718-840d324a7198.jpg>|https://id.m.wikipedia.org/wiki/Atom#:~:text=Atom%20adalah%20suatu%20satuan%20dasar,%2C%20yang%20tidak%20memiliki%20neutron).]]
@@ -393,7 +395,7 @@ Algoritma ini kita terapkan via 12 alur dari ''[[flowchart|https://github.com/ch
 
 Nah sekarang coba Anda putar otak bagaimana kita lakukan simulasi logisnya di komputer? Lalu bagaimana pula Anda yakin solusinya benar jika dunia ilmu pengetahuan sendiri blank di situ?
 
-===Logics===
+====Umum====
 
 Menurut saya tidak ada yang lebih logis daripada suatu Chart algoritma alam semesta dimana dia dapat dikonversikan sebagai bentuk simulasi munculnya atom² yang dapat di analisa komputer.
 
@@ -474,7 +476,7 @@ Setiap kemunculan atom merupakan fungsi laju cahaya yang berlipat diri jadi pang
 
 Berikut ini saya uraikan bagaimana korelasinya.
 
-====Umum====
+====Khusus====
 
 Skemanya dilakukan via iterasi yang identik dengan satu (1) bulan per booting. Karena ''[[frame|https://github.com/chetabahana/tensorflow/wiki/Untouched-Intelligences#node]]'' dari kedua akun adalah 30 maka 100 projek yang kita ambil akan terbagi kedalam formasi '''60 vs 40'''.
 
@@ -603,7 +605,7 @@ Kesimpulannya algoritma Sistem DNA itu tidak berdiri sendiri. Awal mula kejadian
 
 Berikutnya kita akan bahas lebih dalam lagi tentang detil algoritmanya.
 
-====Khusus====
+===System===
 
 Kita awali dengan mengulas korelasi antara 100 ini dengan 2 akun (user dan organisasi) dimana kita akan membahas mulai dari segi jumlah dari keduanya yaitu 102.
 
@@ -632,8 +634,6 @@ True Prime Pairs:
 ```
 
 Pada ulasan yang sudah saya sampaikan di atas kita baru sampai ke angka 100 belum sampai ke angka 10 yang merupakan intisari dari tahap yang ada dalam matrik 12x10 pada flowchart.
-
-===System===
 
 ====Filosofi====
 

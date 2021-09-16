@@ -623,6 +623,8 @@ Dengan demikian titik temunya ada di angka 68 ke ''[[69#Pola|enampuluh sembilan 
 
 [[https://user-images.githubusercontent.com/36441664/84945795-e43d3b80-b111-11ea-900a-f0b9236d7e69.png]]
 
+Filosofi ini kita berlakukan pada pola angka enam (6) dimana kita setel process leading dengan 5 vs 6 blok ke objek 156 kemudian lagging vsecara simetris via blok 7 ke objek 165. 
+
 [[<img width=100% src=https://user-images.githubusercontent.com/36441664/104337162-c1e49280-5527-11eb-9625-12b95f568aa4.png>|https://github.com/chetabahana/chetabahana.github.io/wiki/Publishing#Delegasi]]
 
 Proses ini identik dengan DNA dimana untai terdepan disintesis ke arah gerakan garpu replikasi sedangkan untaian tertinggal disintesis mundur dalam potongan kecil dan akhirnya bergabung.
@@ -632,8 +634,6 @@ Proses ini identik dengan DNA dimana untai terdepan disintesis ke arah gerakan g
 ; 71 + 68 = 139
 
 [[11#Skema|<img src=https://user-images.githubusercontent.com/36441664/97624272-73137a80-1a59-11eb-8784-8f131e488847.jpg>]]
-
-Filosofi ini kita berlakukan pada pola angka enam (6) dimana kita setel process leading dengan 5 vs 6 blok ke objek 156 kemudian lagging vsecara simetris via blok 7 ke objek 165. 
 
 ====Analogi====
 

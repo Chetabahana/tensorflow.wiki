@@ -454,11 +454,11 @@ Setiap kemunculan atom merupakan fungsi laju cahaya yang berlipat diri jadi pang
 
 [[Tensor-Kit#grounds|<img src=https://user-images.githubusercontent.com/36441664/128624639-b5d8c73f-79af-4433-8b7b-28a35e331d21.png>|]]
 
+Sesuai bahasan ''[[Tensor-Kit#korelasi|Tensor Kit]]'' maka dengan emulator ini akan dilakukan penyortiran dalam 2 tingkat sehingga per tingkatnya adalah satu per seribu (1/1000) atau akar kuardrat dari satu per sejuta. 
+
 Berikut ini saya uraikan bagaimana korelasinya.
 
 ====Umum====
-
-Sesuai bahasan ''[[Tensor-Kit#korelasi|Tensor Kit]]'' maka dengan emulator ini akan dilakukan penyortiran dalam 2 tingkat sehingga per tingkatnya adalah satu per seribu (1/1000) atau akar kuardrat dari satu per sejuta. 
 
 [[Tensor-Kit#korelasi|<img width=60% src=https://user-images.githubusercontent.com/36441664/128025898-187ba576-795f-4578-af71-ff02a8b682b1.png>]]
 

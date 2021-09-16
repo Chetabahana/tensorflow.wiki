@@ -645,6 +645,8 @@ Kita awali dengan mengulas korelasi antara 100 ini dengan 2 akun (user dan organ
 
 [[Home|<img width=40% src=https://user-images.githubusercontent.com/36441664/100963132-4d95f700-3558-11eb-906f-78feb82a20af.jpg>]]
 
+[[https://user-images.githubusercontent.com/36441664/91682318-5357f700-eb7b-11ea-80cc-79a7a112cc88.gif]]
+
 Secara faktor dia memiliki keistimewan perkalian 2 dan 3 dengan 17 dimana angka ini adalah mirror dari angka 71.
 
 ; 71 + 68 = 139
@@ -670,8 +672,6 @@ True Prime Pairs:
 Pada ulasan yang sudah saya sampaikan di atas kita baru sampai ke angka 100 belum sampai ke angka 10 yang merupakan intisari dari tahap yang ada dalam matrik 12x10 pada flowchart.
 
 ===Pattern===
-
-[[https://user-images.githubusercontent.com/36441664/91682318-5357f700-eb7b-11ea-80cc-79a7a112cc88.gif]]
 
 Dengan setelan yang kita siapkan pada duabelas (12) drive di komputer maka dari seratus (100) projek yang dipilih ini akan diperas lagi ke akar (root) atau ''[[base pairs|https://github.com/chetabahana/tensorflow/wiki/Untouched-Intelligences#pola]]'' nya yaitu sepuluh (10).
 

@@ -673,6 +673,8 @@ Jadi proses ini berlangsung terus-menerus layaknya Sistem DNA yang dikenal denga
 
 Pada ulasan yang sudah saya sampaikan di atas kita baru sampai ke angka 100 belum sampai ke angka 10 yang merupakan intisari dari tahap yang ada dalam matrik 12x10 pada flowchart.
 
+===Pattern===
+
 Pada proses angka sebelas (11) di atas sistem bergerak ke angka ''[[60#Pola|enampuluh (60)]]'' dimana sistem akan masuk ke ''[[26#Form|sistem pembobotan]]'' di angka ''[[10#Pola|sepuluh (10)]]'' yang polanya dilakukan via ''[[Program#Pola|akar digital]]''.
 
 ```json
@@ -693,8 +695,6 @@ Pada proses angka sebelas (11) di atas sistem bergerak ke angka ''[[60#Pola|enam
 Proses angka ini berperan signifikan terhadap susunan bilangan² prima. Sebagai contoh berikut ini saya tunjukkan bagaimana 5‘ dan 3‘ bisa berkorelasi dengan 3‘ dan 5‘ via '''53 dan 35'''.
 
 ; β(53) = β(50) + β(3) = 14 + 3 = 17 = 12 + 5 = β(30) + β(5) = β(35)
-
-===Pattern===
 
 Proses ini identik dengan DNA dimana untai terdepan disintesis ke arah gerakan garpu replikasi sedangkan untaian tertinggal disintesis mundur dalam potongan kecil dan akhirnya bergabung.
 

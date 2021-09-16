@@ -367,7 +367,7 @@ Dilain pihak nilai konversi ini merupakan fungsi kesetaraan antar massa dan ener
 Rumus ini juga digunakan untuk mengukur besarnya energi yang dihasilkan dalam reaksi nuklir. Perubahan massa isotop sebelum dan sesudah reaksi nuklir diperhitungkan. Dimana jumlah massa yang hilang sesudah reaksi nuklir (Δm) dikalikan dengan kuadrat kecepatan cahaya, hasilnya sama dengan energi yang dilepaskan dalam reaksi nuklir tersebut. (''[[Wikipedia|https://id.wikipedia.org/wiki/Ekuivalensi_massa%E2%80%93energi]]'')
 </blockquote>
 
-Dia ini adalah perubahan materi menjadi energi. Beberapa negara disebut sudah mampu mengolah nuklir sedemikian rupa. Sehingga tak hanya jadi pembangkit listrik saja, tapi juga senjata-senjata mengerikan.
+Jadi ini adalah perubahan materi menjadi energi. Beberapa negara disebut sudah mampu mengolah nuklir tak hanya jadi pembangkit listrik saja, tapi juga senjata-senjata mengerikan.
 
 [[<img src=https://user-images.githubusercontent.com/36441664/133545694-b6fb821e-8c60-41bf-aa5a-fba8644ba08f.jpg>|https://www.boombastis.com/nuklir-indonesia/81602/amp]]
 

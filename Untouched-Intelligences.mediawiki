@@ -629,6 +629,8 @@ Pada 10 baris pertama mewakili prinsip dasar dari projek. Skemanya diambil berda
 
 ====Filosofi====
 
+[[<img src=https://user-images.githubusercontent.com/36441664/70385860-e5074f00-19c3-11ea-92f3-ec6f33bf9774.png>|https://github.com/chetabahana/chetabahana.github.io/wiki/18#diagram]]
+
 [[https://user-images.githubusercontent.com/36441664/125873831-87c0d036-a991-482b-8693-0699260cad9d.png]]
 
 [[https://user-images.githubusercontent.com/36441664/125708871-db9523c3-8d32-4423-976f-59a9c56a146d.png]]

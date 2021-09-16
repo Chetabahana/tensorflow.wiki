@@ -375,7 +375,7 @@ Karena bulan merupakan satelit dari bumi maka analogisnya pada struktur atom ada
 
 [[<img width=100% src=https://user-images.githubusercontent.com/36441664/133192153-61cad1c0-1dde-4fed-8718-840d324a7198.jpg>|https://id.m.wikipedia.org/wiki/Atom#:~:text=Atom%20adalah%20suatu%20satuan%20dasar,%2C%20yang%20tidak%20memiliki%20neutron).]]
 
-Itulah sebabnya maka manusia ini tercipta setelah milyaran tahun alam semesta dimana semuanya berkolaborasi sehingga muncul suatu planet bernama bumi yang cocok dihidupi manusia.
+Itulah sebabnya maka manusia ini tercipta setelah milyaran tahun alam semesta berkolaborasi sehingga muncul suatu planet bernama bumi yang cocok dihidupi manusia.
 
 Algoritma ini kita terapkan via 12 alur dari ''[[flowchart|https://github.com/chetabahana/tensorflow/wiki/Untouched-Intelligences#theory]]'' yang kita sudah kita bahas sehingga persiklus identik dengan 1000 tahun atau 12.000 bulan. Maka iterasi peralur adalah '''seribu (1000) bulan''' jadi proses booting tiap sub-unit dari 1000 sub-unit pada emulator identik dengan satu (1) bulan.
 

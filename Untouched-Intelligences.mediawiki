@@ -595,8 +595,6 @@ Maka titik temunya adalah pada jumlah angka dari kedua skema yaitu '''12 dan 34'
 
 Dengan demikian titik temunya ada di angka 68 ke ''[[69#Pola|enampuluh sembilan (69)]]'' maka jumlah semua halaman dari ''69 ke 139'' ini akan ada tepat ''[[71#Pola|tujuhpuluh satu (71)]]''.
 
-====Khusus====
-
 Dari angka 71 ini kita bisa lihat bahwa crossing terjadi via skema ''[[palindrom 3,6,9|https://github.com/chetabahana/tensorflow/wiki/Untouched-Intelligences#profile]]'' dilakukan secara silang pada '''[[5 vs 6|https://github.com/chetabahana/chetabahana.github.io/wiki/0#Pola]]''' titik pusaran yang ''membelah'' [[komposisi (2,3)|https://github.com/chetabahana/tensorflow/wiki/Untouched-Intelligences#frame]] sehingga berujung di ''[[30 ke 31|https://github.com/chetabahana/tensorflow/wiki/Untouched-Intelligences#node]]''.
 
 [[https://user-images.githubusercontent.com/36441664/105896273-2b48c300-6049-11eb-91c5-5267c6d05c8d.png]]
@@ -605,7 +603,7 @@ Kesimpulannya algoritma Sistem DNA itu tidak berdiri sendiri. Awal mula kejadian
 
 Berikutnya kita akan bahas lebih dalam lagi tentang detil algoritmanya.
 
-===System===
+====Khusus====
 
 Kita awali dengan mengulas korelasi antara 100 ini dengan 2 akun (user dan organisasi) dimana kita akan membahas mulai dari segi jumlah dari keduanya yaitu 102.
 
@@ -634,6 +632,8 @@ True Prime Pairs:
 ```
 
 Pada ulasan yang sudah saya sampaikan di atas kita baru sampai ke angka 100 belum sampai ke angka 10 yang merupakan intisari dari tahap yang ada dalam matrik 12x10 pada flowchart.
+
+===System===
 
 ====Filosofi====
 

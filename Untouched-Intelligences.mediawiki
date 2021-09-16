@@ -669,6 +669,10 @@ True Prime Pairs:
 |------- Skema-53 -------|------------ Skema-139 -----------|
 ```
 
+Jadi proses ini berlangsung terus-menerus layaknya Sistem DNA yang dikenal dengan istilah ''[[Replication Fork|https://github.com/chetabahana/tensorflow/wiki/Untouched-Intelligences#Skema]]''. 
+
+[[https://user-images.githubusercontent.com/36441664/76159498-b1b79600-6153-11ea-91e4-bc312f9456ac.png]]
+
 Pada ulasan yang sudah saya sampaikan di atas kita baru sampai ke angka 100 belum sampai ke angka 10 yang merupakan intisari dari tahap yang ada dalam matrik 12x10 pada flowchart.
 
 ===Pattern===
@@ -973,10 +977,6 @@ Pola seperti ini dilakukan secara  mirror '''17 via 29''' urutan formasi (1,2,3)
 [[7#Skema|<img src=https://user-images.githubusercontent.com/36441664/73933040-31143880-490e-11ea-802f-035194e48d4b.png width=200>]]
 
 [[<img src=https://user-images.githubusercontent.com/36441664/107478328-de69fe00-6bab-11eb-8d5f-7517c94b7299.png>|https://github.com/chetabahana/chetabahana.github.io/wiki/Jekyll-Liquid#komposisi]]
-
-Jadi proses ini berlangsung terus-menerus layaknya Sistem DNA yang dikenal dengan istilah ''[[Replication Fork|https://github.com/chetabahana/tensorflow/wiki/Untouched-Intelligences#Skema]]''. 
-
-[[https://user-images.githubusercontent.com/36441664/76159498-b1b79600-6153-11ea-91e4-bc312f9456ac.png]]
 
 Disini angka 57 dibangun dari '''5 dan 7''' maka kita kembali ke jumlahnya yaitu angka duabelas (12). 
 

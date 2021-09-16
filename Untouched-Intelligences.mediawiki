@@ -651,16 +651,6 @@ Pada ulasan yang sudah saya sampaikan di atas kita baru sampai ke angka 100 belu
 
 ====Analogi====
 
-Dengan setelan yang kita siapkan pada duabelas (12) drive di komputer maka dari seratus (100) projek yang dipilih ini akan diperas lagi ke akar (root) atau ''[[base pairs|https://github.com/chetabahana/tensorflow/wiki/Untouched-Intelligences#pola]]'' nya yaitu sepuluh (10).
-
-[[https://user-images.githubusercontent.com/36441664/101093483-6ac8d500-35ed-11eb-92d1-e264d22b341f.jpg]]
-
-Disini angka sepuluh (10) terhadap lima (5) menjadi dua (2) dialokasikan dari angka sembilan (9) berkumpul di dua titik yaitu 9 dan 10 sehingga algoritmanya keduanya persis ''[[Drive A: dan B:|https://github.com/chetabahana/tensorflow/wiki/Untouched-Intelligences#Pola]]''.
-
-[[https://user-images.githubusercontent.com/36441664/105645302-53abb280-5ecd-11eb-9f2d-5bb6417ffff4.png]]
-
-===Pattern===
-
 Metoda ini adalah cara mengatur jumlah objek '''''6, 36, dan 72''''' dimana 6 berlaku sebagai subjek: 
 
 ; 6 x (1 + 6 + (6 + 6)) = 6 + 36 + 72 = 114
@@ -674,6 +664,16 @@ Metoda ini adalah cara mengatur jumlah objek '''''6, 36, dan 72''''' dimana 6 be
 Pada 10 baris pertama mewakili prinsip dasar dari projek. Skemanya diambil berdasarkan DOM Object via code html pada halaman dari repository utama yaitu angka satu (1) dan dua (2).
 
 [[<img src=https://user-images.githubusercontent.com/8466209/90985852-ca542500-e5a8-11ea-9027-9bfdcbe37966.jpg>|https://github.com/chetabahana/chetabahana.github.io/wiki#prinsip]]
+
+===Pattern===
+
+Dengan setelan yang kita siapkan pada duabelas (12) drive di komputer maka dari seratus (100) projek yang dipilih ini akan diperas lagi ke akar (root) atau ''[[base pairs|https://github.com/chetabahana/tensorflow/wiki/Untouched-Intelligences#pola]]'' nya yaitu sepuluh (10).
+
+[[https://user-images.githubusercontent.com/36441664/101093483-6ac8d500-35ed-11eb-92d1-e264d22b341f.jpg]]
+
+Disini angka sepuluh (10) terhadap lima (5) menjadi dua (2) dialokasikan dari angka sembilan (9) berkumpul di dua titik yaitu 9 dan 10 sehingga algoritmanya keduanya persis ''[[Drive A: dan B:|https://github.com/chetabahana/tensorflow/wiki/Untouched-Intelligences#Pola]]''.
+
+[[https://user-images.githubusercontent.com/36441664/105645302-53abb280-5ecd-11eb-9f2d-5bb6417ffff4.png]]
 
 Dengannya maka kedua Drive A: dan B: bisa kembali melakukan proses berulang secara terus menerus ''[[via 10 titik|https://github.com/chetabahana/tensorflow/wiki/Modul-Interface#manuscript]]'' ini.
 

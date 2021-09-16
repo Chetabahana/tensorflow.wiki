@@ -673,11 +673,11 @@ Pada ulasan yang sudah saya sampaikan di atas kita baru sampai ke angka 100 belu
 
 Dengan setelan yang kita siapkan pada duabelas (12) drive di komputer maka dari seratus (100) projek yang dipilih ini akan diperas lagi ke akar (root) atau ''[[base pairs|https://github.com/chetabahana/tensorflow/wiki/Untouched-Intelligences#pola]]'' nya yaitu sepuluh (10).
 
-[[https://user-images.githubusercontent.com/36441664/105645302-53abb280-5ecd-11eb-9f2d-5bb6417ffff4.png]]
+[[https://user-images.githubusercontent.com/36441664/84944177-94f60b80-b10f-11ea-8231-1771beb89122.jpg]]
 
 Disini angka sepuluh (10) terhadap lima (5) menjadi dua (2) dialokasikan dari angka sembilan (9) berkumpul di dua titik yaitu 9 dan 10 sehingga algoritmanya keduanya persis ''[[Drive A: dan B:|https://github.com/chetabahana/tensorflow/wiki/Untouched-Intelligences#Pola]]''.
 
-[[https://user-images.githubusercontent.com/36441664/84944177-94f60b80-b10f-11ea-8231-1771beb89122.jpg]]
+[[https://user-images.githubusercontent.com/36441664/105645302-53abb280-5ecd-11eb-9f2d-5bb6417ffff4.png]]
 
 Dengannya maka kedua Drive A: dan B: bisa kembali melakukan proses berulang secara terus menerus ''[[via 10 titik|https://github.com/chetabahana/tensorflow/wiki/Modul-Interface#manuscript]]'' ini.
 

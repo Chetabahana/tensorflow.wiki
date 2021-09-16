@@ -375,7 +375,9 @@ Karena bulan merupakan satelit dari bumi maka analogisnya pada struktur atom ada
 
 [[<img width=100% src=https://user-images.githubusercontent.com/36441664/133192153-61cad1c0-1dde-4fed-8718-840d324a7198.jpg>|https://id.m.wikipedia.org/wiki/Atom#:~:text=Atom%20adalah%20suatu%20satuan%20dasar,%2C%20yang%20tidak%20memiliki%20neutron).]]
 
-Itulah sebabnya maka manusia ini tercipta setelah milyaran tahun alam semesta berkolaborasi sehingga muncul suatu planet bernama bumi yang cocok dihidupi manusia.
+Itulah sebabnya maka manusia ini tercipta setelah milyaran tahun alam semesta berkolaborasi sehingga muncul jenis atom² di suatu planet bernama bumi segingga cocok dihidupi manusia.
+
+[[<img src=https://upload.wikimedia.org/wikipedia/commons/thumb/9/98/Periodic_table_%28polyatomic%29.svg/800px-Periodic_table_%28polyatomic%29.svg.png>|https://id.m.wikipedia.org/wiki/Periode_tabel_periodik]]
 
 Algoritma ini kita terapkan via 12 alur dari ''[[flowchart|https://github.com/chetabahana/tensorflow/wiki/Untouched-Intelligences#theory]]'' yang kita sudah kita bahas sehingga persiklus identik dengan 1000 tahun atau 12.000 bulan. Maka iterasi peralur adalah '''seribu (1000) bulan''' jadi proses booting tiap sub-unit dari 1000 sub-unit pada emulator identik dengan satu (1) bulan.
 
@@ -449,8 +451,6 @@ Detil sampai ke matriks ini bisa Anda ikuti di ''[[halaman muka|https://github.c
 [[<img src=https://user-images.githubusercontent.com/36441664/92025780-3ba28d80-ed8a-11ea-98ec-5dbd648c9939.jpg>|https://github.com/chetabahana/chetabahana.github.io/wiki#orientasi]]
 
 Disini calon penumpang itu tidak sama kekuatannya, ada yang muda, ada ibu² bawa bayi, juga ada yang nenek², dan ada yang punya kemauan kuat untuk sejajar bangkunya sesuai chart. Dengan demikian formasi akhir yaitu matrik 12x10 ini kita setel sebagai kemunculan berbagai atom².
-
-[[<img src=https://upload.wikimedia.org/wikipedia/commons/thumb/9/98/Periodic_table_%28polyatomic%29.svg/800px-Periodic_table_%28polyatomic%29.svg.png>|https://id.m.wikipedia.org/wiki/Periode_tabel_periodik]]
 
 Dengan formasi ini maka tiap angka akan punya besaran vektor dan gradien. Dengan gradien ini kita bisa kelompokkan projek² di GitHub untuk kita pilih sebagai simulasi kemunculan atom².
 

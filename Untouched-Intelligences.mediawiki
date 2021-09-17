@@ -712,11 +712,11 @@ Dengan setelan yang kita siapkan pada duabelas (12) drive di komputer maka dari 
 
 Proses angka sepuluh (10) terhadap lima (5) terbagi dua (2) dialokasikan dari angka sembilan (9) berkumpul di dua titik yaitu 9 dan 10 sehingga algoritmanya keduanya persis ''[[Drive A: dan B:|https://github.com/chetabahana/tensorflow/wiki/Untouched-Intelligences#Pola]]''.
 
-[[https://user-images.githubusercontent.com/36441664/105645302-53abb280-5ecd-11eb-9f2d-5bb6417ffff4.png]]
+[[https://user-images.githubusercontent.com/36441664/103138547-5799b880-4706-11eb-8820-f51cbd57d367.png]]
 
 Disini sistem terkoreksi ke angka dua (2) yang berada di tingkat yang lebih tinggi. Detilnya saya bahas ''[[terpisah|https://github.com/chetabahana/chetabahana.github.io/wiki/18#korelasi]]'' dimana kita akan sampai ke fungsi signifikan dari  angka 29 yang memunculkan angka 57 terbangun dari '''5 dan 7''' sehingga kita kembali ke jumlahnya yaitu angka duabelas (12). 
 
-[[https://user-images.githubusercontent.com/36441664/103138547-5799b880-4706-11eb-8820-f51cbd57d367.png]]
+[[https://user-images.githubusercontent.com/36441664/105645302-53abb280-5ecd-11eb-9f2d-5bb6417ffff4.png]]
 
 Dengan 12 klmponen ini maka kedua Drive A: dan B: bisa kembali melakukan proses berulang di kedua akun secara terus menerus ''[[via 10 titik|https://github.com/chetabahana/tensorflow/wiki/Modul-Interface#manuscript]]'' ini. Karena prosesnya dilakukan anti paralel secara berpasangan maka pada ahirnya mereka  memunculkan apa yang disebut dengan ''Double Helix''.
 

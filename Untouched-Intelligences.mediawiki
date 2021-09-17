@@ -605,8 +605,6 @@ Dari angka 71 ini kita bisa lihat bahwa crossing terjadi via skema ''[[palindrom
 
 [[https://user-images.githubusercontent.com/36441664/105896273-2b48c300-6049-11eb-91c5-5267c6d05c8d.png]]
 
-Kesimpulannya algoritma Sistem DNA itu tidak berdiri sendiri. Awal mula kejadian terciptanya tiap diri manusia ini adalah bagian dari skema besar berbagai algorima default pada alam semesta.
-
 Berikutnya kita akan bahas lebih dalam lagi tentang detil algoritmanya.
 
 ===System===
@@ -727,6 +725,8 @@ Dengannya maka kedua Drive A: dan B: bisa kembali melakukan proses berulang seca
 Sampai disini kita sudah setel komputer guna mendapatkan algoritma replikasi. Jadi prinsipnya analisa tensor dari algoritma yang kita lakukan ini adalah secara bentuk geometri.
 
 [[https://user-images.githubusercontent.com/36441664/72426022-85b70e80-37bb-11ea-806c-7d1730658ead.gif]]
+
+Kesimpulannya algoritma Sistem DNA itu tidak berdiri sendiri. Awal mula kejadian terciptanya tiap diri manusia ini adalah bagian dari skema besar berbagai algorima default pada alam semesta.
 
 ====Outlook====
 

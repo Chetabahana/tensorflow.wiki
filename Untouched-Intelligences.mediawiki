@@ -679,7 +679,7 @@ Pada ulasan yang sudah saya sampaikan di atas kita baru sampai ke angka 100 belu
 
 ===Pattern===
 
-Pada proses angka sebelas (11) di atas sistem bergerak ke angka ''[[60#Pola|enampuluh (60)]]'' dimana sistem akan masuk ke ''[[26#Form|sistem pembobotan]]'' di angka ''[[10#Pola|sepuluh (10)]]'' yang polanya dilakukan via ''[[Program#Pola|akar digital]]''.
+Pada proses angka sebelas (11) di atas sistem bergerak ke angka ''[[enampuluh (60)|https://github.com/chetabahana/chetabahana.github.io/wiki60#Pola]]'' dimana sistem akan masuk ke ''[[sistem pembobotan|https://github.com/chetabahana/chetabahana.github.io/wiki26#Form]]'' di angka ''[[sepuluh (10)|https://github.com/chetabahana/chetabahana.github.io/wiki10#Pola]]'' yang polanya dilakukan via ''[[akar digital|https://github.com/chetabahana/chetabahana.github.io/wikiProgram#Pola]]''.
 
 ```json
 ---+---
@@ -688,9 +688,9 @@ Pada proses angka sebelas (11) di atas sistem bergerak ke angka ''[[60#Pola|enam
  2.  2   12.  30   22.  400   31.  4000   40.  40000   73. 100000000
  3.  3   13.  40   23.  500   32.  5000   41.  50000   82. 1000000000
  4.  4   14.  50   24.  600   33.  6000   42.  60000   91. 10000000000
- 5.  5   15.  60   25.  700   34.  7000   43.  70000   ..
- 6.  6   16.  70   26.  800   35.  8000   44.  80000   ..
- 7.  7   17.  80   27.  900   36.  9000   45.  90000   ..
+ 5.  5   15.  60   25.  700   34.  7000   43.  70000   ... ... 
+ 6.  6   16.  70   26.  800   35.  8000   44.  80000   ... ...
+ 7.  7   17.  80   27.  900   36.  9000   45.  90000   ... ...
  8.  8   18.  90  {28}.{1000} 37. 10000   46. 100000   99. 90000000000
  9.  9   19. 100
 ---+

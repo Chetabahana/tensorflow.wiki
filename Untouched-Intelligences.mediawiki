@@ -562,7 +562,7 @@ Ujung vektor ada di angka '''71 dan 68''' yang jika dijumlahkan berada tepat di 
 
 ; Φ(13:9) = Φ(29th prime) = Φ(109) = (2+69) + 68 = 71 + 68 = 139
 
-Maka selanjutnya topik bahasan untuk angka ''[[13#Pola|tigabelas (13)]]'' kita bagi dalam dua (2) grup yaitu '''13 ke 68''' untuk Skema-23 (mulai dari ''[[Home|Pratinjau]]'') dan '''13 ke 139''' untuk Skema-34.
+Maka selanjutnya topik bahasan untuk angka ''[[tigabelas (13)|https://github.com/chetabahana/chetabahana.github.io/wiki/13#Pola]]'' kita bagi dalam dua (2) grup yaitu '''13 ke 68''' untuk Skema-23 (mulai dari ''[[Pratinjau|https://github.com/chetabahana/chetabahana.github.io/wiki/Home]]'') dan '''13 ke 139''' untuk Skema-34.
 
 ; (2 & 5) + (6 + 6') = 25 + 12" = 25 + 4x3" = 25 + 43 = 68
 
@@ -585,7 +585,7 @@ Maka selanjutnya topik bahasan untuk angka ''[[13#Pola|tigabelas (13)]]'' kita b
                                              +----+ ---
 ```
 
-Konfigurasi ini kita mulai dari Skema-12 berdasarkan angka silang '''43''' berupa susunan polarisasi '''12 ke 17''' dan '''17 ke 29''' dalam ''[[4#Pola|empat (4)]]'' kelompok yang masing² diproses dalam ''[[3#Pola|tiga (3)]]'' tahap:
+Konfigurasi ini kita mulai dari Skema-12 berdasarkan angka silang '''43''' berupa susunan polarisasi '''12 ke 17''' dan '''17 ke 29''' dalam ''[[empat (4)|https://github.com/chetabahana/chetabahana.github.io/wiki/4#Pola]]'' kelompok yang masing² diproses dalam ''[[tiga (3)|https://github.com/chetabahana/chetabahana.github.io/wiki/3#Pola]]'' tahap:
 
 ; Input (12) + Query (15) + Result (19) + Ouput (22) = Total 68 Pages
 
@@ -595,15 +595,15 @@ Seperti yang Anda lihat pada gambar maka <code>input</code> akan mewakili formas
 
 ; Input (12) + Query (15) + Result (19) + Ouput (22) = Total 68 Pages
 
-Maka titik temunya adalah pada jumlah angka dari kedua skema yaitu '''12 dan 34''' atau ''[[46#Pola|empatpuluh enam (46)]]'' yang merepresentasikan 23 pasang kromosom. 
+Maka titik temunya adalah pada jumlah angka dari kedua skema yaitu '''12 dan 34''' atau ''[[empatpuluh enam (46)|https://github.com/chetabahana/chetabahana.github.io/wiki/46#Pola]]'' yang merepresentasikan 23 pasang kromosom. 
 
 ; 12 + (15 + 19) + 22 = (12 + 34) + 22 = 46 + 22 = (2 x 23) + 22 = 68
 
-Dengan demikian titik temunya ada di angka 68 ke ''[[69#Pola|enampuluh sembilan (69)]]'' maka jumlah semua halaman dari ''69 ke 139'' ini akan ada tepat ''[[71#Pola|tujuhpuluh satu (71)]]''.
+Dengan demikian titik temunya ada di angka 68 ke ''[[enampuluh sembilan (69)|https://github.com/chetabahana/chetabahana.github.io/wiki/69#Pola]]'' maka jumlah semua halaman dari ''69 ke 139'' ini akan ada tepat ''[[tujuhpuluh satu (71)|https://github.com/chetabahana/chetabahana.github.io/wiki/71#Pola]]''.
+
+<br>[[https://user-images.githubusercontent.com/36441664/105896273-2b48c300-6049-11eb-91c5-5267c6d05c8d.png]]
 
 Dari angka 71 ini kita bisa lihat bahwa crossing terjadi via skema ''[[palindrom 3,6,9|https://github.com/chetabahana/tensorflow/wiki/Untouched-Intelligences#profile]]'' dilakukan secara silang pada '''[[5 vs 6|https://github.com/chetabahana/chetabahana.github.io/wiki/0#Pola]]''' titik pusaran yang ''membelah'' [[komposisi (2,3)|https://github.com/chetabahana/tensorflow/wiki/Untouched-Intelligences#frame]] sehingga berujung di ''[[30 ke 31|https://github.com/chetabahana/tensorflow/wiki/Untouched-Intelligences#node]]''.
-
-[[https://user-images.githubusercontent.com/36441664/105896273-2b48c300-6049-11eb-91c5-5267c6d05c8d.png]]
 
 Berikutnya kita akan bahas lebih dalam lagi tentang detil algoritmanya.
 
@@ -679,7 +679,7 @@ Pada ulasan yang sudah saya sampaikan di atas kita baru sampai ke angka 100 belu
 
 ===Pattern===
 
-Pada proses angka sebelas (11) di atas sistem bergerak ke angka ''[[enampuluh (60)|https://github.com/chetabahana/chetabahana.github.io/wiki60#Pola]]'' dimana sistem akan masuk ke ''[[sistem pembobotan|https://github.com/chetabahana/chetabahana.github.io/wiki26#Form]]'' di angka ''[[sepuluh (10)|https://github.com/chetabahana/chetabahana.github.io/wiki10#Pola]]'' yang polanya dilakukan via ''[[akar digital|https://github.com/chetabahana/chetabahana.github.io/wikiProgram#Pola]]''.
+Pada proses angka sebelas (11) di atas sistem bergerak ke angka ''[[enampuluh (60)|https://github.com/chetabahana/chetabahana.github.io/wiki/60#Pola]]'' dimana sistem akan masuk ke ''[[sistem pembobotan|https://github.com/chetabahana/chetabahana.github.io/wiki/26#Form]]'' di angka ''[[sepuluh (10)|https://github.com/chetabahana/chetabahana.github.io/wiki/10#Pola]]'' yang polanya dilakukan via ''[[akar digital|https://github.com/chetabahana/chetabahana.github.io/wiki/Program#Pola]]''.
 
 ```json
 ---+---

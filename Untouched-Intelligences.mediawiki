@@ -722,13 +722,13 @@ Dengan 12 klmponen ini maka kedua Drive A: dan B: bisa kembali melakukan proses 
 
 [[https://user-images.githubusercontent.com/36441664/101093483-6ac8d500-35ed-11eb-92d1-e264d22b341f.jpg]]
 
-Kesimpulannya algoritma Sistem DNA itu tidak berdiri sendiri. Awal mula kejadian terciptanya tiap diri manusia ini adalah bagian dari skema besar berbagai algorima default pada alam semesta.
+Sampai disini kita sudah setel komputer guna mendapatkan algoritma replikasi. Prinsipnya semua analisa dari algoritma yang kita lakukan ini adalah secara '''geometri''' yaitu via vektor dan gradien.
 
 [[https://user-images.githubusercontent.com/36441664/72426022-85b70e80-37bb-11ea-806c-7d1730658ead.gif]]
 
-Sampai disini kita sudah setel komputer guna mendapatkan algoritma replikasi. Prinsipnya semua analisa dari algoritma yang kita lakukan ini adalah secara '''geometri''' yaitu via vektor dan gradien.
+Kesimpulannya algoritma Sistem DNA itu tidak berdiri sendiri. Awal mula kejadian terciptanya tiap diri manusia ini adalah bagian dari skema besar berbagai algoritma default pada alam semesta.
 
-Jadi kita baru bahas dari satu sisi. Ada sisi lain yang penting untuk dianalisa.
+Disini kita baru bahas default ini dari satu sisi. Ada sisi lain yang penting untuk dianalisa.
 
 ====Outlook====
 

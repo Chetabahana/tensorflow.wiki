@@ -714,7 +714,7 @@ Disini angka sepuluh (10) terhadap lima (5) menjadi dua (2) dialokasikan dari an
 
 [[https://user-images.githubusercontent.com/36441664/105645302-53abb280-5ecd-11eb-9f2d-5bb6417ffff4.png]]
 
-Disini sistem terkoreksi ke angka dua (2) pada tingkatan yang lebih tinggi. Detilnya saya bahas ''[[terpisah|https://github.com/chetabahana/chetabahana.github.io/wiki/18#korelasi]]'' dimana kita akan sampai ke fungsi signifikan dari  angka 29 yang memunculkan angka 57 terbangun dari '''5 dan 7''' sehingga kita kembali ke jumlahnya yaitu angka duabelas (12). 
+Disini sistem terkoreksi ke angka dua (2) yang berada di tingkat yang lebih tinggi. Detilnya saya bahas ''[[terpisah|https://github.com/chetabahana/chetabahana.github.io/wiki/18#korelasi]]'' dimana kita akan sampai ke fungsi signifikan dari  angka 29 yang memunculkan angka 57 terbangun dari '''5 dan 7''' sehingga kita kembali ke jumlahnya yaitu angka duabelas (12). 
 
 [[https://user-images.githubusercontent.com/36441664/103138547-5799b880-4706-11eb-8820-f51cbd57d367.png]]
 

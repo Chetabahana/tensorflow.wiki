@@ -728,6 +728,8 @@ Kesimpulannya algoritma Sistem DNA itu tidak berdiri sendiri. Awal mula kejadian
 
 Sampai disini kita sudah setel komputer guna mendapatkan algoritma replikasi. Prinsipnya semua analisa dari algoritma yang kita lakukan ini adalah secara '''geometri''' yaitu via vektor dan gradien.
 
+Jadi kita baru bahas dari satu sisi. Berikut kita ulas sisi lainnya.
+
 ====Outlook====
 
 Setelah itu akan ada hal lain yang baru. Yaitu bahwa walaupun proses terus jalan namun dalam [[realisasi|https://github.com/chetabahana/tensorflow/wiki/Untouched-Intelligences#realisasi]] menjadi satu (1) unit dia akan mencapai kondisi yang saya sebut dengan '''stop point'''.

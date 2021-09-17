@@ -718,7 +718,7 @@ Disini angka 57 dibangun dari '''5 dan 7''' maka kita kembali ke jumlahnya yaitu
 
 [[https://user-images.githubusercontent.com/36441664/103138547-5799b880-4706-11eb-8820-f51cbd57d367.png]]
 
-Dengan 12 klmponen ini maka kedua Drive A: dan B: bisa kembali melakukan proses berulang di kedua akun secara terus menerus ''[[via 10 titik|https://github.com/chetabahana/tensorflow/wiki/Modul-Interface#manuscript]]'' ini. Karena prosesnya dilakukan secara berpasangan maka pada ahirnya mereka  memunculkan apa yang disebut dengan ''Double Helix''.
+Dengan 12 klmponen ini maka kedua Drive A: dan B: bisa kembali melakukan proses berulang di kedua akun secara terus menerus ''[[via 10 titik|https://github.com/chetabahana/tensorflow/wiki/Modul-Interface#manuscript]]'' ini. Karena prosesnya dilakukan anti paralel secara berpasangan maka pada ahirnya mereka  memunculkan apa yang disebut dengan ''Double Helix''.
 
 [[https://user-images.githubusercontent.com/36441664/101093483-6ac8d500-35ed-11eb-92d1-e264d22b341f.jpg]]
 

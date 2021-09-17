@@ -839,6 +839,8 @@ Dengan uraian² ini tentunya bisa Anda duga kemana arah selanjutnya. Yaitu dari 
 
 ====Grounds====
 
+Dari uraian di atas Anda lihat bahwa id dari keenam kasus berada diantara angka '''10 dan 29'''. Hal yang menjadi tonggak utama disini adalah bahwasanya 29 merupakan bilangan prima ke-10 
+
 ```json
   #8  |--------- 6® ----------|---------- 6® ------------|
       | 1 |-------------- 77 = 4² + 5² + 6² -------------|
@@ -852,6 +854,8 @@ Dengan uraian² ini tentunya bisa Anda duga kemana arah selanjutnya. Yaitu dari 
         Δ   Δ                                          Δ
        Φ17 Φ29                                    {123}={11®}
 ```
+
+Dilain pihak jumlah digit dari angka 29 ino adalah sebelas (11) dimana sudah dijelaskan bahwa karakter angka 11 ini digunakan untuk mengatur awal mula tersusunnya formasi default.
 
 [[<img src=https://user-images.githubusercontent.com/36441664/85223584-39b56900-b3ee-11ea-9fb8-94ccf6d62009.jpg>|https://github.com/chetabahana/attribute/wiki]]
 

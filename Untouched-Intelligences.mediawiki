@@ -675,6 +675,8 @@ Jadi proses ini berlangsung terus-menerus layaknya Sistem DNA yang dikenal denga
 
 Pada ulasan yang sudah saya sampaikan di atas kita baru sampai ke angka 100 belum sampai ke angka 10 yang merupakan intisari dari tahap yang ada dalam matrik 12x10 pada flowchart.
 
+[[https://user-images.githubusercontent.com/36441664/86481184-b72b9280-bd79-11ea-899b-51db929fc3d2.png]]
+
 ===Pattern===
 
 Pada proses angka sebelas (11) di atas sistem bergerak ke angka ''[[60#Pola|enampuluh (60)]]'' dimana sistem akan masuk ke ''[[26#Form|sistem pembobotan]]'' di angka ''[[10#Pola|sepuluh (10)]]'' yang polanya dilakukan via ''[[Program#Pola|akar digital]]''.
@@ -711,8 +713,6 @@ Dengan setelan yang kita siapkan pada duabelas (12) drive di komputer maka dari 
 Disini angka sepuluh (10) terhadap lima (5) menjadi dua (2) dialokasikan dari angka sembilan (9) berkumpul di dua titik yaitu 9 dan 10 sehingga algoritmanya keduanya persis ''[[Drive A: dan B:|https://github.com/chetabahana/tensorflow/wiki/Untouched-Intelligences#Pola]]''.
 
 [[https://user-images.githubusercontent.com/36441664/105645302-53abb280-5ecd-11eb-9f2d-5bb6417ffff4.png]]
-
-[[https://user-images.githubusercontent.com/36441664/86481184-b72b9280-bd79-11ea-899b-51db929fc3d2.png]]
 
 Disini angka 57 dibangun dari '''5 dan 7''' maka kita kembali ke jumlahnya yaitu angka duabelas (12). 
 

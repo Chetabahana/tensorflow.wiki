@@ -880,7 +880,7 @@ Pengaturannya dari angka (11) ini akan kita alokasikan ke angka duabelas (12) ya
          {98}                                       |  └── 110 - 123 (14x)» 70
 ```
 
-Pada sistem ini maka angka 11 berlaku sebagai jumlah galaxy yang merupakan tingkat dari alam semesta yang memunculkan bulan, bumi dan matahari serta planet² lain dari sistem tata surya.
+Pada sistem ini maka angka 11 berlaku sebagai jumlah galaxy yang merupakan tingkat dari alam semesta yang ''memunculkan'' bulan, bumi dan matahari serta planet² lain dari sistem tata surya.
 
 [[<img src=https://user-images.githubusercontent.com/36441664/85226186-768a5b80-b400-11ea-8cf5-fcd57291ae81.jpg>|https://github.com/chetabahana/artifacts/wiki]]
 

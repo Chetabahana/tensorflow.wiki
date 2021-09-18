@@ -609,7 +609,11 @@ Berikutnya kita akan bahas lebih dalam lagi tentang detil algoritmanya.
 
 ===System===
 
-[[https://user-images.githubusercontent.com/36441664/84945795-e43d3b80-b111-11ea-900a-f0b9236d7e69.png]]
+Dengan uraian² di atas maka kita dapat buat ''[[simulasi|https://chetabahana.github.io/feed.json]]''. Kita buat '''10 vs 12''' susunan angka sehingga output dari angka enam (6) ada di urutan ke empat (4). Detilnya bisa Anda simak ''[[disini|https://github.com/chetabahana/chetabahana.github.io/wiki/Publishing#Delegasi]]''.
+
+; Φ(11,13) = Φ(1,2,3) + Φ(4,2) = 123 + 42 = 165
+
+[[<img src=https://user-images.githubusercontent.com/36441664/84945795-e43d3b80-b111-11ea-900a-f0b9236d7e69.png>|https://github.com/chetabahana/chetabahana.github.io/wiki/Publishing#Delegasi]]
 
 Metoda ini adalah cara mengatur jumlah objek '''''6, 36, dan 72''''' dimana 6 berlaku sebagai subjek: 
 

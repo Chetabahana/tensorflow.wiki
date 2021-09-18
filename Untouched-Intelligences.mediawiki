@@ -738,7 +738,7 @@ Kesimpulannya algoritma Sistem DNA itu tidak berdiri sendiri. Awal mula kejadian
 
 [[https://user-images.githubusercontent.com/36441664/82686190-a4547700-9c7f-11ea-9def-e939fe13a4c7.jpg]]
 
-Disini kita baru bahas default ini dari satu sisi. Berdasarkan ''Teori 12'' pemetaan tiap subjek dari algorotma default akan selalu didalam ruang lingkup enam (6) sub subjek.
+Disini kita baru bahas default ini dari satu sisi. Berdasarkan ''Teori 12'' pemetaan tiap subjek dari algoritma default akan selalu ada didalam ruang lingkup ''[[enam (6) sub-subjek|https://github.com/chetabahana/tensorflow/wiki/Untouched-Intelligences#system]]''.
 
 Berikutnya kita ulas apa saja sisi lainnya ini.
 

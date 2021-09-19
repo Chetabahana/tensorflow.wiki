@@ -764,7 +764,11 @@ Sinyal ini akan diproses oleh server pengiriman pesan di Twilio. Jika semua sete
 
 [[https://user-images.githubusercontent.com/36441664/132167180-cdcb38c8-a97c-42ee-aaaf-82df0e783a2a.png]]
 
-Jika tidak muncul coba periksa lagi step² yang sudah diuraikan di atas. Jika berhasil maka kita coba kirim ke nomer lain. Caranya kita ikuti prosedur '''Sandbox Participants''':
+Jika tidak muncul coba periksa lagi step² yang sudah diuraikan di atas.
+
+[[https://user-images.githubusercontent.com/36441664/133918682-d793961c-c146-4875-a2a9-b3f1c2d4b09c.png]]
+
+Jika berhasil maka kita coba kirim ke nomer lain. Caranya kita ikuti prosedur '''Sandbox Participants''':
 
 [[https://user-images.githubusercontent.com/36441664/132169323-050aa6bf-9317-40b5-95bc-93f9fa5f8c9a.png]]
 

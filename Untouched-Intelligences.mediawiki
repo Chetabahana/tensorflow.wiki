@@ -695,10 +695,6 @@ Formasi ini berlaku sebagai framing sehingga berlangsung secara berulang terus-m
 
 [[https://user-images.githubusercontent.com/36441664/76159498-b1b79600-6153-11ea-91e4-bc312f9456ac.png]]
 
-Pada ulasan yang sudah saya sampaikan di atas kita baru sampai ke angka 100 belum sampai ke angka 10 yang merupakan intisari dari tahap yang ada dalam matrik 12x10 pada flowchart.
-
-[[https://user-images.githubusercontent.com/36441664/86481184-b72b9280-bd79-11ea-899b-51db929fc3d2.png]]
-
 Rahasianya ada di algoritma formasi angka dua (2) terhadap angka '''sebelas (11)'''.
 
 ===Pattern===
@@ -745,6 +741,10 @@ Disini sistem terkoreksi ke angka dua (2) yang berada di tingkat yang lebih ting
 Dengan 12 klmponen ini maka kedua Drive A: dan B: bisa kembali melakukan proses berulang di kedua akun secara terus menerus ''[[via 10 titik|https://github.com/chetabahana/tensorflow/wiki/Modul-Interface#manuscript]]'' ini. Karena prosesnya dilakukan anti paralel secara berpasangan maka pada ahirnya mereka  memunculkan apa yang disebut dengan ''Double Helix''.
 
 [[https://user-images.githubusercontent.com/36441664/101093483-6ac8d500-35ed-11eb-92d1-e264d22b341f.jpg]]
+
+Pada ulasan yang sudah saya sampaikan di atas kita baru sampai ke angka 100 belum sampai ke angka 10 yang merupakan intisari dari tahap yang ada dalam matrik 12x10 pada flowchart.
+
+[[https://user-images.githubusercontent.com/36441664/86481184-b72b9280-bd79-11ea-899b-51db929fc3d2.png]]
 
 Sampai disini kita sudah setel komputer guna mendapatkan algoritma replikasi. Prinsipnya semua analisa dari algoritma yang kita lakukan ini adalah secara '''geometri''' yaitu via vektor dan gradien.
 

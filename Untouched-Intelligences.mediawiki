@@ -695,7 +695,7 @@ Formasi ini berlaku sebagai framing sehingga berlangsung secara berulang terus-m
 
 [[https://user-images.githubusercontent.com/36441664/76159498-b1b79600-6153-11ea-91e4-bc312f9456ac.png]]
 
-Rahasianya ada di algoritma formasi angka dua (2) terhadap angka '''sebelas (11)'''. Berikut saya coba jelaskan analoginya secara ringkas.
+Rahasianya ada di algoritma formasi angka dua (2) terhadap angka '''sebelas (11)'''. Ini yang sebenarnya tujuan dari ''[[Modul Interface]]''. Berikut saya coba jelaskan analoginya seringkas mungkin.
 
 ===Pattern===
 

@@ -691,7 +691,7 @@ True Prime Pairs:
 |------- Skema-53 -------|------------ Skema-139 -----------|
 ```
 
-Dia tak hanya berhenti disitu melainkan berlaku juga sebagai framing sehingga berlangsung secara berulang terus-menerus dan berpusar di titik yang dikenal dengan istilah ''[[Replication Fork|https://github.com/chetabahana/tensorflow/wiki/Untouched-Intelligences#Skema]]''. 
+Formasi ini berlaku sebagai framing sehingga berlangsung secara berulang terus-menerus dan berpusar di titik yang dikenal dengan istilah ''[[Replication Fork|https://github.com/chetabahana/tensorflow/wiki/Untouched-Intelligences#Skema]]''. 
 
 [[https://user-images.githubusercontent.com/36441664/76159498-b1b79600-6153-11ea-91e4-bc312f9456ac.png]]
 

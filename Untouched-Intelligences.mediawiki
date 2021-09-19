@@ -637,11 +637,11 @@ File system ini tidak langsung kita masukkan melainkan melalui padanan diagramny
 
 [[<img src=https://user-images.githubusercontent.com/36441664/70385860-e5074f00-19c3-11ea-92f3-ec6f33bf9774.png>|https://github.com/chetabahana/chetabahana.github.io/wiki/18#diagram]]
 
-Tahapan ini merupakan proses yang paling rumit. Disini kita akan berurusan dengan detil dari algoritma default. Tingkat keberhasilan projek ini ada disini.
+Tahapan ini merupakan proses yang paling rumit. Disini kita akan berurusan dengan detil dari algoritma default dimana kita akan menterjemahkan bahasa default kedalam bahasa komputer. 
 
 [[https://user-images.githubusercontent.com/36441664/69475251-72ac4180-0dfd-11ea-9805-7a5ecdb839a5.png]]
 
-Disini kita akan menterjemahkan bahasa default kedalam komputer. Salah satunya mensimulasi kejadian siang dan malam hingga muncul atom² di muka bumi termasuk Sistem DNA itu sendiri.
+Maka tingkat keberhasilan semuanya ada disini. Salah satunya adalah simulasi kejadian siang dan malam hingga muncul atom² di muka bumi termasuk dalam tubuh yaitu Sistem DNA itu sendiri.
 
 ====Filosofi====
 

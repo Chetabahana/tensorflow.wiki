@@ -637,7 +637,7 @@ File system ini tidak langsung kita masukkan melainkan melalui padanan diagramny
 
 [[<img src=https://user-images.githubusercontent.com/8466209/90985852-ca542500-e5a8-11ea-9027-9bfdcbe37966.jpg>|https://github.com/chetabahana/chetabahana.github.io/wiki#prinsip]]
 
-Tahapan ini merupakan proses yang paling rumit. Disini kita akan berurusan dengan detil dari algoritma default dimana kita akan menterjemahkan bahasa default kedalam bahasa komputer. 
+Tahapan ini merupakan proses yang paling rumit. Disini kita akan berurusan dengan detil daripada algoritma default dimana kita akan menterjemahkan bahasa default kedalam bahasa komputer. 
 
 [[https://user-images.githubusercontent.com/36441664/69475251-72ac4180-0dfd-11ea-9805-7a5ecdb839a5.png]]
 

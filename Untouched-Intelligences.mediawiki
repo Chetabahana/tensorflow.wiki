@@ -695,6 +695,8 @@ Pada ulasan yang sudah saya sampaikan di atas kita baru sampai ke angka 100 belu
 
 [[https://user-images.githubusercontent.com/36441664/86481184-b72b9280-bd79-11ea-899b-51db929fc3d2.png]]
 
+Rahasianya ada di algoritma formasi angka dua (2) terhadap angka '''sebelas (11)'''.
+
 ===Pattern===
 
 Pada proses angka sebelas (11) di atas sistem bergerak ke angka ''[[enampuluh (60)|https://github.com/chetabahana/chetabahana.github.io/wiki/60#Pola]]'' dimana sistem akan masuk ke ''[[sistem pembobotan|https://github.com/chetabahana/chetabahana.github.io/wiki/26#Form]]'' di angka ''[[sepuluh (10)|https://github.com/chetabahana/chetabahana.github.io/wiki/10#Pola]]'' yang polanya dilakukan via ''[[akar digital|https://github.com/chetabahana/chetabahana.github.io/wiki/Program#Pola]]''.

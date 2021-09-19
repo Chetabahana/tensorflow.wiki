@@ -637,7 +637,11 @@ File system ini tidak langsung kita masukkan melainkan melalui padanan diagramny
 
 [[<img src=https://user-images.githubusercontent.com/36441664/70385860-e5074f00-19c3-11ea-92f3-ec6f33bf9774.png>|https://github.com/chetabahana/chetabahana.github.io/wiki/18#diagram]]
 
+Tahapan ini merupakan proses yang paling rumit. Disini kita akan berurusan dengan detil dari algoritma default. Tingkat keberhasilan projek ini ada disini.
+
 [[https://user-images.githubusercontent.com/36441664/69475251-72ac4180-0dfd-11ea-9805-7a5ecdb839a5.png]]
+
+Disini kita akan menterjemahkan bahasa default kedalam bahasa komputer. Salah satunya adalah menentukan cara adopsi dan simulasi dari pusaran energi alam semesta.
 
 ====Filosofi====
 

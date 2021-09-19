@@ -673,7 +673,7 @@ Skema mirror inilah yang sebenarnya membawa proses Sistem DNA kedalam formasi an
 
 [[<img width=70% src=https://user-images.githubusercontent.com/36441664/99129100-38a40300-263f-11eb-8715-a657fec3aaf1.jpg>]]
 
-Dia tak hanya berhenti disitu melainkan berlaku juga sebagai framing sehingga proses ini berlangsung secara berulang. Detilnya saya bahas ''[[terpisah|https://github.com/chetabahana/chetabahana.github.io/wiki/139]]'' dimana kita akan sampai ke formasi berikut ini:
+Detilnya saya bahas ''[[terpisah|https://github.com/chetabahana/chetabahana.github.io/wiki/139]]'' dimana kita akan sampai ke formasi berikut ini:
 
 ```json
 True Prime Pairs:
@@ -691,7 +691,7 @@ True Prime Pairs:
 |------- Skema-53 -------|------------ Skema-139 -----------|
 ```
 
-Proses ini berlangsung terus-menerus layaknya Sistem DNA yang dikenal dengan istilah ''[[Replication Fork|https://github.com/chetabahana/tensorflow/wiki/Untouched-Intelligences#Skema]]''. 
+Dia tak hanya berhenti disitu melainkan berlaku juga sebagai framing sehingga proses ini berlangsung secara berulang terus-menerus sebagaimana layaknya Sistem DNA yang dikenal dengan istilah ''[[Replication Fork|https://github.com/chetabahana/tensorflow/wiki/Untouched-Intelligences#Skema]]''. 
 
 [[https://user-images.githubusercontent.com/36441664/76159498-b1b79600-6153-11ea-91e4-bc312f9456ac.png]]
 

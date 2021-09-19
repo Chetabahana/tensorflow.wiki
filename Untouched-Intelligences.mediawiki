@@ -641,7 +641,7 @@ Tahapan ini merupakan proses yang paling rumit. Disini kita akan berurusan denga
 
 [[https://user-images.githubusercontent.com/36441664/69475251-72ac4180-0dfd-11ea-9805-7a5ecdb839a5.png]]
 
-Disini kita akan menterjemahkan bahasa default kedalam komputer. Salah satunya adalah menentukan kejadian siang dan malam sehingga memunculkan atom² di muka bumi ini termasuk Sistem DNA.
+Disini kita akan menterjemahkan bahasa default kedalam komputer. Salah satunya menentukan kejadian siang dan malam sehingga memunculkan atom² di muka bumi ini termasuk Sistem DNA.
 
 ====Filosofi====
 

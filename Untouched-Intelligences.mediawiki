@@ -635,11 +635,11 @@ Pada 10 baris pertama mewakili prinsip dasar dari projek. Skemanya diambil berda
 
 File system ini tidak langsung kita masukkan melainkan melalui padanan diagramnya di internet. Padanan ini yang kemudian kita buat dalam ''class² python''. Ini yang dialirkan ke tensorflow.
 
-[[<img src=https://user-images.githubusercontent.com/36441664/70385860-e5074f00-19c3-11ea-92f3-ec6f33bf9774.png>|https://github.com/chetabahana/chetabahana.github.io/wiki/18#diagram]]
+[[https://user-images.githubusercontent.com/36441664/69475251-72ac4180-0dfd-11ea-9805-7a5ecdb839a5.png]]
 
 Tahapan ini merupakan proses yang paling rumit. Disini kita akan berurusan dengan detil dari algoritma default dimana kita akan menterjemahkan bahasa default kedalam bahasa komputer. 
 
-[[https://user-images.githubusercontent.com/36441664/69475251-72ac4180-0dfd-11ea-9805-7a5ecdb839a5.png]]
+[[<img src=https://user-images.githubusercontent.com/36441664/70385860-e5074f00-19c3-11ea-92f3-ec6f33bf9774.png>|https://github.com/chetabahana/chetabahana.github.io/wiki/18#diagram]]
 
 Maka tingkat keberhasilan semuanya ini ada disini. Salah satunya adalah algoritma dari siang dan malam hingga muncul atom² di muka bumi termasuk didalam tubuh yaitu Sistem DNA itu sendiri.
 

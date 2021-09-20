@@ -318,6 +318,8 @@ Seperti halnya Sistem DNA maka simulasinya harus berurut, analoginya pada komput
 
 Namun karena proses mutasi diawali dari titik terjauh maka kita setel dia via Drive D:\ dimana kita akan kumpulkan algorima default disitu jadi kita harus boot dia terlebih dahulu sebelum Drive C:\.
 
+[[Modul-Interface#Pola|<img src=https://user-images.githubusercontent.com/36441664/128634724-e450cdfc-6932-4dde-9190-a12355a11492.png>]]
+
 Ini yang akan kita ambil algoritmanya dari diluar komputer (internet).
 
 ====Outline====

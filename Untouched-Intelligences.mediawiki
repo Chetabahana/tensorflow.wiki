@@ -875,7 +875,7 @@ Dari uraian di atas Anda lihat bahwa id dari keenam kasus berada diantara angka 
        Φ17 Φ29                                    {123}={11®}
 ```
 
-Disini angka 29 akan berlaku sebagai framing titik terjauh. Fenomema defaultnya ada pada cata laba-laba saat pertama mbuat jaring rumahnya dimana dia akan mulai membangun dari jarak terpanjang.
+Disini angka 29 akan berlaku sebagai framing. Fenomema defaultnya ada pada cara laba-laba saat pertama membuat jaring rumahnya dimana dia akan mulai dari jarak terjauh.
 
 [[<img src=https://user-images.githubusercontent.com/36441664/134038299-26363a93-01bd-407b-b9c3-71205e38307a.png>|https://youtu.be/gSwvH6YhqIM?t=0m&17s]]
 

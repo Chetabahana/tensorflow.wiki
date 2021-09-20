@@ -774,7 +774,7 @@ Jika berhasil maka kita coba kirim ke nomer lain. Caranya kita ikuti prosedur ''
 
 Pada nomer lain ini juga akan terima konfirmasi persis seperti halnya di nomer yang kita daftarkan sendiri, jadi pesan akan muncul setelah nomernya masuk ''participants list'':
 
-[[https://user-images.githubusercontent.com/36441664/132171476-06f88ddd-56de-4e99-96ef-d61fe201a672.jpg]]
+[[https://user-images.githubusercontent.com/36441664/133947217-02a2b055-1524-4a3d-8c45-90822ea7cc18.jpg]]
 
 Sampai disini aplikasi selesai kita tes.
 

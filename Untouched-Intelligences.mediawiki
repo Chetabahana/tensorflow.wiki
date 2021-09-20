@@ -879,9 +879,11 @@ Dilain pihak jumlah digit dari angka 29 ini adalah sebelas (11) dimana sudah dij
 
 [[<img src=https://user-images.githubusercontent.com/36441664/85223584-39b56900-b3ee-11ea-9fb8-94ccf6d62009.jpg>|https://github.com/chetabahana/attribute/wiki]]
 
+Pada sistem ini maka angka 11 berlaku sebagai jumlah galaxy yang merupakan tingkat dari alam semesta yang ''memunculkan'' bulan, bumi dan matahari serta planet² lain dari sistem tata surya.
+
 ====Diagram====
 
-Pengaturannya dari angka (11) ini akan kita alokasikan ke angka duabelas (12) yang merupakan dasar algoritma sistem tata surya dari ''Teori 12'' yang sudah dijelaskan sebelummya.
+Pengaturannya angka (11) ini akan kita alokasikan ke angka duabelas (12) yang merupakan dasar algoritma sistem tata surya dari ''Teori 12'' yang sudah dijelaskan sebelummya.
 
 ```json
   #8  |------- 5® --------|------------ 7® --------------|
@@ -899,8 +901,6 @@ Pengaturannya dari angka (11) ini akan kita alokasikan ke angka duabelas (12) ya
           Δ    2x2 = 4x   |-------  2x3 = 6x -------|  └── 104 - 109 (6x) » 30
          {98}                                       |  └── 110 - 123 (14x)» 70
 ```
-
-Pada sistem ini maka angka 11 berlaku sebagai jumlah galaxy yang merupakan tingkat dari alam semesta yang ''memunculkan'' bulan, bumi dan matahari serta planet² lain dari sistem tata surya.
 
 [[<img src=https://user-images.githubusercontent.com/36441664/85226186-768a5b80-b400-11ea-8cf5-fcd57291ae81.jpg>|https://github.com/chetabahana/artifacts/wiki]]
 

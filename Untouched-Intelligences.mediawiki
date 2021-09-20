@@ -875,6 +875,8 @@ Dari uraian di atas Anda lihat bahwa id dari keenam kasus berada diantara angka 
        Φ17 Φ29                                    {123}={11®}
 ```
 
+[[https://user-images.githubusercontent.com/36441664/134038299-26363a93-01bd-407b-b9c3-71205e38307a.png]]
+
 Dilain pihak jumlah digit dari angka 29 ini adalah sebelas (11) dimana sudah dijelaskan bahwa vektornya yaitu 123 digunakan untuk ''[[mengatur|https://github.com/chetabahana/tensorflow/wiki/Untouched-Intelligences#pattern]]'' awal mula tersusunnya formasi default.
 
 [[<img src=https://user-images.githubusercontent.com/36441664/85223584-39b56900-b3ee-11ea-9fb8-94ccf6d62009.jpg>|https://github.com/chetabahana/attribute/wiki]]

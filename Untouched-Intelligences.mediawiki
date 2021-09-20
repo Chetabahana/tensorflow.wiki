@@ -320,7 +320,9 @@ Namun karena proses mutasi diawali dari titik terjauh maka kita setel dia via ''
 
 [[Modul-Interface#Pola|<img src=https://user-images.githubusercontent.com/36441664/128634724-e450cdfc-6932-4dde-9190-a12355a11492.png>]]
 
-Algoritma ini dikumpulkan via ''[[Modul-Interface#Pola|skema dokumentasi]]'' yang dipubilikasikan di website. Ini yang akan kita ambil algoritmanya dari diluar komputer (internet).
+Algoritma ini dikumpulkan via ''[[Modul-Interface#Pola|skema dokumentasi]]'' yang diatur via wiki seperti yang Anda baca ini dan kemudian dipublikasikan di website.
+
+Ini yang akan kita ambil algoritmanya dari diluar komputer (internet).
 
 ====Outline====
 

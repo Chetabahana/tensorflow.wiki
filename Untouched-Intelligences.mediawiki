@@ -701,6 +701,8 @@ Formasi ini berlaku sebagai framing sehingga berlangsung secara berulang terus-m
 
 Rahasianya ada di algoritma formasi angka dua (2) ke angka '''sebelas (11)'''. Ini yang sebenarnya tujuan dari ''[[Modul Interface]]''. Berikut saya coba jelaskan analoginya seringkas mungkin.
 
+Jika setelahnya Anda tak juga bisa paham maka saran saya jangan memaksakan diri.
+
 ===Pattern===
 
 Pada proses angka sebelas (11) di atas sistem bergerak ke angka ''[[enampuluh (60)|https://github.com/chetabahana/chetabahana.github.io/wiki/60#Pola]]'' dimana sistem akan masuk ke ''[[sistem pembobotan|https://github.com/chetabahana/chetabahana.github.io/wiki/26#Form]]'' di angka ''[[sepuluh (10)|https://github.com/chetabahana/chetabahana.github.io/wiki/10#Pola]]'' yang polanya dilakukan via ''[[akar digital|https://github.com/chetabahana/chetabahana.github.io/wiki/Program#Pola]]''.

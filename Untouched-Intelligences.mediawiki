@@ -326,7 +326,7 @@ Ini yang akan kita ambil algoritmanya dari diluar komputer (internet).
 
 ====Outline====
 
-Pada proses selanjutnya kita akan sampai ke tahapan anti paralel. Detilnya terlalu panjang untuk dibahas disini dimana pada prinsipnya dia itu sangkut paut dengan berbagai algoritma default.
+Pada proses selanjutnya kita akan sampai ke tahapan [[anti paralel|https://github.com/chetabahana/tensorflow/wiki/Untouched-Intelligences#analogi]] dimana pada prinsipnya dia itu tersangkut paut dengan kesatuan dari berbagai algoritma default.
 
 [[https://user-images.githubusercontent.com/36441664/86317848-aafce380-bc5a-11ea-8d14-dda6ea27daea.png]]
 

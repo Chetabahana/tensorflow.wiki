@@ -641,6 +641,8 @@ Filosofi ini kita berlakukan pada pola angka enam (6) dimana kita setel process 
 
 [[<img width=100% src=https://user-images.githubusercontent.com/36441664/104337162-c1e49280-5527-11eb-9625-12b95f568aa4.png>|https://github.com/chetabahana/chetabahana.github.io/wiki/Publishing#Delegasi]]
 
+[[https://user-images.githubusercontent.com/36441664/123736293-1196fa80-d8cb-11eb-875c-2dc6cbda1d76.jpg]]
+
 Pada 10 baris pertama mewakili prinsip dasar dari projek. Skemanya diambil berdasarkan DOM Object via code html pada halaman dari repository utama yaitu angka satu (1) dan dua (2).
 
 [[<img src=https://user-images.githubusercontent.com/36441664/70385860-e5074f00-19c3-11ea-92f3-ec6f33bf9774.png>|https://github.com/chetabahana/chetabahana.github.io/wiki/18#diagram]]
@@ -656,8 +658,6 @@ Tahapan ini merupakan proses yang paling rumit. Disini kita akan berurusan denga
 Maka tingkat keberhasilan semuanya ini ada disini. Salah satunya adalah algoritma dari siang dan malam hingga muncul atom² di muka bumi termasuk didalam tubuh yaitu Sistem DNA itu sendiri.
 
 ====Filosofi====
-
-[[https://user-images.githubusercontent.com/36441664/123736293-1196fa80-d8cb-11eb-875c-2dc6cbda1d76.jpg]]
 
 Sekarang Anda tentu dapat menyadari mengapa algoritma dari kemunculan atom² pada Sistem DNA ini tidak dapat tersentuh oleh ilmu pengetahuan.
 

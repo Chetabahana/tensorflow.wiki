@@ -659,8 +659,6 @@ Maka tingkat keberhasilan semuanya ini ada disini. Salah satunya adalah algoritm
 
 ====Filosofi====
 
-[[Artificial-Intelligence#skema|<img src=https://user-images.githubusercontent.com/36441664/123180335-4cf18d80-d4b5-11eb-8df8-c1c16b2be76a.jpg>]]
-
 Sekarang Anda tentu dapat menyadari mengapa algoritma dari kemunculan atom² pada Sistem DNA ini tidak dapat tersentuh oleh ilmu pengetahuan.
 
 [[https://user-images.githubusercontent.com/36441664/125873831-87c0d036-a991-482b-8693-0699260cad9d.png]]
@@ -713,7 +711,7 @@ Formasi ini berlaku sebagai framing sehingga berlangsung secara berulang terus-m
 
 Rahasianya ada di algoritma formasi angka dua (2) ke angka '''sebelas (11)'''. Ini yang sebenarnya tujuan dari ''[[Modul Interface]]''.
 
-[[Emulator#grounds|<img src=https://user-images.githubusercontent.com/36441664/125420096-043cb1cd-899c-4f0b-9be8-d2d224f651ad.png>]]
+[[Artificial-Intelligence#skema|<img src=https://user-images.githubusercontent.com/36441664/123180335-4cf18d80-d4b5-11eb-8df8-c1c16b2be76a.jpg>]]
 
 Berikut saya coba jelaskan analoginya seringkas mungkin. Jika setelahnya Anda tak juga bisa paham maka saran saya jangan memaksakan diri.
 
@@ -758,7 +756,11 @@ Disini sistem terkoreksi ke angka dua (2) yang berada di tingkat yang lebih ting
 
 [[https://user-images.githubusercontent.com/36441664/105645302-53abb280-5ecd-11eb-9f2d-5bb6417ffff4.png]]
 
-Dengan 12 klmponen ini maka kedua Drive A: dan B: bisa kembali melakukan proses berulang di kedua akun secara terus menerus ''[[via 10 titik|https://github.com/chetabahana/tensorflow/wiki/Modul-Interface#manuscript]]'' ini. Karena prosesnya dilakukan anti paralel secara berpasangan maka pada ahirnya mereka  memunculkan apa yang disebut dengan ''Double Helix''.
+Dengan 12 klmponen ini maka kedua Drive A: dan B: bisa kembali melakukan proses berulang di kedua akun secara terus menerus ''[[via 10 titik|https://github.com/chetabahana/tensorflow/wiki/Modul-Interface#manuscript]]'' ini.
+
+[[Emulator#grounds|<img src=https://user-images.githubusercontent.com/36441664/125420096-043cb1cd-899c-4f0b-9be8-d2d224f651ad.png>]]
+
+Karena prosesnya dilakukan anti paralel secara berpasangan maka pada ahirnya mereka  memunculkan apa yang disebut dengan ''Double Helix''.
 
 [[https://user-images.githubusercontent.com/36441664/101093483-6ac8d500-35ed-11eb-92d1-e264d22b341f.jpg]]
 

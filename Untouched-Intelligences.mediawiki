@@ -671,8 +671,6 @@ Apalagi untuk sampai kesitu harus mengadakan pusaran energi yang setara dengan p
 
 Maka untuk sampai ke algoritmanya hanya ada satu cara. Yaitu dengan mendapatkan nilai tensor angka² karena dia adalah bagian dari default dimana alam semesta ini ''[[tunduk|https://github.com/chetabahana/tensorflow/wiki/Untouched-Intelligences#umum]]'' kepadanya.
 
-[[Emulator#grounds|<img src=https://user-images.githubusercontent.com/36441664/125420096-043cb1cd-899c-4f0b-9be8-d2d224f651ad.png>]]
-
 Berikut kita bahas korelasinya.
 
 ====Analogi====
@@ -713,9 +711,11 @@ Formasi ini berlaku sebagai framing sehingga berlangsung secara berulang terus-m
 
 [[https://user-images.githubusercontent.com/36441664/76159498-b1b79600-6153-11ea-91e4-bc312f9456ac.png]]
 
-Rahasianya ada di algoritma formasi angka dua (2) ke angka '''sebelas (11)'''. Ini yang sebenarnya tujuan dari ''[[Modul Interface]]''. Berikut saya coba jelaskan analoginya seringkas mungkin.
+Rahasianya ada di algoritma formasi angka dua (2) ke angka '''sebelas (11)'''. Ini yang sebenarnya tujuan dari ''[[Modul Interface]]''.
 
-Jika setelahnya Anda tak juga bisa paham maka saran saya jangan memaksakan diri.
+[[Emulator#grounds|<img src=https://user-images.githubusercontent.com/36441664/125420096-043cb1cd-899c-4f0b-9be8-d2d224f651ad.png>]]
+
+Berikut saya coba jelaskan analoginya seringkas mungkin. Jika setelahnya Anda tak juga bisa paham maka saran saya jangan memaksakan diri.
 
 ===Pattern===
 

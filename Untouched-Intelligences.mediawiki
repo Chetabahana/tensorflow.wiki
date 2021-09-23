@@ -643,7 +643,7 @@ Filosofi ini kita berlakukan pada pola angka enam (6) dimana kita setel process 
 
 [[<img width=100% src=https://user-images.githubusercontent.com/36441664/104337162-c1e49280-5527-11eb-9625-12b95f568aa4.png>|https://github.com/chetabahana/chetabahana.github.io/wiki/Publishing#Delegasi]]
 
-Skema ini mengadopsi fungsi dari '''Neurotransmitter''' yang sudah diulas pada bahasan tentang ''[[Tensor-Kit#Pola|Tensor-Kit]]''.
+Skema ini mengadopsi fungsi dari '''Neurotransmitter''' yang sudah diulas pada bahasan tentang ''[[Tensor-Kit#Pola|Tensor-Kit]]'' yaitu sebagai sistem transmisi antar sel syaraf pada otak manusia.
 
 [[https://user-images.githubusercontent.com/36441664/123736293-1196fa80-d8cb-11eb-875c-2dc6cbda1d76.jpg]]
 

@@ -56,9 +56,9 @@ Yang jadi pertanyaan adalah mengapa Google mau²nya bikin aplikasi tentang [[jar
 
 Otak kita terdiri dari milyaran sel saraf. Setiap sel saraf terhubung dengan sel saraf lainnya dan saling berkomunikasi dengan menyampaikan sinyal-sinyal. Setiap bagian otak memiliki tugas yang berbeda namun saling berkaitan.
 
-[[<img src=https://user-images.githubusercontent.com/36441664/134459200-dbcfe010-dcce-4f8d-9452-47cb1877398e.png>|https://alzi.or.id/demensia-vs-alzheimer/]]
-
 Pada otak seseorang dengan ''[[Alzheimer|https://alzi.or.id/demensia-vs-alzheimer/]]'', terdapat penumpukan zat abnormal yang menyebabkan terganggunya sistem persinyalan antar satu sel saraf dengan lainnya. 
+
+[[<img src=https://user-images.githubusercontent.com/36441664/134459200-dbcfe010-dcce-4f8d-9452-47cb1877398e.png>|https://alzi.or.id/demensia-vs-alzheimer/]]
 
 Selanjutnya, sel² saraf pun menjadi rusak. Kerusakan pada sel² saraf ini menyebabkan turunnya produksi beberapa zat kimia penting dalam otak yang berfungsi untuk komunikasi antar sel saraf, yang dikenal dengan nama '''Neurotransmitter'''.
 

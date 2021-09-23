@@ -66,13 +66,11 @@ Kerusakan pada sel-sel saraf ini menyebabkan turunnya produksi beberapa zat kimi
 Neurotransmitters are chemical messengers that transmit a signal from a neuron across the synapse to a target cell, which may be another neuron, a muscle cell, or a gland cell. Neurotransmitters are chemical substances made by the neuron specifically to transmit a message. ''[[Wikipedia|https://en.m.wikipedia.org/wiki/Neurotransmitter]]''
 </blockquote>
 
-Penurunan beberapa jenis neurotransmitter ini akhirnya menyebabkan sel saraf tak dapat lagi menyampaikan sinyal dengan baik, dan berakibat gangguan pada fungsi otak orang tersebut.
-
-Jadi yang dimaksud disini bukan anatominya melainkan aliran algoritma di jaringan syaraf nya. Sedangkan Google sendiri memang kerjaannya itu gak jauh² dari algoritma.
+Penurunan beberapa jenis neurotransmitter ini akhirnya menyebabkan sel saraf tak dapat lagi menyampaikan sinyal dengan baik, dan berakibat gangguan pada fungsi otak orang tersebut. Jadi yang dimaksud disini bukan anatominya melainkan aliran algoritma di jaringan syaraf nya.
 
 [[<img width=600 src=https://user-images.githubusercontent.com/36441664/127009059-bec28c1b-6f93-4588-a5fd-9c7aa6f06fc4.png>|https://en.wikipedia.org/wiki/Machine_learning]]
 
-Ini yang kemudian dibuat secara matematis kedalam bentuk array multidimensi. Array ini yang dimaksud disini sebagai tensor.
+Algoritma aliran ini yang kemudian dibuat secara matematis kedalam bentuk array multidimensi yang dimaksud sebagai tensor. Sedangkan Google sendiri memang kerjaannya itu gak jauh² dari algoritma.
 
 <blockquote>
 '''[[Tensors|https://www.tensorflow.org/guide/tensor]]''' are multi-dimensional arrays with a uniform type (called a dtype). You can see all supported dtypes at tf.dtypes.DType.

@@ -70,11 +70,11 @@ Penurunan beberapa jenis neurotransmitter ini akhirnya menyebabkan sel saraf tak
 
 ====Basis====
 
-Jadi yang dimaksud disini bukan anatominya melainkan aliran algoritma di jaringan syaraf nya.
+Jadi yang dimaksud disini bukan anatominya melainkan aliran algoritma di jaringan syarafnya. Sedangkan Google sendiri memang kerjaannya itu gak jauh² dari algoritma.
 
 [[<img width=600 src=https://user-images.githubusercontent.com/36441664/127009059-bec28c1b-6f93-4588-a5fd-9c7aa6f06fc4.png>|https://en.wikipedia.org/wiki/Machine_learning]]
 
-Algoritma aliran ini yang kemudian dibuat secara matematis kedalam bentuk array multidimensi yang dimaksud sebagai tensor. Sedangkan Google sendiri memang kerjaannya itu gak jauh² dari algoritma.
+Algoritma aliran ini yang kemudian dibuat secara matematis kedalam bentuk array multidimensi yang dimaksud sebagai tensor.
 
 <blockquote>
 '''[[Tensors|https://www.tensorflow.org/guide/tensor]]''' are multi-dimensional arrays with a uniform type (called a dtype). You can see all supported dtypes at tf.dtypes.DType.

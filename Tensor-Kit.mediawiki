@@ -54,11 +54,11 @@ Yang jadi pertanyaan adalah mengapa Google mau²nya bikin aplikasi tentang jarin
 
 [[<img src=https://upload.wikimedia.org/wikipedia/commons/thumb/7/73/Blausen_0672_NeuralTissue.png/600px-Blausen_0672_NeuralTissue.png>|https://id.wikipedia.org/wiki/Jaringan_saraf]]
 
-Otak kita terdiri dari milyaran sel saraf. Setiap sel saraf terhubung dengan sel saraf lainnya dan saling berkomunikasi dengan menyampaikan sinyal-sinyal. Setiap bagian otak memiliki tugas yang berbeda namun saling berkaitan.
-
-Pada otak seseorang dengan ''[[Alzheimer|https://alzi.or.id/demensia-vs-alzheimer/]]'', terdapat penumpukan zat abnormal yang menyebabkan terganggunya sistem persinyalan antar satu sel saraf dengan lainnya. 
+Otak kita terdiri dari milyaran sel saraf. Setiap sel saraf terhubung dengan sel saraf lainnya dan saling berkomunikasi dengan menyampaikan sinyal-sinyal.
 
 [[<img src=https://user-images.githubusercontent.com/36441664/134459200-dbcfe010-dcce-4f8d-9452-47cb1877398e.png>|https://alzi.or.id/demensia-vs-alzheimer/]]
+
+Setiap bagian otak memiliki tugas yang berbeda namun saling berkaitan. Jika terjadi gangguan seperti pada otak seseorang dengan ''[[Alzheimer|https://alzi.or.id/demensia-vs-alzheimer/]]'', terdapat penumpukan zat abnormal yang menyebabkan terganggunya sistem persinyalan antar satu sel saraf dengan lainnya. 
 
 Selanjutnya, sel² saraf pun menjadi rusak. Kerusakan pada sel² saraf ini menyebabkan turunnya produksi beberapa zat kimia penting dalam otak yang berfungsi untuk komunikasi antar sel saraf, yang dikenal dengan nama '''Neurotransmitter'''.
 

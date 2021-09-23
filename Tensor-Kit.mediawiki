@@ -46,11 +46,11 @@ Berikut saya akan uraikan cara yang akan ditempuh.
 * [[Keras to TensorFlow|https://github.com/amir-abdi/keras_to_tensorflow#keras-to-tensorflow]]
 * [[Apa keunggulan dari Tensorflow jika dibandingkan dengan Keras?|https://id.quora.com/Apa-keunggulan-dari-Tensorflow-jika-dibandingkan-dengan-Keras]]
 
-Tensorflow mengandung kata '''flow'''. Artinya adalah aliran. Dari [[Home#Skema|definisinya]] di Wikipedia maka yang dimaksud aliran disini adalah aliran dalam jaringan syaraf.
+Tensorflow mengandung kata '''flow'''. Artinya adalah aliran. Dari [[Home#Skema|definisinya]] di Wikipedia maka yang dimaksud aliran disini adalah aliran dalam [[jaringan syaraf|https://id.wikipedia.org/wiki/Jaringan_saraf]].
 
 <br>[[<img width=400 src=https://upload.wikimedia.org/wikipedia/commons/4/44/Neuron3.png>|https://en.wikipedia.org/wiki/Artificial_neural_network]]
 
-Yang jadi pertanyaan adalah mengapa Google mau²nya bikin aplikasi tentang [[jaringan syaraf|https://id.wikipedia.org/wiki/Jaringan_saraf]]. Seperti kurang kerjaan saja kan itu bidang kedokteran. Nah saya coba jelaskan.
+Yang jadi pertanyaan adalah mengapa Google mau²nya bikin aplikasi tentang jaringan syaraf. Seperti kurang kerjaan saja kan itu bidang kedokteran. Nah saya coba jelaskan.
 
 [[<img src=https://upload.wikimedia.org/wikipedia/commons/thumb/7/73/Blausen_0672_NeuralTissue.png/600px-Blausen_0672_NeuralTissue.png>|https://id.wikipedia.org/wiki/Jaringan_saraf]]
 

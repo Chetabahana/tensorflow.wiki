@@ -58,9 +58,9 @@ Otak kita terdiri dari milyaran sel saraf. Setiap sel saraf terhubung dengan sel
 
 [[<img src=https://user-images.githubusercontent.com/36441664/134459200-dbcfe010-dcce-4f8d-9452-47cb1877398e.png>|https://alzi.or.id/demensia-vs-alzheimer/]]
 
-Pada otak seseorang dengan ''[[Alzheimer|https://alzi.or.id/demensia-vs-alzheimer/]]'', terdapat penumpukan zat abnormal yang menyebabkan terganggunya sistem persinyalan antar satu sel saraf dengan lainnya. Selanjutnya, sel-sel saraf pun menjadi rusak.
+Pada otak seseorang dengan ''[[Alzheimer|https://alzi.or.id/demensia-vs-alzheimer/]]'', terdapat penumpukan zat abnormal yang menyebabkan terganggunya sistem persinyalan antar satu sel saraf dengan lainnya. 
 
-Kerusakan pada sel-sel saraf ini menyebabkan turunnya produksi beberapa zat kimia penting dalam otak yang berfungsi untuk komunikasi antar sel saraf, yang dikenal dengan nama neurotransmitter.
+Selanjutnya, sel-sel saraf pun menjadi rusak. Kerusakan pada sel-sel saraf ini menyebabkan turunnya produksi beberapa zat kimia penting dalam otak yang berfungsi untuk komunikasi antar sel saraf, yang dikenal dengan nama '''Neurotransmitter'''.
 
 <blockquote>
 Neurotransmitters are chemical messengers that transmit a signal from a neuron across the synapse to a target cell, which may be another neuron, a muscle cell, or a gland cell. Neurotransmitters are chemical substances made by the neuron specifically to transmit a message. ''[[Wikipedia|https://en.m.wikipedia.org/wiki/Neurotransmitter]]''

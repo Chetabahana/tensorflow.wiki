@@ -54,7 +54,9 @@ Yang jadi pertanyaan adalah mengapa Google mau²nya bikin aplikasi tentang [[jar
 
 [[<img src=https://upload.wikimedia.org/wikipedia/commons/thumb/7/73/Blausen_0672_NeuralTissue.png/600px-Blausen_0672_NeuralTissue.png>|https://id.wikipedia.org/wiki/Jaringan_saraf]]
 
-Jadi yang dimaksud disini bukan anatominya melainkan aliran algoritma di jaringan syaraf nya. Sedangkan Google sendiri memang kerjaannya itu gak jauh² dari algoritma.
+Otak kita terdiri dari milyaran sel saraf. Setiap sel saraf terhubung dengan sel saraf lainnya dan saling berkomunikasi dengan menyampaikan sinyal-sinyal. Setiap bagian otak memiliki tugas yang berbeda namun saling berkaitan.
+
+Pada otak seseorang dengan Alzheimer, terdapat penumpukan zat abnormal yang menyebabkan terganggunya sistem persinyalan antar satu sel saraf dengan lainnya. Selanjutnya, sel-sel saraf pun menjadi rusak. Kerusakan pada sel-sel saraf ini menyebabkan turunnya produksi beberapa zat kimia penting dalam otak yang berfungsi untuk komunikasi antar sel saraf, yang dikenal dengan nama neurotransmitter. Penurunan beberapa jenis neurotransmitter ini akhirnya menyebabkan sel saraf tak dapat lagi menyampaikan sinyal dengan baik, dan berakibat gangguan pada fungsi otak orang tersebut.Jadi yang dimaksud disini bukan anatominya melainkan aliran algoritma di jaringan syaraf nya. Sedangkan Google sendiri memang kerjaannya itu gak jauh² dari algoritma.
 
 [[<img width=600 src=https://user-images.githubusercontent.com/36441664/127009059-bec28c1b-6f93-4588-a5fd-9c7aa6f06fc4.png>|https://en.wikipedia.org/wiki/Machine_learning]]
 

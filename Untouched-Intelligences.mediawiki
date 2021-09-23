@@ -909,6 +909,10 @@ Disini angka 29 berlaku sebagai ''[[framing|https://github.com/chetabahana/tenso
 
 [[<img src=https://user-images.githubusercontent.com/36441664/85223584-39b56900-b3ee-11ea-9fb8-94ccf6d62009.jpg>|https://github.com/chetabahana/attribute/wiki]]
 
+Dengan demikian ibarat mrmbuat peta maka yang kita lakukan pada kasus ini adalah menentukan titik² terluar dengan benar.
+
+Karena jika pemetaaan (''[[Mapping|https://github.com/chetabahana/chetabahana.github.io/wiki/Mapping#penelusuran]]'') ini saja sudah alah maka apapun yang dihasilkan pada langkah² selanjutnya tidak akan ada gunanya sama sekali.
+
 ====Diagram====
 
 Pengaturannya angka (11) ini akan kita alokasikan ke angka duabelas (12) yang merupakan dasar algoritma sistem tata surya dari ''Teori 12'' yang sudah dijelaskan sebelummya.

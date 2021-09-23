@@ -100,6 +100,8 @@ Simpelnya ''Keras'' ini adalah suatu modul yang dapat mengkonversi aliran dari s
 '''Keras''' is a deep learning API written in Python, running on top of the machine learning platform TensorFlow. It was developed with a focus on enabling fast experimentation. Being able to go from idea to result as fast as possible is key to doing good research.
 </blockquote>
 
+====Frame====
+
 Dia ini pengembangannya mengambil tempat di GitHub. Sistem apapun selalu akan mempunyai interface yang mengantarkan kita masuk kedalamnya. Di GitHub istilahnya ''Dekstop''.
 
 [[https://user-images.githubusercontent.com/36441664/122399781-4fc81c00-cfa5-11eb-9b6b-468f6c4bc1dc.png]]
@@ -127,8 +129,6 @@ Dengan demikian pada gilirannya akun kita di Windows adalah juga akun di GitHub.
 [[<img width=1240 src=https://user-images.githubusercontent.com/36441664/127759923-f26cdf15-aca6-4e09-b2ca-3cc740c8cf7f.jpg>|https://machinelearningmastery.com/save-load-keras-deep-learning-models/]]
 
 Model inilah yang saya maksud dengan '''Tensor-Kit'''. Jadi simpelnya kata Tensor-Kit ini kita anggap saja adalah merupakan singkatan dari kalimat: ''Tensorflow please keras it..''.😅
-
-====Frame====
 
 Pada projek ini dgunakan interface di ''[[Side Bar|https://docs.github.com/en/communities/documenting-your-project-with-wikis/creating-a-footer-or-sidebar-for-your-wiki#creating-a-sidebar]]'' pada bagian '''Mapping'''. Bila Anda mobile ada di bawah halaman yang Anda baca sedangkan jika pakai pc di sebelah kanan atas.
 

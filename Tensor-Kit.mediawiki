@@ -66,7 +66,11 @@ Kerusakan pada sel-sel saraf ini menyebabkan turunnya produksi beberapa zat kimi
 Neurotransmitters are chemical messengers that transmit a signal from a neuron across the synapse to a target cell, which may be another neuron, a muscle cell, or a gland cell. Neurotransmitters are chemical substances made by the neuron specifically to transmit a message. ''[[Wikipedia|https://en.m.wikipedia.org/wiki/Neurotransmitter]]''
 </blockquote>
 
-Penurunan beberapa jenis neurotransmitter ini akhirnya menyebabkan sel saraf tak dapat lagi menyampaikan sinyal dengan baik, dan berakibat gangguan pada fungsi otak orang tersebut. Jadi yang dimaksud disini bukan anatominya melainkan aliran algoritma di jaringan syaraf nya.
+Penurunan beberapa jenis neurotransmitter ini akhirnya menyebabkan sel saraf tak dapat lagi menyampaikan sinyal dengan baik, dan berakibat gangguan pada fungsi otak orang tersebut.
+
+====Basis====
+
+Jadi yang dimaksud disini bukan anatominya melainkan aliran algoritma di jaringan syaraf nya.
 
 [[<img width=600 src=https://user-images.githubusercontent.com/36441664/127009059-bec28c1b-6f93-4588-a5fd-9c7aa6f06fc4.png>|https://en.wikipedia.org/wiki/Machine_learning]]
 
@@ -88,15 +92,11 @@ Hal ini dimungkinkan karena Tensorflow mengadopsi sistem ''[[Keras|https://www.t
 
 [[<img src=https://user-images.githubusercontent.com/36441664/127012129-71a45745-92dd-4c41-a1bd-7d2d43b3427a.png>|https://keras.io/about/]]
 
-Simpelnya ''Keras'' ini adalah suatu modul yang dapat mengkonversi aliran dari suatu algoritma dan kemudian model nya itu dikompile kedalam suatu bentuk yang dapat dipahami oleh komputer.
+Simpelnya ''Keras'' ini adalah suatu modul yang dapat mengkonversi aliran dari suatu algoritma dan kemudian model nya itu dikompile kedalam suatu bentuk yang dapat dipahami oleh komputer. Ini yang saya maksud dengan ''keras-kan''.
 
 <blockquote>
 '''Keras''' is a deep learning API written in Python, running on top of the machine learning platform TensorFlow. It was developed with a focus on enabling fast experimentation. Being able to go from idea to result as fast as possible is key to doing good research.
 </blockquote>
-
-Ini yang saya maksud dengan ''keras-kan''.
-
-====Basis====
 
 Dia ini pengembangannya mengambil tempat di GitHub. Sistem apapun selalu akan mempunyai interface yang mengantarkan kita masuk kedalamnya. Di GitHub istilahnya ''Dekstop''.
 

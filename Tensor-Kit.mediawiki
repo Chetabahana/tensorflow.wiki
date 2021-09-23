@@ -56,6 +56,8 @@ Yang jadi pertanyaan adalah mengapa Google mau²nya bikin aplikasi tentang [[jar
 
 Otak kita terdiri dari milyaran sel saraf. Setiap sel saraf terhubung dengan sel saraf lainnya dan saling berkomunikasi dengan menyampaikan sinyal-sinyal. Setiap bagian otak memiliki tugas yang berbeda namun saling berkaitan.
 
+[[<img src=https://user-images.githubusercontent.com/36441664/134459200-dbcfe010-dcce-4f8d-9452-47cb1877398e.png>|https://alzi.or.id/demensia-vs-alzheimer/]]
+
 Pada otak seseorang dengan ''[[Alzheimer|https://alzi.or.id/demensia-vs-alzheimer/]]'', terdapat penumpukan zat abnormal yang menyebabkan terganggunya sistem persinyalan antar satu sel saraf dengan lainnya. Selanjutnya, sel-sel saraf pun menjadi rusak.
 
 Kerusakan pada sel-sel saraf ini menyebabkan turunnya produksi beberapa zat kimia penting dalam otak yang berfungsi untuk komunikasi antar sel saraf, yang dikenal dengan nama neurotransmitter.
@@ -66,11 +68,11 @@ Neurotransmitters are chemical messengers that transmit a signal from a neuron a
 
 Penurunan beberapa jenis neurotransmitter ini akhirnya menyebabkan sel saraf tak dapat lagi menyampaikan sinyal dengan baik, dan berakibat gangguan pada fungsi otak orang tersebut.
 
+Aliran algoritma di jaringan syaraf itu saling berhubungan suatu zat kimia penting yang dinamakan ''[[Neurotransmitters|https://en.wikipedia.org/wiki/Neurotransmitter]]''.
+
 Jadi yang dimaksud disini bukan anatominya melainkan aliran algoritma di jaringan syaraf nya. Sedangkan Google sendiri memang kerjaannya itu gak jauh² dari algoritma.
 
 [[<img width=600 src=https://user-images.githubusercontent.com/36441664/127009059-bec28c1b-6f93-4588-a5fd-9c7aa6f06fc4.png>|https://en.wikipedia.org/wiki/Machine_learning]]
-
-Aliran algoritma di jaringan syaraf itu saling berhubungan suatu zat kimia penting yang dinamakan ''[[Neurotransmitters|https://en.wikipedia.org/wiki/Neurotransmitter]]''.
 
 Ini yang kemudian dibuat secara matematis kedalam bentuk array multidimensi. Array ini yang dimaksud disini sebagai tensor.
 

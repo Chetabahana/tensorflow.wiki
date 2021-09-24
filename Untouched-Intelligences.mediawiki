@@ -885,6 +885,8 @@ Dengan uraian² ini tentunya bisa Anda duga kemana arah selanjutnya. Yaitu dari 
 
 ====Grounds====
 
+[[https://user-images.githubusercontent.com/36441664/85226210-96ba1a80-b400-11ea-973f-e4e3fa27e271.jpg]]
+
 Dari uraian di atas Anda lihat bahwa id dari keenam kasus berada diantara angka '''10 dan 29'''. Hal yang menjadi tonggak utama disini adalah bahwasanya 29 merupakan bilangan prima ke-10 
 
 ```json
@@ -903,13 +905,15 @@ Dari uraian di atas Anda lihat bahwa id dari keenam kasus berada diantara angka 
 
 Dilain pihak jumlah digit dari angka 29 ini adalah sebelas (11) dimana sudah dijelaskan bahwa vektornya yaitu 123 digunakan untuk ''[[mengatur|https://github.com/chetabahana/tensorflow/wiki/Untouched-Intelligences#pattern]]'' awal mula tersusunnya formasi default.
 
-[[<img src=https://user-images.githubusercontent.com/36441664/134038299-26363a93-01bd-407b-b9c3-71205e38307a.png>|https://youtu.be/gSwvH6YhqIM?t=0m&17s]]
+[[https://user-images.githubusercontent.com/36441664/84094224-841a0b80-aa26-11ea-9013-e5607cb22cc4.png]]
 
 Disini angka 29 berlaku sebagai ''[[framing|https://github.com/chetabahana/tensorflow/wiki/Untouched-Intelligences#theory]]''. Fenomena defaultnya ada pada cara laba² saat pertama membuat jaring rumahnya dimana dia akan mulai dari jarak terjauh yang dapat dia capai.
 
-[[<img src=https://user-images.githubusercontent.com/36441664/85223584-39b56900-b3ee-11ea-9fb8-94ccf6d62009.jpg>|https://github.com/chetabahana/attribute/wiki]]
+[[<img src=https://user-images.githubusercontent.com/36441664/134038299-26363a93-01bd-407b-b9c3-71205e38307a.png>|https://youtu.be/gSwvH6YhqIM?t=0m&17s]]
 
-Dengan demikian ibarat mrmbuat peta maka yang kita lakukan pada kasus ini adalah menentukan titik² terluar dengan benar.
+Dengan demikian ibarat membuat peta maka yang kita lakukan pada kasus ini adalah menentukan titik² terluar dengan benar.
+
+[[<img src=https://user-images.githubusercontent.com/36441664/85223584-39b56900-b3ee-11ea-9fb8-94ccf6d62009.jpg>|https://github.com/chetabahana/attribute/wiki]]
 
 Karena jika pemetaaan (''[[Mapping|https://github.com/chetabahana/chetabahana.github.io/wiki/Mapping#penelusuran]]'') ini saja sudah alah maka apapun yang dihasilkan pada langkah² selanjutnya tidak akan ada gunanya sama sekali.
 

@@ -893,11 +893,11 @@ Hal ini terlenuhi dengan cara menempatkan kasus geometri di kelompok pertama seh
 
 [[Size#validasi|<img src=https://user-images.githubusercontent.com/36441664/84269385-57afdd80-ab53-11ea-89d6-6e1d8c3e1350.png width=300>]]
 
+[[<img width=500 src=https://user-images.githubusercontent.com/36441664/85226210-96ba1a80-b400-11ea-973f-e4e3fa27e271.jpg>|]]
+
 Prosesnya kita akan lakukan dengan mengadopsi bentuk ''[[Collections#routing|tetraktis]]'' yaitu segitiga  karakter seratus dua (102) memiliki dua (2) angka yang membentuknya berupa 10 node dan angka 2 itu sendiri.
 
 [[Program#konfigurasi|<img src=https://user-images.githubusercontent.com/36441664/86161308-4301ac80-bb37-11ea-82de-5ff977329e53.png width=500>]]
-
-[[<img width=500 src=https://user-images.githubusercontent.com/36441664/85226210-96ba1a80-b400-11ea-973f-e4e3fa27e271.jpg>|]]
 
 Dari uraian di atas Anda lihat bahwa id dari keenam kasus berada diantara angka '''10 dan 29'''. Hal yang menjadi tonggak utama disini adalah bahwasanya 29 merupakan bilangan prima ke-10 
 

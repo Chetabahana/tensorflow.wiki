@@ -915,7 +915,7 @@ Dengan demikian ibarat membuat peta maka yang di1lakukan pada kasus ini adalah m
 
 [[<img src=https://user-images.githubusercontent.com/36441664/85223584-39b56900-b3ee-11ea-9fb8-94ccf6d62009.jpg>|https://github.com/chetabahana/attribute/wiki]]
 
-Karena jika pemetaaan (''[[Mapping|https://github.com/chetabahana/chetabahana.github.io/wiki/Mapping#penelusuran]]'') ini saja sudah salah maka apapun yang dihasilkan pada langkah selanjutnya tidak akan ada gunanya sama sekali.
+Karena jika pemetaaan (''[[Mapping|https://github.com/chetabahana/chetabahana.github.io/wiki/Mapping#penelusuran]]'') saja sudah salah maka apapun yang dihasilkan pada langkah² selanjutnya tidak akan ada gunanya sama sekali.
 
 ====Diagram====
 

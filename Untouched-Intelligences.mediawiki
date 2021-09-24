@@ -885,7 +885,7 @@ Dengan uraian² ini tentunya bisa Anda duga kemana arah selanjutnya. Yaitu dari 
 
 ====Grounds====
 
-[[https://user-images.githubusercontent.com/36441664/85226210-96ba1a80-b400-11ea-973f-e4e3fa27e271.jpg]]
+[[<img width=500 src=https://user-images.githubusercontent.com/36441664/85226210-96ba1a80-b400-11ea-973f-e4e3fa27e271.jpg>|]]
 
 Dari uraian di atas Anda lihat bahwa id dari keenam kasus berada diantara angka '''10 dan 29'''. Hal yang menjadi tonggak utama disini adalah bahwasanya 29 merupakan bilangan prima ke-10 
 
@@ -911,11 +911,11 @@ Disini angka 29 berlaku sebagai ''[[framing|https://github.com/chetabahana/tenso
 
 [[<img src=https://user-images.githubusercontent.com/36441664/134038299-26363a93-01bd-407b-b9c3-71205e38307a.png>|https://youtu.be/gSwvH6YhqIM?t=0m&17s]]
 
-Dengan demikian ibarat membuat peta maka yang kita lakukan pada kasus ini adalah menentukan titik² terluar dengan benar.
+Dengan demikian ibarat membuat peta maka yang di1lakukan pada kasus ini adalah menentukan titik² terluar dengan benar.
 
 [[<img src=https://user-images.githubusercontent.com/36441664/85223584-39b56900-b3ee-11ea-9fb8-94ccf6d62009.jpg>|https://github.com/chetabahana/attribute/wiki]]
 
-Karena jika pemetaaan (''[[Mapping|https://github.com/chetabahana/chetabahana.github.io/wiki/Mapping#penelusuran]]'') ini saja sudah alah maka apapun yang dihasilkan pada langkah² selanjutnya tidak akan ada gunanya sama sekali.
+Karena jika pemetaaan (''[[Mapping|https://github.com/chetabahana/chetabahana.github.io/wiki/Mapping#penelusuran]]'') ini saja sudah salah maka apapun yang dihasilkan pada langkah selanjutnya tidak akan ada gunanya sama sekali.
 
 ====Diagram====
 

@@ -893,6 +893,8 @@ Hal ini terpenuhi dengan [[penggolongan|https://github.com/chetabahana/tensorflo
 
 [[Size#validasi|<img src=https://user-images.githubusercontent.com/36441664/84269385-57afdd80-ab53-11ea-89d6-6e1d8c3e1350.png width=300>]]
 
+Skemanya mengikuti [[formasi 60 vs 40|https://github.com/chetabahana/tensorflow/wiki/Untouched-Intelligences#khusus]] yang sudah dijelaskan sebelumnya.
+
 [[<img width=500 src=https://user-images.githubusercontent.com/36441664/85226210-96ba1a80-b400-11ea-973f-e4e3fa27e271.jpg>|]]
 
 Prosesnya kita akan lakukan dengan mengadopsi bentuk ''[[Collections#routing|tetraktis]]'' yaitu segitiga  karakter seratus dua (102) memiliki dua (2) angka yang membentuknya berupa 10 node dan angka 2 itu sendiri.

@@ -897,7 +897,7 @@ Ini akan kita korelasikan dengan skema penyortiran projek di GitHub sehingga men
 
 [[<img width=500 src=https://user-images.githubusercontent.com/36441664/85226210-96ba1a80-b400-11ea-973f-e4e3fa27e271.jpg>|]]
 
-Prosesnya kita akan lakukan dengan mengadopsi bentuk ''[[Collections#routing|tetraktis]]'' yaitu segitiga  karakter ''[[seratus dua (102)|https://github.com/chetabahana/tensorflow/wiki/Untouched-Intelligences#analogi]]'' memiliki dua (2) angka yang membentuknya berupa 10 node dan angka 2 itu sendiri.
+Prosesnya kita akan lakukan dengan mengadopsi bentuk ''[[tetraktis|https://github.com/chetabahana/chetabahana.github.io/wiki/Collections#routing|]]'' yaitu segitiga  karakter ''[[seratus dua (102)|https://github.com/chetabahana/tensorflow/wiki/Untouched-Intelligences#analogi]]'' memiliki dua (2) angka yang membentuknya berupa 10 node dan angka 2 itu sendiri.
 
 [[Program#konfigurasi|<img src=https://user-images.githubusercontent.com/36441664/86161308-4301ac80-bb37-11ea-82de-5ff977329e53.png width=500>]]
 

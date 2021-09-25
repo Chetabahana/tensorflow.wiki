@@ -889,7 +889,7 @@ Sesuai dengan penjelasan di atas, sebelum kita masuk ke tahapan proses maka hal 
 
 <br>[[GitHub Actions|<img src=https://user-images.githubusercontent.com/36441664/84270340-bb86d600-ab54-11ea-9e6a-18cbd0d6fa87.jpg width=200>]]
 
-Hal ini terpenuhi dengan penggolongan kasus geometri di kelompok pertama sehingga subjek terkait dengan dua (2) kasus pertama ibarat ada di satu (1) jangkar dengan tiga (3) kaitan.
+Hal ini terpenuhi dengan [[penggolongan|https://github.com/chetabahana/tensorflow/wiki/Untouched-Intelligences#realisasi]] kasus geometri di kelompok pertama sehingga subjek terkait dengan dua (2) kasus pertama ibarat ada di satu (1) jangkar dengan tiga (3) kaitan.
 
 [[Size#validasi|<img src=https://user-images.githubusercontent.com/36441664/84269385-57afdd80-ab53-11ea-89d6-6e1d8c3e1350.png width=300>]]
 

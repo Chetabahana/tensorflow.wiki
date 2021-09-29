@@ -1070,6 +1070,8 @@ Demgan demikian solusi kasus ini akan dapat membuka tabir misteri tentang alam s
 |-- 38 ---|              |-- 33 ---|                        |-- {27}--|
 ```
 
+Detilnya saya bahas terpisah dimana kita akan sampai pada kumpulan blok² yang semuanya berjumlah '''empatbelas (14)''' sedangkan dia sendiri adalah kelipatan dari angka tujuh (7).
+
 [[https://user-images.githubusercontent.com/36441664/85267819-e996df00-b49f-11ea-8581-de6907d96853.jpg]]
 
 [[<img src=https://user-images.githubusercontent.com/36441664/85907724-ae4c3580-b83c-11ea-85c5-c9c20e13bd08.png>|https://github.com/chetabahana/method/wiki]]

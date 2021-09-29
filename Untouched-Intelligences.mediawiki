@@ -1015,6 +1015,9 @@ Bahkan dengan alam semesta:
 
 [[2#Basis|<img src=https://user-images.githubusercontent.com/36441664/85039712-32098080-b1b2-11ea-80f0-3e7e767a2ba1.jpg>]]
 
+Jadi semuanya menuju suatu titik pusaran, dari yang paling kecil yang kecilnya itu kita tidak tahu sampai yang paling besar yang besarnya itu kita tidak tahu. Namun polanya itu sama.
+
+
 ```json
 True Prime Pairs:
 (5,7), (11,13), (17,19)
@@ -1038,6 +1041,8 @@ True Prime Pairs:
     |------ 29' ------|--------------- 139' ----------------|
     |------ 102¨ -----|---------------  66¨ ----------------|
 ```
+
+Detilnya dibahas terpisah dimana kita akan sampai pada kesimpulan bahwa ini semua berasal dari kekuatan tensor angka dua (2) dan tiga (3).
 
 ====Package====
 

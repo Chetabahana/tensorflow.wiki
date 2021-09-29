@@ -925,7 +925,14 @@ Disini angka 29 berlaku sebagai ''[[framing|https://github.com/chetabahana/tenso
 
 [[<img src=https://user-images.githubusercontent.com/36441664/134038299-26363a93-01bd-407b-b9c3-71205e38307a.png>|https://youtu.be/gSwvH6YhqIM?t=0m&17s]]
 
-Dengan demikian ibarat membuat peta maka yang di1lakukan pada kasus ini adalah menentukan titik² terluar dengan benar.
+Dia disebut dapat membawa pemecahan dari kasus lainnya yaitu fungsi zeta.
+
+''</blockquote>
+* Ketika solusi adalah titik-titik dari varietas abelian, dugaan Birch dan Swinnerton-Dyer menegaskan bahwa ukuran kelompok titik-titik rasional terkait dengan perilaku fungsi zeta terkait ζ (s) di dekat titik s = 1. 
+* Secara khusus dugaan yang luar biasa ini menyatakan bahwa jika ζ (1) sama dengan 0, maka ada jumlah poin rasional (solusi) yang tak terbatas, dan sebaliknya, jika ζ (1) tidak sama dengan 0, maka hanya ada yang terbatas sejumlah poin tersebut.
+</blockquote>''
+
+Dengan demikian ibarat membuat peta maka yang di1lakukan pada kasus ini adalah menentukan titik² terluar dengan benar. 
 
 [[<img src=https://user-images.githubusercontent.com/36441664/85223584-39b56900-b3ee-11ea-9fb8-94ccf6d62009.jpg>|https://github.com/chetabahana/attribute/wiki]]
 

@@ -1145,6 +1145,8 @@ Kasus yang paling mendekati fenomena default adalah kasus tentang distribusi bil
 
 <i>1/7 = 0,14<b>2857</b>14<b>2857</b>14<b>2857</b>14<b>2857</b>.. infinity</i>
 
+Sedangkan jumlah angka yang berulang adalah enam (6) maka jika kita kombinasikan dalam dua (2) arah kita akan masuk ke karakter angka '''duapuluh enam (26)'''.
+
 [[7#Skema|<img src=https://user-images.githubusercontent.com/36441664/73933040-31143880-490e-11ea-802f-035194e48d4b.png width=200>]]
 
 [[<img src=https://user-images.githubusercontent.com/36441664/107478328-de69fe00-6bab-11eb-8d5f-7517c94b7299.png>|https://github.com/chetabahana/chetabahana.github.io/wiki/Jekyll-Liquid#komposisi]]

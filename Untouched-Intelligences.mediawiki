@@ -1077,7 +1077,12 @@ Detilnya saya bahas terpisah dimana kita akan sampai pada kumpulan blok² yang s
 Blok² ini tak lain merupakan kumpulan blok yang dihasilkan dari kasus geometri yang sudah kita bahas dimana mereka membentuk pusaran berpilin dikarenakan polaritas dari angka '''2 dan 3'''.
 
 [[<img src=https://user-images.githubusercontent.com/36441664/85907724-ae4c3580-b83c-11ea-85c5-c9c20e13bd08.png>|https://github.com/chetabahana/method/wiki]]
+
+Pusaran yang berpilin ini akan membentuk pusaran energi pada kasus ke '''3 dan 4''' dari enam (6) kasus yang belum solve sehingga berujung ke formasi (3,4,6,6).
+
 [[<img src=https://user-images.githubusercontent.com/36441664/85888653-3538e800-b814-11ea-85ba-23a56243e9e0.jpg>|https://github.com/chetabahana/model/wiki]]
+
+Pusaran energi yang berpilin ini pula lah yang sebenarnya menyebabkan fenomena anti paralel 5` dan 3` ke 3` dan 5` pada Replikasi DNA.
 
 ====Updating====
 

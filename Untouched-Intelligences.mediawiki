@@ -995,9 +995,19 @@ Keistimewaan dari korelasi antara keduanya adalah bahwa angka limapuluh (50) dap
 
 ''<blockquote><b>50 can be [[partitioned|https://oeis.org/A000123]] into powers of two in [[786|https://en.wikipedia.org/wiki/786_(number)]] different ways</b><br>(sequence [[A000123|https://oeis.org/A000123/a000123.pdf]] in the [[OEIS|https://en.wikipedia.org/wiki/On-Line_Encyclopedia_of_Integer_Sequences]]).</blockquote>''
 
+Dia akan berlaku pada Sistem DNA baik tunggal seperti ini:
+
 [[https://user-images.githubusercontent.com/36441664/85040788-5e71cc80-b1b3-11ea-962f-cf26ee3419e2.jpg]]
 
+Maupun keseluruhan tubuh kita sebagai satu unit:
+
+[[Program#matriks|<img src=https://user-images.githubusercontent.com/36441664/85039447-f373c600-b1b1-11ea-8e2c-508ccfcf2d68.png width=500>]]
+
 [[https://user-images.githubusercontent.com/36441664/73613129-23686580-4625-11ea-9f19-5588a3c33e80.gif]]
+
+Begitu juga dengan alam semesta:
+
+[[2#Basis|<img src=https://user-images.githubusercontent.com/36441664/85039712-32098080-b1b2-11ea-80f0-3e7e767a2ba1.jpg>]]
 
 ```json
 True Prime Pairs:

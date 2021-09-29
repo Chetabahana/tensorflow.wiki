@@ -1141,6 +1141,8 @@ Pola seperti ini dilakukan secara  mirror '''17 via 29''' urutan formasi (1,2,3)
 
 ===Delivery===
 
+Kasus yang paling mendekati fenomena default adalah kasus tentang distribusi bilangan² prima dimana dia memegang karakter angka tujuh (7) sesuai jumlah kasus milenial ini.
+
 <i>1/7 = 0,14<b>2857</b>14<b>2857</b>14<b>2857</b>14<b>2857</b>.. infinity</i>
 
 [[7#Skema|<img src=https://user-images.githubusercontent.com/36441664/73933040-31143880-490e-11ea-802f-035194e48d4b.png width=200>]]

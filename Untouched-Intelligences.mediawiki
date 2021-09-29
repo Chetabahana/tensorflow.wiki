@@ -1042,7 +1042,7 @@ True Prime Pairs:
     |------ 102¨ -----|---------------  66¨ ----------------|
 ```
 
-Detilnya dibahas terpisah dimana kita akan sampai pada kesimpulan bahwa ini semua berasal dari kekuatan tensor angka ''[[dua (2) dan tiga (3)|https://github.com/chetabahana/tensorflow/wiki/Untouched-Intelligences#frame]]''.
+Detilnya dibahas terpisah dimana kita akan sampai pada kesimpulan bahwa ini semua berasal dari kekuatan tensor angka ''[[dua (2) dan tiga (3)|https://github.com/chetabahana/tensorflow/wiki/Untouched-Intelligences#frame]]'' yang berujung di angka duapuluh tiga (23).
 
 ====Package====
 

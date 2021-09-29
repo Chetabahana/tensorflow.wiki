@@ -984,6 +984,8 @@ Siapapun yang dapat mecahkannya tak diragukan merupakan pemikiran super jenius m
 
 ===Template===
 
+Dari dimensi geometri maka kita masuk ke kasus mekanika yang tak lain merupakan tema dari pusaran energi yang sudah kita bahas sebelumnya. Disini kita mulai dari pusaran angka 100 ke 102 
+
 [[Mapping#Formulasi|<img src=https://user-images.githubusercontent.com/36441664/81296848-b8538280-909c-11ea-98ec-a75475f0ad52.png>]]
 
 Dari tabel ini didapatkan:

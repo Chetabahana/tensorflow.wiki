@@ -940,7 +940,7 @@ Karena jika pemetaaan (''[[Mapping|https://github.com/chetabahana/chetabahana.gi
 
 ====Diagram====
 
-Pengaturannya angka (11) ini akan kita alokasikan ke angka duabelas (12) yang merupakan dasar algoritma sistem tata surya dari ''Teori 12'' yang sudah dijelaskan sebelummya.
+Pemetaan dari angka 11 ini akan kita alokasikan ke angka '''duabelas (12)''' yang merupakan dasar algoritma sistem tata surya dari ''Teori 12'' yang sudah dijelaskan sebelummya.
 
 ```json
   #8  |------- 5® --------|------------ 7® --------------|

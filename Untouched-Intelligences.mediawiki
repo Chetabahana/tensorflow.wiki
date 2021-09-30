@@ -1248,7 +1248,7 @@ Algoritmanya saya bahas ''[[terpisah|https://github.com/chetabahana/chetabahana.
 
 [[<img src=https://user-images.githubusercontent.com/36441664/100724943-01cb3c80-33f6-11eb-8564-c5a9ced2b668.png>|https://github.com/chetabahana/chetabahana.github.io/wiki/Package#weights]]
 
-Dengan kesesuaian ini maka kita terapkan kasus yang berada di urutan terakhir ini dengan yaitu di angka '''duapuluh delapan (28)''' dimana 2 + 8 dari angka ini persis tepat dengan jumlah node dari [[tetraktis|https://github.com/chetabahana/tensorflow/wiki/Untouched-Intelligences#grounds]] yaitu sepuluh (10) sehingga seluruh kasus yang tujuh (7) ini berada dalam satu (1) ikatan.
+Dengan kesesuaian ini maka kita terapkan kasus yang berada di urutan terakhir ini dengan yaitu di angka '''duapuluh delapan (28)''' dimana 2 + 8 dari angka ini persis tepat dengan jumlah sepuluh (10) node dari [[tetraktis|https://github.com/chetabahana/tensorflow/wiki/Untouched-Intelligences#grounds]] sehingga seluruh kasus yang tujuh (7) ini berada dalam satu (1) ikatan.
 
 Sampai disini maka pemetaan karakter angka selesai dilakukan pada seluruh kasus.
 

@@ -1086,9 +1086,11 @@ Pusaran energi yang berpilin ini pula lah yang sebenarnya menyebabkan fenomena a
 
 ====Updating====
 
+Berikutnya kita masuk struktur final yang merepresentasikan semua hal yang sudah diuraikan di halaman ini mulai dari pasangan '''2 dan 3''' pada unit DNA sampai 19 dan 30.
+
 [[<img width=500 src=https://user-images.githubusercontent.com/36441664/76504082-96ad9480-6479-11ea-8b0c-8ce970378938.png>|https://github.com/chetabahana/chetabahana.github.io/wiki/Artifacts]]
 
-<br>Berikut ini detil formasi ''786'' berbasis batas polaritas di angka 19 pada layar-1 yang terbagi dalam 3 kelompok dengan formasi '''(7,13,19)'''. Persis seperti halnya skema ''True Prime Pairs''.
+Berikut ini detil formasi ''786'' berbasis batas polaritas di angka 19 pada layar-1 yang terbagi dalam 3 kelompok dengan formasi '''(7,13,19)'''. Persis seperti halnya skema ''True Prime Pairs''.
 
 ; π(1000) = π(Φ x 618) = 168 = 100 + 68 = (50x2) + (66+2) = 102 + 66
 
@@ -1156,8 +1158,6 @@ Permutations:
 Pola seperti ini dilakukan secara  mirror '''17 via 29''' urutan formasi (1,2,3) dari ''True Prime Pairs'' pada batas (7,13,19) dengan komposisi repository 2®+5®+6®+6® ke 43+48+48 atau 43+96.
 
 [[<img width=100% src=https://user-images.githubusercontent.com/36441664/130888292-ac22c3de-be06-4cb5-b30d-5afa40befb3a.jpg>|https://www.biotechniques.com/news/the-genomic-crash-researchers-could-reclassify-over-4000-genes-as-non-coding/]]
-
-Berikutnya kita masuk struktur final yang merepresentasikan semua hal yang sudah diuraikan di halaman ini mulai dari pasangan '''2 dan 3''' pada unit DNA sampai 19 dan 30.
 
 ===Delivery===
 

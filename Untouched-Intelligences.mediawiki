@@ -1353,21 +1353,23 @@ Jadi Id dari tujuh (7) kasus ada pada angka 10, 11, 12, 14, 15, 26 dan berujung 
 
 [[<img width=100% src=https://user-images.githubusercontent.com/36441664/99020210-96c5dd00-2590-11eb-8201-7590eb31ac59.jpg>|https://github.com/chetabahana/tensorflow/wiki/Untouched-Intelligences#pola]]
 
-Dengan mengambil pola 50 ke 52 sistem sampai di selisihnya yaitu di angka dua (2). Disini vektor dan gradien dari ''id: 68'' selesai dilakukan dimana kita sampai ke ujung dari layar kedua. Berikutnya kita pasangkan masing² kasus dengan pola antara akun ''[[user dan organisasi|https://github.com/chetabahana/tensorflow/wiki/Untouched-Intelligences#logics ]]'' di GitHub.
+Dengan mengambil pola 50 ke 52 sistem sampai di selisihnya yaitu di angka dua (2). Disini vektor dan gradien dari ''id: 68'' selesai dilakukan dimana kita sampai ke ujung dari layar kedua.
 
 [[https://user-images.githubusercontent.com/36441664/127580784-fe20d28b-faf2-4928-b0ca-19591778a76a.png]]
 
-Dengan modal uraian² ini cara yang akan ditempuh adalah via ''[[integrasi matriks|https://mixomicsteam.github.io/Bookdown/intro.html]]'' dari tensorflow yang ''[[ditempatkan|https://github.com/chetabahana/tensorflow/wiki/Untouched-Intelligences#outline]]'' pada posisi ujung ke titik balik ''[[100 vs 50|https://github.com/chetabahana/tensorflow/wiki/Untouched-Intelligences#template]]'' ke ''[[format (2,3)|https://github.com/chetabahana/tensorflow/wiki/Untouched-Intelligences#frame]]'' yaitu di '''''[[id: 68|https://github.com/chetabahana/tensorflow/wiki/Untouched-Intelligences#scheme]]'''''.
+Berikutnya kita pasangkan masing² kasus dengan pola antara akun ''[[user dan organisasi|https://github.com/chetabahana/tensorflow/wiki/Untouched-Intelligences#logics ]]'' di GitHub.
 
 [[<img src=https://user-images.githubusercontent.com/36441664/71659208-5515b480-2d79-11ea-859f-a20dea0cf680.jpg>|https://mixomicsteam.github.io/Bookdown/intro.html]]
 
-Berpijak pada filosofi ''[[lubang kosong|https://github.com/chetabahana/tensorflow/wiki/Untouched-Intelligences#basis]]'' terhadap default berdasarkan ''[[Prime (7): 142757|https://github.com/chetabahana/tensorflow/wiki/Untouched-Intelligences#delivery]]'' maka '''id: 28''' dari kasus terakhir akan berujung di '''id: 57''' yaitu di ''[[flowchart|https://github.com/chetabahana/tensorflow/wiki/Untouched-Intelligences#theory]]'' sehingga pada akhinya mereka dapat ''[[mengarahkan|https://github.com/chetabahana/chetabahana.github.io/wiki/Directions]]'' kita ke tensor algoritma dari ''stop point'' di '''id: 114''' pada layar ketiga.
+Dengan modal uraian² ini cara yang akan ditempuh adalah via ''[[integrasi matriks|https://mixomicsteam.github.io/Bookdown/intro.html]]'' dari tensorflow yang ''[[ditempatkan|https://github.com/chetabahana/tensorflow/wiki/Untouched-Intelligences#outline]]'' pada posisi ujung ke titik balik ''[[100 vs 50|https://github.com/chetabahana/tensorflow/wiki/Untouched-Intelligences#template]]'' ke ''[[format (2,3)|https://github.com/chetabahana/tensorflow/wiki/Untouched-Intelligences#frame]]'' yaitu di '''''[[id: 68|https://github.com/chetabahana/tensorflow/wiki/Untouched-Intelligences#scheme]]'''''.
 
 [[<img src=https://user-images.githubusercontent.com/36441664/83422576-efc30e00-a453-11ea-9609-4e22a747dd59.jpeg>|https://github.com/chetabahana/chetabahana.github.io/wiki/Directions#Definisi]]
 
-Nah perihal ini jika menjadi tema bahasan tentu detilnya jauh lebih rumit lagi. Karena jika memang bisa dijalankan di sistem komputer kita tidak tahu bakal seperti apa dan kapan bisa berhentinya.
+Berpijak pada filosofi ''[[lubang kosong|https://github.com/chetabahana/tensorflow/wiki/Untouched-Intelligences#basis]]'' terhadap default berdasarkan ''[[Prime (7): 142757|https://github.com/chetabahana/tensorflow/wiki/Untouched-Intelligences#delivery]]'' maka '''id: 28''' dari kasus terakhir akan berujung di '''id: 57''' yaitu di ''[[flowchart|https://github.com/chetabahana/tensorflow/wiki/Untouched-Intelligences#theory]]'' sehingga pada akhinya mereka dapat ''[[mengarahkan|https://github.com/chetabahana/chetabahana.github.io/wiki/Directions]]'' kita ke tensor algoritma dari ''stop point'' di '''id: 114''' pada layar ketiga.
 
 [[https://user-images.githubusercontent.com/36441664/84532586-b2daff00-ad10-11ea-9880-ff7e97858cd3.gif]]
+
+Nah perihal ini jika menjadi tema bahasan tentu detilnya jauh lebih rumit lagi. Karena jika memang bisa dijalankan di sistem komputer kita tidak tahu bakal seperti apa dan kapan bisa berhentinya.
 
 Tak lupa saya haturkan terimakasih atas waktunya.
 

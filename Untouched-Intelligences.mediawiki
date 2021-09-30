@@ -1183,11 +1183,11 @@ Sedangkan jumlah angka yang berulang adalah enam (6) maka jika kita kombinasikan
 
 [[<img src=https://user-images.githubusercontent.com/36441664/79077925-0213ac00-7d2f-11ea-8de8-926dad33caf0.png width=600>|https://github.com/chetabahana/chetabahana.github.io/wiki#Finalisasi]]
 
-Berikut pemetaan angka berdasarkan 3x6 dari '''18 polarisasi''' angka [[dua (2)|https://github.com/chetabahana/core/wiki/%23#Skema]] ke '''19 putaran''' sehingga berujung 6x19 di angka '''114'''. Angka² yang keluar lingkup 18 saya tandai warna merah.
+Detilnya dibahas secara ''[[terpisah|https://github.com/chetabahana/chetabahana.github.io/wiki/18#theory]]'' dimana kita akan sampai ke tabel berikut. Dari tabel ini Anda bisa lihat bagaimana angka 102 itu memainkan peranannya.
 
 [[<img src=https://user-images.githubusercontent.com/36441664/107478328-de69fe00-6bab-11eb-8d5f-7517c94b7299.png>|https://github.com/chetabahana/chetabahana.github.io/wiki/Jekyll-Liquid#komposisi]]
 
-Detilnya dibahas secara ''[[terpisah|https://github.com/chetabahana/chetabahana.github.io/wiki/18#theory]]'' dimana kita akan sampai ke tabel berikut. Dari tabel ini Anda bisa lihat bagaimana angka 102 itu memainkan peranannya.
+Berikut pemetaan angka berdasarkan 3x6 dari '''18 polarisasi''' angka [[dua (2)|https://github.com/chetabahana/core/wiki/%23#Skema]] ke '''19 putaran''' sehingga berujung 6x19 di angka '''114'''. Angka² yang keluar lingkup 18 saya tandai warna merah.
 
 ```json
      |         1st (Form)          |         2nd (Route)         |          3rd (Channel)         |

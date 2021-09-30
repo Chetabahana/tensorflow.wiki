@@ -1157,7 +1157,7 @@ Pola seperti ini dilakukan secara  mirror '''17 via 29''' urutan formasi (1,2,3)
 
 [[https://user-images.githubusercontent.com/36441664/85040570-25d1f300-b1b3-11ea-96c2-79edb258d898.jpg]]
 
-Sampai disini tentu Anda bisa paham mengapa perlu dipastikan bahwa karakter dari ketujuh kasus yang sedang kita bahas ini harus memenuhi kriteria angka². Karena jika itu tidak terpenuhi maka bahasan sampai ke detil yang Anda sedang simak ini tidak akan terjadi.
+Sampai disini tentu Anda bisa paham mengapa perlu dipastikan bahwa karakter ketujuh kasus yang sedang kita bahas ini harus memenuhi kriteria angka². Karena jika itu tidak terpenuhi maka bahasannya tidak akan sampai ke detil yang Anda sedang simak ini.
 
 [[<img width=100% src=https://user-images.githubusercontent.com/36441664/130888292-ac22c3de-be06-4cb5-b30d-5afa40befb3a.jpg>|https://www.biotechniques.com/news/the-genomic-crash-researchers-could-reclassify-over-4000-genes-as-non-coding/]]
 

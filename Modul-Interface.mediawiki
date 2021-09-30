@@ -38,7 +38,7 @@ Pada domain text saya proyeksikan untuk mengorganisir dokumentasi projek seperti
 
 Untuk GitHub Wiki kita gunakan akses via Git. Sedangkan di Website saya canangkan memakai program yang umum dipakai untuk membuat dokumentasi python yaitu: ''[[Sphinx|https://www.sphinx-doc.org/en/master/]]''.
 
-[[<img src=https://user-images.githubusercontent.com/36441664/128634724-e450cdfc-6932-4dde-9190-a12355a11492.png>|https://www.sphinx-doc.org/en/master/]]
+[[<img src=https://user-images.githubusercontent.com/36441664/128634724-e450cdfc-6932-4dde-9190-a12355a11492.png>|https://github.com/chetabahana/docroo]]
 
 Kontennya akan sama. Perbedaan dari segi pengelolaan adalah jika setiap halaman Wiki di GitHub terdiri dari tigapuluh (30) sub maka setiap sub ini akan jadi halaman tersendiri di Website.
 

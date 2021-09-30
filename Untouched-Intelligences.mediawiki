@@ -1157,6 +1157,8 @@ Pola seperti ini dilakukan secara  mirror '''17 via 29''' urutan formasi (1,2,3)
 
 [[<img width=100% src=https://user-images.githubusercontent.com/36441664/130888292-ac22c3de-be06-4cb5-b30d-5afa40befb3a.jpg>|https://www.biotechniques.com/news/the-genomic-crash-researchers-could-reclassify-over-4000-genes-as-non-coding/]]
 
+Berikutnya kita masuk struktur final yang merepresentasikan semua hal yang sudah diuraikan di halaman ini mulai dari pasangan '''2 dan 3''' pada unit DNA sampai 19 dan 30.
+
 ===Delivery===
 
 Kasus yang paling mendekati fenomena default adalah kasus tentang distribusi bilangan² prima dimana dia memegang karakter angka tujuh (7) sesuai jumlah kasus milenial ini.
@@ -1245,8 +1247,6 @@ Ini adalah masalah yang ada di kasus terakhir. Dimana kita harus melakukan suatu
 Algoritmanya saya bahas ''[[terpisah|https://github.com/chetabahana/chetabahana.github.io/wiki/Package#weights]]'' dimana kita akan sampai pada kesimpulan jika kasus ini justeru adalah rutinitas kerja dari Sistem DNA yang bertanggung jawab menata kemunculan atom² jadi molekul² lanjut ke senyawa² penting. Maka dia adalah juga bagian dari default.
 
 [[<img src=https://user-images.githubusercontent.com/36441664/100724943-01cb3c80-33f6-11eb-8564-c5a9ced2b668.png>|https://github.com/chetabahana/chetabahana.github.io/wiki/Package#weights]]
-
-Berikutnya kita masuk struktur final yang merepresentasikan semua hal yang sudah diuraikan di halaman ini mulai dari pasangan '''2 dan 3''' pada unit DNA sampai 19 dan 30.
 
 ====Manuscript====
 

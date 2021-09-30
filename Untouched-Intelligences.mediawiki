@@ -1359,7 +1359,7 @@ Dengan mengambil pola 50 ke 52 sistem sampai di selisihnya yaitu di angka dua (2
 
 [[https://user-images.githubusercontent.com/36441664/127580784-fe20d28b-faf2-4928-b0ca-19591778a76a.png]]
 
-Berikutnya kita pasangkan masing² kasus dengan pola antara akun ''[[user dan organisasi|https://github.com/chetabahana/tensorflow/wiki/Untouched-Intelligences#logics ]]'' di GitHub. Disinilah maka ''[[framing|https://github.com/chetabahana/tensorflow/wiki/Untouched-Intelligences#diagram]]'' berlaku sebagai ''[[countercheck|https://github.com/chetabahana/tensorflow/wiki/Untouched-Intelligences#pattern]]'' antara teori dan implementasi.
+Berikutnya kita pasangkan masing² kasus dengan pola antara akun ''[[user dan organisasi|https://github.com/chetabahana/tensorflow/wiki/Untouched-Intelligences#logics ]]'' di GitHub. Disinilah maka ''[[framing|https://github.com/chetabahana/tensorflow/wiki/Untouched-Intelligences#grounds]]'' berlaku sebagai ''[[countercheck|https://github.com/chetabahana/tensorflow/wiki/Untouched-Intelligences#pattern]]'' antara teori dan implementasi.
 
 [[<img width=100% src=https://user-images.githubusercontent.com/36441664/99020210-96c5dd00-2590-11eb-8201-7590eb31ac59.jpg>|https://github.com/chetabahana/tensorflow/wiki/Untouched-Intelligences#pola]]
 

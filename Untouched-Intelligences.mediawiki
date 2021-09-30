@@ -1248,6 +1248,10 @@ Algoritmanya saya bahas ''[[terpisah|https://github.com/chetabahana/chetabahana.
 
 [[<img src=https://user-images.githubusercontent.com/36441664/100724943-01cb3c80-33f6-11eb-8564-c5a9ced2b668.png>|https://github.com/chetabahana/chetabahana.github.io/wiki/Package#weights]]
 
+Dengan kesesuaian ini maka kita terapkan kasus yang berada di urutan terakhir ini dengan yaitu di angka '''duapuluh delapan (28)''' dimana 2 + 8 dari angka ini persis tepat dengan jumlah node dari [[Mapping#Basis|tetraktis]] yaitu sepuluh (10).
+
+Sampai disini maka pemetaan karakter angka selesai dilakukan pada seluruh kasus.
+
 ====Manuscript====
 
 Dari urutan ketujuh kasus ini saya melihat adanya korelasi dengan kelanjutan ''Proses Replikasi'' dari Unit DNA ke ''[[Proses Rekombinasi|https://github.com/chetabahana/chetabahana.github.io/wiki/Skema#formasi]]'' dari Unit Kromosom. Silahkan ikuti penjelasannya dibawah ini:

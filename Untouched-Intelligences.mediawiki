@@ -336,7 +336,7 @@ Namun karena proses mutasi diawali dari titik terjauh maka kita setel dia via ''
 
 [[<img src=https://user-images.githubusercontent.com/36441664/128634724-e450cdfc-6932-4dde-9190-a12355a11492.png>|https://www.chetabahana.com/konsep/portfolio/index.html]]
 
-Algoritma ini dikumpulkan via ''[[Modul-Interface#Pola|skema dokumentasi]]'' yang diatur via wiki seperti yang Anda baca ini. Prosesnya dilakukan via '''[[framing repository|https://github.com/chetabahana/portfolio]]''' sehingga otomatis dipublikasikan di website.
+Algoritma ini dikumpulkan via ''[[Modul-Interface#Pola|skema dokumentasi]]'' yang diatur via wiki seperti yang Anda baca ini. Prosesnya dilakukan via '''[[framing repository|https://github.com/chetabahana/portfolio/wiki]]''' sehingga otomatis dipublikasikan di website.
 
 [[https://user-images.githubusercontent.com/36441664/123424569-377e7f80-d5eb-11eb-9c85-1f5d72f14eed.png]]
 

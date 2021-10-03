@@ -663,7 +663,7 @@ Pada 10 baris pertama mewakili prinsip dasar dari projek. Skemanya diambil berda
 
 File system ini tidak langsung kita masukkan melainkan melalui padanan diagramnya di internet. Padanan ini yang kemudian kita buat dalam ''class² python''. Ini yang dialirkan ke tensorflow.
 
-[[<img src=https://user-images.githubusercontent.com/8466209/90985852-ca542500-e5a8-11ea-9027-9bfdcbe37966.jpg>|https://github.com/chetabahana/chetabahana.github.io/wiki#prinsip]]
+[[<img src=https://user-images.githubusercontent.com/8466209/90985852-ca542500-e5a8-11ea-9027-9bfdcbe37966.jpg>|https://github.com/chetabahana/portfolio/wiki#diagram]]
 
 Tahapan ini merupakan proses yang paling rumit. Disini kita akan berurusan dengan detil daripada algoritma default dimana kita akan menterjemahkan bahasa default kedalam bahasa komputer. 
 

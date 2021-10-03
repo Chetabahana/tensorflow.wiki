@@ -1,450 +1,920 @@
-Welcome to the tensorflow wiki!
+<table>
+  <thead>
+    <tr>
+      <td>[[<img src="https://avatars1.githubusercontent.com/u/36441664?v=3&s=20" class="avatar">|https://github.com/chetabahana]]</td><td colspan="7">This [[Tensor-Kit|wiki]] is courtesy of '''[[Chetabahana Project|https://github.com/MarketLeader]]'''. Find all of them on '''[[Project Map|https://github.com/chetabahana/chetabahana.github.io/wiki/Skema#Implementasi]]'''.</td><td>[[<img src="https://avatars2.githubusercontent.com/u/36441943?v=3&s=20">|https://github.com/MarketLeader]]</td>   
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <th>[[:arrow_double_up:|https://github.com/chetabahana/chetabahana.github.io/wiki]]</th>
+      <th>[[:arrow_up_small:|https://github.com/chetabahana/chetabahana.github.io/wiki]]</th>
+      <th>[[Home|:rewind:]] [[Home|Intro]]</th>
+      <th>[[Home|:arrow_backward:]] [[Home|Prev]]</th>
+      <th>[[Tensor-Kit|:repeat:]] [[Tensor-Kit|Base]]</th>
+      <th>[[Python|Next]] [[Python|:arrow_forward:]]</th>
+      <th>[[Untouched Intelligences|Last]] [[Untouched Intelligences|:fast_forward:]]</th>
+      <th>[[:arrow_down_small:|https://github.com/MarketLeader/marketleader.github.io/wiki]]</th>
+      <th>[[:arrow_double_down:|https://github.com/chetabahana/wpt/wiki]]</th>
+    </tr>
+  </tbody>
+</table>
+
+Pada sesi ini kita bahas fungsi tensorflow dan keras dalam membangun '''tensor kit''' di komputer dan komponen apa saja yang akan kita ''keras-kan'' didalamnya.
 
 __TOC__
 
 ==Skema==
 
-* [[Install TensorFlow 2|https://www.tensorflow.org/install]]
-* [[GPU Software requirements|https://www.tensorflow.org/install/gpu#software_requirements]]
+Sebelum masuk detil terlebih dahulu akan saya coba uraikan apa yang saya maksudkan dengan ''Tensor-Kit'' supaya minimal disini kita bisa sebahasa dan setanah air.
 
-Pertama² kita tinjau dahulu apa itu tensorflow.
+[[<img src=https://user-images.githubusercontent.com/36441664/121994292-38373a80-cdcf-11eb-97d8-c991abe34af3.png>|https://www.quora.com/What-is-the-most-efficient-way-to-learn-TensorFlow]]
 
-<br>[[<img src=https://user-images.githubusercontent.com/36441664/121515054-eb421580-ca16-11eb-9bdb-a988af5b921e.png>|https://www.tensorflow.org/]]
+Tidak dapat dipungkiri bahwa Tensorflow yang dikembangkan oleh ''[[Google Brain|https://en.wikipedia.org/wiki/Google_Brain]]'' ini merupakan aplikasi yang sudah teruji banyak diminati oleh para pengembang software di dunia ini.
 
-Kata tensorflow ini ternyata sudah menjadi definisi di Wikipedia, jadi sama halnya dengan pengembangnya yaitu Google maka kata ini sudah dikunci disitu.
+[[https://user-images.githubusercontent.com/36441664/122400692-265bc000-cfa6-11eb-8037-1ae51b58ded2.png]]
 
-Berikut adalah definisi dari Tensorflow di ''[[Wikipedia|https://id.m.wikipedia.org/wiki/TensorFlow]]'':
+Dia menduduki [[tempat teratas|https://github.com/search?o=desc&q=python&s=stars&type=Repositories]] untuk program yang ditulis dalam python. Jauh diatas program yang sudah betengger lama seperti django, flask, ansible, pytorch dll.
 
-<blockquote>
-* TensorFlow adalah pustaka perangkat lunak sumber terbuka dan gratis untuk pemelajaran mesin. Pustaka ini dapat digunakan untuk berbagai keperluan tetapi memiliki fokus khusus pada '''pelatihan dan inferensi jaringan saraf dalam (Deep neural networks)'''.
+[[<img src=https://user-images.githubusercontent.com/36441664/127498893-5d0b5ca3-2e6c-454a-bb23-40b389ad4161.jpeg>|https://github.com/search?o=desc&q=python&s=stars&type=Repositories]]
 
-* Tensorflow merupakan pustaka matematika simbolis yang dibuat berdasarkan '''dataflow dan pemrograman diferensial'''. Pustaka ini digunakan untuk keperluan penelitian dan produksi oleh Google.
+Yang menjadi tema adalah bagaimana kita bisa memanfaatkannya. Sangat disayangkan bila cara atau hasil dari pemikiran orang² kelas dunia begini tidak kita pelajari.
 
-* TensorFlow dikembangkan oleh tim Google Brain untuk '''penggunaan internal Google'''. Perangkat lunak ini dirilis di bawah Lisensi Apache 2.0 pada tahun 2015.
-</blockquote>
-
-[[<img src=https://user-images.githubusercontent.com/36441664/121458115-fd9a6000-c9d2-11eb-8069-a0a6669e3958.png>|https://www.tensorflow.org/install/gpu#software_requirements]]
+Berikut saya akan uraikan cara yang akan ditempuh.
 
 ===Pola===
 
-* [[NVIDIA profiling tools for CUDA|https://docs.nvidia.com/cuda/profiler-users-guide/index.html#visual]]
+* [[Keras to TensorFlow|https://github.com/amir-abdi/keras_to_tensorflow#keras-to-tensorflow]]
+* [[Apa keunggulan dari Tensorflow jika dibandingkan dengan Keras?|https://id.quora.com/Apa-keunggulan-dari-Tensorflow-jika-dibandingkan-dengan-Keras]]
 
-Supported NVIDIA GPUs: NVIDIA A10, A40, A100, T4, RTX 8000, RTX 6000, V100S, V100, P100, P40, P6, P4, M60, M10
+Tensorflow mengandung kata '''flow'''. Artinya adalah aliran. Dari [[Home#Skema|definisinya]] di Wikipedia maka yang dimaksud aliran disini adalah aliran dalam [[jaringan syaraf|https://id.wikipedia.org/wiki/Jaringan_saraf]].
 
-[[<img src=https://user-images.githubusercontent.com/36441664/121613134-0b5ced80-ca86-11eb-83ca-1fcb34fe76c4.png>|https://www.nvidia.com/en-us/data-center/graphics-cards-for-virtualization/]]
+<br>[[<img width=400 src=https://upload.wikimedia.org/wikipedia/commons/4/44/Neuron3.png>|https://en.wikipedia.org/wiki/Artificial_neural_network]]
+
+Yang jadi pertanyaan adalah mengapa Google mau²nya bikin aplikasi tentang jaringan syaraf. Seperti kurang kerjaan saja kan itu bidang kedokteran. Nah saya coba jelaskan.
+
+[[<img src=https://upload.wikimedia.org/wikipedia/commons/thumb/7/73/Blausen_0672_NeuralTissue.png/600px-Blausen_0672_NeuralTissue.png>|https://id.wikipedia.org/wiki/Jaringan_saraf]]
+
+Otak kita terdiri dari milyaran sel saraf. Setiap sel saraf terhubung dengan sel saraf lainnya dan saling berkomunikasi dengan menyampaikan sinyal-sinyal.
+
+[[<img src=https://user-images.githubusercontent.com/36441664/134459200-dbcfe010-dcce-4f8d-9452-47cb1877398e.png>|https://alzi.or.id/demensia-vs-alzheimer/]]
+
+Setiap bagian otak memiliki tugas yang berbeda namun saling berkaitan. Jika terjadi gangguan seperti pada otak seseorang dengan ''[[Alzheimer|https://alzi.or.id/demensia-vs-alzheimer/]]'', terdapat penumpukan zat abnormal yang menyebabkan terganggunya sistem persinyalan antar satu sel saraf dengan lainnya. 
+
+[[<img src=https://user-images.githubusercontent.com/36441664/134500323-254c1d66-0d24-4648-81ec-3ca94492bc65.jpg>|https://youtu.be/x-e3NL6LCiY]]
+
+Selanjutnya, sel² saraf pun menjadi rusak. Kerusakan pada sel saraf ini menyebabkan menurunnya produksi beberapa zat kimia penting dalam otak yang berfungsi untuk komunikasi antar sel saraf, yang dikenal dengan nama '''Neurotransmitter'''.
+
+<blockquote>
+Neurotransmitters are chemical messengers that transmit a signal from a neuron across the synapse to a target cell, which may be another neuron, a muscle cell, or a gland cell. Neurotransmitters are chemical substances made by the neuron specifically to transmit a message. ''[[Wikipedia|https://en.m.wikipedia.org/wiki/Neurotransmitter]]''
+</blockquote>
+
+Penurunan beberapa jenis neurotransmitter ini akhirnya menyebabkan sel saraf tak dapat lagi menyampaikan sinyal dengan baik, dan berakibat gangguan pada fungsi otak orang tersebut.
+
+Fungsi zat kimia inilah yang diadopsi oleh tensorflow.
 
 ====Basis====
 
-* [[Stay protected with Windows Security|https://support.microsoft.com/en-us/windows/stay-protected-with-windows-security-2ae0363d-0ada-c064-8b56-6a39afb6a963]]
-* [[Create a local user or administrator account in Windows 10|https://www.bing.com/search?q=how%20to%20create%20users%20in%20windows%2010%20site:microsoft.com&form=B00032&ocid=SettingsHAQ-BingIA&mkt=en-US]]
+Jadi yang dimaksud disini bukan anatominya melainkan aliran algoritma di jaringan syarafnya. Sedangkan Google sendiri memang kerjaannya itu gak jauh² dari algoritma.
 
-[[https://user-images.githubusercontent.com/36441664/121610232-bf0eaf00-ca7f-11eb-9557-43a016d9033c.png]]
-[[https://user-images.githubusercontent.com/36441664/121609862-f92b8100-ca7e-11eb-9288-e3878fdaba77.png]]
+[[<img width=600 src=https://user-images.githubusercontent.com/36441664/127009059-bec28c1b-6f93-4588-a5fd-9c7aa6f06fc4.png>|https://en.wikipedia.org/wiki/Machine_learning]]
 
+Algoritma aliran ini yang kemudian dibuat secara matematis kedalam bentuk array multidimensi yang dimaksud sebagai tensor.
+
+<blockquote>
+'''[[Tensors|https://www.tensorflow.org/guide/tensor]]''' are multi-dimensional arrays with a uniform type (called a dtype). You can see all supported dtypes at tf.dtypes.DType.
+</blockquote>
+
+Disini aliran algoritma akan merupakan buah hasil pembelajaran (learning) yaitu dalam bentuk suatu jaringan. Jaringan algoritma itu yang kemudian di satukan dalam suatu bentuk model. 
+
+[[<img src=https://upload.wikimedia.org/wikipedia/commons/5/58/Two-layer_feedforward_artificial_neural_network.png>|https://en.wikipedia.org/wiki/Artificial_neural_network]]
+
+Dalam selang waktu beberapa tahun terakhir Google mengembangkan '''Tensor Processing Unit (TPU)''' untuk mengakselerasi hasil perhitungan tensorflow terhadap suatu model.
+
+[[<img width=100% src=https://user-images.githubusercontent.com/36441664/128121288-6afce7f6-3eb1-47b5-99bd-f9f02f6caa3a.jpg>|https://en.m.wikipedia.org/wiki/Tensor_Processing_Unit]]
+
+Hal ini dimungkinkan karena Tensorflow mengadopsi sistem ''[[Keras|https://www.tensorflow.org/guide/keras/save_and_serialize]]'' sebagai sistem operasi utama jadi dia itu seperti halnya drive '''C:\''' jika kita padankan dengan komputer berbasis Windows.
+
+[[<img src=https://user-images.githubusercontent.com/36441664/127012129-71a45745-92dd-4c41-a1bd-7d2d43b3427a.png>|https://keras.io/about/]]
+
+Simpelnya ''Keras'' ini adalah suatu modul yang dapat mengkonversi aliran dari suatu algoritma dan kemudian model nya itu dikompile kedalam suatu bentuk yang dapat dipahami oleh komputer. 
+
+<blockquote>
+'''Keras''' is a deep learning API written in Python, running on top of the machine learning platform TensorFlow. It was developed with a focus on enabling fast experimentation. Being able to go from idea to result as fast as possible is key to doing good research.
+</blockquote>
+
+Ini yang saya maksud dengan ''keras-kan''.
 
 ====Frame====
 
-* [[How to Fix Corrupt User Profile In Windows 10|https://www.techbout.com/fix-corrupt-user-profile-windows-10-9139/]]
-* [[Top 7 Fixes to DPC Watchdog Violation Windows 10 (2021 Updated)|https://www.partitionwizard.com/partitionmagic/dpc-watchdog-violation.html]]
+Dia ini pengembangannya mengambil tempat di GitHub. Sistem apapun selalu akan mempunyai interface yang mengantarkan kita masuk kedalamnya. Di GitHub istilahnya ''Dekstop''.
 
-[[<img src=https://user-images.githubusercontent.com/36441664/121285607-e0995a80-c908-11eb-9d3b-a04942067eee.png>|https://support.microsoft.com/en-us/windows/activate-windows-10-c39005d4-95ee-b91e-b399-2820fda32227]]
-[[<img src=https://user-images.githubusercontent.com/36441664/121285600-dd9e6a00-c908-11eb-990b-16e154ac9ac0.png>|https://support.microsoft.com/help/4558767]]
+[[https://user-images.githubusercontent.com/36441664/122399781-4fc81c00-cfa5-11eb-9b6b-468f6c4bc1dc.png]]
+
+Demikian juga di Windows interface ini lebih dikenal dengan istilah yang sama. Dari perjalanan pada setiap versinya Windows akan selalu mengedepankan fitur barunya di Dekstop ini.
+
+[[https://user-images.githubusercontent.com/36441664/122398822-746fc400-cfa4-11eb-853d-5a1a66f1d92e.png]]
+
+Pada projek ini dgunakan interface di ''[[Side Bar|https://docs.github.com/en/communities/documenting-your-project-with-wikis/creating-a-footer-or-sidebar-for-your-wiki#creating-a-sidebar]]'' pada bagian '''Mapping'''. Bila Anda mobile ada di bawah halaman yang Anda baca sedangkan jika pakai pc di sebelah kanan atas.
+
+[[<img src=https://user-images.githubusercontent.com/36441664/90973443-4e2bf400-e54c-11ea-9f8b-de0981890297.png>|https://github.com/chetabahana/chetabahana.github.io/wiki/Program#bagan]]
+
+Interface pada sistem yang akan kita bahas ini mengadopsi sistem mapping dari dua (2) macam akun di GitHub yaitu akun '''user''' dan '''organisasi'''.
+
+[[https://user-images.githubusercontent.com/36441664/127580784-fe20d28b-faf2-4928-b0ca-19591778a76a.png]]
+
+Untuk kedua macam akun di GitHub kita dibatasi pin maksimum '''6 (enam)''' projek. Maka jumlah dari kedua akun adalah 2 x 6 atau 12. 
+
+Nah pada projek ini model yang akan kita ambil ini gak jauh². Kita ambil ISO Image dari Windows Setup yang sekarang ini dapat di download secara gratis dengan kecepatan yang tidak dibatasi.
+
+[[https://user-images.githubusercontent.com/36441664/123896165-39e62e00-d98b-11eb-8c42-7f1c83faf94a.png]]
+
+Kebijaksanaan ini terjadi karena sejak Windows 10 saat ini terbuka buat setiap pengembang untuk bergabung via [[Windows Insider Program|https://en.wikipedia.org/wiki/Windows_Insider]].
+
+<blockquote>
+Microsoft launched Windows Insider for developers, enterprise testers and the "technically able" to test new developer features on pre-release software & builds, not given publicly released, to gather low level diagnostics feedback in order to identify, investigate, mitigate & improve the Windows 10 OS, with the help, support and guidance of the Insider program Participants, in direct communication with Microsoft Engineers via a proprietary communication & diagnostic channel.
+</blockquote>
+
+Dengan program ini kita dapat pelajari ''[[Modul Interface|registry]]'' dari Windows untuk bisa kita ''keras-kan'' sampai kedalaman tak berbatas (''[[deep learnings]]'') tanpa kawatir tentang ijin batas atau deep limit.
+
+[[https://user-images.githubusercontent.com/36441664/123420859-4a428580-d5e6-11eb-827d-4c7363404ffd.png]]
+
+Dengan demikian pada gilirannya akun kita di Windows adalah juga akun di GitHub. Dari keduanya kita dapat ''keras-kan'' model yang kita bangun di komputer ke [[Dunia Internet|https://github.com/chetabahana/chetabahana.github.io/wiki/Dunia-Internet]] via tensorflow.
+
+[[<img width=1240 src=https://user-images.githubusercontent.com/36441664/127759923-f26cdf15-aca6-4e09-b2ca-3cc740c8cf7f.jpg>|https://machinelearningmastery.com/save-load-keras-deep-learning-models/]]
+
+Model inilah yang saya maksud dengan '''Tensor-Kit'''. Jadi simpelnya kata Tensor-Kit ini kita anggap saja adalah merupakan singkatan dari kalimat: ''Tensorflow please keras it..''.😅
+
+Berikut saya uraikan algoritma sederhanannya.
 
 ===Form===
 
-* [[Memory Integrity Core Isolation in Windows 10|https://www.tecklyfe.com/fix-to-enable-memory-integrity-in-windows-10-on-surface-laptop-3/]]
+* [[Windows 10 News|https://thewincentral.com/windows-10-gets-modern-storage-spaces-settings-diskusage-tool-news-and-interests-on-the-taskbar-and-more-with-dev-build-21286/]]
+* [[How to Fix Windows 10 Quick Access Not Working?|https://www.minitool.com/news/fix-windows-10-quick-access-not-working.html]]
 
-[[https://user-images.githubusercontent.com/36441664/121608229-b4eab180-ca7b-11eb-978e-87c533570fc4.png]]
-[[https://user-images.githubusercontent.com/36441664/121608835-dc8e4980-ca7c-11eb-925f-00afeabb6b01.png]]
-[[https://user-images.githubusercontent.com/36441664/121611523-a5229b80-ca82-11eb-8003-3934abc8f0e2.png]]
+Pertama² akan saya uraikan bagaimana menerapkan model profile akun ini ke dalam struktur projek. Kita akan mulai dari fungsi file ''[[.gitignore|https://git-scm.com/docs/gitignore]]'' seperti contoh berikut:<br><br>
 
-[[<img src=https://user-images.githubusercontent.com/36441664/121496027-47e80500-ca04-11eb-9a4c-590aa2af9414.png>|https://www.tecklyfe.com/fix-to-enable-memory-integrity-in-windows-10-on-surface-laptop-3/]]
+```git
+# Default
+Music/
+Links/
+source/
+Videos/
+AppData/
+Contacts/
+OneDrive/
+Searches/
+Pictures/
+Libraries/
+Documents/
+Downloads/
+Favorites/
+AccountPictures/
+MicrosoftEdgeBackups/
 
-[[<img src=https://user-images.githubusercontent.com/36441664/121495844-2555ec00-ca04-11eb-9250-36e621a9ba73.png>|https://support.microsoft.com/en-us/windows/core-isolation-e30ed737-17d8-42f3-a2a9-87521df09b78]]
+# Dependency
+build/
+node_modules/
+jspm_packages/
+nvvp_workspace/
+getting-started/
+
+# Logs
+logs
+*.log
+ntuser.*
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Runtime
+pids
+*.ini
+*.lnk
+*.dat
+*.tgz
+*.pid
+*.seed
+*.pid.lock
+
+# Optional
+.npm
+.next
+.eslintcache
+.bash_history
+.python_history
+.node_repl_history
+
+# Dotenvs
+.env
+.aws/
+.ssh/
+.azure/
+.gnupg/
+.keras/
+.conda/
+.condarc
+.docker/
+.eclipse/
+.astropy/
+.minttyrc
+.gitconfig
+.matplotlib/
+.virtualenvs/
+.continuum/
+.ipython/
+.jupyter/
+.spyder-py3/
+```
+
+Prinsipnya struktur akun di Windows ini kita dekati dengan struktur akun di GitHub. Akun di GitHub terkorelasi dengan sistem ''[[Jekyll/Liquid|https://github.com/chetabahana/chetabahana.github.io/wiki/Jekyll-Liquid]]''.
+
+[[https://user-images.githubusercontent.com/36441664/122414867-a76c8480-cfb1-11eb-9199-9ed9a88f654a.png]]
+
+Dengan sistem Jekyll ini maka setiap ''[[file csv|https://en.wikipedia.org/wiki/Comma-separated_values]]'' yang kita masukan kedalam folder data akan secara otomatis dikonversikan kedalam json dan kemudian dapat diakses via ''[[GitHub API|https://github.com/chetabahana/chetabahana.github.io/wiki/GitHub-API]]''.
+
+[[<img src=https://user-images.githubusercontent.com/36441664/122887398-0ee85280-d36b-11eb-9044-fc660ad90fdb.png>|https://www.minitool.com/news/fix-windows-10-quick-access-not-working.html]]
+
+Dalam uraian² Anda akan lihat interface ini bisa berbeda² isinya. Contoh 12 item projek yang tercantum di interface pada bagian mapping berbeda dengan yang disematkan di GitHub.
 
 ====Shape====
 
-Jika Anda belum pasang Kaspersky dan AVG tune up sebaiknya dipasang dan aktifkan karena untuk jalankan tensorflow kita perlu download sana sini, resiko nanti komputernya..
+* [[How to Save and Load Your Keras Deep Learning Model|https://machinelearningmastery.com/save-load-keras-deep-learning-models/]]
 
-[[https://user-images.githubusercontent.com/36441664/121519062-732a1e80-ca1b-11eb-9d0a-2a8bfddc2d36.png]]
+Skema dari akun Windows identik dengan '''/home/user''' pada sistem Linux. Sekarang ini Windows dan Linux terintegrasi via WSL sehingga kita tak perlu lagi dual boot.
 
-Untuk kodenya kita bisa beli di toko online seperti Tokopedia atau Shopee, itu kita bisa dapat harganya miring karena mereka share kodenya yang rame², tapi tidak masalah karena software bisa bekerja dengan baik. 
+[[https://chetabahana.github.io/images/docker/orchestra.png]]
 
-[[https://user-images.githubusercontent.com/36441664/121658383-7977d380-cacb-11eb-857f-fff342088e31.png]]
+Kita akan membuat akun pada dua (2) sistem ini saling diintegrasikan sehingga merupakan satu (1) unik akun yang sama.
 
-Kaspersky ini awalnya aja pas dipasang dia berat, setelah setup dia adem gak ganggu, kecuali kalau dia ngasih warning ada nemu virus, setelah virusnya dia karantina, komputer kita lancar lagi.
+[[https://user-images.githubusercontent.com/36441664/127974300-9f67a695-4ef5-413f-8c55-6d3669b7eb1e.png]]
 
-[[https://user-images.githubusercontent.com/36441664/121519116-8341fe00-ca1b-11eb-9ecb-8c4a9905c13e.png]]
+Hasilnya profile di kedua akun jadi satu. Struktur file ini akan beraku valid dan seragan (uniform) baik itu akun user Windows, akun <code>$HOME</code> Linux maupun akun user GitHub sendiri.
 
-Dibanding anti virus yang lain, saya temukan Kaspersky bisa bekerja sama dengan Microsoft Defender, mereka bisa kerja bergantian tidak saling ganggu.
+[[https://user-images.githubusercontent.com/36441664/122392753-5e5f0500-cf9e-11eb-9f97-828e7b3b63c8.png]]
 
-[[https://user-images.githubusercontent.com/36441664/121607764-d1d2b500-ca7a-11eb-91af-a93e41be485a.png]]
-
-Kaspersky juga bisa kita setel untuk update software, itu akan lebih aman karena dia akan periksa software nya dan install di komputer kita, kita tinggal duduk manis.
-
-[[https://user-images.githubusercontent.com/36441664/121976249-a4a14200-cdad-11eb-9eea-c261e7478c2c.png]]
+Jadi itu semua karena disesuaikan dengan topik yang sedang dibahas. Namun secara lengkapnya akan sama banyaknya dengan jumlah semua interface yang diatur komputer.
 
 ====Profile====
 
-* [[Fix the MBR – Windows XP, Vista, 7, 8, 8.1, 10|https://neosmart.net/wiki/fix-mbr/]]
-* [[Restore Windows to a new Hard Drive with a Larger Space|https://www.ubackup.com/windows-10/restore-windows-10-image-to-new-hard-drive-4348.amp.html]]
+Disini saya ambil filosofi dari banyaknya jumlah bulan dalam satu tahun. Dimana mau sistem barat, timur, arab, cina, jawa, sunda dll semua seragam (uniform) yaitu '''duabelas (12)'''.
 
-[[https://user-images.githubusercontent.com/36441664/121664400-a3cc8f80-cad1-11eb-9e3d-27a7de782fe4.jpg]]
-[[https://user-images.githubusercontent.com/36441664/121665421-9237b780-cad2-11eb-82f9-0e3790cfb0cb.png]]
-[[https://user-images.githubusercontent.com/36441664/123530598-7c5b0100-d726-11eb-9054-fce29ee0d32e.png]]
+[[https://user-images.githubusercontent.com/36441664/126632746-73c3bd1a-375a-4725-8688-373be48a88a0.png]]
+
+Salah satu keistimewaan formasi ini adalah flexibel digeser dimana dalam kondisi normal mereka cenderung selalu mengisi penuh sehingga tidak ada tempat yang dibiarkan kosong.
+
+[[https://user-images.githubusercontent.com/36441664/127735091-9248ce46-eab9-467c-90b0-323eff61d6bb.png]]
+
+Pengecualiannya adalah memang kita sengaja memaksakan untuk mendapatkan tempat kosong. Nah darinya itu akan ada ketidakstabilan yang arahnya cenderung ingin kembali penuh.
+
+[[https://user-images.githubusercontent.com/36441664/127727367-846cc7ed-1589-43bc-b60b-c8a87764da75.png]]
+
+Perhatikan bahwa tempat kosong ini diawali dengan jumlah lima (5) kolom, diikuti dengan tujuh (7). Nah dua angka ke-1 dan ke-2, yaitu '''5 dan 7''' ini kita jumlah adalah juga 12.
 
 ===Node===
 
-* [[Fix Black Screen After or During Installing Windows 10|https://recoverit.wondershare.com/computer-problems/fix-black-screen-after-or-during-installing-windows-10.html]]
-* [[Insufficient Storage for VSS Error "0x8004231F or Error: VSSControl: -2147467259"|https://www.veeam.com/kb1794]]
+Kita akan bahas mulai dari yang dekat² dulu yaitu struktur dari file Windows di komputer. Kita akan simak dan bereksperimen mulai dari sumber '''[[MS-DOS|https://github.com/microsoft/MS-DOS]]''' versi awal yang muat dalam floppy disket.
 
-Suatu hal yang penting dilakukan adalah cara kembali ke awal jika kita melalukan kesalahan fatal dalam proses setup. Kadang ini bisa makan waktu berjam² hanya untuk mengembalikan ke kondisi semula. Bahkan tidak jarang kita harus instal ulang.
+[[<img src=https://user-images.githubusercontent.com/36441664/124936487-cc906800-e030-11eb-81f9-66a93185ada6.png>|https://support.microsoft.com/en-us/topic/floppy-disk-is-not-accessible-not-formatted-or-not-recognized-by-windows-17c4e169-ed8d-2d5a-aaf0-fd257b80ac3a]]
 
-<br>[[https://user-images.githubusercontent.com/36441664/121505948-79b19980-ca0d-11eb-84fd-12a7db21a384.png]]
+Apa jaman now begini Anda masih bisa buka disket? Sejak Windows 10 ini bukan hal yang mudah. Berikut tangkapan layar antara file MS-DOS, Windows-XP dan Windows-10.
 
-Pengembalian system restore beresiko ada kemungkinan konflik dengan registry. Utamanya bila Anda ingin mengulang kembali ke status sebelum instal software atau driver.
+[[https://user-images.githubusercontent.com/36441664/125712858-fd635048-1970-48f7-a063-758c9c99a3a7.png]]
 
-[[https://user-images.githubusercontent.com/36441664/122882763-b7e07e80-d366-11eb-82cf-44a796d26b39.jpg]]
+Coba misalkan pada MS-DOS kita beri folder Program Files. Bukankah mirip strukturnya dengan Windows-XP? Kita bisa coba hal yang sama pada Windows-XP juga akan mirip Windows-10.
 
-Cara pengulangan dengan System Image akan lebih mumpuni. Hardisk akan diformat ulang secara otomatis dan diisi dengan system yang persis sama dengan sebelumnya. 
+[[https://chetabahana.github.io/images/docker/symphony.png]]
 
-[[https://user-images.githubusercontent.com/36441664/122631611-fec83d00-d0f6-11eb-84b6-47ac591ab340.png]]
+Berarti disini ada suatu kecenderungan yaitu untuk melengkapi atau menutupi kekurangan di versi sebelumnya. Bicara kecenderungan maka sudah barang tentu kita bicara tentang tensor.
 
-Cara buat image nya standar saja. Hal yang terpenting justeru adalah pengaturan urutan boot di BIOS saat pertama kali pemindahan. Anda sebaiknya lepaskan semuanya dahulu.
-
-[[https://user-images.githubusercontent.com/36441664/123530596-7533f300-d726-11eb-8a41-5b3671273b34.png]]
-
-Lalu tempatkan hardisk utama yang akan jadi drive C:\ di yang pertama dan hardisk image di yang kedua baru USB nya. Kemudian boot langsung ke USB via tombol F9 saat komputer dinyalakan.
-
-[[Op System|<img src=https://user-images.githubusercontent.com/36441664/127351530-40f396a8-2ba1-48a2-9b39-89e68e199632.jpeg>]]
-
-Jika salah atur maka bisa gagal karena komputernya tidak mau proses. Jangan terjebak dengan warning yang di layar komputer tentang sistem hardisk atau USB segala macem yang lain.
-
-[[https://user-images.githubusercontent.com/36441664/121504779-78cc3800-ca0c-11eb-8389-bf5f85642352.png]]
-
-Jika sudah berhasil maka setiap mau ulang sistem tidak perlu lepas² lagi, langsung saja boot ke USB. Dia juga bisa kita boot tanpa tombol F9, tinggal geser pakai keyboard. Ini bisa kita atur menunya dengan Grub4dos yang aslinya itu dibuat untuk sistem Linux.
-
-[[OP-System#profile|<img src=https://user-images.githubusercontent.com/36441664/127362131-acc34452-1c82-4f66-843c-6f0847f8113c.jpeg>]]
-
-Selanjutnya komputer akan restart dan balik ke posisi persis saat image nya dibuat. Jika ada lebih dari satu hardisk maka Windows akan otomatis proteksi salah satunya yang bukan C:\.
-
-[[https://user-images.githubusercontent.com/36441664/121501573-8e8c2e00-ca09-11eb-9f0a-ecbd2b80eb54.png]]
-
-Untuk SSD ke SSD maka ulang balik ini cukup singkat hanya sekitar 10 menit. Ini yang akan kita atur via '''tombol reset''' ke kondisi load default mengadopsi algoritma tensorflow via ''[[tensor-kit]]''.
-
-[[Tensor Kit|<img src=https://user-images.githubusercontent.com/36441664/126891094-707b46b2-beef-4196-8395-a505f9653bac.png>]]
-
-Kita ingin agar dengan sekali tekan maka komputer masuk ''[[Emulator|sistem pemulihan]]'' seperti halnya tubuh manusia pulih sembuh dari sakit jika semua organ berjalan normal sesuai kondisi defaultnya.
-
-Yang saya tahu sampai saat ini tombol reset berguna jika komputer ngehang<br>Tapi hasil akhirnya belum tentu dia pulih. 
+Tensor ini yang akan kita jadikan modelnya.
 
 ====Theory====
 
-* [[EaseUS Partition Master|https://www.easeus.com/partition-manager/epm-free.htmll]]
-* [[AOMEI Partition Assistant Standard|https://www.aomeitech.com/pa/standard.html]]
+Seperti halnya tensorflow maka di eksperimen ini kita juga akan ambil '''python''' sebagai bahasa program atau intrepreter utama. Diikuti bahasa² lainnya sejauh diperlukan.
 
-Dengan tensorflow kita siapkan dataset yang menyimpan tensor komputer dalam kondisi default. Gunanya memulihkan sampai tensornya kembali normal utamanya jika hardisk bermasalah.
+[[python|<img src=https://user-images.githubusercontent.com/36441664/123180342-50851480-d4b5-11eb-803c-680746ebb902.png>]]
 
-<br>[[https://user-images.githubusercontent.com/36441664/122639523-7e203580-d124-11eb-897a-d0d83b26ebbf.png]]
+Salah satu kelebihan python adalah bisa dioperasikan dalam environments yang bersifat portable Karena sifat portabel ini maka dia bisa dipindah²kan foldernya suka² kita.
 
-[[https://user-images.githubusercontent.com/36441664/122639388-bbd08e80-d123-11eb-9e17-fac966533355.png]]
-[[https://user-images.githubusercontent.com/36441664/122639387-ba9f6180-d123-11eb-8eb1-c0c2bbf41e4a.png]]
-[[https://user-images.githubusercontent.com/36441664/122639385-ba06cb00-d123-11eb-9283-ed2145f3e36b.png]]
+[[https://user-images.githubusercontent.com/36441664/122709428-6feb2a00-d288-11eb-8bfb-833b6ddbef93.png]]
 
-[[https://user-images.githubusercontent.com/36441664/122639384-b96e3480-d123-11eb-8df2-462f59e1cffe.png]]
-[[https://user-images.githubusercontent.com/36441664/122639383-b8d59e00-d123-11eb-997d-e4d4a6912fb8.png]]
-[[https://user-images.githubusercontent.com/36441664/122639382-b7a47100-d123-11eb-94ed-53cae60d6046.png]]
-[[https://user-images.githubusercontent.com/36441664/122639381-b70bda80-d123-11eb-8ebd-407e3de6024d.png]]
+Folder python ini bisa menyerap banyak modul (unlimited) tanpa banyak perlu space. Ini termasuk juga ''[[nodejs|https://github.com/nodejs/node]]'', salah satu program berbasis javascript engine. Sampai saat ini javascript merupakan bahasa pemrograman yang menduduki tempat paling atas di dunia ini, jauh diatas python.
 
-[[https://user-images.githubusercontent.com/36441664/122639379-b6734400-d123-11eb-9cf9-55279e969bb0.png]]
-[[https://user-images.githubusercontent.com/36441664/122639378-b5daad80-d123-11eb-93c9-7290133be88d.png]]
-[[https://user-images.githubusercontent.com/36441664/122639377-b5421700-d123-11eb-8737-3a87c404c23e.png]]
-[[https://user-images.githubusercontent.com/36441664/122639376-b410ea00-d123-11eb-9370-20ea5a4cee51.png]]
+[[https://user-images.githubusercontent.com/36441664/126616400-4088dcf9-46dc-4130-8439-af57a12d7d21.png]]
 
-Anda bisa lihat bahwa cara mengatur partisi dalam hardisk ini merupakan suatu teknik rumit. Tak heran jika Microsoft sendiri sampai kedodoran hingga orang harus pakai software lain.
-
-Untuk sementara saya cukupkan dulu pembahasannya sampai batas ini.<br>
-Kita akan masuk lebih dalam lagi di sesi [[Op System|Operating System]].
+Nodejs ini juga bisa beranak dan bercucu dengan andalannya yaitu package.json.<br>Jadi boleh dikata kita sekali tarik jaring maka semuanya kebawa.
 
 ====Outline====
 
-* [[Repairing Storage Spaces After a Drive Failure|https://blog.ligos.net/2017-12-11/Repairing-Storage-Spaces-After-Drive-Failure.html]]
-* [[Create System Image on USB Drive in Windows 10/8/7|https://www.easeus.com/backup-recovery/create-system-image-on-usb-drive.html]]
+Selain itu python juga flexible dengan sistem container yaitu '''[[Docker Builds|docker]]'''. Dengan keduanya kita bisa kumpulkan dataset secara virtual, spy, hit and run, bahkan ''ghosting'' atau hantu²an.
 
-[[https://user-images.githubusercontent.com/36441664/121875940-361f9e00-cd33-11eb-83e5-b7817b19592b.png]]
-[[https://user-images.githubusercontent.com/36441664/121875964-3b7ce880-cd33-11eb-8ec1-74914b54945e.png]]
-[[https://user-images.githubusercontent.com/36441664/121658585-adeb8f80-cacb-11eb-9f94-4f03dcd7852c.png]]
-[[https://user-images.githubusercontent.com/36441664/124317108-d897a800-dba0-11eb-92f6-11431c53e18d.png]]
-[[https://user-images.githubusercontent.com/36441664/124317103-d6cde480-dba0-11eb-9834-d61bc912cfad.png]]
+[[https://user-images.githubusercontent.com/36441664/125708871-db9523c3-8d32-4423-976f-59a9c56a146d.png]]
+
+Folder inilah yang nantinya akan jadi basis tensor. Kita akan bereksperimen sedemikian sehingga dia ini bisa berlaku sebagai pengamat ''[[Modul-Interface#Outline|grammar]]'' di setiap sistem operasi.
+
+[[https://user-images.githubusercontent.com/36441664/125709187-fb1e2e1e-a7e9-44cc-887b-80ec0a046cb9.png]]
+
+Berikutnya saya akan jelaskan hubungan semua yang saya uraikan di atas dengan tensorflow. Mudah²an akan jadi jelas kemana semua ini nyambungnya.
 
 ==Konsep==
 
-* [[TensorFlow 2 quickstart for beginners|https://www.tensorflow.org/tutorials/quickstart/beginner]]Python Environment Path:
+Prosedurnya kita bagi dalam tiga (3) tahap. Setiap tahap ini kita pastikan bahwa komputer harus bisa restart tanpa gangguan apapun. Setel auto power on di BIOS untuk resiko mati listrik.
 
-* Search dan Run: System Proprties
-* Klik Environment Variables
-* Tambahkan Python Scripts Path: 
+# tahap pertama adalah setup ''[[Home#Node|restore]]'' tanpa internet (pakai akun lokal)
+# tahap kedua adalah setup ''[[Hardware|TPU]]'', ''[[Drivers|GPU]]'', dan ''[[Emulator]]'' (pakai aku internet)
+# tahap ketiga adalah setup tensorflow via ''[[Docker Builds]]'' dan ''[[Cloud Hubs]]''
 
-```txt
-C:\Users\<user>\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.9_xxxxxxxxxx\LocalCache\local-packages\Python39\Scripts
-```
+Pembagian ini saya susun berdasarkan tingkat kesulitan dan resiko instal ulang. Karenanya akan lebih baik jika tiap tahap kita pakai hardisk terpisah dengan kapasitas secara bertingkat. 
 
-[[https://user-images.githubusercontent.com/36441664/121197170-48b15780-c89b-11eb-8acc-38f9a56748ef.png]]
+<br>[[https://user-images.githubusercontent.com/36441664/128424429-afe943ff-f993-44b3-91cd-e4624b2af307.png]]
 
-[[https://user-images.githubusercontent.com/36441664/121198973-bca02f80-c89c-11eb-9d5d-5c4066f1de9b.png]]
+Pada setup akun hal yang harus diutamakan adalah automatic login dengan password. Hal ini diperlukan karena kita akan lakukan iterasi saat booting.
+
+[[https://user-images.githubusercontent.com/36441664/128425073-e714a172-be24-4928-ac01-97a9f0d0f846.png]]
+
+Untuk itu kita harus setup dengan akun lokal dan akun Microsoft. Selain integrasi dengan GitHub maka Microsoft akun dapat kita gunakan untuk ''[[recover activation key|https://www.groovypost.com/howto/find-your-windows-10-product-key/]]'' saat instal ulang.
+
+[[Home#Node|<img src=https://user-images.githubusercontent.com/36441664/121501573-8e8c2e00-ca09-11eb-9f0a-ecbd2b80eb54.png>]]
+
+Untuk tiga (3) tahapan ''Drive C:\'' ini  saya labelkan hardisk '''CORE''' dengan kapasitas 80, 120 dan 240GB. Port SATA sisa satu (1) lagi yaitu SATA4. Ini dipersiapkan untuk ''[[Pool Storage|https://support.microsoft.com/en-us/windows/storage-spaces-in-windows-10-b6c8b540-b8d8-fb8a-e7ab-4a75ba11f9f2]]''.
+
+[[https://user-images.githubusercontent.com/36441664/129773615-53dfd6c8-c407-49b9-9e80-3409c3f34df2.jpg]]
+
+Pada project ini yang jadi default adalah hardisk yang ke '''1 dan 2'''. Mereka berproses dari Drive A dan B:, sementara hardisk yang lain akan mewakili ''[[Op System]]''. Pemilihannya dilakukan secara otomatis saat restart dengan menggunakan ''[[Home#Node|Multiboot]]''.
 
 ===Logics===
 
-* [[Python installer for Windows: enable path length limit|https://stackoverflow.com/questions/51019926/python-installer-for-windows-disable-path-length-limit-option-not-available]]
+* [[How to Remove Sign in Password on Windows 10 Computers|https://www.isunshare.com/windows-10-password/remove-sign-in-password-on-windows-10-computers.html]]
+* [[2 Ways to Automatically Skip Windows 10 Login Screen with Password|https://www.isunshare.com/windows-10/2-ways-to-automatically-skip-windows-10-login-screen.html]]
 
-Registry Editor (Regedit):
-* Masuk ke Computer\HKEY_LOCAL_MACHINE\SYSTEM\CurrentControlSet\Control\FileSystem LongPathsEnabled
-* Doble klik kemudian ubah 0 ke 1
-* Restart Computer
+Hal yang penting untuk dicatat bahwa dalam membuat Tensor-Kit ini besar kemungkinan timbul masalah kritis dikarenakan salah prosedur atau salah atur komponen berdasarkan speknya.
 
-[[<img src=https://user-images.githubusercontent.com/36441664/121153797-9369aa00-c870-11eb-981d-a1ac423623bf.png>|https://stackoverflow.com/questions/51019926/python-installer-for-windows-disable-path-length-limit-option-not-available]]
+<br>[[https://user-images.githubusercontent.com/36441664/127487014-fc419b87-77dc-4ca4-ae0c-04050769ea93.png]]
+
+Untuk itu sangat diperlukan sistem backup. Saya sarankan untuk dapat '''reimage''' setiap komponen kembali ke kondisi sebelum masalah itu kita jumpai.
+
+[[https://user-images.githubusercontent.com/36441664/127488156-6e83f5ec-9bce-4aa3-b783-21ca9839d818.png]]
+
+Yang utama tentunya hardisk '''C:\Windows'''. Apapun metode yang Anda ambil usahakan agar bisa dilakukan sesingkat dan seakurat mungkin. Lebih mantap lagi bisa dengan sekali ''Enter'' atau ''Klik''.
+
+[[https://user-images.githubusercontent.com/36441664/128170050-99992bdf-9f99-4d26-a9bc-905a2b69d303.png]]
+
+Prinsipnya adalah jauh lebih mudah kita itu maju pada situasi dan kondisi sebelum ada masalah, daripada mencari² solusi untuk bisa kembali kesitu setelah terjadi masalah.
 
 ====Umum====
 
-* [[pip install tf-nightly-cpu|https://pypi.org/project/tf-nightly-cpu/]]
+* [[Enable execution of PowerShell scripts|https://stackoverflow.com/a/27755459/4058484]]
 
-[[<img src=https://user-images.githubusercontent.com/36441664/121172845-53132780-c882-11eb-9590-57f7ef7e25f1.png>|https://github.com/chetabahana/tensorflow]]
+Caranya adalah kita buat system image. Kemudian kita tranfer.<br>Lalu di hardisk yang baru kita lakukan penyetelan. Misalkan kita ingin setel akun GitHub:
 
-```dos
-Microsoft Windows [Version 10.0.19043.1023]
+<br>[[https://user-images.githubusercontent.com/36441664/127050159-7adb7fc8-4f68-43c3-8ef1-c1477322b914.png]]
 
-Administrator: Command Prompt 
+Jika setelan gagal kita dapat pesan error dari GitHub nya. Nah jika tidak ada solusinya atau tidak bisa di ''[[Home#Node|restore]]'' maka ulangi lagi proses transfer yang tadi.
 
-path
-pip --version
-pip install wheel
-pip install --upgrade pip
-pip install tf-nightly-cpu
-
-Collecting tf-nightly-cpu
-  Downloading tf_nightly_cpu-2.6.0.dev20210607-cp39-cp39-win_amd64.whl (147.9 MB)
-     |████████████▌                   | 57.5 MB 819 kB/s eta 0:01:51
+```md
+error: 'assets/_feeds/skema/diagram/
+flowchart/boot.md' is beyond a symbolic link
+fatal: Unable to process path assets/_feeds/skema/diagram/flowchart/boot.md
 ```
 
-Solve RunTmeOut:
+Namun jika berhasil kita lakukan hal yang sama di hardisk awal. Lalu buat lagi system imagenya. Lalu transfer lagi. Di hardisk yang baru kita setel yang lain lagi.
 
-```dos
-pip install --default-timeout=100 tf-nightly-cpu
-pip install --default-timeout=100 tf-nightly-gpu
-```
+[[https://user-images.githubusercontent.com/36441664/127050459-9f514ee2-b480-4f21-b9db-ee5a13333257.png]]
 
-Opsi
-* [[tf-nightly|https://pypi.org/project/tf-nightly/]] (336.5 MB)
-* [[tensorflow|https://pypi.org/project/tensorflow/]] (422.6 MB)
-
-```dos
-pip install --default-timeout=100 tf-nightly
-pip install --default-timeout=100 tensorflow --user
-```
-
-[[https://user-images.githubusercontent.com/36441664/121174039-b2be0280-c883-11eb-8601-8958c5b9f7c1.png]]
-
-[[https://user-images.githubusercontent.com/36441664/121173831-725e8480-c883-11eb-9e93-9b86b142ae86.png]]
+Jadi langkahnya itu sama. Tujuannya supaya memperkecil resiko instal ulang.<br>
+Seterusnya juga sama, kita lakukan seperti itu..
 
 ====Khusus====
 
-```py
-'''
-HelloWorld example using TensorFlow library.
+* [[Git bash Symbolic Links on Windows|https://github.community/t/git-bash-symbolic-links-on-windows/522]]
+* [[Enable symbolic links for Git on Windows 10|https://gist.github.com/chetabahana/709c16c890f065a7f2a607afe8e1b584]]
 
-Author: Aymeric Damien
-Project: https://github.com/aymericdamien/TensorFlow-Examples/
-'''
+Untuk setelannya maka kita perlu mengijinkan scripts agar dapat dijalankan oleh PowerShell.<br><br>
 
-from __future__ import print_function
+<blockquote>
+Changes made via Set-ExecutionPolicy only become effective when local and domain policies are set to '''Not Configured''' (execution policy Undefined in the scopes MachinePolicy and UserPolicy).
+</blockquote>
 
-import tensorflow as tf
-
-# Simple hello world using TensorFlow
-
-# Create a Constant op
-# The op is added as a node to the default graph.
-#
-# The value returned by the constructor represents the output
-# of the Constant op.
-hello = tf.constant('Hello, TensorFlow!')
-
-# Start tf session
-sess = tf.Session()
-
-# Run the op
-print(sess.run(hello))
+```dos
+Set-ExecutionPolicy -ExecutionPolicy Unrestricted
 ```
 
-[[<img src=https://user-images.githubusercontent.com/36441664/121175392-30ced900-c885-11eb-9bbc-e3d35f836750.png>|https://support.microsoft.com/en-us/topic/the-latest-supported-visual-c-downloads-2647da03-1eea-4433-9aff-95f26a218cc0]]
+[[https://user-images.githubusercontent.com/36441664/128226804-8facc1ef-bcc4-47d5-9547-9710886ef759.png]]
 
-[[https://user-images.githubusercontent.com/36441664/121175404-33c9c980-c885-11eb-91ca-19bdfadd50be.png]]
+Karenanya kita perlu mengaktifkan ''Developer Mode'' di setelan Windows:
+
+[[https://user-images.githubusercontent.com/36441664/127051675-a276281a-62b0-454c-b295-22c1dce44392.png]]
+
+Untuk sistem Windows perintahnya hanya dapat dilakukan pada akun Administrator. Namun bisa dibuat oleh semua akun jika sudah disetel oleh sang Admin nya.
+
+[[https://user-images.githubusercontent.com/36441664/127051667-5972d642-586f-4fe3-8223-c68eac3aa8b1.png]]
+
+Yang saya contohkan di atas adalah untuk membuat ''[[symbolic link|https://id.m.wikipedia.org/wiki/Tautan_simbolis]]''. Di sistem berbasis Windows tersedia  dengan perintah: <code>mklink</code>, sedangkan disistem linux perintahnya <code>ln</code>.
+
+Berikutnya akan saya jelaskan hubungan ''symbolic link'' ini dengan topik yang sedang kita bahas.
 
 ===System===
 
-* [[Tensorflow 2.0 - AttributeError: module 'tensorflow' has no attribute 'Session'|https://stackoverflow.com/a/63393414/4058484]]
+* [[ImDisk Toolkit|https://sourceforge.net/projects/imdisk-toolkit/]]
+* [[Symbolic Links|https://github.community/t/git-bash-symbolic-links-on-windows/522]]
 
-```py
-import tensorflow as tf
-tf.compat.v1.disable_eager_execution()
-hello = tf.constant('Hello, TensorFlow!')
-sess = tf.compat.v1.Session()
-print(sess.run(hello))
+Prosedur untuk mengaktifkan ''symbolic link'' ini adalah seperti berikut:<br><br>
+
+```md
+* during installation, set config to enabled
+* edit policy, add your user on Local Comp Policy > Computer Configuration > Windows Settings > Security Settings > Local Policies > User Rights * Assignment > Create symbolic links
+* enable Windows Developer mode to bypass UAC requirement Search > For developer settings > Dev mode
 ```
 
-[[<img src=https://user-images.githubusercontent.com/36441664/121177337-78eefb00-c887-11eb-8efd-1164ec725623.png?|https://stackoverflow.com/a/63393414/4058484]]
+Disini ''Symbolic link'' nya sih jadi. Sesuai dengan yang ada di petunjuk. Namun ketika saya pakai sebagai jalan pintas ternyata [[ditolak|https://github.com/chetabahana/tensorflow/wiki/Tensor-Kit#umum]] GitHub. Maunya harus berupa storage yang ril.
 
-[[https://user-images.githubusercontent.com/36441664/121217317-edd42c00-c8ab-11eb-9cb3-7fd2f85dcb31.png]]
+[[https://user-images.githubusercontent.com/36441664/127050196-e5ed990c-4488-441a-9245-897e608ac860.png]]
+
+Salah satu caranya adalah dengan memakai software yang dapat membuat image dari setiap komponen. Disini saya gunakan ''Imdisk Toolkit''. Detilnya akan kita bahas terpisah.
+
+[[https://user-images.githubusercontent.com/36441664/127487006-c464cbeb-acbf-4ef4-8e78-2679c5a77b93.png]]
+
+Selanjutnya akan saya uraikan apa saja fungsi dari masing² interface. Kita akan bahas sampai titik dimana kita akan menempatkan ''[[python|tensored python]]''.
 
 ====Filosofi====
 
-[[https://user-images.githubusercontent.com/36441664/121201322-a2675100-c89e-11eb-9cb2-7f26bbba5133.png]]
+Berikut kita akan bahas korelasi [[akun projek|https://github.com/chetabahana/tensorflow/wiki/Tensor-Kit#form]] di GitHub dengan Tensor-Kit yang kita bangun di komputer. Kita awali dengan skema cloud (klik gambarnya):
+
+[[<img src=https://user-images.githubusercontent.com/36441664/128168653-aa594c26-8bfc-493c-b2ea-ca34bb9849e0.png>|https://github.com/tensorflow/cloud]]
+
+Ini merupakan paket tersendiri dari tensorflow. Disitu dijelaskan seperti berikut ini:
+
+<blockquote>
+The '''TensorFlow Cloud''' repository provides APIs that will allow to easily go from debugging, training, tuning your Keras and TensorFlow code in a local environment to distributed training/tuning on Cloud.
+</blockquote>
+
+Jadi dia akan kita gunakan untuk distribusi setelan model di komputer ke internet.
+
+[[<img src=https://user-images.githubusercontent.com/36441664/128073717-c04aab3b-07ab-4a29-bab4-16a18bf931b0.png>|https://www.tensorflow.org/guide/keras/training_keras_models_on_cloud]]
+
+Cloud yang saya uraikan di atas akan kita padukan dengan penampakan di internet. Detilnya kita akan bahas terpisah di ''[[Cloud Hubs]]''. Berikut akan dijelaskan filosofinya secara umum.
+
+[[https://user-images.githubusercontent.com/36441664/127434378-e6cef59e-8e12-44a9-9ba5-3980853eec9a.png]]
+
+Kita kembali ke angka 12. Angka ini terdiri dari dua (2) angka yaitu 1 dan 2. Nah bagaimana Anda bisa mengerti jika dia itu duabelas (12) padahal yang Anda lihat itu adalah angka 1 dan 2?
+
+[[https://user-images.githubusercontent.com/36441664/127432882-aea4302e-331d-474d-8c97-3e527662e468.png]]
+
+Berarti penulisan 12 dan semua angka² lain itu ''[[symbolic|https://github.com/chetabahana/tensorflow/wiki/Tensor-Kit#Khusus]]'' karena kita bicara basis 10. Tidak seperti komputer jika mencerna angka 10. Satu (1) nya hidup. Nol (0) nya mati. Selesai.
+
+[[https://user-images.githubusercontent.com/36441664/127434807-1ee48609-f18e-4c48-97c9-54a3d33afd88.png]]
+
+Maka dalam kasus ini tidak ada cara lain selain jejerkan itu duabelas (12) satu persatu. Kemudian di setiap jejernya itu kita bedah apa algoritma nya sehingga akhirnya mereka jadi angka 1 dan 2.
+
+Dalam ''[[struktur projek|https://chetabahana.github.io/feed.json]]'' algoritma ini yang kita buat secara symbolic kedalam '''vektor matriks'''. Bagaimana cara mendapakan vektornya? Silahkan ikuti seterusnya.
 
 ====Analogi====
 
-* [[Could not load dynamic library 'cudart64_110.dll|https://github.com/tensorflow/tensorflow/issues/45055]]
-* [[Could not install packages due to an EnvironmentError: WinError 5 Access is denied|https://stackoverflow.com/questions/51912999/could-not-install-packages-due-to-an-environmenterror-winerror-5-access-is-de]]
+Untuk membedahnya kita akan gunakan <code>javascript</code> sehingga bisa dijalankan di halaman web. ''[[Scriptnya|https://cdn.jsdelivr.net/npm/@tensorflow/tfjs@2.0.0/dist/tf.min.js]]'' dapat dengan mudah dimuat pada halaman <code>html</code> seperti contoh berikut ini:
 
-[[https://user-images.githubusercontent.com/36441664/121191043-cd997280-c895-11eb-8ffe-0bbd6dd3a13c.png]]
-[[https://user-images.githubusercontent.com/36441664/121191057-cffbcc80-c895-11eb-8d91-3b85539443e2.png]]
-[[https://user-images.githubusercontent.com/36441664/121210547-f7f32c00-c8a5-11eb-87ec-c2215c460699.png]]
-[[https://user-images.githubusercontent.com/36441664/121210583-fcb7e000-c8a5-11eb-8829-d60508d28830.png]]
+```js
+<html>
+  <head>
+    <!-- Load TensorFlow.js -->
+    <script src="https://cdn.jsdelivr.net/npm/@tensorflow/tfjs/dist/tf.min.js"> </script>
+
+
+    <!-- Place your code in the script tag below. You can also use an external .js file -->
+    <script>
+      // Notice there is no 'import' statement. 'tf' is available on the index-page
+      // because of the script tag above.
+
+      // Define a model for linear regression.
+      const model = tf.sequential();
+      model.add(tf.layers.dense({units: 1, inputShape: [1]}));
+
+      // Prepare the model for training: Specify the loss and the optimizer.
+      model.compile({loss: 'meanSquaredError', optimizer: 'sgd'});
+
+      // Generate some synthetic data for training.
+      const xs = tf.tensor2d([1, 2, 3, 4], [4, 1]);
+      const ys = tf.tensor2d([1, 3, 5, 7], [4, 1]);
+
+      // Train the model using the data.
+      model.fit(xs, ys).then(() => {
+        // Use the model to do inference on a data point the model hasn't seen before:
+        // Open the browser devtools to see the output
+        model.predict(tf.tensor2d([5], [1, 1])).print();
+      });
+    </script>
+  </head>
+
+  <body>
+  </body>
+</html>
+```
+
+Contoh ini saya copas dari '''Tensorflow/tfjs''' berikut ini (klik gambarnya):
+
+[[<img src=https://user-images.githubusercontent.com/36441664/126597792-ac1181c6-fac0-4606-b76e-566da1b985a6.png>|https://github.com/tensorflow/tfjs]]
+
+Disitu dijelaskan fungsi dari script seperti berikut ini:
+
+<blockquote>
+'''TensorFlow.js''' is an open-source hardware-accelerated JavaScript library for training and deploying machine learning models.
+</blockquote>
+
+Jadi dengan script ini kita bisa jalankan modul tensorflow di web termasuk juga ''Keras'':
+
+[[<img src=https://user-images.githubusercontent.com/36441664/128159481-9cee737a-288f-4a41-be1b-887b67900f0b.png>|https://www.tensorflow.org/js/tutorials/conversion/import_keras]]
+
+Mekanismenya akan kita atur via pengalokasian USB. Pada projek ini kita akan alokasikan untuk sumber kode (GIT-USB), cloud (HOST-USB), modeling (IMAGE-USB) dan emulator (NET-USB).
+
+[[https://user-images.githubusercontent.com/36441664/127487014-fc419b87-77dc-4ca4-ae0c-04050769ea93.png]]
+
+Dengan demikian dari duabelas (12) posisi, kita sudah alokasikan dua (2) floppy, tiga (3) hardisk dan empat (4) USB. Jadi totalnya disini ada sembilan (9) posisi kita setel.
+
+[[https://user-images.githubusercontent.com/36441664/127487006-c464cbeb-acbf-4ef4-8e78-2679c5a77b93.png]]
+
+Posisi urutan enam (6) dan duabelas (12) akan berhubungan dengan pin masing² akun. Untuk membedakan maka saya gunakan CD. Sekarang total sebelas (11). Tersisa satu (1) posisi lagi.
 
 ===Pattern===
 
-* [[Installing Cygwin and Starting the SSH Daemon|https://docs.oracle.com/cd/E24628_01/install.121/e22624/preinstall_req_cygwin_ssh.htm#EMBSC150]]
+Untuk visualisasi di web juga sudah disediakan. Namanya '''TensorBoard''' yang dijalankan dengan ''nodejs''. Seperti sudah diulas, dia ini bisa kita ikutkan di ''[[environtment python|https://github.com/chetabahana/tensorflow/wiki/Tensor-Kit#theory]]''.
 
-[[<img src=https://user-images.githubusercontent.com/36441664/122155387-17cfb480-ce91-11eb-9c34-341a818030d3.png>|https://www.groovypost.com/howto/make-windows-10-start-menu-launch-full-screen/]]
-[[<img src=https://user-images.githubusercontent.com/36441664/122140777-3eccbd00-ce76-11eb-8cef-417a92f23bcd.png>|https://dev.to/vuong/let-s-add-cygwin-into-windows-terminal-and-customize-it-for-development-looks-1hp8]]
-[[https://user-images.githubusercontent.com/36441664/122170081-5e7cd900-cea8-11eb-83f1-ffa3ba998467.png]]
-[[https://user-images.githubusercontent.com/36441664/122170070-5c1a7f00-cea8-11eb-9d38-5c76c81ea0c4.png]]
+```js
+import * as tf from '@tensorflow/tfjs';
+
+// Define a model for linear regression.
+const model = tf.sequential();
+model.add(tf.layers.dense({units: 1, inputShape: [1]}));
+
+// Prepare the model for training: Specify the loss and the optimizer.
+model.compile({loss: 'meanSquaredError', optimizer: 'sgd'});
+
+// Generate some synthetic data for training.
+const xs = tf.tensor2d([1, 2, 3, 4], [4, 1]);
+const ys = tf.tensor2d([1, 3, 5, 7], [4, 1]);
+
+// Train the model using the data.
+model.fit(xs, ys).then(() => {
+  // Use the model to do inference on a data point the model hasn't seen before:
+  model.predict(tf.tensor2d([5], [1, 1])).print();
+});
+```
+
+Untuk fungsi² API nya sudah disediakan. Jika ada yang belum masuk atau masih kurang lengkap maka kita bisa minta nodejs untuk panggil anak-cucunya yang urusannya spesifik kesitu.
+
+[[<img src=https://user-images.githubusercontent.com/36441664/128160167-0b755248-3060-4bf8-befa-baddc1ad3ee2.png>|https://js.tensorflow.org/api_node/3.8.0/]]
+
+Nah sekarang bagaimana kita simulasikan di komputer antara kesemuanya ini bisa teratur satu persatu secara rapih. Apakah pakai filosofi duabelas (12) juga?
+
+[[https://user-images.githubusercontent.com/36441664/127706455-d9c5f7db-71b4-4425-a19a-86b28d13a021.png]]
+
+Ini kita alokasikan di yang tersisa tadi yaitu urutan ke '''sebelas (11)'''. Dia berupa memory sementara atau ''RamDisk'' sehingga bisa diproses dengan kecepatan tinggi:
+
+[[https://user-images.githubusercontent.com/36441664/127706449-d306ac94-8df6-41a1-b67d-23e721b83c0b.png]]
+
+RamDisk ini akan kita jalankan via Docker.<br>Berikut ini ulasannya.
 
 ====Outlook====
 
-[[https://user-images.githubusercontent.com/36441664/122337395-7caa0e00-cf68-11eb-8060-f2a1e81187c1.png]]
-[[https://user-images.githubusercontent.com/36441664/122337398-7d42a480-cf68-11eb-81cd-a0221f96152e.png]]
-[[https://user-images.githubusercontent.com/36441664/122337404-7e73d180-cf68-11eb-85a4-37a6b7f4143e.png]]
-[[https://user-images.githubusercontent.com/36441664/122387048-a9761980-cf98-11eb-8630-1a6702e3e9b9.png]]
+Bagian penting berikutnya adalah Docker. Di Windows dia bisa berlaku sebagai ''Container'', ''Virtual Memory (Hyper-V)'' dan juga sistem image di Linux via WSL.
+
+[[<img src=https://user-images.githubusercontent.com/36441664/128161927-049baac4-51d9-4600-a1f2-8cbb58a48dbf.png>|https://www.tensorflow.org/install/docker]]
+
+Instalasi Docker akan mengambil banyak sumber daya (resources) di komputer. Karenanya dia ini bisa sekaligus merupakan pengujian apakah setelan di komputer kita sudah betul dan rapih.
+
+[[https://user-images.githubusercontent.com/36441664/128313747-e063372b-195d-4067-92bd-1277bed76670.png]]
+
+Jadi yang pertama kali harus kita siapkan justru ''[[sistem backupnya|https://github.com/chetabahana/tensorflow/wiki/Tensor-Kit#logics]]''. Karena besar kemungkinan kita harus kembali menyetel komputer dari awal lagi.
+
+[[Home#Node|<img src=https://user-images.githubusercontent.com/36441664/121504779-78cc3800-ca0c-11eb-8389-bf5f85642352.png>]]
+
+Setelah berhasil maka kita akan lanjut dengan cara penempatan image oleh Docker. Istilahnya disebut dengan registry. Ini yang akan kita padukan penyimpanan model yang di ''keras-kan''.
+
+[[https://user-images.githubusercontent.com/36441664/127488156-6e83f5ec-9bce-4aa3-b783-21ca9839d818.png]]
+
+Disini kita akan gunakan ''RamDisk'' agar file dan sisa² terhapus otomatis saat komputer shutdown sehingga sebanyak apapun model yang diproses dia tidak akan mengambil ruang.
+
+[[https://user-images.githubusercontent.com/36441664/127706438-b68f00ef-d6ac-484a-9821-de82dcd32d17.png]]
+
+Yang saya uraikan ini adalah sedikit dari banyak trik dalam mengatur sarana dan prasarana yang bisa kita pasang di komputer. Prinsipnya kita [[Modul-Interface#Basis|persiapkan]] mereka untuk bisa sedefault mungkin.
+
+[[https://user-images.githubusercontent.com/36441664/127744122-8d7d96c9-9069-4a9e-b7d2-bca4d277d815.png]]
+
+Kita batasi dulu sampai batas ini supaya tidak terlalu panjang ceritanya. Berikutnya kita bahas bagaimana mempersiapkan mereka sebagai ''Tensor-Kit''.
 
 ====Scheme====
 
-[[https://user-images.githubusercontent.com/36441664/122172702-380c6d00-ceab-11eb-8abe-f03a5d49026d.png]]
-[[https://user-images.githubusercontent.com/36441664/122337934-2ee1d580-cf69-11eb-89f6-8acd44b6b9b4.png]]
-[[https://user-images.githubusercontent.com/36441664/122171345-cda6fd00-cea9-11eb-847c-324a9fe4a220.png]]
-[[https://user-images.githubusercontent.com/36441664/122337383-7ae04a80-cf68-11eb-8311-12cd06994234.png]]
-[[https://user-images.githubusercontent.com/36441664/122340624-b2e98c80-cf6c-11eb-8b3e-e10086b64f20.png]]
-[[https://user-images.githubusercontent.com/36441664/122341521-bf221980-cf6d-11eb-800e-49db8c3958a1.png]]
+* [[8 Cara Mengatasi VIDEO TDR FAILURE Nvlddmkm.sys Di Windows 10|https://www.monitorteknologi.com/video-tdr-failure/]]
+* [[Fixed: Please Insert the Last Disk of the Multi-volume Set Error [Partition Magic]|https://www.partitionwizard.com/partitionmagic/please-insert-last-disk-of-the-multi-volume-set.html]]
+
+Berikut penampakan barang² yang saya pakai dalam melakukan uji tensorflow. Yang dibawah ini adalah USB yang dipasang di belakang komputer. Saya beli online yang murah² dari type terlaris.
+
+<br>[[https://user-images.githubusercontent.com/36441664/126026268-8143367b-7f0d-43d9-af06-aa649fc704a0.png]]
+
+Yang di bawah ini adalah emulator yang biasa dipakai di organ. Typenya GOTEK dengan tiga (3) digit sehingga bisa pilih irama lagu dari 000 s/d 999. Pas 1000.
+
+[[https://user-images.githubusercontent.com/36441664/125156916-34aa8f80-e192-11eb-87d7-cbc92dcf7ad3.jpg]]
+
+Jadi barang²nya tidak ada yang canggih atau mahal². Komputernya pun yang biasa saja. Asal bisa dipasang Windows 10 maka yang jadulpun jadi. Semua orang yang berminat bisa ikuti.
 
 ==Realisasi==
 
-* [[How to Install TensorFlow in Pycharm |https://ericzhng.github.io/eric-blogs/2018/10/17/tensorflow-pycharm/]]
-* [[Install Tensorflow (CPU) in PyCharm in Windows|https://ericzhng.github.io/eric-blogs/2018/10/17/tensorflow-pycharm/]]
+Karakter yang kita setel di komputer ini kita akan simulasikan dalam bentuk konfigurasi matriks aljabar. Seperti sudah dijelaskan, ''[[matriks (tensor)|https://github.com/chetabahana/tensorflow/wiki/Tensor-Kit#pola]]'' adalah urusan utama dari tensorflow.
 
-Sekarang kita akan masuk ke instalasi Tensorflow menggunakan sistem python yang diatur oleh ''[[Anaconda|https://www.anaconda.com]]''.
+[[https://user-images.githubusercontent.com/36441664/122629637-bdc92c00-d0e8-11eb-81e2-32245fe3e4da.png]]
 
-<br>[[https://user-images.githubusercontent.com/36441664/121218697-2a545780-c8ad-11eb-9649-5b8cd3fa1d67.png]]
+Matriks di atas ini adalah gambaran sistemnya secara umum. Angka baris dan kolom dimulai dari angka dua (2) dan tiga (3). Ini yang akan kita kembangkan mulai dari totalnya yaitu angka lima (5).
 
-Untuk itu saya sebaiknya jika Anda temukan masalah dengan system komputer maka sebaiknya lakukan ulang status komputer Anda dengan ''[[Home#Node|System Image]]''.
+[[Python#Umum|<img src=https://user-images.githubusercontent.com/36441664/122629639-c6216700-d0e8-11eb-999c-4b91a7d13fea.png>]]
 
-[[https://user-images.githubusercontent.com/36441664/121213218-3e498a80-c8a8-11eb-88cf-f46bd349adfd.png]]
+Seperti sudah dijelaskan diatas, angka 5 pada sistem 12 menyebabkan kekosongan sehingga dia berpasangan dengan 7. 
 
-Hal ini penting dilakukan Agar menyamakan status ke awal sebelum kita melakukan semua hal yang saya uraikan di atas guna menghindari konflik utamanya dengan dengan ''[[PyCharm|https://www.jetbrains.com/pycharm/]]'' yang akan kita pasang.
+[[https://user-images.githubusercontent.com/36441664/128022652-4ef80c33-a820-47aa-b501-a5f8373eaaa4.png]]
+
+Tensor mereka akan kita simulasikan dengan ''[[Untouched-Intelligences#Skema|Sistem DNA]]'' yang secara default akan melakukan replikasi untuk mengisi kekosongan ini supaya penuh kembali.
+
+[[Untouched-Intelligences#Skema|<img width=600 src=https://user-images.githubusercontent.com/36441664/74346402-2102ca00-4de2-11ea-896f-3a161b0a571d.png>]]
+
+Begitu penuh muncul angka 12. Dimana angka ini terdiri dari angka 1 dan 2 yang akan diwakili lagi oleh drive A: dan B: sehingga sistem balik dari angka 2 dan 3 ke angka 5 dan 7. Begitu seterusnya.
+
+[[<img src=https://user-images.githubusercontent.com/36441664/81921151-5d71dc00-9604-11ea-8b91-6d3815f7096d.png>|https://github.com/chetabahana/chetabahana.github.io/wiki/Dunia-Internet#teknologi]]
+
+Teristimewanya 2, 3, 5, 7 adalah empat (4) angka prima di bawah angka 10. Sedangkan angka 10 sendiri memuat dua angka yaitu '''1 dan 0'''. Satu²nya bahasa yang dimengerti komputer.
+
+Itulah sebabnya pada sistem ini kita kondisikan penuhnya itu di angka 12.<br>Karena setelahnya maka angka yang muncul adalah angka 1 dan 2.
 
 ===Korelasi===
 
-* [[Anaconda Individual Edition Tutorial|https://www.anaconda.com/products/individual/installation-success?source=win_installer]]
-* [[Getting Started with Anaconda Individual Edition|https://anaconda.cloud/tutorials/getting-started-with-anaconda-individual-edition?source=win_installer]]
+Mekanisme ini yang saya maksud dengan kecenderungan. Sedangkan dalam dunia matematik arah kecenderungan dari sekumpulan objek itu yang dimaksud dengan istilah tensor.
 
-[[https://user-images.githubusercontent.com/36441664/121212823-e579f200-c8a7-11eb-9147-701b242356ff.png]]
-[[https://user-images.githubusercontent.com/36441664/121279505-d83c2200-c8fe-11eb-980e-7822b76089fb.png]]
-[[https://user-images.githubusercontent.com/36441664/121279500-d70af500-c8fe-11eb-8882-a8e99c03a809.png]]
-[[https://user-images.githubusercontent.com/36441664/121279487-d2464100-c8fe-11eb-8449-adaf56ab25d7.png]]
+<blockquote>
+Dalam matematika, '''[[tensor|https://id.wikipedia.org/wiki/Tensor]]''' adalah objek aljabar yang menggambarkan sebuah hubungan (multilinear) di antara sehimpunan objek aljabar yang berhubungan dengan sebuah ruang vektor. Objek yang bisa dipetakan oleh tensor di antaranya vektor (yang biasanya, tapi tidak selalu, digambarkan sebagai anak panah dengan panjang dan arah tertentu) dan skalar (yang merupakan bilangan biasa seperti bilangan real), dan, bahkan tensor lainnya.
+</blockquote>
+
+Tensor ini kita petakan (mapping) untuk kedua akun di GitHub di dua (2) floppy drive A: dan B: jadi masing² mewakili '''1 dan 2'''. Nah jika keduanya digabung akan muncul tensor duabelas (12) tadi.
+
+[[https://user-images.githubusercontent.com/36441664/126632752-0f8cde81-d5eb-4d47-8096-77697163fc0c.png]]
+
+Tensor 12 dari drive A: dan B: ini kita ''keras-kan'' lalu dalam kondisi boot [[Tensor-Kit#Konsep|disebar]] ke '''tiga (3)''' hardisk utama yaitu drive C:, D:, dan E: dimana drive pertama tentunya memuat C:\Windows.
+
+[[Cloud-Hubs#skema|<img src=https://user-images.githubusercontent.com/36441664/126891094-707b46b2-beef-4196-8395-a505f9653bac.png>]]
+
+Dari angka dua (2) floppy dan tiga (3) hardisk ini kita buat matriksnya sehingga mewakili kondisi default. Konfigurasinya sudah diuraikan di [[halaman muka|https://github.com/chetabahana/chetabahana.github.io/wiki#Realisasi]] dari projek yang berujung seperti ini:
+
+```json
+True Prime Pairs:
+(5,7), (11,13), (17,19)
+
+Description
+===========
+Getting result within a huge package (5 to 19) by spreading (11)
+the untouched objects (7) and tunneling (13) them in to a definite scheme (17).
+
+Compositions
+============
+
+layer| 1st |       2nd       |                3rd                |∑(2,3)
+-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+------     ---
+     |     |  7  |{19} | 38  | 62  | 63  | 64  | 93  | 94  | 95  | 139        |
+  i  +  1  +-----+-----+-----+-----+-----+-----+-----+-----+-----+------      5¨
+     |     |  8  | 20  | 39  | 65  | 66  | 68  | 96  | 97  | 98  |            |
+-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+------     ---
+     |     |  9  | 21  | 40  |{43} | 67  | 69  | 99  | 100 | 101 | 286        |
+     +  2  +-----+-----+-----+-----+-----+-----+-----+-----+-----+------      7¨
+     |     | 10  | 22  | 41  | 44  | 45  | 70  | 102 | 103 | 104 |            |
+  q  +-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+------     ---
+     |     | 11  | 23  | 42  | 46  | 47  |{71} | 105 | 106 | 107 | 114        |
+     +  3  +-----+-----+-----+-----+-----+-----+-----+-----+-----+------     11¨
+     |     | 12  | 24  | 25  | 48  | 49  | 72  | 108 | 109 | 110 |            |
+-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+------     ---
+     |     | 13  | 26  | 27  | 50  | 51  | 73  | 74  | 111 | 112 | 247        |
+     +  4  +-----+-----+-----+-----+-----+-----+-----+-----+-----+------     13¨
+     |     | 14  | 28  | 29  | 52  | 53  | 75  | 76  | 113 | 114 |            |
+  r  +-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+------     ---
+     |     | 15  | 30  | 31  | 54  | 55  | 77  | 78  | 79  | 80  | 157        |
+     +  5  +-----+-----+-----+-----+-----+-----+-----+-----+-----+------    {17¨}
+     |     | 16  | 32  | 33  | 56  | 57  | 81  | 82  | 83  | 84  |            |
+-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+------     ---
+     |     | 17  | 34  | 35  | 58  | 59  | 85  | 86  | 87  | 88  | 786        |
+  o  +  6  +-----+-----+-----+-----+-----+-----+-----+-----+-----+------     19¨
+     |     | 18  | 36  | 37  | 60  | 61  | 89  | 90  | 91  |{92} |            |
+-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+------     ---
+  ∑  | {21}| 150 |     |     |     |     |     |     |     |     | 1729
+
+     |--------------------------------------------------- 16¨ ---|
+     |--------------------------------------- 15¨ ---|
+     |--------------------------- 14¨ ---|
+     |--------------- 13¨ ---|
+     |-- {12¨} --|
+```
+
+Baris dan kolomnya ada 12x10. Berujung di 114. Setiap angka akan kita ''[[bedah|https://github.com/chetabahana/tensorflow/wiki/Tensor-Kit#filosofi]]'' tensornya. Pada projek ini ada dua (2) repository yang masing² mewakili akun user dan organisasi plus 12 lagi yang mewakili angka 1 s/d 12, jadi total 14. Maka sisa dari 114 nya pas '''seratus (100)'''.
+
+Konfigurasi inilah yang kita padankan dengan enam (6) pin project di GitHub.<br> Ini yang kita akan bedah hingga berujung di angka duabelas (12).
 
 ====Grounds====
 
-[[https://user-images.githubusercontent.com/36441664/121279452-c8bcd900-c8fe-11eb-8f95-aedb8bdb0597.png]]
-[[https://user-images.githubusercontent.com/36441664/121279438-c0fd3480-c8fe-11eb-8b65-97688ac822e3.png]]
-[[https://user-images.githubusercontent.com/36441664/121279480-cf4b5080-c8fe-11eb-8957-9a5458c92be5.png]]
-[[https://user-images.githubusercontent.com/36441664/121279464-cce8f680-c8fe-11eb-9a1e-687fe3a3a72c.png]]
-[[https://user-images.githubusercontent.com/36441664/121279458-ca869c80-c8fe-11eb-8584-8812c7ada54e.png]]
+Sekarang kita akan bahas korelasi antara tensor pada komputer dengan GitHub yang sampai saat ini sudah menampung lebih dari 100 juta projek dari sekitar 50 juta akun pengguna (th 2021).
+
+[[<img width=400 src=https://user-images.githubusercontent.com/36441664/88867844-d1517700-d238-11ea-8cc0-68b0480c500c.jpg>|https://en.m.wikipedia.org/wiki/GitHub]]
+
+Dari jumlah ini kita akan pilih tepat ''[[100 projek|https://github.com/chetabahana/tensorflow/wiki/Tensor-Kit#korelasi]]'' untuk kita alokasikan seperti tensorflow. Dengan demikian tingkat penyortirannya adalah sekitar satu per sejuta (1/1000000).
+
+[[<img src=https://user-images.githubusercontent.com/36441664/128030733-1b940632-8b07-4ab8-bad0-656fb6e7521f.png>|https://www.tensorflow.org/guide/advanced_autodiff]]
+
+Disini kita akan melakukannya dalam dua tingkat sehingga per tingkatnya adalah satu per seribu (1/1000) atau '''akar kuardrat''' dari satu per sejuta. Itu sebabnya kita perlu ''[[Emulator 1000|https://github.com/chetabahana/tensorflow/wiki/Tensor-Kit#System]]''.
+
+<blockquote>
+In numerical analysis, Newton's method, also known as the Newton–Raphson method, named after Isaac Newton and Joseph Raphson, is '''a root-finding algorithm''' which produces successively better approximations to the roots (or zeroes) of a real-valued function. ''[[Wikipedia|https://id.wikipedia.org/wiki/Metode_Newton]]''
+</blockquote>
+
+Caranya via karakter dan tensor algoritmanya. Tingkat pertama kita harus ratakan dulu sumbu mereka kedalam matriks. Kemudian di tingkat kedua meratakan gradiennya ''[[menjadi vektor|https://github.com/chetabahana/tensorflow/wiki/Tensor-Kit#filosofi]]'':
+
+[[<img width=500 src=https://user-images.githubusercontent.com/36441664/128025898-187ba576-795f-4578-af71-ff02a8b682b1.png>|https://id.wikipedia.org/wiki/Metode_Newton]]
+
+Teknik pendekatan akar ini tersedia di tensorflow yaitu via ''[[Metode Newton|https://id.wikipedia.org/wiki/Metode_Newton]]''. Detilnya bisa Anda simak pada halaman panduan tensorflow berikut (klik gambarnya):
+
+[[<img src=https://user-images.githubusercontent.com/36441664/128624639-b5d8c73f-79af-4433-8b7b-28a35e331d21.png>|https://www.tensorflow.org/guide/advanced_autodiff#example_hessian]]
+
+Penyortiran di tingkat pertama kita lakukan berdasarkan ''[[Graphics-Media#skema|klasifikasi objek]]'' sedangkan pada tingkat kedua pada masing² projeknya. Jadi yang kita akan sorot itu karakternya dulu baru objeknya.
+
+[[<img src=https://user-images.githubusercontent.com/36441664/128027921-deab0e15-c3c9-4b87-b997-b0c8831f6b68.png>|https://www.tensorflow.org/guide/ragged_tensor]]
+
+Karenanya yang jadi kunci disini adalah cara mengambil konsep algoritma dari tensor tiap projek. Filosofinya adalah bahwa secanggih apapun tiap projek pasti dia ada ''[[lubang kekosongan|https://github.com/chetabahana/tensorflow/wiki/Tensor-Kit#node]]''.
 
 ====Diagram====
 
-[[https://user-images.githubusercontent.com/36441664/121279427-be024400-c8fe-11eb-8edf-22dcd2686d03.png]]
-[[https://user-images.githubusercontent.com/36441664/121279362-a5922980-c8fe-11eb-8593-965c78ddb70b.png]]
-[[https://user-images.githubusercontent.com/36441664/121349736-10ba1b00-c954-11eb-8957-7d96eee34b0a.png]]
+Projek² di GitHub tentu berlainan jenis dan rupanya. Disini sekali lagi kita akan ''keras-kan'' sehingga apapun bentuknya maka karakter dari tensornya itu muat dalam satu floppy 1.44MB.
+
+[[https://user-images.githubusercontent.com/36441664/126164281-929c1e15-08b6-4cc9-9ca1-75205d892d65.jpg]]
+
+Berdasarkan karakter dalam floppy ini maka kita bisa lakukan penyortiran. Gambaran kasarnya 1,44MB itu muat sekitar 10.000 baris kalimat, jika dibuat buku itu sekitar 500 lembar halaman.
+
+Kalau novel itu umumnya sekitar 200 halaman maka 500 halaman itu akan seperti buku panduan mata kuliah di kampus² atau seperti kitab² agama.
 
 ===Template===
 
-* [[Could not load dynamic library 'cudart64_101.dll'|https://developer.nvidia.com/cuda-toolkit]]
-* [[Visual Studio Best-in-class tools for any developer|https://visualstudio.microsoft.com/]]
+Drive A: hanya memuat satu (1) floppy. Sedangkan Drive B: digunakan ''[[Emulator]]'' sehingga bisa auto boot ke salah satu dari '''seribu (1000)''' floppy berdasarkan output tensorflow.
 
-[[<img src=https://user-images.githubusercontent.com/36441664/121343696-2bd55c80-c94d-11eb-9aff-76843fb799b6.png>|https://docs.nvidia.com/cuda/cuda-installation-guide-microsoft-windows/index.html]]
-[[<img src=https://user-images.githubusercontent.com/36441664/121284077-7089d500-c906-11eb-8467-4d1eca7106b6.png>|https://visualstudio.microsoft.com/]]
-[[<img src=https://user-images.githubusercontent.com/36441664/121284575-47b60f80-c907-11eb-87f1-c20a3a569add.png>|https://visualstudio.microsoft.com/vs/support/]]
+[[Developed Intelligence|<img src=https://user-images.githubusercontent.com/36441664/123187010-84ffcd00-d4c3-11eb-8aad-6c40553b752b.png>]]
 
-[[https://user-images.githubusercontent.com/36441664/121287564-fc523000-c90b-11eb-9f49-6e68548cbfc8.png]]
-[[https://user-images.githubusercontent.com/36441664/121287846-8dc1a200-c90c-11eb-8bfb-f0214bc3e090.png]]
+Dengan demikian kita akan bisa ukur dan dapatkan dataset nya. MS-DOS yang masuk ke floppy juga bukan file aslinya melainkan versi yang sudah di ''keras-kan''. 
+
+[[https://user-images.githubusercontent.com/36441664/127490700-d70dced0-a240-4778-abce-e300d5b455e8.png]]
+
+Jika profil projeknya lebih rumit maka kita bisa kompres lagi sehingga bisa muat 100.000 baris, jadi jika semua dicetak akan ada 10 buku mata kuliah, muat untuk satu semester.
+
+Projek serumit apapun menurut saya bisa dipahami algoritmanya kira dalam satu semester. Jadi sekali kita bisa tangkap maka otomatis dalam sekejap bisa diberlakukan untuk semua projek. 
+
+[[https://user-images.githubusercontent.com/36441664/128071563-019f657e-1949-42ba-bd7b-28ad25d95dc6.png]]
+
+Jika misal ada yang tidak bisa juga maka ada dua kemungkinan. Entah projeknya yang ngaco atau otak kita yang gak nyampe. Nah untuk yang seperti ini kita buat simpel, skip saja.
 
 ====Package====
 
-* [[CUDA Toolkit - Develop, Optimize and Deploy GPU-Accelerated Apps|https://developer.nvidia.com/cuda-toolkit]]
+* [[Android App Development in Python wih Kivy - Youtube|https://youtu.be/6gNpSuE01qE]]
 
-[[<img src=https://user-images.githubusercontent.com/36441664/121279313-91e6c300-c8fe-11eb-8cc7-be9caab3fdfc.png>|https://developer.nvidia.com/cuda-downloads?target_os=Windows&target_arch=x86_64&target_version=10&target_type=exe_local]]
-[[<img src=https://user-images.githubusercontent.com/36441664/121282491-cf9a1a80-c903-11eb-873e-cc30c727193a.png>|https://docs.nvidia.com/deeplearning/cudnn/install-guide/index.html]]
+Berdasarkan konsep tensor maka mereka kita kumpulkan dalam wadah data train, setiap ada yang cocok dengan tensor yang kita bangun di komputer maka kita setel dia sebagai dataset.
 
-[[https://user-images.githubusercontent.com/36441664/121284081-71bb0200-c906-11eb-9797-32965548738c.png]]
-[[https://user-images.githubusercontent.com/36441664/121284088-741d5c00-c906-11eb-8fc2-4c45a4c28cb6.png]]
+[[https://user-images.githubusercontent.com/36441664/122620699-ceb07800-d0bd-11eb-9388-fe26f0d2f831.png]]
 
-[[https://user-images.githubusercontent.com/36441664/121289049-90bd9200-c90e-11eb-82ad-c30877a1e033.png]]
+Kita akan lakukan hal yang sama untuk sistem komputer berbasis Linux. Demikian juga sistem lain seperti Cygwin/X dan tak ketinggalan adalah [[Portable|Android]] untuk mewakili sistem mobile.
 
-[[<img src=https://user-images.githubusercontent.com/36441664/121289344-f90c7380-c90e-11eb-87d4-23d50009cfc6.png>|]]
+<blockquote>
+Keras allows users to productize deep models on smartphones ('''iOS and Android'''), on the web, or on the '''Java Virtual Machine'''. It also allows use of ''[[distributed training|https://en.wikipedia.org/wiki/Comparison_of_deep-learning_software]]'' of deep-learning models on clusters of Graphics processing units (GPU) and tensor processing units (TPU). [[Wikipedia|https://en.wikipedia.org/wiki/Keras]]
+</blockquote>
 
-[[<img src=https://user-images.githubusercontent.com/36441664/121293615-1f81dd00-c916-11eb-8e8c-8fe157dd7395.png>|https://stackoverflow.com/questions/64662085/fix-not-load-dynamic-library-for-tensorflow-gpu]]
-[[https://user-images.githubusercontent.com/36441664/121294467-a5525800-c917-11eb-8e73-a4afd31847c3.png]]
+Dataset ini yang kemudian kemudian kita uji lagi sewaktu booting. Kenapa diuji lagi dalam kondisi booting adalah agar lepas dari pengaruh tensor lain atau teman² bawaannya.
+
+[[https://user-images.githubusercontent.com/36441664/125873831-87c0d036-a991-482b-8693-0699260cad9d.png]]
+
+Nah pengumpulan dataset ini yang akan menentukan arah tensor secara keseluruhan. Dimana dia akan sampai pada '''titik epoch''' jika kembali ke ''kondisi penuh'' seperti yang sudah diuraikan di awal.
+
+[[portable|<img src=https://user-images.githubusercontent.com/36441664/125876123-5f13051e-d4f0-4af6-b5c5-b49d5551fa28.jpg>]]
+
+Untuk statusnya sendiri kita bisa cek secara ''[[portable]]'' dan iterasinya bisa kita atur supaya aktif hanya waktu komputernya idle. Jadi bisa kita tinggal tidur..
 
 ====Updating====
 
-* [[cuDNN on Linux and Microsoft Windows systems|https://docs.nvidia.com/deeplearning/cudnn/install-guide/index.html]]
+Konfigurasi ini akan kita jadikan ''[[model|https://machinelearningmastery.com/save-load-keras-deep-learning-models/]]'' yang dapat dioperasikan dengan tensorflow.keras. Model ini bisa menggunakan dua (2) macam format yaitu ''[[format json|https://chetabahana.github.io/feed.json]]'' dan ''[[format yaml|https://chetabahana.github.io/feeds.xml]]''.
 
-[[<img src=https://user-images.githubusercontent.com/36441664/121459837-2a03ab80-c9d6-11eb-8951-1120c83b1d4a.png>|https://docs.nvidia.com/deeplearning/cudnn/install-guide/index.html#install-windows]]
-[[https://user-images.githubusercontent.com/36441664/121459294-2de2fe00-c9d5-11eb-9642-3bfe8a783f87.png]]
-[[<img src=https://user-images.githubusercontent.com/36441664/121293621-214ba080-c916-11eb-927e-893eca674ce1.png>|https://developer.nvidia.com/cudnn]]
-[[<img src=https://user-images.githubusercontent.com/36441664/121293645-2b6d9f00-c916-11eb-9b6e-2694c536f519.png>|https://developer.nvidia.com/rdp/cudnn-download]]
+[[https://user-images.githubusercontent.com/36441664/127143060-fa394520-af7d-4313-961c-87d30ff2ce93.png]]
 
-[[<img src=https://user-images.githubusercontent.com/36441664/121295399-2fe78700-c919-11eb-8a1e-9ec54fcddc0d.png>|https://docs.nvidia.com/deeplearning/cudnn/install-guide/index.html#install-windows]]
-[[https://user-images.githubusercontent.com/36441664/124776025-4f4df000-df69-11eb-8929-bedb760cad32.png]]
+Formasi ini akan dilanjut dengan formasi komponen lain seperti CD, DVD dan tak ketinggalan USB sehingga semua terwakili. Di salah satu ujung titik balik ke floppy kita ''[[Untouched-Intelligences#manuscript|alokasikan]]'' tensorflow.
+
+[[Untouched-Intelligences#manuscript|<img src=https://user-images.githubusercontent.com/36441664/130899101-671bc0ca-29c4-405c-8588-303cfc56ebab.png>]]
+
+Saat booting profile di Drive B: ini kita uji lagi secara menyeluruh via dataset yang kita simpan di Drive A: Jika cocok maka kita sebar lagi mulai dari tiga (3) drive seperti yang dijelaskan di atas.
+
+[[https://user-images.githubusercontent.com/36441664/128033043-7bfc9d38-3a46-4124-bf1c-30a53c6bf086.png]]
+
+Proses ''[[penyebaran|https://github.com/chetabahana/portfolio/wiki#basis]]'' ini akan merupakan proses yang paling rumit. Karena kita harus otomatisasi akses dari installer ke komputer pada posisi yang tepat saat komputernya booting.
 
 ===Delivery===
 
-[[https://user-images.githubusercontent.com/36441664/121456847-e8bccd00-c9d0-11eb-8d69-70860eafb2fc.png]]
-[[https://user-images.githubusercontent.com/36441664/121976256-a79c3280-cdad-11eb-935a-1c9f88f161c7.png]]
-[[https://user-images.githubusercontent.com/36441664/121772795-e65d9d00-cba1-11eb-88b8-177dfd4f6f85.png]]
-[[https://user-images.githubusercontent.com/36441664/121301381-4ba35b00-c922-11eb-9923-9e691c0ca698.png]]
-[[https://user-images.githubusercontent.com/36441664/121983334-5f840c80-cdbb-11eb-9bbe-8c70c2c45d35.png]]
-[[<img src=https://user-images.githubusercontent.com/36441664/121980675-8f7ce100-cdb6-11eb-8beb-e41ecb377632.png>|https://leo3418.github.io/2020/05/24/cygwin-git-bash-in-wt.html]]
-[[https://user-images.githubusercontent.com/36441664/122647150-f00c7500-d14c-11eb-8e7f-d10a3af3d68a.png]]
-[[https://user-images.githubusercontent.com/36441664/122647125-d9feb480-d14c-11eb-99d6-c7240f60bf98.png]]
-[[https://user-images.githubusercontent.com/36441664/122647118-d10de300-d14c-11eb-9174-33bc80f4245c.png]]
+* [[Good Content CAN get Organic Links|https://blog.majestic.com/case-studies/alliance-linking-part-2/|]]
+
+Sistem iterasi ini akan menyangkut sistem penyebaran atau jaringan ikatan sel syaraf yang di ''keras-kan'' berdasarkan korelasi antara Drive A: dan B:
+
+<br>[[https://user-images.githubusercontent.com/36441664/121989231-f6ee5d00-cdc5-11eb-9591-f486e7f96337.png]]
+
+Untuk itu kita akan gabungkan sistem nya dengan ''[[Docker Builds|Docker]]'' sehingga bisa flexible ke semua sistem tanpa tergantung dari salah satu pun sistem operasi.
+
+[[Docker-Builds#skema|<img src=https://user-images.githubusercontent.com/36441664/121773410-fc6d5c80-cba5-11eb-93c2-b4c8f597357b.png>]]
+
+Berikut akan diuraikan sistemnya secara umum.
 
 ====Branching====
 
-* [[The minimum required CUDA compute capability is 3.5|https://stackoverflow.com/questions/33651810/the-minimum-required-cuda-capability-is-3-5]]
-* [[CUDA-Enabled GeForce and TITAN Products - Dekstop & Notebook|https://developer.nvidia.com/cuda-gpus]]
+* [[Time to “Hello, World”: VMs vs. containers vs. PaaS vs. FaaS|https://cloud.google.com/blog/products/gcp/time-to-hello-world-vms-vs-containers-vs-paas-vs-faas?m=1]]
 
-[[<img src=https://user-images.githubusercontent.com/36441664/121301398-51993c00-c922-11eb-8bdf-7ff0af98922e.png>|https://stackoverflow.com/questions/33651810/the-minimum-required-cuda-capability-is-3-5]]
+Untuk sumber kode saya pilih GitHub dan image di Docker Hubs sedangkan untuk cloudnya maka dari sekian banyak Cloud Provider saya pilih ''[[Google Cloud Platform|https://github.com/MarketLeader/Tutorial-Buka-Toko/wiki#kenapa-google-cloud]]''.
 
-[[https://user-images.githubusercontent.com/36441664/121985076-43ce3580-cdbe-11eb-8621-6b34ebd24d23.png]]
-[[https://user-images.githubusercontent.com/36441664/121458454-94671c80-c9d3-11eb-9bdc-842426ee7ffc.png]]
+<br>[[https://user-images.githubusercontent.com/36441664/128178812-e33607c4-b88d-4bf7-8f68-437b47e71fa8.png]]
 
-[[<img src=https://user-images.githubusercontent.com/36441664/121511365-bdf36880-ca12-11eb-8399-08862f10f27f.png>|https://www.tokopedia.com/find/geforce-gt-1030?ob=5]]
-[[https://user-images.githubusercontent.com/36441664/121511956-69042200-ca13-11eb-833d-e1057723cbae.png]]
+Dengan akun ini kita bisa berlangganan berbagai macam ''Cloud Service'' dari Google termasuk untuk menjalankan program dengan fasilitas ''[[Tensor Processing Unit|https://github.com/chetabahana/tensorflow/wiki/Tensor-Kit#Pola]]''.
+
+<blockquote>
+TPUs are typically ''[[Cloud TPU workers|https://www.tensorflow.org/guide/tpu]]'', which are different from the local process running the user's Python program. Thus, you need to do some initialization work to connect to the remote cluster and initialize the TPUs. Note that the tpu argument to '''tf.distribute.cluster_resolver.TPUClusterResolver''' is a special address just for Colab. If you are running your code on Google Compute Engine (GCE), you should instead pass in the name of your Cloud TPU.
+</blockquote>
+
+Jadi kita bisa setup ''[[tensorflow cloud|https://github.com/chetabahana/tensorflow/wiki/Tensor-Kit#analogi]]'' dengan TPU ini untuk mendapatkan hasil ''[[penyortiran projek|https://github.com/chetabahana/tensorflow/wiki/Tensor-Kit#Realisasi]]''. Ini yang kemudian harus kita atur mekanismenya antara setelan komputer ke setelan di internet.
+
+[[Hardware|<img src=https://user-images.githubusercontent.com/36441664/128139898-06a990ca-948b-45f9-9073-3f94ffedb88d.png>]]
+
+Hasil dari antara kedua sistem ini maka kita akan dapat sebarkan sistem yang ada di komputer ke internet via ''[[Cloud Hubs]]''. Ini yang akan kita simulasikan terlebih dahulu di komputer.
+
+[[<img src=https://raw.githubusercontent.com/chetabahana/chetabahana.github.io/master/images/google/gcp_cheat_sheet.png>|https://github.com/MarketLeader/Tutorial-Buka-Toko/wiki#kenapa-google-cloud]]
+
+Langkah pertama tentu kita harus ''[[sinkronisasikan|https://github.com/chetabahana/tensorflow/wiki/Tensor-Kit#frame]]'' antar akun '''user dan organisasi'''. Jadi kita akan lakukan projek per projek, satu persatu serapih mungkin supaya menjadi ''[[default|https://github.com/chetabahana/tensorflow/wiki/Tensor-Kit#Profile]]''.
+
+[[<img src=https://chetabahana.files.wordpress.com/2018/06/market-leader.png>|https://github.com/MarketLeader]]
+
+Agar ada study kasus internet maka dalam project ini saya ambil topik e-Commerce. Salah satu projeknya saya pilih berdasarkan ranking teratas di GitHub yaitu ''[[Saleor|https://github.com/MarketLeader/Tutorial-Buka-Toko/wiki/Apa-Itu-Saleor]]''.
+
+[[https://user-images.githubusercontent.com/36441664/56132350-f1ade180-5fb3-11e9-9842-5325fd4a8cc6.png]]
+
+Namun dia saya pasang bukan untuk jadi retail jualan. Dia ada karena dibutuhkan saat tes sampel karakter tensornya. Disini kita bisa ukur apa yang jadi trend dengan hasil penampakan layar.
+
+[[<img src=https://user-images.githubusercontent.com/36441664/58239025-7f7aaa80-7d72-11e9-8951-ccd0fa1fca22.png>|https://github.com/MarketLeader/Toko-Chetabahana/releases]]
+
+Bahasan tentang tema internet ini sudah diluar skope bahasan tensorflow. Ini dibahas pada [[akun organisasi|https://github.com/MarketLeader]]. Jadi tensorflow ini saya gunakan untuk ''[[mengantar|https://github.com/chetabahana/tensorflow/wiki/Tensor-Kit#form]]'' akun user kesana.
+
+[[Developed-Intelligence#system|<img src=https://user-images.githubusercontent.com/36441664/123424569-377e7f80-d5eb-11eb-9c85-1f5d72f14eed.png>]]
+
+Tema umum tentang ''[[Tensor-Kit|https://github.com/chetabahana/tensorflow/wiki/Tensor-Kit#table-of-contents]]'' ini akan kita bahas [[Artificial Intelligence|lebih detil]] pada bagian² berikutnya. Kita akan [[Modul Interface|rangkum]] mulai dari dokumentasi tensorflow dan berbagai sumber² lain yang bisa kita dapat.
 
 ====Manuscript====
 
-[[https://user-images.githubusercontent.com/36441664/121772690-25d7b980-cba1-11eb-81b2-8964c612adf2.png]]
-[[https://user-images.githubusercontent.com/36441664/121772689-240df600-cba1-11eb-8ef3-b38543899181.png]]
-[[https://user-images.githubusercontent.com/36441664/121658441-8ac0e000-cacb-11eb-8cf8-1892f2fcf6a1.png]]
+* [[King’s College London Accelerates Synthetic Brain 3D Image Creation Using Supercomputer|https://developer.nvidia.com/blog/kings-college-london-accelerates-synthetic-brain-3d-image-creation-using-ai-models-powered-by-cambridge-1-supercomputer/]]
+
+Namun perlu diketahui bahwa ilmu pengetahuan sampai saat ini masih berkisar di kulitnya atau imagenya saja, masih begitu banyak hal² rumit dari sistem jaringannya yang belum terungkap.
+
+<br>[[<img width =300 src=https://user-images.githubusercontent.com/36441664/127759828-22898e31-8ee6-4e1f-8620-eaa2df8b2a18.jpg>|https://developer.nvidia.com/blog/kings-college-london-accelerates-synthetic-brain-3d-image-creation-using-ai-models-powered-by-cambridge-1-supercomputer/]]
+
+Jadi kerumitan utamanya itu adalah sistem dari jutaan sel saraf (neuron) yang saling terhubung ini bekerja untuk perkembangan bahasa, pikiran dan ingatan dari sejak bayi sampai dewasa.
+
+<blockquote>
+Sistem saraf merupakan '''jaringan paling rumit''' dan paling penting karena terdiri dari jutaan sel saraf (neuron) yang saling terhubung dan vital untuk perkembangan bahasa, pikiran dan ingatan. [[Wikipedia|https://id.m.wikipedia.org/wiki/Sistem_saraf]]
+</blockquote>
+
+Saat ini dunia teknologi tengah menggali kecerdasan yang diciptakan dan dimasukkan ke dalam suatu mesin (komputer) agar dapat melakukan pekerjaan seperti yang dapat dilakukan manusia. 
+
+[[<img src=https://upload.wikimedia.org/wikipedia/commons/thumb/b/b8/Kismet_robot_at_MIT_Museum.jpg/440px-Kismet_robot_at_MIT_Museum.jpg>|https://en.wikipedia.org/wiki/Artificial_intelligence]]
+
+Apakah mungkin ilmu pengetahuan sampai ke tingkat dimana kita dapat menyetel sistem jaringan di komputer atau di internet sehingga dia bisa dewasa sendiri secara otomatis?
+
+[[<img src=https://user-images.githubusercontent.com/36441664/128795186-6f58dbf1-b148-4fc0-b0e1-d79a01ac2e07.png>|https://id.m.wikipedia.org/wiki/Sistem_saraf]]
+
+Kesimpulannya project ini juga tidak ada target apa². Kita hanya ingin ''[[Modul Interface|menyerap]]'' ilmu pengetahuan sejauh apa yang bisa kita dapat dari apa yang sudah dicapai.
+
+
+Sekian.<br>29.10.1442H
+
+
+'''SALAM Sukses!'''<br>
+'''© [[Chetabahana Project|https://github.com/MarketLeader]]'''<br>
+[[<img src=https://stackexchange.com/users/flair/5054985.png>|https://stackoverflow.com/users/4058484/chetabahana?tab=profile]]  
+
 ==''Referensi''==
-* [[Installing tf-nightly-gpu on Google Colab|https://stackoverflow.com/questions/54223282/installing-tf-nightly-gpu-2-0-preview-on-google-colab]]
-* [[Why I Didn't Install Python from the Microsoft Store|https://dev.to/naruaika/why-i-didn-t-install-python-from-the-microsoft-store-5cbd]]
+
+* [[Setup neural branches on flowchart diagram|https://github.com/chetabahana/chetabahana.github.io/pull/66]]
+
+<table>
+  <thead>
+    <tr>
+      <th>[[:arrow_double_up:|https://github.com/chetabahana/chetabahana.github.io/wiki]]</th>
+      <th>[[:arrow_up_small:|https://github.com/chetabahana/chetabahana.github.io/wiki]]</th>
+      <th>[[Home|:rewind:]] [[Home|Intro]]</th>
+      <th>[[Home|:arrow_backward:]] [[Home|Prev]]</th>
+      <th>[[Tensor-Kit|:repeat:]] [[Tensor-Kit|Base]]</th>
+      <th>[[Python|Next]] [[Python|:arrow_forward:]]</th>
+      <th>[[Untouched Intelligences|Last]] [[Untouched Intelligences|:fast_forward:]]</th>
+      <th>[[:arrow_down_small:|https://github.com/MarketLeader/marketleader.github.io/wiki]]</th>
+      <th>[[:arrow_double_down:|https://github.com/chetabahana/wpt/wiki]]</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>[[<img src="https://avatars1.githubusercontent.com/u/36441664?v=3&s=20" class="avatar">|https://github.com/chetabahana]]</td><td colspan="7">This [[Tensor-Kit#table-of-contents|wiki]] is courtesy of '''[[Chetabahana Project|https://github.com/MarketLeader]]'''. Find all of them on '''[[Project Map|https://github.com/chetabahana/chetabahana.github.io/wiki/Skema#Implementasi]]'''.</td><td>[[<img src="https://avatars2.githubusercontent.com/u/36441943?v=3&s=20">|https://github.com/MarketLeader]]</td>   
+    </tr>
+  </tbody>
+</table>

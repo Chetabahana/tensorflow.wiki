@@ -59,11 +59,11 @@ Maka defaultnya itu '''tidak bisa salah'''. Sistem DNA dan Alam seisinya ini ada
 
 Jadi pikiran kita manusia ini rawan salah. Suka atau tidak suka memang begitulah adanya. Dilain pihak bagi kita manusia kesalahan ini merupakan satu²nya jalan untuk mendapatkan suatu kebenaran dimana cara yang ditempuh adalah: '''jika tidak salah maka dia pasti benar'''. 
 
-[[https://user-images.githubusercontent.com/36441664/83518550-c7dfb300-a504-11ea-9983-51c3eab2220d.jpg]]
+[[https://user-images.githubusercontent.com/36441664/135976077-0bbe2bbb-986a-4e36-89ea-5e5380f9f76f.jpg]]
 
 Masalahnya adalah bahwa yang sudah pasti benar itu juga belum tentu benar karena dia itu hasil buah pikiran manusia. Maka jalan keluarnya adalah dengan mengambil kaidah bahwa yang benar itu adalah sejauh toleransi atau tensor dari kesalahannya itu masih dalam batas bisa diterima. 
 
-[[https://user-images.githubusercontent.com/36441664/135976077-0bbe2bbb-986a-4e36-89ea-5e5380f9f76f.jpg]]
+[[https://user-images.githubusercontent.com/36441664/83518550-c7dfb300-a504-11ea-9983-51c3eab2220d.jpg]]
 
 Filosofi ini yang kita akan pakai dalam mendapatkan algoritma.
 

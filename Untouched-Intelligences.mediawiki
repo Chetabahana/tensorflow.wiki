@@ -63,6 +63,8 @@ Jadi pikiran kita manusia ini rawan salah. Suka atau tidak suka memang begitulah
 
 Masalahnya adalah bahwa yang sudah pasti benar itu juga belum tentu benar karena dia itu hasil buah pikiran manusia. Maka jalan keluarnya adalah dengan mengambil kaidah bahwa yang benar itu adalah sejauh toleransi atau tensor dari kesalahannya itu masih dalam batas bisa diterima. 
 
+[[https://user-images.githubusercontent.com/36441664/135976077-0bbe2bbb-986a-4e36-89ea-5e5380f9f76f.jpg]]
+
 Filosofi ini yang kita akan pakai dalam mendapatkan algoritma.
 
 ====Basis====

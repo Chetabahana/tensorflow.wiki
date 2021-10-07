@@ -24,7 +24,7 @@ Dari sini juga bisa diambil kesimpulan yang sama, jelas banget video yang laku a
 
 [[https://user-images.githubusercontent.com/36441664/136317682-86e82f37-7e9e-49d3-ace4-579c3ed2a86b.jpg]]
 
-Jika kita kembali ke analisa domain dengan tensorflow kliatan banget bahwa soal image atau gambar itu merupakan bagian yang paling tinggi domainnya, lebih empat (4) kali lipat daripada text.
+Jika kita kembali ke analisa domain dengan tensorflow kliatan banget bahwa image atau gambar itu merupakan bagian yang paling tinggi domainnya, lebih empat (4) kali lipat daripada text.
 
 [[https://user-images.githubusercontent.com/36441664/136317659-376c3225-b3fe-4bba-92be-7f0f2ca1523a.png]]
 

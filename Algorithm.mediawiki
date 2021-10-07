@@ -35,6 +35,9 @@ Jika kita kembali ke analisa domain dengan tensorflow kliatan banget bahwa image
 Jadi kesimpulannya supaya video laku itu gambar sampulnya yang harus bikin penasaran bukan judulnya. Berikutnya kita bahas bagaimana cara manfaatkan tensorflow dalam kasus ini.
 
 ====Basis====
+
+[[<img width=400 src=https://user-images.githubusercontent.com/36441664/136465660-cd99fb27-bb14-4a26-b08b-7ce58d355425.png>|https://user-images.githubusercontent.com/36441664/136465660-cd99fb27-bb14-4a26-b08b-7ce58d355425.png]]
+
 ====Frame====
 ===Form===
 ====Shape====

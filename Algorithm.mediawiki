@@ -28,7 +28,7 @@ Jalo diambil analisa  dengan tensorflow kliatan banget soal image/gambar itu pal
 
 [[https://user-images.githubusercontent.com/36441664/136317659-376c3225-b3fe-4bba-92be-7f0f2ca1523a.png]]
 
-Jadi kesimpulannya supaya video laku itu gambar sampulnya yang harus bikin penasaran bukan judulnya.
+Jadi kesimpulannya supaya video laku itu gambar sampulnya yang harus bikin penasaran bukan judulnya. Berikutnya kita bahas bagaimana cara manfaatkan tensorflow dalam kasus ini.
 
 ====Basis====
 ====Frame====

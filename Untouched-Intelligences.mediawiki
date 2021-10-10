@@ -89,7 +89,7 @@ Demikian pula halnya dengan konstanta dimana dari sekian banyak konstanta ada ti
 
 Masing² konstanta ini digambarkan dalam bentuk lingkaran yang memuat angka yang umum diperlukan padahal sebenarnya mempunyai deret yang panjang. Jumlah digit masing² bisa mencapai trilyunan jumlahnya.
 
-<img width=100% src=https://user-images.githubusercontent.com/36441664/73480257-261c4e00-43cc-11ea-8c80-b2cd7b8d98b0.png>|https://github.com/chetabahana/chetabahana.github.io/wiki/Program#arsitektur]]
+[[<img width=100% src=https://user-images.githubusercontent.com/36441664/73480257-261c4e00-43cc-11ea-8c80-b2cd7b8d98b0.png>|https://github.com/chetabahana/chetabahana.github.io/wiki/Program#arsitektur]]
 
 Jadi berapapun nilai yang tertulis dimanapun itu pasti tidak benar maka kita akan selalu berada dalam kenyataan bahwa setiap karya manusia itu bisa dipastikan belum tentu benar adanya.
 

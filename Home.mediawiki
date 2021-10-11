@@ -44,7 +44,7 @@ Berikut saya akan uraikan cara yang akan ditempuh.
 ===Pola===
 
 * [[Keras to TensorFlow|https://github.com/amir-abdi/keras_to_tensorflow#keras-to-tensorflow]]
-* [[Apa keunggulan dari Tensorflow jika dibandingkan dengan Keras?|https://id.quora.com/Apa-keunggulan-dari-Tensorflow-jika-dibandingkan-dengan-Keras]]
+* [[What is Alzheimer's Disease - Youtube|https://youtu.be/yJXTXN4xrI8]]
 
 Tensorflow mengandung kata '''flow'''. Artinya adalah aliran. Dari [[Home#Skema|definisinya]] di Wikipedia maka yang dimaksud aliran disini adalah aliran dalam [[jaringan syaraf|https://id.wikipedia.org/wiki/Jaringan_saraf]].
 
@@ -74,9 +74,11 @@ Fungsi zat kimia inilah yang diadopsi oleh tensorflow.
 
 ====Basis====
 
+* [[Apa keunggulan dari Tensorflow jika dibandingkan dengan Keras?|https://id.quora.com/Apa-keunggulan-dari-Tensorflow-jika-dibandingkan-dengan-Keras]]
+
 Jadi yang dimaksud disini bukan anatominya melainkan aliran algoritma di jaringan syarafnya. Sedangkan Google sendiri memang kerjaannya itu gak jauh² dari algoritma.
 
-[[<img width=600 src=https://user-images.githubusercontent.com/36441664/127009059-bec28c1b-6f93-4588-a5fd-9c7aa6f06fc4.png>|https://en.wikipedia.org/wiki/Machine_learning]]
+<br>[[<img width=600 src=https://user-images.githubusercontent.com/36441664/127009059-bec28c1b-6f93-4588-a5fd-9c7aa6f06fc4.png>|https://en.wikipedia.org/wiki/Machine_learning]]
 
 Algoritma aliran ini yang kemudian dibuat secara matematis kedalam bentuk array multidimensi yang dimaksud sebagai tensor.
 

@@ -70,7 +70,7 @@ Neurotransmitters are chemical messengers that transmit a signal from a neuron a
 
 Penurunan beberapa jenis neurotransmitter ini akhirnya menyebabkan sel saraf tak dapat lagi menyampaikan sinyal dengan baik, dan berakibat gangguan pada fungsi otak orang tersebut.
 
-[[<img src=https://user-images.githubusercontent.com/36441664/136785743-f524a425-39fd-4bdf-a085-d2fa8cdd2c4f.png>|https://youtu.be/yJXTXN4xrI8?t=1m&28s]]
+[[<img src=https://user-images.githubusercontent.com/36441664/136785743-f524a425-39fd-4bdf-a085-d2fa8cdd2c4f.png>|https://youtu.be/yJXTXN4xrI8?t=1m28s]]
 
 Fungsi zat kimia inilah yang diadopsi oleh tensorflow.
 

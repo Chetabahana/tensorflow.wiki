@@ -76,3 +76,5 @@ Untuk studi kasusnya kita akan terapkan pada channel baru yang mengambil tema ''
 ====Manuscript====
 ==''Referensi''==
 
+* [[Reallocate weight of execution to portfolio|https://github.com/chetabahana/chetabahana.github.io/pull/69]]
+

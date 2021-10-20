@@ -38,9 +38,11 @@ Jadi kesimpulannya supaya video laku itu gambar sampulnya harus bikin minat meno
 
 ====Basis====
 
+* [[17 Tips for Writing Effective YouTube Descriptions|https://blog.hootsuite.com/youtube-descriptions/]]
+
 Untuk studi kasusnya kita akan terapkan pada channel baru yang mengambil tema ''[[Alzheimer|https://github.com/chetabahana/tensorflow/wiki#pola]]'' yaitu salah satu jenis penyakit dimensia yang sudah kita ulas sekilas pada halaman muka.
 
-[[<img width=400 src=https://user-images.githubusercontent.com/36441664/136465660-cd99fb27-bb14-4a26-b08b-7ce58d355425.png>|https://youtube.com/channel/UCOsNkZ66SBJcuTBR2dcWeSA]]
+<br>[[<img width=400 src=https://user-images.githubusercontent.com/36441664/136465660-cd99fb27-bb14-4a26-b08b-7ce58d355425.png>|https://youtube.com/channel/UCOsNkZ66SBJcuTBR2dcWeSA]]
 
 [[<img src=https://user-images.githubusercontent.com/36441664/137421873-67e8d176-5b7f-4e62-a9d1-62ac6688e3e3.png>|https://github.com/chetabahana/portfolio/wiki#frame]]
 

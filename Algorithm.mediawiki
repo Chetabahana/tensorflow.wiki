@@ -38,7 +38,7 @@ Jadi kesimpulannya supaya video laku itu gambar sampulnya harus bikin minat meno
 
 ====Basis====
 
-* [[Creator Academy - Youtube|https://studio.youtube.com/channel]]
+* [[Creator Academy - Youtube|https://creatoracademy.youtube.com/page/home?hl=id]]
 * [[17 Tips for Writing Effective YouTube Descriptions|https://blog.hootsuite.com/youtube-descriptions/]]
 
 Untuk studi kasusnya kita akan terapkan pada channel baru yang mengambil tema ''[[Alzheimer|https://github.com/chetabahana/tensorflow/wiki#pola]]'' yaitu salah satu jenis penyakit dimensia yang sudah kita ulas sekilas pada halaman muka.

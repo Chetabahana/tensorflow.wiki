@@ -415,6 +415,8 @@ Hal ini penting dilakukan Agar menyamakan status ke awal sebelum kita melakukan 
 
 ===Delivery===
 
+* [[GeForceb GT9500 vs G210|http://gpuboss.com/gpus/GeForce-GT-9500-vs-GeForce-210]]
+
 [[https://user-images.githubusercontent.com/36441664/121456847-e8bccd00-c9d0-11eb-8d69-70860eafb2fc.png]]
 [[https://user-images.githubusercontent.com/36441664/121976256-a79c3280-cdad-11eb-935a-1c9f88f161c7.png]]
 [[https://user-images.githubusercontent.com/36441664/121772795-e65d9d00-cba1-11eb-88b8-177dfd4f6f85.png]]

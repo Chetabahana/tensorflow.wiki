@@ -386,8 +386,10 @@ Hal ini penting dilakukan Agar menyamakan status ke awal sebelum kita melakukan 
 
 ====Package====
 
+* [[GeForce GT9500 vs G210|http://gpuboss.com/gpus/GeForce-GT-9500-vs-GeForce-210]]
 * [[CUDA Toolkit - Develop, Optimize and Deploy GPU-Accelerated Apps|https://developer.nvidia.com/cuda-toolkit]]
 
+[[<img width=400 src=https://user-images.githubusercontent.com/36441664/141945604-c6bd3895-1778-4a3d-8f4c-d09e1ca2bba6.png>|http://gpuboss.com/gpus/GeForce-GT-9500-vs-GeForce-210]]
 [[<img src=https://user-images.githubusercontent.com/36441664/121279313-91e6c300-c8fe-11eb-8cc7-be9caab3fdfc.png>|https://developer.nvidia.com/cuda-downloads?target_os=Windows&target_arch=x86_64&target_version=10&target_type=exe_local]]
 [[<img src=https://user-images.githubusercontent.com/36441664/121282491-cf9a1a80-c903-11eb-873e-cc30c727193a.png>|https://docs.nvidia.com/deeplearning/cudnn/install-guide/index.html]]
 
@@ -414,8 +416,6 @@ Hal ini penting dilakukan Agar menyamakan status ke awal sebelum kita melakukan 
 [[https://user-images.githubusercontent.com/36441664/124776025-4f4df000-df69-11eb-8929-bedb760cad32.png]]
 
 ===Delivery===
-
-* [[GeForceb GT9500 vs G210|http://gpuboss.com/gpus/GeForce-GT-9500-vs-GeForce-210]]
 
 [[https://user-images.githubusercontent.com/36441664/121456847-e8bccd00-c9d0-11eb-8d69-70860eafb2fc.png]]
 [[https://user-images.githubusercontent.com/36441664/121976256-a79c3280-cdad-11eb-935a-1c9f88f161c7.png]]

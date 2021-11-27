@@ -4,6 +4,7 @@ __TOC__
 
 ==Skema==
 
+
 [[<img src=https://user-images.githubusercontent.com/36441664/122640446-d9a0f200-d129-11eb-8916-5f83d525e06b.png>|https://www.quora.com/What-is-the-most-efficient-way-to-learn-TensorFlow]]
 
 [[<img src=https://user-images.githubusercontent.com/36441664/128071563-019f657e-1949-42ba-bd7b-28ad25d95dc6.png>|https://www.tensorflow.org/guide/keras/save_and_serialize]]
@@ -13,6 +14,7 @@ __TOC__
 ===Pola===
 
 * [[What is Alzheimer’s Disease?|https://www.alz.org/alzheimers-dementia/what-is-alzheimers]]
+* [[Tensorflow: Youtube Algoritms|https://www.google.com/searc?q=tensorflow+youtube+algorithms]]
 
 [[<img width=400 src=https://user-images.githubusercontent.com/36441664/136317660-c1a4064f-bcab-4f0e-9e39-92eee14e5610.png>|https://user-images.githubusercontent.com/36441664/136317660-c1a4064f-bcab-4f0e-9e39-92eee14e5610.png]]
 

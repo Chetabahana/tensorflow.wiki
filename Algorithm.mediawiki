@@ -62,9 +62,6 @@ Untuk studi kasusnya kita akan terapkan pada channel baru yang mengambil tema ''
 
 ====Frame====
 
-* [[Creator Academy - Youtube|https://creatoracademy.youtube.com/page/home?hl=id]]
-* [[17 Tips for Writing Effective YouTube Descriptions|https://blog.hootsuite.com/youtube-descriptions/]]
-
 [[https://user-images.githubusercontent.com/36441664/143666290-4dbb9093-eddc-4ee5-9b98-78b7fc9999e3.png]]
 
 [[https://user-images.githubusercontent.com/36441664/143666289-d7ca8bff-7d48-40a3-a40e-81c5295c9952.png]]
@@ -82,8 +79,9 @@ Untuk studi kasusnya kita akan terapkan pada channel baru yang mengambil tema ''
 ====Outline====
 
 ==Konsep==
-* [[Making predictions with TensorFlow models|https://cloud.google.com/bigquery-ml/docs/making-predictions-with-imported-tensorflow-models]]
-* [[Using Tensorflow.js for Client-Side Predictions|https://adswerve.com/blog/moving-forward-without-cookies-part-one/]]
+
+* [[Creator Academy - Youtube|https://creatoracademy.youtube.com/page/home?hl=id]]
+* [[17 Tips for Writing Effective YouTube Descriptions|https://blog.hootsuite.com/youtube-descriptions/]]
 
 ===Logics===
 ====Umum====
@@ -96,6 +94,10 @@ Untuk studi kasusnya kita akan terapkan pada channel baru yang mengambil tema ''
 ====Scheme====
 
 ==Realisasi==
+
+* [[Making predictions with TensorFlow models|https://cloud.google.com/bigquery-ml/docs/making-predictions-with-imported-tensorflow-models]]
+* [[Using Tensorflow.js for Client-Side Predictions|https://adswerve.com/blog/moving-forward-without-cookies-part-one/]]
+
 ===Korelasi===
 ====Grounds====
 ====Diagram====

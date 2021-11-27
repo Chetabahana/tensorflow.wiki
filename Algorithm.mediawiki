@@ -4,10 +4,13 @@ __TOC__
 
 ==Skema==
 
+* [[Using Tensorflow.js for Client-Side Predictions|https://adswerve.com/blog/moving-forward-without-cookies-part-one/]]
 
 [[<img src=https://user-images.githubusercontent.com/36441664/122640446-d9a0f200-d129-11eb-8916-5f83d525e06b.png>|https://www.quora.com/What-is-the-most-efficient-way-to-learn-TensorFlow]]
 
 [[<img src=https://user-images.githubusercontent.com/36441664/128071563-019f657e-1949-42ba-bd7b-28ad25d95dc6.png>|https://www.tensorflow.org/guide/keras/save_and_serialize]]
+
+[[<img src=https://user-images.githubusercontent.com/36441664/143668333-2bae7554-86c5-4383-a646-99e414abd6be.jpg>|https://adswerve.com/blog/moving-forward-without-cookies-part-one/]]]
 
 [[https://user-images.githubusercontent.com/36441664/136317682-86e82f37-7e9e-49d3-ace4-579c3ed2a86b.jpg]]
 
@@ -73,10 +76,6 @@ Untuk studi kasusnya kita akan terapkan pada channel baru yang mengambil tema ''
 [[<img src=https://user-images.githubusercontent.com/36441664/143667340-e30d751a-6533-4f5a-b2e1-b56c1544eec4.png>|https://pub.towardsai.net/how-is-youtube-using-ai-to-recommend-videos-38a142c2d06d]]
 
 ===Form===
-
-* [[Using Tensorflow.js for Client-Side Predictions|https://adswerve.com/blog/moving-forward-without-cookies-part-one/]]
-
-[[https://user-images.githubusercontent.com/36441664/143668333-2bae7554-86c5-4383-a646-99e414abd6be.jpg]]
 
 ====Shape====
 ====Profile====

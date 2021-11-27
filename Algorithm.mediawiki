@@ -8,6 +8,8 @@ __TOC__
 
 [[<img src=https://user-images.githubusercontent.com/36441664/128071563-019f657e-1949-42ba-bd7b-28ad25d95dc6.png>|https://www.tensorflow.org/guide/keras/save_and_serialize]]
 
+[[https://user-images.githubusercontent.com/36441664/136317682-86e82f37-7e9e-49d3-ace4-579c3ed2a86b.jpg]]
+
 ===Pola===
 
 * [[What is Alzheimer’s Disease?|https://www.alz.org/alzheimers-dementia/what-is-alzheimers]]
@@ -40,8 +42,8 @@ Jadi kesimpulannya supaya video laku itu gambar sampulnya harus bikin minat meno
 
 ====Basis====
 
-* [[Creator Academy - Youtube|https://creatoracademy.youtube.com/page/home?hl=id]]
-* [[17 Tips for Writing Effective YouTube Descriptions|https://blog.hootsuite.com/youtube-descriptions/]]
+* [[Deep Neural Networks for YouTube Recommendations|https://github.com/chetabahana/chetabahana.github.io/files/7611086/45530.pdf]]
+* [[Implementing the YouTube Recommendations Paper in TensorFlow|https://theiconic.tech/implementing-the-youtube-recommendations-paper-in-tensorflow-part-1-d1e1299d5622]]
 
 Untuk studi kasusnya kita akan terapkan pada channel baru yang mengambil tema ''[[Alzheimer|https://github.com/chetabahana/tensorflow/wiki#pola]]'' yaitu salah satu jenis penyakit dimensia yang sudah kita ulas sekilas pada halaman muka.
 
@@ -51,14 +53,16 @@ Untuk studi kasusnya kita akan terapkan pada channel baru yang mengambil tema ''
 
 [[<img src=https://user-images.githubusercontent.com/36441664/143665585-7cba73b9-a70e-4fc1-9319-00450b661b03.png>|https://github.com/chetabahana/chetabahana.github.io/files/7611086/45530.pdf]]
 
+[[<img src=https://user-images.githubusercontent.com/36441664/143666114-884636a1-16b4-4694-adba-848ea8b1f2db.png>|https://medium.com/techtalkers/how-youtube-knows-what-you-want-to-watch-212a24d79f49]]
+
 [[<img src=https://user-images.githubusercontent.com/36441664/143665822-59fb8951-5263-4faf-901a-c704a3df8ff7.png>|https://theiconic.tech/implementing-the-youtube-recommendations-paper-in-tensorflow-part-1-d1e1299d5622]]
 
 ====Frame====
 
-* [[Deep Neural Networks for YouTube Recommendations|https://github.com/chetabahana/chetabahana.github.io/files/7611086/45530.pdf]]
-* [[Implementing the YouTube Recommendations Paper in TensorFlow|https://theiconic.tech/implementing-the-youtube-recommendations-paper-in-tensorflow-part-1-d1e1299d5622]]
+* [[Creator Academy - Youtube|https://creatoracademy.youtube.com/page/home?hl=id]]
+* [[17 Tips for Writing Effective YouTube Descriptions|https://blog.hootsuite.com/youtube-descriptions/]]
 
-[[https://user-images.githubusercontent.com/36441664/136317682-86e82f37-7e9e-49d3-ace4-579c3ed2a86b.jpg]]
+[[<img src=https://user-images.githubusercontent.com/36441664/143666177-f1de964d-c421-4114-b75b-6b112b8e6d24.png>|https://towardsai.net/p/l/how-i-personalized-my-youtube-recommendation-using-yt-api?amp=1]]
 
 
 ===Form===

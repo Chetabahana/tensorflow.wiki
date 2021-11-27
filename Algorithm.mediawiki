@@ -70,6 +70,7 @@ Untuk studi kasusnya kita akan terapkan pada channel baru yang mengambil tema ''
 
 [[<img src=https://user-images.githubusercontent.com/36441664/143666177-f1de964d-c421-4114-b75b-6b112b8e6d24.png>|https://towardsai.net/p/l/how-i-personalized-my-youtube-recommendation-using-yt-api?amp=1]]
 
+[[<img src=https://user-images.githubusercontent.com/36441664/143667340-e30d751a-6533-4f5a-b2e1-b56c1544eec4.png>|https://www.google.com/search?q=tensorflow+youtube+algorithms&newwindow=1&sxsrf=AOaemvIddUo2Bs-u0vpYY4Qv5zI_qjOh2w:1637983563164&source=lnms&tbm=isch&sa=X&ved=2ahUKEwi5m7ijzLf0AhUL63MBHdNFDZIQ_AUoAnoECAEQBA&biw=1121&bih=1613&dpr=2]]
 
 ===Form===
 ====Shape====

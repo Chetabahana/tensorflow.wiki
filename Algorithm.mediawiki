@@ -62,6 +62,10 @@ Untuk studi kasusnya kita akan terapkan pada channel baru yang mengambil tema ''
 * [[Creator Academy - Youtube|https://creatoracademy.youtube.com/page/home?hl=id]]
 * [[17 Tips for Writing Effective YouTube Descriptions|https://blog.hootsuite.com/youtube-descriptions/]]
 
+[[https://user-images.githubusercontent.com/36441664/143666290-4dbb9093-eddc-4ee5-9b98-78b7fc9999e3.png]]
+
+[[https://user-images.githubusercontent.com/36441664/143666289-d7ca8bff-7d48-40a3-a40e-81c5295c9952.png]]
+
 [[<img src=https://user-images.githubusercontent.com/36441664/143666177-f1de964d-c421-4114-b75b-6b112b8e6d24.png>|https://towardsai.net/p/l/how-i-personalized-my-youtube-recommendation-using-yt-api?amp=1]]
 
 

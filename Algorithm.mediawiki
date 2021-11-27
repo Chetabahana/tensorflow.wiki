@@ -73,6 +73,9 @@ Untuk studi kasusnya kita akan terapkan pada channel baru yang mengambil tema ''
 [[<img src=https://user-images.githubusercontent.com/36441664/143667340-e30d751a-6533-4f5a-b2e1-b56c1544eec4.png>|https://pub.towardsai.net/how-is-youtube-using-ai-to-recommend-videos-38a142c2d06d]]
 
 ===Form===
+
+* [[Using Tensorflow.js for Client-Side Predictions|https://adswerve.com/blog/moving-forward-without-cookies-part-one/]]
+
 ====Shape====
 ====Profile====
 ===Node===

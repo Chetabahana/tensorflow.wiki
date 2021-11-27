@@ -62,14 +62,6 @@ Untuk studi kasusnya kita akan terapkan pada channel baru yang mengambil tema ''
 
 ====Frame====
 
-[[https://user-images.githubusercontent.com/36441664/143666290-4dbb9093-eddc-4ee5-9b98-78b7fc9999e3.png]]
-
-[[https://user-images.githubusercontent.com/36441664/143666289-d7ca8bff-7d48-40a3-a40e-81c5295c9952.png]]
-
-[[<img src=https://user-images.githubusercontent.com/36441664/143666177-f1de964d-c421-4114-b75b-6b112b8e6d24.png>|https://towardsai.net/p/l/how-i-personalized-my-youtube-recommendation-using-yt-api?amp=1]]
-
-[[<img src=https://user-images.githubusercontent.com/36441664/143667340-e30d751a-6533-4f5a-b2e1-b56c1544eec4.png>|https://pub.towardsai.net/how-is-youtube-using-ai-to-recommend-videos-38a142c2d06d]]
-
 ===Form===
 
 ====Shape====
@@ -97,6 +89,14 @@ Untuk studi kasusnya kita akan terapkan pada channel baru yang mengambil tema ''
 
 * [[Making predictions with TensorFlow models|https://cloud.google.com/bigquery-ml/docs/making-predictions-with-imported-tensorflow-models]]
 * [[Using Tensorflow.js for Client-Side Predictions|https://adswerve.com/blog/moving-forward-without-cookies-part-one/]]
+
+[[https://user-images.githubusercontent.com/36441664/143666290-4dbb9093-eddc-4ee5-9b98-78b7fc9999e3.png]]
+
+[[https://user-images.githubusercontent.com/36441664/143666289-d7ca8bff-7d48-40a3-a40e-81c5295c9952.png]]
+
+[[<img src=https://user-images.githubusercontent.com/36441664/143666177-f1de964d-c421-4114-b75b-6b112b8e6d24.png>|https://towardsai.net/p/l/how-i-personalized-my-youtube-recommendation-using-yt-api?amp=1]]
+
+[[<img src=https://user-images.githubusercontent.com/36441664/143667340-e30d751a-6533-4f5a-b2e1-b56c1544eec4.png>|https://pub.towardsai.net/how-is-youtube-using-ai-to-recommend-videos-38a142c2d06d]]
 
 ===Korelasi===
 ====Grounds====

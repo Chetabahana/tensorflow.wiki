@@ -76,6 +76,8 @@ Untuk studi kasusnya kita akan terapkan pada channel baru yang mengambil tema ''
 
 * [[Using Tensorflow.js for Client-Side Predictions|https://adswerve.com/blog/moving-forward-without-cookies-part-one/]]
 
+[[https://user-images.githubusercontent.com/36441664/143668333-2bae7554-86c5-4383-a646-99e414abd6be.jpg]]
+
 ====Shape====
 ====Profile====
 ===Node===

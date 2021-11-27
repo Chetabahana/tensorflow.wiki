@@ -49,12 +49,14 @@ Untuk studi kasusnya kita akan terapkan pada channel baru yang mengambil tema ''
 
 [[<img src=https://upload.wikimedia.org/wikipedia/commons/thumb/f/fb/Alois_Alzheimer_002.jpg/483px-Alois_Alzheimer_002.jpg>|https://en.m.wikipedia.org/wiki/Alois_Alzheimer]]
 
+[[<img src=https://user-images.githubusercontent.com/36441664/143665585-7cba73b9-a70e-4fc1-9319-00450b661b03.png>|https://github.com/chetabahana/chetabahana.github.io/files/7611086/45530.pdf]]
+
+[[<img src=https://user-images.githubusercontent.com/36441664/143665822-59fb8951-5263-4faf-901a-c704a3df8ff7.png>|https://theiconic.tech/implementing-the-youtube-recommendations-paper-in-tensorflow-part-1-d1e1299d5622]]
+
 ====Frame====
 
 * [[Deep Neural Networks for YouTube Recommendations|https://github.com/chetabahana/chetabahana.github.io/files/7611086/45530.pdf]]
 * [[Implementing the YouTube Recommendations Paper in TensorFlow|https://theiconic.tech/implementing-the-youtube-recommendations-paper-in-tensorflow-part-1-d1e1299d5622]]
-
-[[<img src=https://user-images.githubusercontent.com/36441664/143665585-7cba73b9-a70e-4fc1-9319-00450b661b03.png>|https://theiconic.tech/implementing-the-youtube-recommendations-paper-in-tensorflow-part-1-d1e1299d5622]]
 
 [[https://user-images.githubusercontent.com/36441664/136317682-86e82f37-7e9e-49d3-ace4-579c3ed2a86b.jpg]]
 

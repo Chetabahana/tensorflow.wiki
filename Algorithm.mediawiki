@@ -54,12 +54,6 @@ Untuk studi kasusnya kita akan terapkan pada channel baru yang mengambil tema ''
 
 [[<img src=https://upload.wikimedia.org/wikipedia/commons/thumb/f/fb/Alois_Alzheimer_002.jpg/483px-Alois_Alzheimer_002.jpg>|https://en.m.wikipedia.org/wiki/Alois_Alzheimer]]
 
-[[<img src=https://user-images.githubusercontent.com/36441664/143665585-7cba73b9-a70e-4fc1-9319-00450b661b03.png>|https://github.com/chetabahana/chetabahana.github.io/files/7611086/45530.pdf]]
-
-[[<img src=https://user-images.githubusercontent.com/36441664/143666114-884636a1-16b4-4694-adba-848ea8b1f2db.png>|https://medium.com/techtalkers/how-youtube-knows-what-you-want-to-watch-212a24d79f49]]
-
-[[<img src=https://user-images.githubusercontent.com/36441664/143665822-59fb8951-5263-4faf-901a-c704a3df8ff7.png>|https://theiconic.tech/implementing-the-youtube-recommendations-paper-in-tensorflow-part-1-d1e1299d5622]]
-
 ====Frame====
 
 ===Form===
@@ -74,6 +68,12 @@ Untuk studi kasusnya kita akan terapkan pada channel baru yang mengambil tema ''
 
 * [[Creator Academy - Youtube|https://creatoracademy.youtube.com/page/home?hl=id]]
 * [[17 Tips for Writing Effective YouTube Descriptions|https://blog.hootsuite.com/youtube-descriptions/]]
+
+[[<img src=https://user-images.githubusercontent.com/36441664/143665585-7cba73b9-a70e-4fc1-9319-00450b661b03.png>|https://github.com/chetabahana/chetabahana.github.io/files/7611086/45530.pdf]]
+
+[[<img src=https://user-images.githubusercontent.com/36441664/143666114-884636a1-16b4-4694-adba-848ea8b1f2db.png>|https://medium.com/techtalkers/how-youtube-knows-what-you-want-to-watch-212a24d79f49]]
+
+[[<img src=https://user-images.githubusercontent.com/36441664/143665822-59fb8951-5263-4faf-901a-c704a3df8ff7.png>|https://theiconic.tech/implementing-the-youtube-recommendations-paper-in-tensorflow-part-1-d1e1299d5622]]
 
 ===Logics===
 ====Umum====

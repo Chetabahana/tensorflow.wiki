@@ -49,10 +49,9 @@ Untuk studi kasusnya kita akan terapkan pada channel baru yang mengambil tema ''
 
 [[<img src=https://upload.wikimedia.org/wikipedia/commons/thumb/f/fb/Alois_Alzheimer_002.jpg/483px-Alois_Alzheimer_002.jpg>|https://en.m.wikipedia.org/wiki/Alois_Alzheimer]]
 
-[[<img src=https://user-images.githubusercontent.com/36441664/137421873-67e8d176-5b7f-4e62-a9d1-62ac6688e3e3.png>|https://github.com/chetabahana/portfolio/wiki#frame]]
-
-
 ====Frame====
+
+[[<img src=https://user-images.githubusercontent.com/36441664/137421873-67e8d176-5b7f-4e62-a9d1-62ac6688e3e3.png>|https://github.com/chetabahana/portfolio/wiki#frame]]
 
 
 ===Form===

@@ -56,6 +56,8 @@ Untuk studi kasusnya kita akan terapkan pada channel baru yang mengambil tema ''
 
 ====Frame====
 
+* [[YouTube Data API Overview|https://developers.google.com/youtube/v3/getting-started]]
+
 ===Form===
 
 ====Shape====

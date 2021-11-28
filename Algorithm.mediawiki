@@ -58,6 +58,8 @@ Untuk studi kasusnya kita akan terapkan pada channel baru yang mengambil tema ''
 
 * [[YouTube Data API Overview|https://developers.google.com/youtube/v3/getting-started]]
 
+[[https://user-images.githubusercontent.com/36441664/143731628-4b995db7-f407-4949-bf30-ca8a4229d969.png]]
+
 ===Form===
 
 ====Shape====

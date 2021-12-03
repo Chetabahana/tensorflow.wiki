@@ -83,6 +83,8 @@ Untuk studi kasusnya kita akan terapkan pada channel baru yang mengambil tema ''
 [[<img src=https://user-images.githubusercontent.com/36441664/143665822-59fb8951-5263-4faf-901a-c704a3df8ff7.png>|https://theiconic.tech/implementing-the-youtube-recommendations-paper-in-tensorflow-part-1-d1e1299d5622]]
 
 ===Logics===
+[[https://user-images.githubusercontent.com/36441664/144618918-fbc20f92-a2e2-4302-bd10-ca9df1e5cdba.png]]
+
 ====Umum====
 ====Khusus====
 ===System===

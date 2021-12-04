@@ -108,6 +108,10 @@ Untuk studi kasusnya kita akan terapkan pada channel baru yang mengambil tema ''
 
 [[<img width=400 src=https://user-images.githubusercontent.com/36441664/144723727-486814cb-df9c-4d0a-ac3e-0d54a258cbaa.png>|http://analytics.google.com]]
 
+[[https://user-images.githubusercontent.com/36441664/144725035-78b7ae86-b298-4e42-8459-ea0d68838b9f.jpg]]
+
+[[https://user-images.githubusercontent.com/36441664/144725104-e95ddc86-38d7-4717-be2e-ebb2d4d10302.png]]
+
 ===Korelasi===
 
 [[https://user-images.githubusercontent.com/36441664/143666290-4dbb9093-eddc-4ee5-9b98-78b7fc9999e3.png]]

@@ -1,4 +1,4 @@
-Pada sesi ini kita akan bahas topik terpenting dari ''[[Brainware]]'' yaitu tentang algoritma. Disini kita akan ulas bagaimana cara kita menyetel peran tensorflow dalam algoritma video di youtube.
+Pada sesi ini kita akan bahas topik terpenting dari ''[[Brainware]]'' yaitu tentang algoritma. Disini kita akan ulas bagaimana cara kita menyetel peran tensorflow dalam algoritma di youtube.
 
 __TOC__
 

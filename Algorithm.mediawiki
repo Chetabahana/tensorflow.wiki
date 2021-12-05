@@ -107,11 +107,9 @@ Untuk studi kasusnya kita akan terapkan pada channel baru yang mengambil tema ''
 * [[Making predictions with TensorFlow models|https://cloud.google.com/bigquery-ml/docs/making-predictions-with-imported-tensorflow-models]]
 * [[Using Tensorflow.js for Client-Side Predictions|https://adswerve.com/blog/moving-forward-without-cookies-part-one/]]
 
-Saat awal oni kan trafik ke video sebagian besar karena di iklanin di Google Ads, nah nantinya porsi trafik organik yg ditrim spy lebih besar dari iklan.
+Saat awal ini kan trafik ke video sebagian besar karena di iklanin di Google Ads. Nah nantinya porsi trafik organik yg ditrim supaya lebih besar dari iklan.
 
-[[<img width=400 src=https://user-images.githubusercontent.com/36441664/144723727-486814cb-df9c-4d0a-ac3e-0d54a258cbaa.png>|http://analytics.google.com]]
-
-Jadi ini sebenernya adalah kondisi abnormal yg didoping oleh iklan, jd dia menuasai trafik ke video
+<br>[[<img width=400 src=https://user-images.githubusercontent.com/36441664/144723727-486814cb-df9c-4d0a-ac3e-0d54a258cbaa.png>|http://analytics.google.com]]
 
 Jika kita dikorelasikan dengn kondisi otak penderita alzheimer, trafik iklan itu spt zat² abnormal yg menguasai sel² otak sehingga tersumbat gak bisa kerja sebagaimana mestinya.
 
@@ -121,7 +119,7 @@ Maka solusi supaya otak penderita alzheimer itu kembali berfungsi adalah hampir 
 
 [[https://user-images.githubusercontent.com/36441664/144725104-e95ddc86-38d7-4717-be2e-ebb2d4d10302.png]]
 
-Itu yang akan saya uraikan bagaimana algoritmanya:
+Jadi ini sebenernya adalah kondisi abnormal yg didoping oleh iklan, jd dia menuasai trafik ke video
 
 [[https://user-images.githubusercontent.com/36441664/144725287-b9c71914-a286-44cd-a68f-f8f342970156.png]]
 
@@ -130,6 +128,8 @@ Hal ini terjadi karena pada saat itu trim iklan sudah matang, dari gambar dibawa
 [[https://user-images.githubusercontent.com/36441664/144725642-d38f8656-6c91-449e-8351-43924cb8a911.png]]
 
 Itulah sebabnya ongkos yang kita bayar akan semakin turun dengan naiknya rating organik. Karena tanpa harus di doping dia sendiri memang sudah seharusnya ada disitu.
+
+Itu yang akan saya uraikan bagaimana algoritmanya:
 
 ===Korelasi===
 

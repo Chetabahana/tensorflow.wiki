@@ -56,6 +56,12 @@ Penyakit ini adalah jenis penyakit yang menyebabkan penurunan kemampuan otak ant
 
 [[<img src=https://upload.wikimedia.org/wikipedia/commons/thumb/f/fb/Alois_Alzheimer_002.jpg/483px-Alois_Alzheimer_002.jpg>|https://en.m.wikipedia.org/wiki/Alois_Alzheimer]]
 
+Teorinya nanti dimasukkan ke tensorflow, setiap dapat subscriber kita buat ide penyembuhan via upload video. Jadi target totalnya akan ada 1000 video, itu dimasukan sebagai data train.
+
+Kemudian mereka diputar sehingga muncul epoch. Sstiap muncul berarti bisa jadi data set berarti idenya sesuai dengan kemajuan yang dicapai atau kemunduran yanv dialami.
+
+Untuk sansornya kita ambil pakai Youtube API dengan data dari video, misal: Mamah Dapat Kemajuan, atau Mamah Alami Kemunduran dst. like dari subsciber nya itu yg kemudian diukur, kalo banyak like berarti idenya masuk akal dan juga sebaliknya.
+
 ====Frame====
 
 * [[YouTube Data API Overview|https://developers.google.com/youtube/v3/getting-started]]

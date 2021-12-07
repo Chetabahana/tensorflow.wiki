@@ -86,7 +86,7 @@ Kedua adalah agar subscriber itu sendiri yang menjadi sari bunga dalam perut leb
 
 Untuk mendapatkan subcriber yang kompeten ini maka tidak ada cara lain yang lebih logis selain dengan menggunakan ''Google Ads'' dimana kita harus terapkan Algoritma lebah nya disitu sehingga tersaring subscriber yg kompeten ini ke Channel kita di Youtube.
 
-Kedua proses ini dilakukan dengan injeksi data dan '''iterasi epoch''' dengan tensorflow, hingga didapatkan madu berupa subscriber kompeten dilanjut ke metoda penyembuhan yang tepat.
+Kedua proses ini dilakukan dengan injeksi data dan '''iterasi epoch''' dengan tensorflow, hingga didapatkan sari² bunga berupa Subscriber² kompeten kemudian dilanjut ke proases menjadi madu berupa metoda penyembuhan yang tepat sebagai obat.
 
 Untuk algoritma dari kompetensi subcriber akan dituangkan dalam tema ''[[konsep|https://github.com/chetabahana/tensorflow/wiki/Algorithm#konsep]]'' sedangkan penelusuran ketepatan dari metoda penyembuhan di bagian ''[[realisasi|https://github.com/chetabahana/tensorflow/wiki/Algorithm#realisasi]]'' berikut di bawah ini.
 

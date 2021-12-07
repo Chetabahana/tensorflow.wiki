@@ -78,7 +78,7 @@ Untuk sansornya kita ambil pakai Youtube API dengan data dari video, misal: Mama
 
 Algoritma yang akan kita jalankan adalah algoritma ''perut lebah'' dimana dari perutnya itu dia menghasilkan madu yang didalamnya terkandung obat yang menyembuhkan penyakit.
 
-Prosesnya dilakukan dua (2) kali. Pertama lebahnya adalah Youtube dimana dia mempunyai '''Subscriber''' yang akan kita cari, utamanya mereka² yang kompeten di bidang alzheimer. 
+Prosesnya dilakukan dua (2) kali. Pertama lebahnya adalah Youtube dimana dia mempunyai '''Subscriber''' yang akan kita cari, utamanya mereka² yang kompeten di bidang alzheimer. Jadi proaes ini layaknya seekor lebah yang mencari sari² bunga dari sekian banyak bunga yang ada.
 
 Kedua adalah agar subscriber itu sendiri yang menjadi banyak lebah dimana buah pikirannya yang kompeten itu dapat menuangkan '''metoda penyembuhan'''.
 

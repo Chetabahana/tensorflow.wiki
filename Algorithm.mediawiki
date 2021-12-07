@@ -101,7 +101,7 @@ Kedua proses ini dilakukan dengan injeksi data dan '''iterasi epoch''' dengan te
 
 [[<img src=https://user-images.githubusercontent.com/36441664/143666114-884636a1-16b4-4694-adba-848ea8b1f2db.png>|https://medium.com/techtalkers/how-youtube-knows-what-you-want-to-watch-212a24d79f49]]
 
-Untuk algoritma dari kompetensi subcriber akan dituangkan dalam tema ''[[konsep|https://github.com/chetabahana/tensorflow/wiki/Algorithm#konsep]]'' sedangkan penelusuran ketepatan dari metoda penyembuhan di bagian ''[[realisasi|https://github.com/chetabahana/tensorflow/wiki/Algorithm#realisasi]]'' masing² kira makan waktu satu (1) tahun.
+Untuk algoritma dari kompetensi subcriber akan dituangkan dalam tema ''[[konsep|https://github.com/chetabahana/tensorflow/wiki/Algorithm#konsep]]'' sedangkan penelusuran ketepatan dari metoda penyembuhan di bagian ''[[realisasi|https://github.com/chetabahana/tensorflow/wiki/Algorithm#realisasi]]'' masing² kira makan waktu satu (1) tahun maka rentangnya adalah dua (2) tahun sampai dapat obatnya.
 
 ==Konsep==
 

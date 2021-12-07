@@ -76,6 +76,8 @@ Untuk sansornya kita ambil pakai Youtube API dengan data dari video, misal: Mama
 ====Theory====
 ====Outline====
 
+Untuk algoritma dari keloyalan subcriber akan dituangkan dalam ''konsep'' sedangkan penelusuran metoda penyembuhan di bagian ''realisasi'' berikut di bawah ini.
+
 ==Konsep==
 
 * [[Creator Academy - Youtube|https://creatoracademy.youtube.com/page/home?hl=id]]

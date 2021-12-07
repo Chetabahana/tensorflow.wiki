@@ -82,7 +82,7 @@ Prosesnya dilakukan dua (2) kali. Pertama lebahnya adalah Youtube dimana dia mem
 
 Kedua adalah agar subscriber itu sendiri yang menjadi banyak lebah dimana buah pikirannya itu dapat menuangkan '''metoda penyembuhan'''.
 
-Kedua proses ini dilakukan dengan injeksi data dan iterasi di tensorflow, hingga didapatkan madu berupa subscriber yang kompeten dilanjut ke metoda penyembuhan yang tepat.
+Kedua proses ini dilakukan dengan injeksi data dan '''iterasi epoch''' dengan tensorflow, hingga didapatkan madu berupa subscriber kompeten dilanjut ke metoda penyembuhan yang tepat.
 
 Untuk algoritma dari kompetensi subcriber akan dituangkan dalam tema ''[[konsep|https://github.com/chetabahana/tensorflow/wiki/Algorithm#konsep]]'' sedangkan penelusuran ketepatan dari metoda penyembuhan di bagian ''[[realisasi|https://github.com/chetabahana/tensorflow/wiki/Algorithm#realisasi]]'' berikut di bawah ini.
 

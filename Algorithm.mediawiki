@@ -70,9 +70,10 @@ Penyakit ini adalah jenis penyakit yang menyebabkan penurunan kemampuan otak ant
 
 Teorinya nanti dimasukkan ke tensorflow, setiap dapat subscriber kita buat ide penyembuhan via upload video. Jadi target totalnya akan ada 1000 video, itu dimasukan sebagai data train.
 
-Kemudian mereka diputar sehingga muncul epoch. Sstiap muncul berarti bisa jadi data set berarti idenya sesuai dengan kemajuan yang dicapai atau kemunduran yang dialami.
+[[https://user-images.githubusercontent.com/36441664/144705110-320e09d5-1be7-4b20-ba92-b760f35493f9.png]]
+Kemudian mereka diputar sehingga muncul epoch. Setiap muncul berarti bisa jadi data set berarti idenya sesuai dengan kemajuan yang dicapai atau kemunduran yang dialami.
 
-Untuk sansornya kita ambil pakai Youtube API dengan data dari video, misal: Mamah Dapat Kemajuan, atau Mamah Alami Kemunduran dst. like dari subsciber nya itu yg kemudian diukur, kalo banyak like berarti idenya masuk akal dan juga sebaliknya.
+Untuk sensornya kita ambil pakai Youtube API dengan data dari video, misal: Mamah Dapat Kemajuan, atau Mamah Alami Kemunduran dst. like dari subsciber nya itu yg kemudian diukur, kalo banyak like berarti idenya masuk akal dan juga sebaliknya.
 
 ====Outline====
 
@@ -118,7 +119,6 @@ Untuk algoritma dari kompetensi subcriber akan dituangkan dalam tema ''[[konsep|
 [[https://user-images.githubusercontent.com/36441664/144724125-3e543b0d-0ff9-47ff-95da-df3f5c67dec0.png]]
 
 [[https://user-images.githubusercontent.com/36441664/144759621-c9d0c767-3550-4f20-b410-85d7078389b4.png]]
-[[https://user-images.githubusercontent.com/36441664/144705110-320e09d5-1be7-4b20-ba92-b760f35493f9.png]]
 
 ====Umum====
 

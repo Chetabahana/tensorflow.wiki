@@ -128,6 +128,10 @@ Untuk algoritma dari kompetensi subcriber akan dituangkan dalam tema ''[[konsep|
 [[<img src=https://user-images.githubusercontent.com/36441664/144743538-215729d3-9861-4f96-a15c-0c79cfb34238.png>|https://displaypurposes.com/hashtags/hashtag/alzheimers]]
 [[https://user-images.githubusercontent.com/36441664/144759463-10b5d8af-fd9b-4969-9ea6-7b282023baaf.png]]
 
+====Khusus====
+
+Untuk menyaring subscriber kita gunakan kumpulan Keyword Alzheimer yang dapat kita peroleh dari ''Keyword Planner'' di Google Ads seperti berikut:
+
 ```
 5 a's of alzheimer's								
 a alzheimer								
@@ -659,10 +663,9 @@ world alzheimer's month 2021
 xpro1595								
 younger onset alzheimer's								
 zagotenemab								
-zahaymer disease								
-																							
+zahaymer disease																													
 ```
-====Khusus====
+
 ===System===
 ====Filosofi====
 ====Analogi====

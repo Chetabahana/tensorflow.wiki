@@ -70,9 +70,11 @@ Penyakit ini adalah jenis penyakit yang menyebabkan penurunan kemampuan otak ant
 
 Teorinya nanti dimasukkan ke tensorflow, setiap dapat subscriber kita buat ide penyembuhan via upload video. Jadi target totalnya akan ada 1000 video, itu dimasukan sebagai data train.
 
-[[<img src=https://user-images.githubusercontent.com/36441664/143665822-59fb8951-5263-4faf-901a-c704a3df8ff7.png>|https://theiconic.tech/implementing-the-youtube-recommendations-paper-in-tensorflow-part-1-d1e1299d5622]]
+[[<img src=https://user-images.githubusercontent.com/36441664/143665585-7cba73b9-a70e-4fc1-9319-00450b661b03.png>|https://github.com/chetabahana/chetabahana.github.io/files/7611086/45530.pdf]]
 
 Kemudian mereka diputar sehingga muncul epoch. Setiap muncul berarti bisa jadi data set berarti idenya sesuai dengan kemajuan yang dicapai atau kemunduran yang dialami.
+
+[[<img src=https://user-images.githubusercontent.com/36441664/143665822-59fb8951-5263-4faf-901a-c704a3df8ff7.png>|https://theiconic.tech/implementing-the-youtube-recommendations-paper-in-tensorflow-part-1-d1e1299d5622]]
 
 Untuk sensornya kita ambil pakai Youtube API dengan data dari video, misal: Mamah Dapat Kemajuan, atau Mamah Alami Kemunduran dst. like dari subsciber nya itu yg kemudian diukur, kalo banyak like berarti idenya masuk akal dan juga sebaliknya.
 
@@ -106,8 +108,6 @@ Untuk algoritma dari kompetensi subcriber akan dituangkan dalam tema ''[[konsep|
 * [[17 Tips for Writing Effective YouTube Descriptions|https://blog.hootsuite.com/youtube-descriptions/]]
 
 [[<img width=400 src=https://user-images.githubusercontent.com/36441664/144616418-52bbb80e-acc4-4711-94a7-9af1c4794204.png>|http://bit.ly/AlzheimerMom]]
-
-[[<img src=https://user-images.githubusercontent.com/36441664/143665585-7cba73b9-a70e-4fc1-9319-00450b661b03.png>|https://github.com/chetabahana/chetabahana.github.io/files/7611086/45530.pdf]]
 
 [[https://user-images.githubusercontent.com/36441664/144705110-320e09d5-1be7-4b20-ba92-b760f35493f9.png]]
 ===Logics===

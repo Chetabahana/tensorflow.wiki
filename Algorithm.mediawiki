@@ -668,6 +668,10 @@ zahaymer disease
 
 Bisa Anda lihat bahwa sebagian besar keyword ini bukan berasal dari pemikiran awam melainkan bahasa para pakar yang mengerti betul di bidangnya.
 
+[[https://user-images.githubusercontent.com/36441664/144966931-d5ffc286-6603-434f-a776-21f7baab1084.png]]
+
+Saat mula sijalankan nampak mesin Youtube nya sangat lambat menelusuri siapa2 saja yang tepat untuk diambil sebagai dataset, padahal untuk keyword umum dalam sekejap sudah ribuan orang.
+
 ===System===
 ====Filosofi====
 ====Analogi====

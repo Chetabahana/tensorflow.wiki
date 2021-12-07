@@ -76,11 +76,11 @@ Untuk sansornya kita ambil pakai Youtube API dengan data dari video, misal: Mama
 ====Theory====
 ====Outline====
 
-Algoritma yang akan kita jalankan adalah algoritma ''perut lebah'' dimana dari perutnya itu dia menghasilkan madu yang dindalamnya terkandung obat yang menuembuhkan penyakit.
+Algoritma yang akan kita jalankan adalah algoritma ''perut lebah'' dimana dari perutnya itu dia menghasilkan madu yang dindalamnya terkandung obat yang menyembuhkan penyakit.
 
-Prosesnya dilakukan dua (2) kali. Pertama lebahnya adalah Youtube dimana dia mempunyai subscriber yang akan kita cari, utamanya mereka² yang kompeten di bidang alzheimer. 
+Prosesnya dilakukan dua (2) kali. Pertama lebahnya adalah Youtube dimana dia mempunyai '''Subscriber''' yang akan kita cari, utamanya mereka² yang kompeten di bidang alzheimer. 
 
-Kedua adalah agar subscriber itu sendiri yang menjadi banyak lebah sehingga dari pikirannnya dapat menuangkan metoda penyembuhan.
+Kedua adalah agar subscriber itu sendiri yang menjadi banyak lebah sehingga dari pikirannnya dapat menuangkan '''metoda penyembuhan'''.
 
 Kedua proses ini dilakukan dengan injeksi data dan iterasi di tensorflow, sehingga di dapatkan madu berupa subscriber yang kompeten dan metoda penyembuhan yang tepat.
 

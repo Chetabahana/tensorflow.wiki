@@ -45,6 +45,18 @@ Jadi kesimpulannya supaya video laku itu gambar sampulnya harus bikin minat meno
 
 ====Basis====
 
+====Frame====
+
+* [[YouTube Data API Overview|https://developers.google.com/youtube/v3/getting-started]]
+
+[[<img width=400 src=https://user-images.githubusercontent.com/36441664/143731628-4b995db7-f407-4949-bf30-ca8a4229d969.png>|https://studio.youtube.com/channel/UCOsNkZ66SBJcuTBR2dcWeSA/videos/upload]]
+
+===Form===
+
+====Shape====
+====Profile====
+===Node===
+====Theory====
 * [[Deep Neural Networks for YouTube Recommendations|https://github.com/chetabahana/chetabahana.github.io/files/7611086/45530.pdf]]
 * [[Implementing the YouTube Recommendations Paper in TensorFlow|https://theiconic.tech/implementing-the-youtube-recommendations-paper-in-tensorflow-part-1-d1e1299d5622]]
 
@@ -62,18 +74,6 @@ Kemudian mereka diputar sehingga muncul epoch. Sstiap muncul berarti bisa jadi d
 
 Untuk sansornya kita ambil pakai Youtube API dengan data dari video, misal: Mamah Dapat Kemajuan, atau Mamah Alami Kemunduran dst. like dari subsciber nya itu yg kemudian diukur, kalo banyak like berarti idenya masuk akal dan juga sebaliknya.
 
-====Frame====
-
-* [[YouTube Data API Overview|https://developers.google.com/youtube/v3/getting-started]]
-
-[[<img width=400 src=https://user-images.githubusercontent.com/36441664/143731628-4b995db7-f407-4949-bf30-ca8a4229d969.png>|https://studio.youtube.com/channel/UCOsNkZ66SBJcuTBR2dcWeSA/videos/upload]]
-
-===Form===
-
-====Shape====
-====Profile====
-===Node===
-====Theory====
 ====Outline====
 
 Algoritma yang akan kita jalankan adalah algoritma ''perut lebah'' dimana dari perutnya itu dia menghasilkan madu yang didalamnya terkandung obat yang menyembuhkan penyakit.

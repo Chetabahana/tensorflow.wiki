@@ -86,6 +86,8 @@ Kedua adalah agar subscriber itu sendiri yang menjadi sari bunga dalam perut leb
 
 Untuk mendapatkan subcriber yang kompeten ini maka tidak ada cara lain yang lebih logis selain dengan menggunakan ''Google Ads'' dimana kita harus terapkan Algoritma lebah nya disitu sehingga tersaring subscriber yg kompeten ini ke Channel kita di Youtube.
 
+[[https://user-images.githubusercontent.com/36441664/144701959-f7f255c3-42d4-4f63-863c-e88d5543e8d2.png]]
+
 Kedua proses ini dilakukan dengan injeksi data dan '''iterasi epoch''' dengan tensorflow, hingga didapatkan sari² bunga berupa Subscriber² kompeten kemudian dilanjut ke proses menjadi madu berupa metoda penyembuhan yang tepat sebagai obat.
 
 [[<img src=https://user-images.githubusercontent.com/36441664/143665822-59fb8951-5263-4faf-901a-c704a3df8ff7.png>|https://theiconic.tech/implementing-the-youtube-recommendations-paper-in-tensorflow-part-1-d1e1299d5622]]
@@ -96,7 +98,6 @@ Untuk algoritma dari kompetensi subcriber akan dituangkan dalam tema ''[[konsep|
 
 * [[Creator Academy - Youtube|https://creatoracademy.youtube.com/page/home?hl=id]]
 * [[17 Tips for Writing Effective YouTube Descriptions|https://blog.hootsuite.com/youtube-descriptions/]]
-
 
 [[<img width=400 src=https://user-images.githubusercontent.com/36441664/144616418-52bbb80e-acc4-4711-94a7-9af1c4794204.png>|http://bit.ly/AlzheimerMom]]
 
@@ -114,7 +115,6 @@ Untuk algoritma dari kompetensi subcriber akan dituangkan dalam tema ''[[konsep|
 [[https://user-images.githubusercontent.com/36441664/144724125-3e543b0d-0ff9-47ff-95da-df3f5c67dec0.png]]
 [[<img src=https://user-images.githubusercontent.com/36441664/144618918-fbc20f92-a2e2-4302-bd10-ca9df1e5cdba.png>|https://ads.google.com/aw/settings/campaign/video]]
 
-[[https://user-images.githubusercontent.com/36441664/144701959-f7f255c3-42d4-4f63-863c-e88d5543e8d2.png]]
 [[https://user-images.githubusercontent.com/36441664/144759621-c9d0c767-3550-4f20-b410-85d7078389b4.png]]
 [[https://user-images.githubusercontent.com/36441664/144705110-320e09d5-1be7-4b20-ba92-b760f35493f9.png]]
 

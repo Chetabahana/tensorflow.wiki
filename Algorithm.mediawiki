@@ -670,7 +670,7 @@ Bisa Anda lihat bahwa sebagian besar keyword ini bukan berasal dari pemikiran or
 
 [[https://user-images.githubusercontent.com/36441664/144966931-d5ffc286-6603-434f-a776-21f7baab1084.png]]
 
-Saat mula sijalankan nampak mesin Youtube nya sangat lambat menelusuri siapa2 saja yang tepat untuk diambil sebagai dataset, seharian cuma dua (2) padahal untuk keyword umum dalam sekejap sudah ribuan orang. Itu sebabnya proses ini akan banyak makan waktu.
+Saat mula dijalankan nampak mesin Youtube nya sangat lambat menelusuri siapa2 saja yang tepat untuk diambil sebagai dataset. Seharian cuma dua (2) padahal untuk keyword umum dalam sekejap sudah ribuan orang. Itu sebabnya proses ini akan banyak makan waktu.
 
 ===System===
 ====Filosofi====

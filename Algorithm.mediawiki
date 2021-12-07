@@ -94,7 +94,7 @@ Untuk mendapatkan subcriber yang kompeten ini maka tidak ada cara lain yang lebi
 
 Kedua proses ini dilakukan dengan injeksi data dan '''iterasi epoch''' dengan tensorflow, hingga didapatkan sari² bunga berupa Subscriber² kompeten kemudian dilanjut ke proses menjadi madu berupa metoda penyembuhan yang tepat sebagai obat.
 
-[[<img src=https://user-images.githubusercontent.com/36441664/143665822-59fb8951-5263-4faf-901a-c704a3df8ff7.png>|https://theiconic.tech/implementing-the-youtube-recommendations-paper-in-tensorflow-part-1-d1e1299d5622]]
+[[<img src=https://user-images.githubusercontent.com/36441664/143666114-884636a1-16b4-4694-adba-848ea8b1f2db.png>|https://medium.com/techtalkers/how-youtube-knows-what-you-want-to-watch-212a24d79f49]]
 
 Untuk algoritma dari kompetensi subcriber akan dituangkan dalam tema ''[[konsep|https://github.com/chetabahana/tensorflow/wiki/Algorithm#konsep]]'' sedangkan penelusuran ketepatan dari metoda penyembuhan di bagian ''[[realisasi|https://github.com/chetabahana/tensorflow/wiki/Algorithm#realisasi]]'' berikut di bawah ini.
 
@@ -107,8 +107,7 @@ Untuk algoritma dari kompetensi subcriber akan dituangkan dalam tema ''[[konsep|
 
 [[<img src=https://user-images.githubusercontent.com/36441664/143665585-7cba73b9-a70e-4fc1-9319-00450b661b03.png>|https://github.com/chetabahana/chetabahana.github.io/files/7611086/45530.pdf]]
 
-[[<img src=https://user-images.githubusercontent.com/36441664/143666114-884636a1-16b4-4694-adba-848ea8b1f2db.png>|https://medium.com/techtalkers/how-youtube-knows-what-you-want-to-watch-212a24d79f49]]
-
+[[<img src=https://user-images.githubusercontent.com/36441664/143665822-59fb8951-5263-4faf-901a-c704a3df8ff7.png>|https://theiconic.tech/implementing-the-youtube-recommendations-paper-in-tensorflow-part-1-d1e1299d5622]]
 
 ===Logics===
 

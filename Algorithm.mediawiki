@@ -84,7 +84,7 @@ Kedua adalah agar subscriber itu sendiri yang menjadi banyak lebah dimana buah p
 
 Kedua proses ini dilakukan dengan injeksi data dan iterasi di tensorflow, hingga didapatkan madu berupa subscriber yang kompeten dilanjut ke metoda penyembuhan yang tepat.
 
-Untuk algoritma dari kompetensi subcriber akan dituangkan dalam ''[[konsep|https://github.com/chetabahana/tensorflow/wiki/Algorithm#konsep]]'' sedangkan penelusuran ketepatan dari metoda penyembuhan di bagian ''[[realisasi|https://github.com/chetabahana/tensorflow/wiki/Algorithm#konsep]]'' berikut di bawah ini.
+Untuk algoritma dari kompetensi subcriber akan dituangkan dalam ''[[konsep|https://github.com/chetabahana/tensorflow/wiki/Algorithm#konsep]]'' sedangkan penelusuran ketepatan dari metoda penyembuhan di bagian ''[[realisasi|https://github.com/chetabahana/tensorflow/wiki/Algorithm#realisasi]]'' berikut di bawah ini.
 
 ==Konsep==
 

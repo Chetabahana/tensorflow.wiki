@@ -76,6 +76,10 @@ Untuk sansornya kita ambil pakai Youtube API dengan data dari video, misal: Mama
 ====Theory====
 ====Outline====
 
+Algoritma yang akan kita jalankan adalah algoritma ''perut lebah'' dimana dari perutnya itu dia menghasilkan madu yang dindalamnya terkandung obat yang menuembuhkan penyakit.
+
+Prosesnya dilakukan dua (2) kali. Pertama lebahnya adalah Youtube dimana dia mempunyai subscriber yang akan kita cari, kedua adalah agar subscriber itu menuangkan metoda penyembuhan.
+
 Untuk algoritma dari keloyalan subcriber akan dituangkan dalam ''konsep'' sedangkan penelusuran metoda penyembuhan di bagian ''realisasi'' berikut di bawah ini.
 
 ==Konsep==

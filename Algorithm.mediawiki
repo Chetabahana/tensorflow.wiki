@@ -706,6 +706,8 @@ Dengan demikian akan muncul dua iklan dengan setelan yang berbeda. Karena ongkos
 
 Dari keduanya kita bisa bandingkan bagaimana perbedaan hasil yang dicapai. Itu sebabnya untuk setiap satu (1) setelan kita ambil iklan baru. Demikian juga jika ada setelan lain lagi.
 
+[[https://user-images.githubusercontent.com/36441664/145206765-12523d49-b464-4bf8-aa57-5b9d20154653.png]]
+
 ===Pattern===
 ====Outlook====
 ====Scheme====

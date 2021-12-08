@@ -670,14 +670,15 @@ Bisa Anda lihat bahwa sebagian besar keyword ini bukan berasal dari pemikiran or
 
 [[https://user-images.githubusercontent.com/36441664/144966931-d5ffc286-6603-434f-a776-21f7baab1084.png]]
 
-Setelah dijalankan juga hanya sedikit view yang diperoleh namun geografisnya tidak hanya dari Indonesia saja melainkan ke negara² semua benua kecuali Amerika.
+Setelah dijalankan juga ternyata hanya sedikit view yang diperoleh namun geografisnya tidak hanya dari Indonesia saja melainkan ke negara² semua benua kecuali Amerika.
 
 [[https://user-images.githubusercontent.com/36441664/145130159-2a2ce342-31f7-4dce-a966-8a90cd31f62a.png]]
 
-Saat mula dijalankan nampak mesin Youtube nya sangat lambat menelusuri siapa2 saja yang tepat untuk diambil sebagai dataset. Seharian cuma dapat tiga (3) subscriber. 
+Saat permulaan ini nampak mesin Youtube nya sangat lambat menelusuri siapa2 saja yang tepat untuk diambil sebagai calon subscriber. Seharian cuma dapat tiga (3) subscriber.
+
 [[https://user-images.githubusercontent.com/36441664/145152432-3e58c098-deff-4641-bdc5-4cccf7312491.png]]
 
-Itu sebabnya proses ini akan banyak makan waktu.
+Padahal dari subscriber ini masih harus kita periksa lagi apakah mereka ini orang² kompeten yang kita cari. Itu sebabnya proses ini akan banyak makan waktu.
 
 ===System===
 

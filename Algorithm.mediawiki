@@ -670,7 +670,7 @@ Bisa Anda lihat bahwa sebagian besar keyword ini bukan berasal dari pemikiran or
 
 [[https://user-images.githubusercontent.com/36441664/144966931-d5ffc286-6603-434f-a776-21f7baab1084.png]]
 
-Setelah dijalankan juga ternyata hanya sedikit view yang diperoleh, terlihat bahwa antra impression dan klik ininada gap sehingga kita perlu ganti gambar iklan dengan yang lebih mencolok.
+Setelah dijalankan juga ternyata hanya sedikit, terlihat bahwa antra impression dan klik ini ada gap sehingga kita perlu ganti gambar iklan dengan yang lebih mencolok.
 
 [[https://user-images.githubusercontent.com/36441664/145163315-70b4b7ad-56e0-4944-b6b3-a7d7c742c2b9.png]]
 

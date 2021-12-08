@@ -682,7 +682,13 @@ Saat mula dijalankan nampak mesin Youtube nya sangat lambat menelusuri siapa2 sa
 [[https://user-images.githubusercontent.com/36441664/145127128-f5d55fd7-bfee-463f-9f7b-1aed11cc264d.jpg]]
 
 ====Filosofi====
+
+Proses duplikasi di atas kita lakukan bukan dengan membuat iklan dari awal melainkan salin ke iklan baru. Caranya adalah dengan tekan tombol edit yang ada di tabelnya.
+
 [[https://user-images.githubusercontent.com/36441664/145130607-4f68ec4e-9a0e-4117-87ea-ac1bfb6f21ac.png]]
+
+Dengan demikian akan muncul dua iklan dengan setelan yang berbeda. Karena ongkos iklan masih dalam budget maka kita jalankan keduanya bersamaan.
+
 [[https://user-images.githubusercontent.com/36441664/145130612-546f51d5-7ad9-4c73-892f-70cd8e804dde.png]]
 ====Analogi====
 ===Pattern===

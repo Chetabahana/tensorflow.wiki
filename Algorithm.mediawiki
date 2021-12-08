@@ -81,6 +81,8 @@ Untuk sensornya kita ambil pakai ''[[Youtube API|https://en.m.wikipedia.org/wiki
 
 ====Outline====
 
+* [[Reach a broad audience and build awareness with Video|https://support.google.com/google-ads/answer/7041738]]
+
 Algoritma yang akan kita jalankan adalah algoritma ''perut lebah'' dimana dari perutnya itu dia menghasilkan madu yang didalamnya terkandung obat yang menyembuhkan penyakit.
 
 [[<img src=https://user-images.githubusercontent.com/36441664/93344729-34848080-f85c-11ea-9d40-bca89e281f61.jpg>|https://github.com/chetabahana/chetabahana.github.io/wiki#Finalisasi]]

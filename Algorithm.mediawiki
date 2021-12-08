@@ -695,6 +695,9 @@ Proses duplikasi di atas kita lakukan bukan dengan membuat iklan dari awal melai
 Dengan demikian akan muncul dua iklan dengan setelan yang berbeda. Karena ongkos iklan masih dalam budget maka kita jalankan keduanya bersamaan.
 
 [[https://user-images.githubusercontent.com/36441664/145130612-546f51d5-7ad9-4c73-892f-70cd8e804dde.png]]
+
+Dari keduanya kita bisa bandingkan bagaimana perbedaan dari hasil yang dicapai. Disini untuk setiap satu (1) setelan kita ambil iklan baru. Demikian juga jika ada setelan lain lagi.
+
 ====Analogi====
 ===Pattern===
 ====Outlook====

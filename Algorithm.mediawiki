@@ -668,17 +668,20 @@ zahaymer disease
 
 Bisa Anda lihat bahwa sebagian besar keyword ini bukan berasal dari pemikiran orang awam melainkan bahasa para pakar yang mengerti betul di bidangnya.
 
-<br>[[https://user-images.githubusercontent.com/36441664/144966931-d5ffc286-6603-434f-a776-21f7baab1084.png]]
-
-Saat mula dijalankan nampak mesin Youtube nya sangat lambat menelusuri siapa2 saja yang tepat untuk diambil sebagai dataset. Seharian cuma dua (2) padahal untuk keyword umum dalam sekejap sudah ribuan orang. Itu sebabnya proses ini akan banyak makan waktu.
-
-[[https://user-images.githubusercontent.com/36441664/145130159-2a2ce342-31f7-4dce-a966-8a90cd31f62a.png]]
+[[https://user-images.githubusercontent.com/36441664/144966931-d5ffc286-6603-434f-a776-21f7baab1084.png]]
 
 Setelah dijalankan juga hanya sedikit view yang diperoleh namun geografisnya tidak hanya dari Indonesia saja melainkan ke negara² semua benua kecuali Amerika.
 
+[[https://user-images.githubusercontent.com/36441664/145130159-2a2ce342-31f7-4dce-a966-8a90cd31f62a.png]]
+
+Saat mula dijalankan nampak mesin Youtube nya sangat lambat menelusuri siapa2 saja yang tepat untuk diambil sebagai dataset. Seharian cuma dapat tiga (3) subscriber. 
+[[https://user-images.githubusercontent.com/36441664/145152432-3e58c098-deff-4641-bdc5-4cccf7312491.png]]
+
+Itu sebabnya proses ini akan banyak makan waktu.
+
 ===System===
 
-Berdasarkan pengalaman biasanya dibutuhkan waktu sekitar dua (2) bulan untuk mencapai jumlah view sesuai budget yang disetel. Karenanya kita akan gunakan proses percepatan.
+Berdasarkan pengalaman biasanya dibutuhkan sekitar dua (2) bulan untuk mencapai jumlah subcriber yg tepat sesuai budget yang disetel. Karenanya kita akan gunakan proses percepatan.
 
 [[https://user-images.githubusercontent.com/36441664/145127318-def45844-f5d6-4481-858e-ad7e8312873f.png]]
 [[https://user-images.githubusercontent.com/36441664/145127133-485ac432-81b2-4bf4-9e24-e3376e191d2c.jpg]]

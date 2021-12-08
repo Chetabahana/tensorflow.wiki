@@ -671,15 +671,18 @@ Bisa Anda lihat bahwa sebagian besar keyword ini bukan berasal dari pemikiran or
 [[https://user-images.githubusercontent.com/36441664/144966931-d5ffc286-6603-434f-a776-21f7baab1084.png]]
 
 Saat mula dijalankan nampak mesin Youtube nya sangat lambat menelusuri siapa2 saja yang tepat untuk diambil sebagai dataset. Seharian cuma dua (2) padahal untuk keyword umum dalam sekejap sudah ribuan orang. Itu sebabnya proses ini akan banyak makan waktu.
+[[https://user-images.githubusercontent.com/36441664/145130159-2a2ce342-31f7-4dce-a966-8a90cd31f62a.png]]
 
 ===System===
 
+[[https://user-images.githubusercontent.com/36441664/145130607-4f68ec4e-9a0e-4117-87ea-ac1bfb6f21ac.png]]
+[[https://user-images.githubusercontent.com/36441664/145130607-4f68ec4e-9a0e-4117-87ea-ac1bfb6f21ac.png]]
 [[https://user-images.githubusercontent.com/36441664/145127318-def45844-f5d6-4481-858e-ad7e8312873f.png]]
 [[https://user-images.githubusercontent.com/36441664/145127133-485ac432-81b2-4bf4-9e24-e3376e191d2c.jpg]]
 [[https://user-images.githubusercontent.com/36441664/145127304-a2e02298-6a86-4af8-b1e5-892324f28330.png]]
 [[https://user-images.githubusercontent.com/36441664/145127309-7859f3ad-b963-4011-b9a7-83ef4df46afd.png]]
 [[https://user-images.githubusercontent.com/36441664/145127128-f5d55fd7-bfee-463f-9f7b-1aed11cc264d.jpg]]
-[[]]
+[[https://user-images.githubusercontent.com/36441664/145130612-546f51d5-7ad9-4c73-892f-70cd8e804dde.png]]
 
 ====Filosofi====
 ====Analogi====

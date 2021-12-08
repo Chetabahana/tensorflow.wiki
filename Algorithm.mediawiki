@@ -111,10 +111,11 @@ Untuk algoritma dari kompetensi subcriber akan dituangkan dalam tema ''[[konsep|
 [[<img width=400 src=https://user-images.githubusercontent.com/36441664/144616418-52bbb80e-acc4-4711-94a7-9af1c4794204.png>|http://bit.ly/AlzheimerMom]]
 
 [[https://user-images.githubusercontent.com/36441664/144705110-320e09d5-1be7-4b20-ba92-b760f35493f9.png]]
+
 ===Logics===
 
-- [[About video ad formats|https://support.google.com/google-ads/answer/2375464#skippable-instream]]
-- [[Get Views and Subscriber Faster|https://youtu.be/S5UA3F4DqYM]]
+* [[About video ad formats|https://support.google.com/google-ads/answer/2375464#skippable-instream]]
+* [[Get Views and Subscriber Faster|https://youtu.be/S5UA3F4DqYM]]
 
 [[<img width=400 src=https://user-images.githubusercontent.com/36441664/144774677-0343f42d-4de4-49f9-a5b6-cfb6c6f7e2e0.png>|http://ads.google.com]]
 [[https://user-images.githubusercontent.com/36441664/144724125-3e543b0d-0ff9-47ff-95da-df3f5c67dec0.png]]
@@ -124,11 +125,15 @@ Untuk algoritma dari kompetensi subcriber akan dituangkan dalam tema ''[[konsep|
 ====Umum====
 
 * [[Best Alzheimer Hashtags|https://displaypurposes.com/hashtags/hashtag/alzheimers]]
+* [[About campaign goals in Google Ads|https://support.google.com/google-ads/answer/7450050?hl=en&ref_topic=6346221#zippy=%2Cgoals-for-display-campaigns%2Cgoals-for-video-campaigns]]
 
 [[<img src=https://user-images.githubusercontent.com/36441664/144743538-215729d3-9861-4f96-a15c-0c79cfb34238.png>|https://displaypurposes.com/hashtags/hashtag/alzheimers]]
 [[https://user-images.githubusercontent.com/36441664/144759463-10b5d8af-fd9b-4969-9ea6-7b282023baaf.png]]
 
 ====Khusus====
+
+* [[About video ad metrics and reporting|https://support.google.com/google-ads/answer/2375431?hl=en]]
+* [[How to Promote Your YouTube Videos With Google Ads|https://www.socialmediaexaminer.com/how-to-promote-youtube-videos-with-google-adwords/]]
 
 Untuk menyaring subscriber kita gunakan kumpulan Keyword Alzheimer yang dapat kita peroleh dari ''Keyword Planner'' di Google Ads seperti berikut:
 

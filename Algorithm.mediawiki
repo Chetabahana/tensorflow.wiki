@@ -674,13 +674,15 @@ Setelah dijalankan juga ternyata hanya sedikit view yang diperoleh namun geograf
 
 [[https://user-images.githubusercontent.com/36441664/145130159-2a2ce342-31f7-4dce-a966-8a90cd31f62a.png]]
 
+===System===
+
 Saat permulaan ini nampak mesin Youtube nya sangat lambat menelusuri siapa2 saja yang tepat untuk diambil sebagai calon subscriber. Seharian cuma dapat tiga (3) subscriber.
 
 [[https://user-images.githubusercontent.com/36441664/145152432-3e58c098-deff-4641-bdc5-4cccf7312491.png]]
 
 Padahal dari subscriber ini masih harus kita periksa lagi apakah mereka ini orang² kompeten yang kita cari. Itu sebabnya proses ini akan banyak makan waktu.
 
-===System===
+====Filosofi====
 
 Berdasarkan pengalaman biasanya dibutuhkan sekitar dua (2) bulan untuk mencapai jumlah subcriber yg tepat sesuai budget yang disetel. Karenanya kita lakukan proses percepatan.
 
@@ -690,7 +692,7 @@ Berdasarkan pengalaman biasanya dibutuhkan sekitar dua (2) bulan untuk mencapai 
 [[https://user-images.githubusercontent.com/36441664/145127309-7859f3ad-b963-4011-b9a7-83ef4df46afd.png]]
 [[https://user-images.githubusercontent.com/36441664/145127128-f5d55fd7-bfee-463f-9f7b-1aed11cc264d.jpg]]
 
-====Filosofi====
+====Analogi====
 
 Proses duplikasi di atas kita lakukan bukan dengan membuat iklan dari awal melainkan salin ke iklan baru. Caranya adalah dengan tekan tombol edit yang ada di tabelnya.
 
@@ -702,7 +704,6 @@ Dengan demikian akan muncul dua iklan dengan setelan yang berbeda. Karena ongkos
 
 Dari keduanya kita bisa bandingkan bagaimana perbedaan hasil yang dicapai. Itu sebabnya untuk setiap satu (1) setelan kita ambil iklan baru. Demikian juga jika ada setelan lain lagi.
 
-====Analogi====
 ===Pattern===
 ====Outlook====
 ====Scheme====

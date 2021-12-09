@@ -127,7 +127,7 @@ Untuk mendapatkan subcriber yang kompeten ini maka tidak ada cara lain yang lebi
 
 [[https://user-images.githubusercontent.com/36441664/144701959-f7f255c3-42d4-4f63-863c-e88d5543e8d2.png]]
 
-Kedua proses ini dilakukan dengan injeksi data dan '''iterasi epoch''' dengan tensorflow, hingga didapatkan sari² bunga berupa subscriber² kompeten kemudian dilanjut ke proses racikan menjadi madu berupa metoda penyembuhan yang tepat sebagai obat.
+Kedua proses ini dilakukan dengan injeksi data dan '''iterasi epoch''' dengan tensorflow, hingga didapatkan sari² bunga berupa subscriber² kompeten kemudian dilanjut ke proses racikan dalam perut lebah menjadi madu berupa metoda penyembuhan yang tepat sebagai obat.
 
 [[<img src=https://user-images.githubusercontent.com/36441664/143666114-884636a1-16b4-4694-adba-848ea8b1f2db.png>|https://medium.com/techtalkers/how-youtube-knows-what-you-want-to-watch-212a24d79f49]]
 

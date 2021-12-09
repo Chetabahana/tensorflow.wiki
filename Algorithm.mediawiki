@@ -144,7 +144,6 @@ Untuk algoritma dari kompetensi subcriber akan dituangkan dalam tema ''[[konsep|
 
 [[<img width=400 src=https://user-images.githubusercontent.com/36441664/144616418-52bbb80e-acc4-4711-94a7-9af1c4794204.png>|http://bit.ly/AlzheimerMom]]
 
-[[<img src=https://user-images.githubusercontent.com/36441664/145336014-0d0f7c75-7454-4af1-8d75-5505e8a5deab.png>|https://user-images.githubusercontent.com/36441664/145336014-0d0f7c75-7454-4af1-8d75-5505e8a5deab.png]]]
 [[https://user-images.githubusercontent.com/36441664/144705110-320e09d5-1be7-4b20-ba92-b760f35493f9.png]]
 
 ===Logics===
@@ -751,6 +750,9 @@ Dari keduanya kita bisa bandingkan bagaimana perbedaan hasil yang dicapai. Itu s
 [[https://user-images.githubusercontent.com/36441664/145206765-12523d49-b464-4bf8-aa57-5b9d20154653.png]]
 
 ===Pattern===
+
+[[<img src=https://user-images.githubusercontent.com/36441664/145336014-0d0f7c75-7454-4af1-8d75-5505e8a5deab.png>|https://user-images.githubusercontent.com/36441664/145336014-0d0f7c75-7454-4af1-8d75-5505e8a5deab.png]]]
+
 ====Outlook====
 ====Scheme====
 

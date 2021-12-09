@@ -144,8 +144,9 @@ Untuk algoritma dari kompetensi subcriber akan dituangkan dalam tema ''[[konsep|
 
 [[<img width=400 src=https://user-images.githubusercontent.com/36441664/144616418-52bbb80e-acc4-4711-94a7-9af1c4794204.png>|http://bit.ly/AlzheimerMom]]
 
-[[https://user-images.githubusercontent.com/36441664/144705110-320e09d5-1be7-4b20-ba92-b760f35493f9.png]]
 [[https://user-images.githubusercontent.com/36441664/145336014-0d0f7c75-7454-4af1-8d75-5505e8a5deab.png]]
+[[https://user-images.githubusercontent.com/36441664/144705110-320e09d5-1be7-4b20-ba92-b760f35493f9.png]]
+
 ===Logics===
 
 * [[About video ad formats|https://support.google.com/google-ads/answer/2375464#skippable-instream]]

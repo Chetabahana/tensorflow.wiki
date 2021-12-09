@@ -53,11 +53,6 @@ Jadi kesimpulannya supaya video laku itu gambar sampulnya harus bikin minat meno
 
 ===Form===
 
-====Shape====
-====Profile====
-===Node===
-====Theory====
-
 * [[Deep Neural Networks for YouTube Recommendations|https://github.com/chetabahana/chetabahana.github.io/files/7611086/45530.pdf]]
 * [[Implementing the YouTube Recommendations Paper in TensorFlow|https://theiconic.tech/implementing-the-youtube-recommendations-paper-in-tensorflow-part-1-d1e1299d5622]]
 
@@ -78,6 +73,39 @@ Kemudian mereka diputar sehingga muncul epoch. Setiap muncul berarti bisa jadi d
 [[<img src=https://user-images.githubusercontent.com/36441664/143665822-59fb8951-5263-4faf-901a-c704a3df8ff7.png>|https://theiconic.tech/implementing-the-youtube-recommendations-paper-in-tensorflow-part-1-d1e1299d5622]]
 
 Untuk sensornya kita ambil pakai ''[[Youtube API|https://en.m.wikipedia.org/wiki/YouTube_API]]'' dengan data dari video, misal: ''"Mamah Dapat Kemajuan"'', atau ''"Mamah Alami Kemunduran"'' dst. like dari subsciber nya itu yg kemudian diukur, kalo banyak like berarti idenya masuk akal dan juga sebaliknya.
+
+====Shape====
+====Profile====
+===Node===
+
+* [[Making predictions with TensorFlow models|https://cloud.google.com/bigquery-ml/docs/making-predictions-with-imported-tensorflow-models]]
+* [[Using Tensorflow.js for Client-Side Predictions|https://adswerve.com/blog/moving-forward-without-cookies-part-one/]]
+
+Saat awal ini kan trafik ke video sebagian besar karena di iklanin di Google Ads. Nah nantinya porsi trafik organik yg ditrim supaya lebih besar dari iklan.
+
+<br>[[<img width=400 src=https://user-images.githubusercontent.com/36441664/144723727-486814cb-df9c-4d0a-ac3e-0d54a258cbaa.png>|http://analytics.google.com]]
+
+Jika kita dikorelasikan dengn kondisi otak penderita alzheimer, trafik iklan itu spt zat² abnormal yg menguasai sel² otak sehingga tersumbat gak bisa kerja sebagaimana mestinya.
+
+[[https://user-images.githubusercontent.com/36441664/144725035-78b7ae86-b298-4e42-8459-ea0d68838b9f.jpg]]
+
+Maka solusi supaya otak penderita alzheimer itu kembali berfungsi adalah hampir sama dengan solusi supaya trafik organik ke video lebih besar dari iklan.
+
+[[https://user-images.githubusercontent.com/36441664/144725104-e95ddc86-38d7-4717-be2e-ebb2d4d10302.png]]
+
+Hal ini terjadi karena pada saat itu trim iklan sudah matang, dari gambar dibawah ini Anda bisa lihat bahwa prosesnya makan waktu sekitar tiga (3) bulan.
+
+[[https://user-images.githubusercontent.com/36441664/144725642-d38f8656-6c91-449e-8351-43924cb8a911.png]]
+
+Jadi ini sebenernya adalah kondisi abnormal yg didoping oleh iklan, jd dia menguasai trafik ke video. Begitu dilepas dari Google Ads maka video nya drop lagi jauh kebawah.
+
+[[https://user-images.githubusercontent.com/36441664/144725287-b9c71914-a286-44cd-a68f-f8f342970156.png]]
+
+Itulah sebabnya ongkos yang kita bayar akan semakin turun dengan naiknya rating organik. Karena tanpa harus di doping dia sendiri memang sudah seharusnya ada disitu.
+
+Itu yang akan saya uraikan bagaimana algoritmanya:
+
+====Theory====
 
 ====Outline====
 
@@ -722,34 +750,6 @@ Dari keduanya kita bisa bandingkan bagaimana perbedaan hasil yang dicapai. Itu s
 ====Scheme====
 
 ==Realisasi==
-
-* [[Making predictions with TensorFlow models|https://cloud.google.com/bigquery-ml/docs/making-predictions-with-imported-tensorflow-models]]
-* [[Using Tensorflow.js for Client-Side Predictions|https://adswerve.com/blog/moving-forward-without-cookies-part-one/]]
-
-Saat awal ini kan trafik ke video sebagian besar karena di iklanin di Google Ads. Nah nantinya porsi trafik organik yg ditrim supaya lebih besar dari iklan.
-
-<br>[[<img width=400 src=https://user-images.githubusercontent.com/36441664/144723727-486814cb-df9c-4d0a-ac3e-0d54a258cbaa.png>|http://analytics.google.com]]
-
-Jika kita dikorelasikan dengn kondisi otak penderita alzheimer, trafik iklan itu spt zat² abnormal yg menguasai sel² otak sehingga tersumbat gak bisa kerja sebagaimana mestinya.
-
-[[https://user-images.githubusercontent.com/36441664/144725035-78b7ae86-b298-4e42-8459-ea0d68838b9f.jpg]]
-
-Maka solusi supaya otak penderita alzheimer itu kembali berfungsi adalah hampir sama dengan solusi supaya trafik organik ke video lebih besar dari iklan.
-
-[[https://user-images.githubusercontent.com/36441664/144725104-e95ddc86-38d7-4717-be2e-ebb2d4d10302.png]]
-
-Hal ini terjadi karena pada saat itu trim iklan sudah matang, dari gambar dibawah ini Anda bisa lihat bahwa prosesnya makan waktu sekitar tiga (3) bulan.
-
-[[https://user-images.githubusercontent.com/36441664/144725642-d38f8656-6c91-449e-8351-43924cb8a911.png]]
-
-Jadi ini sebenernya adalah kondisi abnormal yg didoping oleh iklan, jd dia menguasai trafik ke video. Begitu dilepas dari Google Ads maka video nya drop lagi jauh kebawah.
-
-[[https://user-images.githubusercontent.com/36441664/144725287-b9c71914-a286-44cd-a68f-f8f342970156.png]]
-
-Itulah sebabnya ongkos yang kita bayar akan semakin turun dengan naiknya rating organik. Karena tanpa harus di doping dia sendiri memang sudah seharusnya ada disitu.
-
-Itu yang akan saya uraikan bagaimana algoritmanya:
-
 ===Korelasi===
 
 [[https://user-images.githubusercontent.com/36441664/143666290-4dbb9093-eddc-4ee5-9b98-78b7fc9999e3.png]]

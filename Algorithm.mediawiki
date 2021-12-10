@@ -791,7 +791,11 @@ Maka dalam penerapannya karakter subscriber jauh lebih penting daripada jumlah. 
 
 [[<img src=https://user-images.githubusercontent.com/36441664/145336014-0d0f7c75-7454-4af1-8d75-5505e8a5deab.png>|https://bit.ly/3GrzSGN]]
 
-Setelah dijalankan terbukti mereka ini jauh lebih kritis. Tidak semudah permirsa sebelumnya untuk subscribe menandakan video kita tidak menarik. Jadi kita harus perbaiki lagi.
+Setelah dijalankan terbukti mereka ini jauh lebih kritis. Tidak semudah permirsa sebelumnya untuk subscribe menandakan video kita tidak menarik.
+
+[[https://user-images.githubusercontent.com/36441664/145624390-a321cc5a-f0b2-4828-93b0-feac25377811.png]]
+
+Jadi kita harus perbaiki lagi.
 
 [[https://user-images.githubusercontent.com/36441664/145206765-12523d49-b464-4bf8-aa57-5b9d20154653.png]]
 

@@ -757,17 +757,6 @@ Dari keduanya kita bisa bandingkan bagaimana perbedaan hasil yang dicapai. Itu s
 
 ===Pattern===
 
-[[<img src=https://user-images.githubusercontent.com/36441664/145336014-0d0f7c75-7454-4af1-8d75-5505e8a5deab.png>|https://bit.ly/3GrzSGN]]
-
-<blockquote>
-* Top content represents the best loved and most popular content on YouTube and the Google Display Network. These channels, sites, and apps are determined by audience engagement signals. For YouTube, top content applies only to these markets: '''US, Australia, Great Britain, France, Germany, and Canada'''. By increasing your bids by x%, you can increase the likelihood of serving your video ads on the most popular content on YouTube and the Display Network. Bid adjustments can range from 0 to 500% of your existing bids.
-* Household income (available in '''Australia, Brazil, Canada, Colombia, Hong Kong, India, Indonesia, Israel, Japan, Malaysia, Mexico, New Zealand, Philippines, Russia, South Korea, Singapore, Taiwan, Thailand, Vietnam, United Arab Emirates, and the United States''')
-</blockquote>
-
-<br>[[<img src=https://user-images.githubusercontent.com/36441664/145395618-8e0a5ef7-e5c2-431c-a489-c0da9199713f.png>|https://support.google.com/google-ads/answer/2580383?hl=en]]
-
-====Outlook====
-
 [[<img width=400 src=https://user-images.githubusercontent.com/36441664/145504497-2bf05eaa-d20a-40f8-93a6-33f8f570741d.png>|https://youtube.com/channel/UCOsNkZ66SBJcuTBR2dcWeSA]]
 
 [[<img src=https://user-images.githubusercontent.com/36441664/145507068-26b28a6e-f6d3-48c5-85a8-b7b5d67bcb1d.png>|https://tekno.tempo.co/read/1535051/universitas-diponegoro-ciptakan-bus-anticovid-pertama-di-indonesia]]
@@ -779,10 +768,20 @@ Chittka dan Hunt mengatakan serangga yang diamati menggabungkan ingatan jangka p
 Filosofi ini juga bisa kita terapakan ssebagai salah satu solusi dari penderita Alzheimer. Jadi karena kapasitas otaknya menurun maka kita bantu mereka dengan hanya mengingat macam dari suatu aktifitas.
 
 Bukan dengan mengingat untuk mengerjakan masing² aktifitas itu satu persatu.
+Dalam penerapannya maka jenis subscriber jauh lebih penting daripada jumlah. 
+
+====Outlook====
+
+[[<img src=https://user-images.githubusercontent.com/36441664/145336014-0d0f7c75-7454-4af1-8d75-5505e8a5deab.png>|https://bit.ly/3GrzSGN]]
+
+<blockquote>
+* Top content represents the best loved and most popular content on YouTube and the Google Display Network. These channels, sites, and apps are determined by audience engagement signals. For YouTube, top content applies only to these markets: '''US, Australia, Great Britain, France, Germany, and Canada'''. By increasing your bids by x%, you can increase the likelihood of serving your video ads on the most popular content on YouTube and the Display Network. Bid adjustments can range from 0 to 500% of your existing bids.
+* Household income (available in '''Australia, Brazil, Canada, Colombia, Hong Kong, India, Indonesia, Israel, Japan, Malaysia, Mexico, New Zealand, Philippines, Russia, South Korea, Singapore, Taiwan, Thailand, Vietnam, United Arab Emirates, and the United States''')
+</blockquote>
+
+<br>[[<img src=https://user-images.githubusercontent.com/36441664/145395618-8e0a5ef7-e5c2-431c-a489-c0da9199713f.png>|https://support.google.com/google-ads/answer/2580383?hl=en]]
 
 ====Scheme====
-
-Dalam penerapannya maka jenis subscriber jauh lebih penting daripada jumlah. 
 
 Di Google Ads kita bisa pertajam lagi dengan bantuan fitur yang ditawarkan.
 

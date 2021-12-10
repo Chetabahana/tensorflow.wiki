@@ -793,11 +793,9 @@ Maka dalam penerapannya karakter subscriber jauh lebih penting daripada jumlah. 
 
 Setelah dijalankan terbukti mereka ini jauh lebih kritis. Tidak semudah permirsa sebelumnya untuk subscribe menandakan video kita tidak menarik. Jadi kita harus perbaiki lagi.
 
-[[https://user-images.githubusercontent.com/36441664/145560944-955029a3-4426-4838-81c6-eccf6ebd9ac1.jpg]]
+[[https://user-images.githubusercontent.com/36441664/145206765-12523d49-b464-4bf8-aa57-5b9d20154653.png]]
 
 Di Google Ads kita bisa pertajam lagi dengan bantuan fitur yang ditawarkan.
-
-[[https://user-images.githubusercontent.com/36441664/145206765-12523d49-b464-4bf8-aa57-5b9d20154653.png]]
 
 ====Scheme====
 
@@ -812,6 +810,8 @@ Di Google Ads kita bisa pertajam lagi dengan bantuan fitur yang ditawarkan.
 Metoda ini kita akan lakukan dengan menggunakan ''[[Google-Ads-API|https://github.com/MarketLeader/Google-Ads-API/wiki]]''. Bahasannya tentu akan lebih rumit lagi karenanya kita langsung masuk ke tahap berikutnya.
 
 ==Realisasi==
+[[https://user-images.githubusercontent.com/36441664/145560944-955029a3-4426-4838-81c6-eccf6ebd9ac1.jpg]]
+
 ===Korelasi===
 
 ====Grounds====

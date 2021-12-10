@@ -787,6 +787,8 @@ Di Google Ads kita bisa pertajam lagi dengan bantuan fitur yang ditawarkan.
 
 [[https://user-images.githubusercontent.com/36441664/145206765-12523d49-b464-4bf8-aa57-5b9d20154653.png]]
 
+Metoda ini kita akan lakukan dengan menggunakan ''[[Google-Ads-API|https://github.com/MarketLeader/Google-Ads-API/wiki]]''. Bahasannya tentu akan lebih rumit lagi karenanya kita langaung masuk ke tahap berikutnya.
+
 ==Realisasi==
 ===Korelasi===
 

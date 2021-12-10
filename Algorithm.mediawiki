@@ -782,6 +782,10 @@ Bukan dengan mengingat untuk mengerjakan masing² aktifitas itu satu persatu.
 
 ====Scheme====
 
+Dalam penerapannya maka jenis subscriber jauh lebih penting daripada jumlah. 
+
+Di Google Ads kita bisa pertajam lagi dengan bantuan fitur yang ditawarkan.
+
 [[https://user-images.githubusercontent.com/36441664/145206765-12523d49-b464-4bf8-aa57-5b9d20154653.png]]
 
 ==Realisasi==

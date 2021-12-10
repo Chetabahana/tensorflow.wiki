@@ -793,9 +793,11 @@ Maka dalam penerapannya karakter subscriber jauh lebih penting daripada jumlah. 
 
 Setelah dijalankan terbukti mereka ini jauh lebih kritis. Tidak semudah permirsa sebelumnya untuk subscribe menandakan video kita tidak menarik. Jadi kita harus perbaiki lagi.
 
-====Scheme====
+[[https://user-images.githubusercontent.com/36441664/145206765-12523d49-b464-4bf8-aa57-5b9d20154653.png]]
 
 Di Google Ads kita bisa pertajam lagi dengan bantuan fitur yang ditawarkan.
+
+====Scheme====
 
 [[https://user-images.githubusercontent.com/36441664/143666290-4dbb9093-eddc-4ee5-9b98-78b7fc9999e3.png]]
 
@@ -804,8 +806,6 @@ Di Google Ads kita bisa pertajam lagi dengan bantuan fitur yang ditawarkan.
 [[<img src=https://user-images.githubusercontent.com/36441664/143666177-f1de964d-c421-4114-b75b-6b112b8e6d24.png>|https://towardsai.net/p/l/how-i-personalized-my-youtube-recommendation-using-yt-api?amp=1]]
 
 [[<img src=https://user-images.githubusercontent.com/36441664/143667340-e30d751a-6533-4f5a-b2e1-b56c1544eec4.png>|https://pub.towardsai.net/how-is-youtube-using-ai-to-recommend-videos-38a142c2d06d]]
-
-[[https://user-images.githubusercontent.com/36441664/145206765-12523d49-b464-4bf8-aa57-5b9d20154653.png]]
 
 Metoda ini kita akan lakukan dengan menggunakan ''[[Google-Ads-API|https://github.com/MarketLeader/Google-Ads-API/wiki]]''. Bahasannya tentu akan lebih rumit lagi karenanya kita langsung masuk ke tahap berikutnya.
 

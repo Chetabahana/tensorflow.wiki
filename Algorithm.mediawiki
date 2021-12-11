@@ -787,6 +787,10 @@ Jadi bukan dengan mengingat untuk mengerjakan masing² aktifitas itu satu persat
 
 ====Outlook====
 
+Karenanya saya sampai ke penggolongan pemirsa dengan kelas yang sangat spesifik hanya tersedia 10K dari 10B yang dimiliki Google Ads seperti terlihat pada gambar berikut:
+
+[[<img src=https://user-images.githubusercontent.com/36441664/145668150-ddedb7a8-e088-4aae-864e-18fca74d4b07.png>|https://user-images.githubusercontent.com/36441664/145668150-ddedb7a8-e088-4aae-864e-18fca74d4b07.png]]
+
 Maka dalam penerapannya karakter subscriber jauh lebih penting daripada jumlah. 
 
 ''<blockquote>
@@ -798,10 +802,6 @@ Maka dalam penerapannya karakter subscriber jauh lebih penting daripada jumlah.
 * Karena sudah dialokasi ke Amerika maka tidak perlu masuk ke top konten apalagi mengingat bahwa masalah kesehatan ini bisa dipastikan sedikit peminatnya.
 * Jika kita bagi 10K dengan 365 hari/tahun maka target unik pemirsa perharinya adalah sekitar 20 sd 70 tepat sesuai dengan plan yang dicanangkan sebelumnya.
 </blockquote>''
-
-Karenanya saya sampai ke penggolongan pemirsa dengan kelas yang sangat spesifik hanya tersedia 10K dari 10B yang dimiliki Google Ads seperti terlihat pada gambar berikut:
-
-[[<img src=https://user-images.githubusercontent.com/36441664/145668150-ddedb7a8-e088-4aae-864e-18fca74d4b07.png>|https://user-images.githubusercontent.com/36441664/145668150-ddedb7a8-e088-4aae-864e-18fca74d4b07.png]]
 
 Setelah dijalankan terbukti mereka ini jauh lebih kritis. Tidak semudah permirsa sebelumnya untuk subscribe menandakan video kita tidak menarik.
 

@@ -789,7 +789,7 @@ Karenanya saya sampai ke penggolongan pemirsa dengan kelas yang sangat spesifik 
 
 [[<img src=https://user-images.githubusercontent.com/36441664/145668150-ddedb7a8-e088-4aae-864e-18fca74d4b07.png>|https://user-images.githubusercontent.com/36441664/145668150-ddedb7a8-e088-4aae-864e-18fca74d4b07.png]]
 
-Maka dalam penerapannya karakter subscriber jauh lebih penting daripada jumlah. 
+Disini kita sudah menerapkan cara lebah pilih bunga dimana kompetensi viewer itu jauh lebih penting daripada jumlah. Berikut ini item² kalsifikasi yang menjadi pertimbangan:
 
 ''<blockquote>
 * Bahwa orang yang kompeten untuk menilai apa yang kita lakukan itu benar atau tidak adalah yang bekerja di bidang kesehatan. Bukan orang yang sedang cari keywords.
@@ -824,6 +824,7 @@ Di Google Ads kita bisa pertajam lagi dengan bantuan fitur yang ditawarkan.
 Metoda ini kita akan lakukan dengan menggunakan ''[[Google-Ads-API|https://github.com/MarketLeader/Google-Ads-API/wiki]]''. Bahasannya tentu lebih rumit lagi karenanya kita langsung masuk ke tahap cara meracik hasilnya.
 
 ==Realisasi==
+
 [[https://user-images.githubusercontent.com/36441664/145560944-955029a3-4426-4838-81c6-eccf6ebd9ac1.jpg]]
 
 ===Korelasi===

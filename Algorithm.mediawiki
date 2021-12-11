@@ -821,7 +821,7 @@ Di Google Ads kita bisa pertajam lagi dengan bantuan fitur yang ditawarkan.
 
 [[<img src=https://user-images.githubusercontent.com/36441664/143667340-e30d751a-6533-4f5a-b2e1-b56c1544eec4.png>|https://pub.towardsai.net/how-is-youtube-using-ai-to-recommend-videos-38a142c2d06d]]
 
-Metoda ini kita akan lakukan dengan menggunakan ''[[Google-Ads-API|https://github.com/MarketLeader/Google-Ads-API/wiki]]''. Bahasannya tentu akan lebih rumit lagi karenanya kita langsung masuk ke tahap berikutnya.
+Metoda ini kita akan lakukan dengan menggunakan ''[[Google-Ads-API|https://github.com/MarketLeader/Google-Ads-API/wiki]]''. Bahasannya tentu lebih rumit lagi karenanya kita langsung masuk ke tahap cara meracik hasilnya.
 
 ==Realisasi==
 [[https://user-images.githubusercontent.com/36441664/145560944-955029a3-4426-4838-81c6-eccf6ebd9ac1.jpg]]

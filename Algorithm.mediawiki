@@ -798,7 +798,7 @@ Disini kita sudah menerapkan cara lebah pilih bunga dimana kompetensi viewer itu
 * Supaya view rate nya tinggi maka kita batasi umur dari pemirsanya yaitu 45 tahun ke atas sehingga lebih tertarik kepada masalah perawatan kesehatan.
 * Negara tidak lagi menjadi target namun karena rate biayanya sudah tinggi maka supaya efektif view nya sekalian saja hanya dialokasikan ke Amerika.
 * Karena sudah dialokasi ke Amerika maka tidak perlu masuk ke top konten apalagi mengingat bahwa masalah kesehatan ini bisa dipastikan sedikit peminatnya.
-* Jika dijalankan selama setahun, kita bagi 10K dengan 365 hari adalah 27. Maka kisaran 20 sd 70 views adalah tepat sesuai plan yang dicanangkan sebelumnya.
+* Jika 10K ini dijalankan selama 365 hari didapat view 27/hari. Maka kisaran 20 sd 70 views adalah sudah sesuai plan setahun yang dicanangkan sebelumnya.
 </blockquote>''
 
 Setelah dijalankan terbukti mereka ini jauh lebih kritis. Tidak semudah permirsa sebelumnya untuk subscribe menandakan video kita tidak menarik.

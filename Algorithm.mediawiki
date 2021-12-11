@@ -800,7 +800,7 @@ Maka dalam penerapannya karakter subscriber jauh lebih penting daripada jumlah.
 
 Karenanya saya sampai ke penggolongan pemirsa dengan kelas yang sangat spesifik seperti terlihat pada gambar berikut dibawah ini.
 
-[[<img src=https://user-images.githubusercontent.com/36441664/145336014-0d0f7c75-7454-4af1-8d75-5505e8a5deab.png>|https://bit.ly/3GrzSGN]]
+[[<img src=https://user-images.githubusercontent.com/36441664/145667928-ca33b1d8-5161-48d5-9930-6c02ad2b8979.png>|https://user-images.githubusercontent.com/36441664/145667928-ca33b1d8-5161-48d5-9930-6c02ad2b8979.png]]
 
 Setelah dijalankan terbukti mereka ini jauh lebih kritis. Tidak semudah permirsa sebelumnya untuk subscribe menandakan video kita tidak menarik.
 

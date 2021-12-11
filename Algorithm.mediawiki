@@ -800,7 +800,7 @@ Maka dalam penerapannya karakter subscriber jauh lebih penting daripada jumlah.
 * Supaya iklan sampai ke banyak orang maka kita batasi jumlah view jangan sampai berkali kali dilihat orang yang sama sehingga terkonsentrasi kesana.
 * Supaya view rate nya tinggi maka kita batasi umur dari pemirsanya yaitu 45 tahun ke atas sehingga lebih tertarik kepada masalah perawatan kesehatan.
 * Karena sudah dialokasi ke Amerika maka tidak perlu masuk ke top konten apalagi mengingat bahwa masalah kesehatan ini bisa dipastikan sedikit peminatnya.
-* Jika kita bagi 10K dengan 365 hari/tahun maka target unik pemirsa perharinya adalah sekitar 20 sd 70 tepat sesuai dengan plan yang dicanangkan sebelumnya.
+* Jika kita bagi 10K dengan 365 hari maka target unik pemirsa perharinya adalah sekitar 20 sd 70 tepat setahun sesuai dengan plan yang dicanangkan sebelumnya.
 </blockquote>''
 
 Setelah dijalankan terbukti mereka ini jauh lebih kritis. Tidak semudah permirsa sebelumnya untuk subscribe menandakan video kita tidak menarik.

@@ -800,7 +800,7 @@ Maka dalam penerapannya karakter subscriber jauh lebih penting daripada jumlah.
 
 Karenanya saya sampai ke penggolongan pemirsa dengan kelas yang sangat spesifik menjadi 10K dari 10B yang dimiliki Google Ads seperti terlihat pada gambar berikut dibawah ini.
 
-[[<img src=https://user-images.githubusercontent.com/36441664/145667928-ca33b1d8-5161-48d5-9930-6c02ad2b8979.png>|https://user-images.githubusercontent.com/36441664/145667928-ca33b1d8-5161-48d5-9930-6c02ad2b8979.png]]
+[[<img src=https://user-images.githubusercontent.com/36441664/145668150-ddedb7a8-e088-4aae-864e-18fca74d4b07.png>|https://user-images.githubusercontent.com/36441664/145668150-ddedb7a8-e088-4aae-864e-18fca74d4b07.png]]
 
 Setelah dijalankan terbukti mereka ini jauh lebih kritis. Tidak semudah permirsa sebelumnya untuk subscribe menandakan video kita tidak menarik.
 

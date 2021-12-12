@@ -828,15 +828,15 @@ Metoda ini kita akan lakukan dengan menggunakan ''[[Google-Ads-API|https://githu
 
 ==Realisasi==
 
-* [[Analytics in Youtube Studio|https://youtu.be/J1t34uTT0iA]]
-
-[[<img src=https://user-images.githubusercontent.com/36441664/145560944-955029a3-4426-4838-81c6-eccf6ebd9ac1.jpg>|https://www.socialmediaexaminer.com/how-to-promote-youtube-videos-with-google-adwords/]]
-
 Lalu, bagaimana serangga ini memproduksi madu? Anda akan memahami bahwa pekerjaan ini membutuhkan '''kerja sama dan organisasi'''.
 
 [[<img src=https://user-images.githubusercontent.com/36441664/145329709-e0693b45-139f-4f95-906a-5ac060bb23b5.png>|https://theconversation.com/bagaimana-lebah-memproduksi-madu-145396]]
 
 ===Korelasi===
+
+* [[Analytics in Youtube Studio|https://youtu.be/J1t34uTT0iA]]
+
+[[<img src=https://user-images.githubusercontent.com/36441664/145560944-955029a3-4426-4838-81c6-eccf6ebd9ac1.jpg>|https://www.socialmediaexaminer.com/how-to-promote-youtube-videos-with-google-adwords/]]
 
 [[<img src=https://user-images.githubusercontent.com/36441664/145704510-eb94c216-7324-450e-b30f-ebfbe5cc9f79.png>|https://studio.youtube.com/channel/UCOsNkZ66SBJcuTBR2dcWeSA/analytics/tab-build_audience/period-default]]
 

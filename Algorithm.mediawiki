@@ -832,6 +832,8 @@ Metoda ini kita akan lakukan dengan menggunakan ''[[Google-Ads-API|https://githu
 
 ==Realisasi==
 
+* [[Analytics in Youtube Studio|https://youtu.be/J1t34uTT0iA]]
+
 [[https://user-images.githubusercontent.com/36441664/145560944-955029a3-4426-4838-81c6-eccf6ebd9ac1.jpg]]
 
 ===Korelasi===

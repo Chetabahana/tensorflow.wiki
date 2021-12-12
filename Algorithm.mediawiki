@@ -836,19 +836,19 @@ Lalu, bagaimana serangga ini memproduksi madu? Anda akan memahami bahwa pekerjaa
 
 * [[Analytics in Youtube Studio|https://youtu.be/J1t34uTT0iA]]
 
-Disini saya lakukan pembagian objek dengan mengambil definisi dari mapping (pemetaan) sehingga terurai dalam lingkup semua yang berkaitan dengan kata ''[[hubung|https://www.artikata.com/arti-330190-hubung.html]]'':
-
-<br>[[<img src=https://user-images.githubusercontent.com/36441664/85876563-1c263c00-b800-11ea-8c7c-041324ca2e0c.png width=650>|https://www.artikata.com/arti-330190-hubung.html]]
-
 Entah kebetulan atau tidak penguraian ini terdiri dari '''''satu (1) subjek sebagai sentral''''' dengan enam (6) cabang sehingga identik dengan ''[[Bagan#index|Bagan Hexagonal Terpusat]]''.
 
-[[<img src=https://user-images.githubusercontent.com/36441664/83051681-8b313900-a078-11ea-868c-1fbf2ad26406.jpg width=500>|https://github.com/chetabahana/chetabahana.github.io/wiki#Finalisasi]]
+<br>[[<img src=https://user-images.githubusercontent.com/36441664/83051681-8b313900-a078-11ea-868c-1fbf2ad26406.jpg width=500>|https://github.com/chetabahana/chetabahana.github.io/wiki#Finalisasi]]
 
 Penguraian subjek ini kita akan lakukan secara identik dengan metoda ''[[mind mapping|https://thesweetsetup.com/apps/best-mind-mapping-app/]]'' dimana subjek terbagi enam (6) bagian, setiap bagian terbagi lagi menjadi dua (2) sub² bagian.
 
 [[<img src=https://user-images.githubusercontent.com/36441664/72317825-1236d380-36cd-11ea-9533-cf8d02b52c23.png width=500>|https://github.com/chetabahana/chetabahana.github.io/wiki#Finalisasi]]
 
 Sub² bagian ini totalnya ada 3 x 6 atau 18, maka jika kita alokasikan 18 x 6 atau 108 objek pada salah satu bagian yang berlaku sebagai subjek mestinya semua bisa terintegrasi. Ya gak?
+
+[[<img src=https://user-images.githubusercontent.com/36441664/85876563-1c263c00-b800-11ea-8c7c-041324ca2e0c.png width=650>|https://www.artikata.com/arti-330190-hubung.html]]
+
+Disini saya lakukan pembagian objek dengan mengambil definisi dari mapping (pemetaan) sehingga terurai dalam lingkup semua yang berkaitan dengan kata ''[[hubung|https://www.artikata.com/arti-330190-hubung.html]]'':
 
 [[<img src=https://user-images.githubusercontent.com/36441664/145560944-955029a3-4426-4838-81c6-eccf6ebd9ac1.jpg>|https://www.socialmediaexaminer.com/how-to-promote-youtube-videos-with-google-adwords/]]
 

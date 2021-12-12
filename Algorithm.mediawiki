@@ -761,6 +761,7 @@ Dengan demikian akan muncul dua iklan dengan setelan yang berbeda. Karena ongkos
 
 Dari keduanya kita bisa bandingkan bagaimana perbedaan hasil yang dicapai. Itu sebabnya untuk setiap satu (1) setelan kita ambil iklan baru. Demikian juga jika ada setelan lain lagi.
 
+[[https://user-images.githubusercontent.com/36441664/145700236-97f5c0f0-ba67-4d9a-bebf-6519e5eff8fc.png]]
 [[https://user-images.githubusercontent.com/36441664/145700107-c723fb51-1d60-4868-a1f5-838d0aba780e.png]]
 
 ===Pattern===

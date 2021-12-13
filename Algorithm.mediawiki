@@ -897,11 +897,11 @@ Untuk mencapai tujuan ini maka kita perlu setel bagaimana layout feedback nya:
 
 Entah kebetulan atau tidak penguraian ini terdiri dari '''''satu (1) subjek sebagai sentral''''' dengan enam (6) cabang sehingga identik dengan ''[[Bagan Hexagonal Terpusat|https://github.com/chetabahana/chetabahana.github.io/wiki/Bagan#index]]''.
 
-[[<img src=https://user-images.githubusercontent.com/36441664/83051681-8b313900-a078-11ea-868c-1fbf2ad26406.jpg width=500>|https://github.com/chetabahana/chetabahana.github.io/wiki#Finalisasi]]
+[[<img width=100% src=https://user-images.githubusercontent.com/36441664/83051681-8b313900-a078-11ea-868c-1fbf2ad26406.jpg width=500>|https://github.com/chetabahana/chetabahana.github.io/wiki#Finalisasi]]
 
 Penguraian subjek ini kita akan lakukan secara identik dengan metoda ''[[mind mapping|https://thesweetsetup.com/apps/best-mind-mapping-app/]]'' dimana subjek terbagi enam (6) bagian, setiap bagian terbagi lagi menjadi dua (2) sub² bagian.
 
-[[<img src=https://user-images.githubusercontent.com/36441664/72317825-1236d380-36cd-11ea-9533-cf8d02b52c23.png width=500>|https://github.com/chetabahana/chetabahana.github.io/wiki#Finalisasi]]
+[[<img width=100% src=https://user-images.githubusercontent.com/36441664/72317825-1236d380-36cd-11ea-9533-cf8d02b52c23.png width=500>|https://github.com/chetabahana/chetabahana.github.io/wiki#Finalisasi]]
 
 Sub² bagian ini totalnya ada 3 x 6 atau 18, maka jika kita alokasikan 18 x 6 atau 108 objek pada salah satu bagian yang berlaku sebagai subjek mestinya semua bisa terintegrasi.
 

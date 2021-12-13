@@ -901,9 +901,10 @@ Sub² bagian ini totalnya ada 3 x 6 atau 18, maka jika kita alokasikan 18 x 6 at
 * Jadi yabg kita lakukan adalah coba mengarahkan para pakar keaehatan yang ada di dunia ini dengan terapi lebah berharap itu betul sehingga mereka tergugah.
 * Dengan penargetan yang disetel seperti ini maka kita bisa bekerja dalam senyap sekaligus juga untuk mengendalikan komentar² warganet yang tidak perlu.
 </blockquote>''
+
 ====Grounds====
 
-Sekarang kita akan bahas korelasi antara tensor pada komputer dengan GitHub yang sampai saat ini sudah menampung lebih dari 100 juta projek dari sekitar 50 juta akun pengguna (th 2021).
+Sekarang kita akan bahas korelasi antara tensornya dengan GitHub yang sampai saat ini sudah menampung lebih dari 100 juta projek dari sekitar 50 juta akun pengguna (th 2021).
 
 [[<img width=400 src=https://user-images.githubusercontent.com/36441664/88867844-d1517700-d238-11ea-8cc0-68b0480c500c.jpg>|https://en.m.wikipedia.org/wiki/GitHub]]
 

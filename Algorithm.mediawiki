@@ -891,6 +891,10 @@ Tahap pertama yang kita harus lakukan adalah memusatkan feedback atau komentar h
 
 <br>[[<img width=400 src=https://user-images.githubusercontent.com/36441664/145790236-124a80d4-f673-4b18-a99e-1f2b744f2cc9.jpg>|https://youtube.com/channel/UCOsNkZ66SBJcuTBR2dcWeSA/about]]
 
+Untuk mencapai tujuan ini maka kita perlu setel bagaimana layout feedback nya:
+
+[[https://user-images.githubusercontent.com/36441664/145805952-3b5f67b4-114b-413d-bfb5-550f3403e302.png]]
+
 Entah kebetulan atau tidak penguraian ini terdiri dari '''''satu (1) subjek sebagai sentral''''' dengan enam (6) cabang sehingga identik dengan ''[[Bagan Hexagonal Terpusat|https://github.com/chetabahana/chetabahana.github.io/wiki/Bagan#index]]''.
 
 [[<img src=https://user-images.githubusercontent.com/36441664/83051681-8b313900-a078-11ea-868c-1fbf2ad26406.jpg width=500>|https://github.com/chetabahana/chetabahana.github.io/wiki#Finalisasi]]
@@ -912,10 +916,6 @@ Sub² bagian ini totalnya ada 3 x 6 atau 18, maka jika kita alokasikan 18 x 6 at
 * Karena networknya bergerak ke seluruh dunia maka jika metodanya ketemu tentu untuk penyebarannya akan otomatis dilakukan oleh mereka sendiri.
 * Dengan penargetan yang disetel seperti ini maka kita bisa bekerja dalam senyap sekaligus juga untuk mengendalikan komentar² warganet yang tidak perlu.
 </blockquote>''
-
-Untuk mencapai tujuan ini maka kita perlu setel bagaimana layout feedback nya:
-
-[[https://user-images.githubusercontent.com/36441664/145805952-3b5f67b4-114b-413d-bfb5-550f3403e302.png]]
 
 Dengan demikian maka titik keberhasilannya akan sangat tergantung dari seperti apa video² yang kan kita upload dalam jangka dua (2) tahun itu.
 

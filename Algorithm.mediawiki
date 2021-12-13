@@ -880,7 +880,7 @@ Lalu, bagaimana serangga ini memproduksi madu? Anda akan memahami bahwa pekerjaa
 
 * [[Analytics in Youtube Studio|https://youtu.be/J1t34uTT0iA]]
 
-Entah kebetulan atau tidak penguraian ini terdiri dari '''''satu (1) subjek sebagai sentral''''' dengan enam (6) cabang sehingga identik dengan ''[[Bagan#index|Bagan Hexagonal Terpusat]]''.
+Entah kebetulan atau tidak penguraian ini terdiri dari '''''satu (1) subjek sebagai sentral''''' dengan enam (6) cabang sehingga identik dengan ''[[Bagan Hexagonal Terpusat|https://github.com/chetabahana/chetabahana.github.io/wiki/Bagan#index]]''.
 
 <br>[[<img src=https://user-images.githubusercontent.com/36441664/83051681-8b313900-a078-11ea-868c-1fbf2ad26406.jpg width=500>|https://github.com/chetabahana/chetabahana.github.io/wiki#Finalisasi]]
 

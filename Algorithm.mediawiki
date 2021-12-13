@@ -887,9 +887,13 @@ Lalu, bagaimana serangga ini memproduksi madu? Anda akan memahami bahwa pekerjaa
 
 * [[Analytics in Youtube Studio|https://youtu.be/J1t34uTT0iA]]
 
+Tahap pertama yang kita harus lakukan adalah memusatkan feedback atau komentar warganet hanya ke satu video. Disini kita pakai algoritma keluarnya madu dari perut lebah.
+
+<br>[[<ing width=400 src=https://user-images.githubusercontent.com/36441664/145790236-124a80d4-f673-4b18-a99e-1f2b744f2cc9.jpg>|https://youtube.com/channel/UCOsNkZ66SBJcuTBR2dcWeSA]]
+
 Entah kebetulan atau tidak penguraian ini terdiri dari '''''satu (1) subjek sebagai sentral''''' dengan enam (6) cabang sehingga identik dengan ''[[Bagan Hexagonal Terpusat|https://github.com/chetabahana/chetabahana.github.io/wiki/Bagan#index]]''.
 
-<br>[[<img src=https://user-images.githubusercontent.com/36441664/83051681-8b313900-a078-11ea-868c-1fbf2ad26406.jpg width=500>|https://github.com/chetabahana/chetabahana.github.io/wiki#Finalisasi]]
+[[<img src=https://user-images.githubusercontent.com/36441664/83051681-8b313900-a078-11ea-868c-1fbf2ad26406.jpg width=500>|https://github.com/chetabahana/chetabahana.github.io/wiki#Finalisasi]]
 
 Penguraian subjek ini kita akan lakukan secara identik dengan metoda ''[[mind mapping|https://thesweetsetup.com/apps/best-mind-mapping-app/]]'' dimana subjek terbagi enam (6) bagian, setiap bagian terbagi lagi menjadi dua (2) sub² bagian.
 

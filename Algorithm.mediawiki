@@ -843,7 +843,6 @@ Disini kita sudah menerapkan cara lebah pilih bunga dimana kompetensi viewer itu
 * Karena sudah dialokasi ke Amerika maka tidak perlu masuk ke top konten apalagi mengingat bahwa masalah kesehatan ini bisa dipastikan sedikit peminatnya.
 * Jika 10K ini dijalankan selama 365 hari didapat view 27/hari. Maka kisaran 20 sd 70 views adalah sudah sesuai plan setahun yang dicanangkan sebelumnya.
 * Setelan biaya harian Rp. 10K terhitung masuk akal bagi sebagian besar orang yang butuh obat dan metoda penyembuhan yang tepat. Bukan untuk kembali modal.
-* Dengan penargetan yang disetel seperti ini maka kita bisa bekerja dalam senyap sekaligus juga untuk mengendalikan komentar² warganet yang tidak perlu.
 </blockquote>''
 
 [[https://user-images.githubusercontent.com/36441664/145699999-593c7431-f1c6-4cc0-812e-54036481eebf.png]]
@@ -898,6 +897,10 @@ Penguraian subjek ini kita akan lakukan secara identik dengan metoda ''[[mind ma
 
 Sub² bagian ini totalnya ada 3 x 6 atau 18, maka jika kita alokasikan 18 x 6 atau 108 objek pada salah satu bagian yang berlaku sebagai subjek mestinya semua bisa terintegrasi.
 
+''<blockquote>
+* Jadi yabg kita lakukan adalah coba mengarahkan para pakar keaehatan yang ada di dunia ini dengan terapi lebah berharap itu betul sehingga mereka tergugah.
+* Dengan penargetan yang disetel seperti ini maka kita bisa bekerja dalam senyap sekaligus juga untuk mengendalikan komentar² warganet yang tidak perlu.
+</blockquote>''
 ====Grounds====
 
 Sekarang kita akan bahas korelasi antara tensor pada komputer dengan GitHub yang sampai saat ini sudah menampung lebih dari 100 juta projek dari sekitar 50 juta akun pengguna (th 2021).

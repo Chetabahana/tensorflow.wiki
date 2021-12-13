@@ -913,6 +913,10 @@ Sub² bagian ini totalnya ada 3 x 6 atau 18, maka jika kita alokasikan 18 x 6 at
 * Dengan penargetan yang disetel seperti ini maka kita bisa bekerja dalam senyap sekaligus juga untuk mengendalikan komentar² warganet yang tidak perlu.
 </blockquote>''
 
+Untuk mencapai tujuan ini maka kita perlu setel bagaimana layout feedback nya:
+
+[[https://user-images.githubusercontent.com/36441664/145805952-3b5f67b4-114b-413d-bfb5-550f3403e302.png]]
+
 Dengan demikian maka titik keberhasilannya akan sangat tergantung dari seperti apa video² yang kan kita upload dalam jangka dua (2) tahun itu.
 
 Berikut kita ulas bagaimana cara mengorganisasikannya.

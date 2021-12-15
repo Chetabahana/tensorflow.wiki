@@ -1045,7 +1045,45 @@ Rahasianya ada di algoritma formasi angka dua (2) ke angka '''sebelas (11)'''. I
 Berikut saya coba jelaskan analoginya seringkas mungkin. Jika setelahnya Anda tak juga bisa paham maka saran saya jangan memaksakan diri.
 
 ====Package====
+
+* [[Android App Development in Python wih Kivy - Youtube|https://youtu.be/6gNpSuE01qE]]
+
+Berdasarkan konsep tensor maka mereka kita kumpulkan dalam wadah data train, setiap ada yang cocok dengan tensor yang kita bangun di komputer maka kita setel dia sebagai dataset.
+
+[[https://user-images.githubusercontent.com/36441664/122620699-ceb07800-d0bd-11eb-9388-fe26f0d2f831.png]]
+
+Kita akan lakukan hal yang sama untuk sistem komputer berbasis Linux. Demikian juga sistem lain seperti Cygwin/X dan tak ketinggalan adalah [[Portable|Android]] untuk mewakili sistem mobile.
+
+<blockquote>
+Keras allows users to productize deep models on smartphones ('''iOS and Android'''), on the web, or on the '''Java Virtual Machine'''. It also allows use of ''[[distributed training|https://en.wikipedia.org/wiki/Comparison_of_deep-learning_software]]'' of deep-learning models on clusters of Graphics processing units (GPU) and tensor processing units (TPU). [[Wikipedia|https://en.wikipedia.org/wiki/Keras]]
+</blockquote>
+
+Dataset ini yang kemudian kemudian kita uji lagi sewaktu booting. Kenapa diuji lagi dalam kondisi booting adalah agar lepas dari pengaruh tensor lain atau teman² bawaannya.
+
+[[https://user-images.githubusercontent.com/36441664/125873831-87c0d036-a991-482b-8693-0699260cad9d.png]]
+
+Nah pengumpulan dataset ini yang akan menentukan arah tensor secara keseluruhan. Dimana dia akan sampai pada '''titik epoch''' jika kembali ke ''kondisi penuh'' seperti yang sudah diuraikan di awal.
+
+[[portable|<img src=https://user-images.githubusercontent.com/36441664/125876123-5f13051e-d4f0-4af6-b5c5-b49d5551fa28.jpg>]]
+
+Untuk statusnya sendiri kita bisa cek secara ''[[portable]]'' dan iterasinya bisa kita atur supaya aktif hanya waktu komputernya idle. Jadi bisa kita tinggal tidur..
+
 ====Updating====
+
+Konfigurasi ini akan kita jadikan ''[[model|https://machinelearningmastery.com/save-load-keras-deep-learning-models/]]'' yang dapat dioperasikan dengan tensorflow.keras. Model ini bisa menggunakan dua (2) macam format yaitu ''[[format json|https://chetabahana.github.io/feed.json]]'' dan ''[[format yaml|https://chetabahana.github.io/feeds.xml]]''.
+
+[[https://user-images.githubusercontent.com/36441664/127143060-fa394520-af7d-4313-961c-87d30ff2ce93.png]]
+
+Formasi ini akan dilanjut dengan formasi komponen lain seperti CD, DVD dan tak ketinggalan USB sehingga semua terwakili. Di salah satu ujung titik balik ke floppy kita ''[[Untouched-Intelligences#manuscript|alokasikan]]'' tensorflow.
+
+[[Untouched-Intelligences#manuscript|<img src=https://user-images.githubusercontent.com/36441664/130899101-671bc0ca-29c4-405c-8588-303cfc56ebab.png>]]
+
+Saat booting profile di Drive B: ini kita uji lagi secara menyeluruh via dataset yang kita simpan di Drive A: Jika cocok maka kita sebar lagi mulai dari tiga (3) drive seperti yang dijelaskan di atas.
+
+[[https://user-images.githubusercontent.com/36441664/128033043-7bfc9d38-3a46-4124-bf1c-30a53c6bf086.png]]
+
+Proses ''[[penyebaran|https://github.com/chetabahana/portfolio/wiki#basis]]'' ini akan merupakan proses yang paling rumit. Karena kita harus otomatisasi akses dari installer ke komputer pada posisi yang tepat saat komputernya booting.
+
 ===Delivery===
 ====Branching====
 

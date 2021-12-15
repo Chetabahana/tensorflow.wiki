@@ -883,23 +883,15 @@ Lalu, bagaimana serangga ini memproduksi madu? Anda akan memahami bahwa pekerjaa
 
 [[<img src=https://user-images.githubusercontent.com/36441664/145329709-e0693b45-139f-4f95-906a-5ac060bb23b5.png>|https://theconversation.com/bagaimana-lebah-memproduksi-madu-145396]]
 
-Berikut ini saya salin penjelasanya:
-
-Anda mungkin sudah tahu bahan paling penting dibutuhkan untuk memproduksi madu: bunga.
-
-Satu koloni lebah dapat mengunjungi hampir 50 juta bunga setiap hari, dengan jumlah paling banyak 60.000 lebah per koloni.
-
-Mereka kerap disebut busy bees (lebah yang sibuk) bukan tanpa alasan!
-
-Lebah madu bekerja sama sebagai tim untuk menentukan di mana bunga-bunga terbaik berada.
-
-Mereka berkomunikasi dengan satu sama lain menggunakan benturan, suara, dan bahkan tarian yang dikenal dengan waggle dance.
-
-Setiap lebah semasa hidupnya memiliki peranan yang berbeda-beda, tergantung umur mereka.
-
-Untuk memproduksi madu, lebah madu pekerja terbang hingga 5 km untuk mencari bunga dan mengisap nektar bunga tersebut.
-
-Biasanya, mereka akan mengunjungi sekitar 50 hingga 100 bunga dalam sekali perjalanan.
+Berikut ini saya salin dan susun penjelasanya seperti berikut ini:
+''<blockquote>
+# Anda mungkin sudah tahu bahan paling penting dibutuhkan untuk memproduksi madu: bunga. Satu koloni lebah dapat mengunjungi hampir 50 juta bunga setiap hari, dengan jumlah paling banyak 60.000 lebah per koloni. Mereka kerap disebut busy bees (lebah yang sibuk) bukan tanpa alasan! Lebah madu bekerja sama sebagai tim untuk menentukan di mana bunga-bunga terbaik berada. Mereka berkomunikasi dengan satu sama lain menggunakan benturan, suara, dan bahkan tarian yang dikenal dengan waggle dance.
+# Setiap lebah semasa hidupnya memiliki peranan yang berbeda-beda, tergantung umur mereka. Untuk memproduksi madu, lebah madu pekerja terbang hingga 5 km untuk mencari bunga dan mengisap nektar bunga tersebut. Biasanya, mereka akan mengunjungi sekitar 50 hingga 100 bunga dalam sekali perjalanan. Nektar merupakan bahan utama madu dan juga sumber energi utama bagi lebah. Menggunakan belalai panjang mirip sedotan yang disebut proboscis, lebah madu mengisap tetesan sari bunga dari organ khusus memproduksi nektar, yaitu kelenjar madu (nectary). Ketika nektar masuk ke perut lebah madu, perut mereka mulai memecah gula kompleks dari nektar ke gula yang lebih sederhana dan tahan terhadap kristalisasi, atau menjadi padat. Proses ini dinamakan '''inversi'''.
+# Setelah lebah madu pekerja kembali ke koloni mereka, mereka lalu meneruskan nektar tersebut ke lebah lebih muda, yaitu lebah rumah (berusia antara 12-17 hari).  Lebah rumah mengambil nektar dari koloni dan mengemas ke dalam sel-sel lilin madu (beeswax) berbentuk segi '''enam (6)'''.
+# Kemudian, mereka mengubah nektar menjadi madu dengan mengeringkannya menggunakan angin hangat dari kepakan sayap mereka. Lebah madu mengisi sel madu lilin sebelum ‘menutupnya’. Ketika madu kering, mereka akan menutup sel-sel madu dengan lilin lebah – seperti toples madu ukuran kecil. Saat musim dingin, ketika bunga telah selesai bermekaran dan tidak banyak nektar tersedia, lebah dapat membuka toples ini dan membagikan madu yang mereka simpan.
+# Madu: makanan yang cocok untuk semua pekerja, manusia dan lebah. Karena nektar berasal dari bunga, maka ada ratusan tipe madu dengan warna, aroma, dan rasa yang berbeda. Beberapa madu bahkan bisa digunakan sebagai obat.
+# Lebah juga tidak hanya mengumpulkan nektar untuk memproduksi madu. Ketika mereka mengunjungi bunga, mereka juga mengumpulkan serbuk sari – yang merupakan sumber protein mereka agar tetap sehat dan kuat. Serbuk sari adalah sejenis bubuk yang dibuat (dan harus disebar) oleh tumbuhan berbunga, pohon, dan rumput untuk membantu tanaman serupa yang tumbuh di sekitar mereka. Serbuk sari dapat tersebar dengan cara tertiup angin atau dibawa oleh serangga di antara dua tanaman yang sama. Jadi, dengan memindahkan serbuk sari antar bunga, lebah juga membantu penyerbukan bunga. Hal ini biasanya menjadi biji dari bunga dan kacang-kacangan yang kita makan. Bahkan, sekitar satu pertiga makanan yang kita makan bermula dari penyerbukan oleh lebah.
+<blockquote>''
 ===Korelasi===
 
 * [[Analytics in Youtube Studio|https://youtu.be/J1t34uTT0iA]]

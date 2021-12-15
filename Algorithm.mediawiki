@@ -1085,6 +1085,10 @@ Saat booting profile di Drive B: ini kita uji lagi secara menyeluruh via dataset
 Proses ''[[penyebaran|https://github.com/chetabahana/portfolio/wiki#basis]]'' ini akan merupakan proses yang paling rumit. Karena kita harus otomatisasi akses dari installer ke komputer pada posisi yang tepat saat komputernya booting.
 
 ===Delivery===
+
+''<blockquote>
+* Dalam dua (2) tahun ini kita buat tepatnya seribu (1000) video diharapkan dapat seribu (1000) subscriber. Jika masing² menonton maka datanya akan ada 1000 kali 1000 atau sejuta (1000.000).
+</blockquote>''
 ====Branching====
 
 ====Manuscript====

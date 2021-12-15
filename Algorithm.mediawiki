@@ -1101,7 +1101,7 @@ Proses ''[[penyebaran|https://github.com/chetabahana/portfolio/wiki#basis]]'' in
 * Setelah itu kita lakukan operasi '''epoch''' hasilnya akan berupa video mana untuk dijadikan [[Intelligence|metoda]] penyembuhan.
 * Setiap video yang muncul dari operasi ini dinaikan [[Programming|bobotnya]] supaya makin banyak dilihat oleh yang lain.
 * Penaikkan bobot ini dilakukan secara [[Commissioning|proporsional]] terus menerus mengikuti hasil operasi tensorflow tadi ('''datatrain''').
-* Pengujian [[Measurentments|validitas]] dari hasilnya akan ketahuan dengan melihat feedback di video yang sudah kita siapkan.
+* Pengujian [[Measurentments|validitas]] dari hasilnya bisa dipastikan dengan melihat feedback di video yang sudah kita siapkan.
 * Feedback yang mendapat like paling banyak akan muncul paling atas ([[top|https://github.com/chetabahana/tensorflow/wiki/Algorithm#korelasi]]). Secara otomatis dia disetel sebagai '''dataset'''.
 * Caranya adalah dengan [[upload video|https://github.com/chetabahana/tensorflow/wiki/Algorithm#form]] lagi. Jadi langkahnya balik ke awal. Demikian seterusnya hingga hasilnya makin akurat.
 </blockquote>''

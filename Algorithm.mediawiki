@@ -788,6 +788,7 @@ Top content represents the best loved and most popular content on YouTube and th
 </blockquote>
 
 [[https://user-images.githubusercontent.com/36441664/145127128-f5d55fd7-bfee-463f-9f7b-1aed11cc264d.jpg]]
+[[https://user-images.githubusercontent.com/36441664/145624390-a321cc5a-f0b2-4828-93b0-feac25377811.png]]
 
 ====Analogi====
 
@@ -851,7 +852,7 @@ Disini kita sudah menerapkan cara lebah pilih bunga dimana kompetensi viewer itu
 
 Setelah dijalankan terbukti mereka ini jauh lebih kritis. Tidak semudah permirsa sebelumnya untuk subscribe menandakan video kita tidak menarik.
 
-[[https://user-images.githubusercontent.com/36441664/145624390-a321cc5a-f0b2-4828-93b0-feac25377811.png]]
+[[https://user-images.githubusercontent.com/36441664/146121273-05644311-0035-43fe-b65f-957779ecf203.png]]
 
 Jadi kita harus perbaiki lagi.
 

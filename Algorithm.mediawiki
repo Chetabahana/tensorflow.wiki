@@ -1087,7 +1087,7 @@ Proses ''[[penyebaran|https://github.com/chetabahana/portfolio/wiki#basis]]'' in
 ===Delivery===
 
 ''<blockquote>
-* Dalam dua (2) tahun ini kita buat tepatnya seribu (1000) video diharapkan dapat seribu (1000) subscriber. Jika masing² menonton maka datanya akan ada 1000 kali 1000 atau sejuta (1000.000).
+* Dalam dua (2) tahun ini kita buat tepatnya seribu (1000) video diharapkan dapat seribu (1000) subscriber. * Jika masing² subscriber menonton semua video maka datanya akan ada 1000 kali 1000 atau sejuta (1000.000).
 </blockquote>''
 ====Branching====
 

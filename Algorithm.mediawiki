@@ -1104,7 +1104,7 @@ Proses ''[[penyebaran|https://github.com/chetabahana/portfolio/wiki#basis]]'' in
 * Caranya adalah dengan [[upload video|https://github.com/chetabahana/tensorflow/wiki/Algorithm#form]] lagi jadi langkahnya balik ke awal. Demikian seterusnya hingga hasilnya makin akurat.
 </blockquote>''
 
-Jadi mekanismenya mirip dengan di ''[[StackOverflow|https://stackoverflow.com/users/4058484/chetabahana?tab=profile]]''. Namun kita tidak mungkin mencari solusi kasus ini secara detil disitu. Karenanya kita pancing dengan upload video di ''[[Youtube|https://www.youtube.com/channel/UCOsNkZ66SBJcuTBR2dcWeSA]]''.
+Jadi mekanismenya mirip dengan di ''[[StackOverflow|https://stackoverflow.com/users/4058484/chetabahana?tab=profile]]''. Namun kita tidak mungkin cari solusi kasus ini secara detil disitu. Karenanya kita pancing dengan upload video di ''[[Youtube|https://www.youtube.com/channel/UCOsNkZ66SBJcuTBR2dcWeSA]]''.
 
 Tak lupa saya haturkan terimakasih atas waktunya.
 

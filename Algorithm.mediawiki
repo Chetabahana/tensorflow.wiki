@@ -946,6 +946,32 @@ Berikut kita ulas bagaimana cara mengorganisasikannya.
 
 ====Grounds====
 
+Karakter yang kita setel di komputer ini kita akan simulasikan dalam bentuk konfigurasi matriks aljabar. Seperti sudah dijelaskan, ''[[matriks (tensor)|https://github.com/chetabahana/tensorflow/wiki/Tensor-Kit#pola]]'' adalah urusan utama dari tensorflow.
+
+[[https://user-images.githubusercontent.com/36441664/122629637-bdc92c00-d0e8-11eb-81e2-32245fe3e4da.png]]
+
+Matriks di atas ini adalah gambaran sistemnya secara umum. Angka baris dan kolom dimulai dari angka dua (2) dan tiga (3). Ini yang akan kita kembangkan mulai dari totalnya yaitu angka lima (5).
+
+[[Python#Umum|<img src=https://user-images.githubusercontent.com/36441664/122629639-c6216700-d0e8-11eb-999c-4b91a7d13fea.png>]]
+
+Seperti sudah dijelaskan diatas, angka 5 pada sistem 12 menyebabkan kekosongan sehingga dia berpasangan dengan 7. 
+
+[[https://user-images.githubusercontent.com/36441664/128022652-4ef80c33-a820-47aa-b501-a5f8373eaaa4.png]]
+
+Tensor mereka akan kita simulasikan dengan ''[[Untouched-Intelligences#Skema|Sistem DNA]]'' yang secara default akan melakukan replikasi untuk mengisi kekosongan ini supaya penuh kembali.
+
+[[Untouched-Intelligences#Skema|<img width=600 src=https://user-images.githubusercontent.com/36441664/74346402-2102ca00-4de2-11ea-896f-3a161b0a571d.png>]]
+
+Begitu penuh muncul angka 12. Dimana angka ini terdiri dari angka 1 dan 2 yang akan diwakili lagi oleh drive A: dan B: sehingga sistem balik dari angka 2 dan 3 ke angka 5 dan 7. Begitu seterusnya.
+
+[[<img src=https://user-images.githubusercontent.com/36441664/81921151-5d71dc00-9604-11ea-8b91-6d3815f7096d.png>|https://github.com/chetabahana/chetabahana.github.io/wiki/Dunia-Internet#teknologi]]
+
+Teristimewanya 2, 3, 5, 7 adalah empat (4) angka prima di bawah angka 10. Sedangkan angka 10 sendiri memuat dua angka yaitu '''1 dan 0'''. Satu²nya bahasa yang dimengerti komputer.
+
+Itulah sebabnya pada sistem ini kita kondisikan penuhnya itu di angka 12.<br>Karena setelahnya maka angka yang muncul adalah angka 1 dan 2.
+
+====Diagram====
+
 Sekarang kita akan bahas korelasi antara tensornya dengan GitHub yang sampai saat ini sudah menampung lebih dari 100 juta projek dari sekitar 50 juta akun pengguna (th 2021).
 
 [[<img width=400 src=https://user-images.githubusercontent.com/36441664/88867844-d1517700-d238-11ea-8cc0-68b0480c500c.jpg>|https://en.m.wikipedia.org/wiki/GitHub]]
@@ -973,32 +999,6 @@ Penyortiran di tingkat pertama kita lakukan berdasarkan ''[[Graphics-Media#skema
 [[<img src=https://user-images.githubusercontent.com/36441664/128027921-deab0e15-c3c9-4b87-b997-b0c8831f6b68.png>|https://www.tensorflow.org/guide/ragged_tensor]]
 
 Karenanya yang jadi kunci disini adalah cara mengambil konsep algoritma dari tensor tiap projek. Filosofinya adalah bahwa secanggih apapun tiap projek pasti dia ada ''[[lubang kekosongan|https://github.com/chetabahana/tensorflow/wiki/Tensor-Kit#node]]''.
-
-====Diagram====
-
-Karakter yang kita setel di komputer ini kita akan simulasikan dalam bentuk konfigurasi matriks aljabar. Seperti sudah dijelaskan, ''[[matriks (tensor)|https://github.com/chetabahana/tensorflow/wiki/Tensor-Kit#pola]]'' adalah urusan utama dari tensorflow.
-
-[[https://user-images.githubusercontent.com/36441664/122629637-bdc92c00-d0e8-11eb-81e2-32245fe3e4da.png]]
-
-Matriks di atas ini adalah gambaran sistemnya secara umum. Angka baris dan kolom dimulai dari angka dua (2) dan tiga (3). Ini yang akan kita kembangkan mulai dari totalnya yaitu angka lima (5).
-
-[[Python#Umum|<img src=https://user-images.githubusercontent.com/36441664/122629639-c6216700-d0e8-11eb-999c-4b91a7d13fea.png>]]
-
-Seperti sudah dijelaskan diatas, angka 5 pada sistem 12 menyebabkan kekosongan sehingga dia berpasangan dengan 7. 
-
-[[https://user-images.githubusercontent.com/36441664/128022652-4ef80c33-a820-47aa-b501-a5f8373eaaa4.png]]
-
-Tensor mereka akan kita simulasikan dengan ''[[Untouched-Intelligences#Skema|Sistem DNA]]'' yang secara default akan melakukan replikasi untuk mengisi kekosongan ini supaya penuh kembali.
-
-[[Untouched-Intelligences#Skema|<img width=600 src=https://user-images.githubusercontent.com/36441664/74346402-2102ca00-4de2-11ea-896f-3a161b0a571d.png>]]
-
-Begitu penuh muncul angka 12. Dimana angka ini terdiri dari angka 1 dan 2 yang akan diwakili lagi oleh drive A: dan B: sehingga sistem balik dari angka 2 dan 3 ke angka 5 dan 7. Begitu seterusnya.
-
-[[<img src=https://user-images.githubusercontent.com/36441664/81921151-5d71dc00-9604-11ea-8b91-6d3815f7096d.png>|https://github.com/chetabahana/chetabahana.github.io/wiki/Dunia-Internet#teknologi]]
-
-Teristimewanya 2, 3, 5, 7 adalah empat (4) angka prima di bawah angka 10. Sedangkan angka 10 sendiri memuat dua angka yaitu '''1 dan 0'''. Satu²nya bahasa yang dimengerti komputer.
-
-Itulah sebabnya pada sistem ini kita kondisikan penuhnya itu di angka 12.<br>Karena setelahnya maka angka yang muncul adalah angka 1 dan 2.
 
 ===Template===
 
@@ -1096,8 +1096,8 @@ Proses ''[[penyebaran|https://github.com/chetabahana/portfolio/wiki#basis]]'' in
 
 ''<blockquote>
 * Dalam dua (2) tahun ini kita canangkan upload seribu (1000) video dan dapatkan seribu (1000) subscriber [[kompeten|https://github.com/chetabahana/tensorflow/wiki/Algorithm#outlook]]. 
-* Jika masing² subscriber menonton semua video maka [[datanya|https://github.com/chetabahana/tensorflow/wiki/Algorithm#diagram]] akan ada 1000 kali 1000 atau sejuta (1000.000).
-* Data ini kita ratakan sumbunya dengan [[Metoda Newton|https://github.com/chetabahana/tensorflow/wiki/Algorithm#grounds]] yang merupakan bagian (modul) dari Tensorflow.
+* Jika masing² subscriber menonton semua video maka [[datanya|https://github.com/chetabahana/tensorflow/wiki/Algorithm#grounds]] akan ada 1000 kali 1000 atau sejuta (1000.000).
+* Data ini kita ratakan sumbunya dengan [[Metoda Newton|https://github.com/chetabahana/tensorflow/wiki/Algorithm#diagram]] yang merupakan bagian (modul) dari Tensorflow.
 * Dari operasi '''epoch''' dari data ini kita kumpulkan video mana dan subscriber mana menjadi [[Intelligence|metoda]] penyembuhan.
 * Setiap video yang muncul dari operasi ini dinaikan [[Programming|bobotnya]] supaya makin banyak dilihat oleh yang lain.
 * Penaikkan bobot ini dilakukan secara [[Commissioning|proporsional]] terus menerus mengikuti hasil operasi tensorflow tadi ('''datatrain''').

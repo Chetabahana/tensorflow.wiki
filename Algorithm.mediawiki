@@ -1093,7 +1093,7 @@ Proses ''[[penyebaran|https://github.com/chetabahana/portfolio/wiki#basis]]'' in
 ====Manuscript====
 
 ''<blockquote>
-* Dalam dua (2) tahun ini kita canangkan seribu (1000) video diharapkan dapat seribu (1000) subscriber. 
+* Dalam dua (2) tahun ini kita canangkan seribu (1000) video dan seribu (1000) subscriber secara progesif. 
 * Jika masing² subscriber menonton semua video maka datanya akan ada 1000 kali 1000 atau sejuta (1000.000).
 * Data ini kita ratakan sumbunya dengan [[Metoda Newton|https://github.com/chetabahana/tensorflow/wiki/Algorithm#grounds]] yang merupakan bagian (modul) dari Tensorflow.
 * Dari operasi epoch dari data ini kita kumpulkan video mana dan subscriber mana menjadi [[Intelligence|metoda]] penyembuhan.

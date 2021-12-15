@@ -1097,6 +1097,9 @@ Proses ''[[penyebaran|https://github.com/chetabahana/portfolio/wiki#basis]]'' in
 * Feedback yang mendapat like paling banyak akan muncul secara otomatis karena kita setel paling atas ([[top|https://github.com/chetabahana/tensorflow/wiki/Algorithm#korelasi]]).
 * Feedback ini kita kounter dengan [[upload video|https://github.com/chetabahana/tensorflow/wiki/Algorithm#form]] lagi jadi langkahnya balik ke awal lagi demikian seterusnya.
 </blockquote>''
+
+Jadi mekanismenya mirip dengan di ''[[StackOverflow|https://stackoverflow.com]]'' namun kita tidak mungkin diakusikan kasus ini disitu jadi kita pancing dengan upload video.
+
 ====Branching====
 
 ====Manuscript====

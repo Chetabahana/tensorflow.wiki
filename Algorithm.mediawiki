@@ -1092,6 +1092,7 @@ Proses ''[[penyebaran|https://github.com/chetabahana/portfolio/wiki#basis]]'' in
 * Data ini kita ratakan sumbunya dengan [[Metoda Newton|https://github.com/chetabahana/tensorflow/wiki/Algorithm#grounds]] yang merupakan bagian (modul) dari Tensorflow.
 * Dari operasi epoch dari data ini kita kumpulkan video mana dan subscriber mana menjadi metoda penyembuhan.
 * Menguji validitas dari hasilnya akan ketahuan dengan melihat feedback di video yang sudah kita siapkan.
+* Feedback yang mendapat like paling banyak akan muncul secara otomatis karena kita setel paling atas (top).
 </blockquote>''
 ====Branching====
 

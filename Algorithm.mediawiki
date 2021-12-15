@@ -850,7 +850,9 @@ Disini kita sudah menerapkan cara lebah pilih bunga dimana kompetensi viewer itu
 
 [[https://user-images.githubusercontent.com/36441664/145699999-593c7431-f1c6-4cc0-812e-54036481eebf.png]]
 
-[[https://user-images.githubusercontent.com/36441664/146121947-2d359f3a-0b18-46a6-b3f7-e3321688cde7.png]]
+[[<img src=https://user-images.githubusercontent.com/36441664/146121947-2d359f3a-0b18-46a6-b3f7-e3321688cde7.png>|https://support.google.com/google-ads/answer/2454137]]
+
+<blockquote>Be aware when making changes to your campaign and pay attention to the estimates that Google Ads gives you. If you lowered the bid, narrowed your targeting, or changed something else in your campaign’s settings, it may cause the campaign to not perform as well as it used to. To isolate when changes were made to the campaign, check your ''[[change history|https://support.google.com/google-ads/answer/2454137]]'' and undo any previous changes that you made.</blockquote>
 
 Setelah dijalankan terbukti mereka ini jauh lebih kritis. Tidak semudah permirsa sebelumnya untuk subscribe menandakan video kita tidak menarik.
 

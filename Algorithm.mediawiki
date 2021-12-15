@@ -1018,7 +1018,7 @@ Skema mirror inilah yang sebenarnya membawa proses Sistem DNA kedalam formasi an
 
 Detilnya sangat panjang untuk dibahas disini karena merupakan bab tersendiri seperti halnya [[home|tensorflow]] jadi saya bahas ''[[terpisah|https://github.com/chetabahana/chetabahana.github.io/wiki/139#template]]'' dimana kita akan sampai ke formasi berikut ini:
 
-```json
+```
 True Prime Pairs:
 (5,7), (11,13), (17,19)
 

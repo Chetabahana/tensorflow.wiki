@@ -1095,7 +1095,7 @@ Proses ''[[penyebaran|https://github.com/chetabahana/portfolio/wiki#basis]]'' in
 * Penaikkan bobot ini dilakukan secara proporsional terus menerus mengikuti hasil operasi tensorflow tadi.
 * Menguji validitas dari hasilnya akan ketahuan dengan melihat feedback di video yang sudah kita siapkan.
 * Feedback yang mendapat like paling banyak akan muncul secara otomatis karena kita setel paling atas (top).
-* Feedback ini kita kounter dengan upload video lagi jadi langkahnya balik ke awal lagi demikian seterusnya.
+* Feedback ini kita kounter dengan [[upload video|https://github.com/chetabahana/tensorflow/wiki/Algorithm#form]] lagi jadi langkahnya balik ke awal lagi demikian seterusnya.
 </blockquote>''
 ====Branching====
 

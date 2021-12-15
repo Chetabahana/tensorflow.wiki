@@ -1094,6 +1094,7 @@ Proses ''[[penyebaran|https://github.com/chetabahana/portfolio/wiki#basis]]'' in
 * Setiap video yang muncul dari operasi ini dinaikan budgetnya supaya makin banyak dilihat oleh yang lain.
 * Menguji validitas dari hasilnya akan ketahuan dengan melihat feedback di video yang sudah kita siapkan.
 * Feedback yang mendapat like paling banyak akan muncul secara otomatis karena kita setel paling atas (top).
+* Feedback ini kita kounter dengan upload video lagi jadi langkahnya balik ke awal lagi demikian seterusnya.
 </blockquote>''
 ====Branching====
 

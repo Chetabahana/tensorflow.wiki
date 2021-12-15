@@ -1101,7 +1101,7 @@ Proses ''[[penyebaran|https://github.com/chetabahana/portfolio/wiki#basis]]'' in
 * Penaikkan bobot ini dilakukan secara [[Commissioning|proporsional]] terus menerus mengikuti hasil operasi tensorflow tadi ('''datatrain''').
 * Pengujian [[Measurentments|validitas]] dari hasilnya akan ketahuan dengan melihat feedback di video yang sudah kita siapkan.
 * Feedback yang mendapat like paling banyak akan muncul secara otomatis sebagai '''dataset''' karena kita setel paling atas ([[top|https://github.com/chetabahana/tensorflow/wiki/Algorithm#korelasi]]).
-* Feedback ini kita kounter dengan [[upload video|https://github.com/chetabahana/tensorflow/wiki/Algorithm#form]] lagi jadi langkahnya balik ke awal lagi demikian seterusnya.
+* Feedback ini kita kounter lagi dengan [[upload video|https://github.com/chetabahana/tensorflow/wiki/Algorithm#form]] jadi langkahnya balik ke awal lagi demikian seterusnya hingga hasilnya makin akurat.
 </blockquote>''
 
 Jadi mekanismenya mirip dengan di ''[[StackOverflow|https://stackoverflow.com/users/4058484/chetabahana?tab=profile]]'' namun kita tidak mungkin mencari solusi kasus ini secara detil disitu. Karenanya kita pancing dengan upload video di ''[[Youtube|https://www.youtube.com/channel/UCOsNkZ66SBJcuTBR2dcWeSA]]''.

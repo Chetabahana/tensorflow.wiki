@@ -1086,6 +1086,10 @@ Proses ''[[penyebaran|https://github.com/chetabahana/portfolio/wiki#basis]]'' in
 
 ===Delivery===
 
+====Branching====
+
+====Manuscript====
+
 ''<blockquote>
 * Dalam dua (2) tahun ini kita canangkan seribu (1000) video diharapkan dapat seribu (1000) subscriber. 
 * Jika masing² subscriber menonton semua video maka datanya akan ada 1000 kali 1000 atau sejuta (1000.000).
@@ -1098,11 +1102,18 @@ Proses ''[[penyebaran|https://github.com/chetabahana/portfolio/wiki#basis]]'' in
 * Feedback ini kita kounter dengan [[upload video|https://github.com/chetabahana/tensorflow/wiki/Algorithm#form]] lagi jadi langkahnya balik ke awal lagi demikian seterusnya.
 </blockquote>''
 
-Jadi mekanismenya mirip dengan di ''[[StackOverflow|https://stackoverflow.com]]'' namun kita tidak mungkin diakusikan kasus ini disitu jadi kita pancing dengan upload video.
+Jadi mekanismenya mirip dengan di ''[[StackOverflow|https://stackoverflow.com/users/4058484/chetabahana?tab=profile]]'' namun kita tidak mungkin diakusikan kasus ini disitu jadi kita pancing dengan upload video.
 
-====Branching====
+Tak lupa saya haturkan terimakasih atas waktunya.
 
-====Manuscript====
+Sekian.<br>15.05.1443H
+
+
+'''SALAM Sukses!'''<br>
+'''© [[Chetabahana Project|https://github.com/MarketLeader]]'''<br>
+[[<img src=https://stackexchange.com/users/flair/5054985.png>|https://stackoverflow.com/users/4058484/chetabahana?tab=profile]]  
+
+
 ==''Referensi''==
 
 * [[Reallocate weight of execution to portfolio|https://github.com/chetabahana/chetabahana.github.io/pull/69]]

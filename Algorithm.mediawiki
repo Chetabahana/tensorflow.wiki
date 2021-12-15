@@ -1102,7 +1102,7 @@ Proses ''[[penyebaran|https://github.com/chetabahana/portfolio/wiki#basis]]'' in
 * Feedback ini kita kounter dengan [[upload video|https://github.com/chetabahana/tensorflow/wiki/Algorithm#form]] lagi jadi langkahnya balik ke awal lagi demikian seterusnya.
 </blockquote>''
 
-Jadi mekanismenya mirip dengan di ''[[StackOverflow|https://stackoverflow.com/users/4058484/chetabahana?tab=profile]]'' namun kita tidak mungkin cari solusi kasus ini secara detil disitu jadi kita pancing dengan upload video.
+Jadi mekanismenya mirip dengan di ''[[StackOverflow|https://stackoverflow.com/users/4058484/chetabahana?tab=profile]]'' namun kita tidak mungkin mencari solusi kasus ini secara detil disitu jadi kita pancing dengan upload video.
 
 Tak lupa saya haturkan terimakasih atas waktunya.
 

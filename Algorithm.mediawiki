@@ -1096,9 +1096,9 @@ Proses ''[[penyebaran|https://github.com/chetabahana/portfolio/wiki#basis]]'' in
 * Dalam dua (2) tahun ini kita canangkan upload seribu (1000) video dan dapatkan seribu (1000) subscriber kompeten. 
 * Jika masing² subscriber menonton semua video maka datanya akan ada 1000 kali 1000 atau sejuta (1000.000).
 * Data ini kita ratakan sumbunya dengan [[Metoda Newton|https://github.com/chetabahana/tensorflow/wiki/Algorithm#grounds]] yang merupakan bagian (modul) dari Tensorflow.
-* Dari operasi '''epoch''' dari data ini kita kumpulkan video mana dan subscriber mana menjadi [[Intelligence|metoda]] penyembuhan ('''datatrain''').
+* Dari operasi '''epoch''' dari data ini kita kumpulkan video mana dan subscriber mana menjadi [[Intelligence|metoda]] penyembuhan.
 * Setiap video yang muncul dari operasi ini dinaikan [[Programming|bobotnya]] supaya makin banyak dilihat oleh yang lain.
-* Penaikkan bobot ini dilakukan secara [[Commissioning|proporsional]] terus menerus mengikuti hasil operasi tensorflow tadi.
+* Penaikkan bobot ini dilakukan secara [[Commissioning|proporsional]] terus menerus mengikuti hasil operasi tensorflow tadi ('''datatrain''').
 * Pengujian [[Measurentments|validitas]] dari hasilnya akan ketahuan dengan melihat feedback di video yang sudah kita siapkan.
 * Feedback yang mendapat like paling banyak akan muncul secara otomatis sebagai '''dataset''' karena kita setel paling atas ([[top|https://github.com/chetabahana/tensorflow/wiki/Algorithm#korelasi]]).
 * Feedback ini kita kounter dengan [[upload video|https://github.com/chetabahana/tensorflow/wiki/Algorithm#form]] lagi jadi langkahnya balik ke awal lagi demikian seterusnya.

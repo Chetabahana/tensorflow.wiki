@@ -829,11 +829,12 @@ Filosofi ini juga bisa kita terapkan sebagai salah satu solusi dari penderita Al
 
 ====Outlook====
 
+* [[Frequency Capping: A Quick Guide for Publishers|https://www.adpushup.com/blog/frequency-capping/]]
 * [[Fix ad serving and performance issues in Video campaigns|https://support.google.com/google-ads/answer/10977314?hl=en]]
 
 Karenanya saya sampai ke penggolongan pemirsa dengan kelas yang sangat spesifik hanya tersedia 10K dari 10B yang dimiliki Google Ads seperti terlihat pada gambar berikut:
 
-<br>[[<img src=https://user-images.githubusercontent.com/36441664/145668150-ddedb7a8-e088-4aae-864e-18fca74d4b07.png>|https://user-images.githubusercontent.com/36441664/145668150-ddedb7a8-e088-4aae-864e-18fca74d4b07.png]]
+<br>[[<img src=https://user-images.githubusercontent.com/36441664/146131906-b4d0a011-7fdb-4bec-9f67-57520f52201e.png>|https://user-images.githubusercontent.com/36441664/146131906-b4d0a011-7fdb-4bec-9f67-57520f52201e.png]]
 
 Disini kita sudah menerapkan cara lebah pilih bunga dimana kompetensi viewer itu jauh lebih penting daripada jumlah. Berikut ini item² klasifikasi yang menjadi pertimbangan:
 
@@ -848,7 +849,7 @@ Disini kita sudah menerapkan cara lebah pilih bunga dimana kompetensi viewer itu
 * Setelan biaya harian Rp. 10K terhitung masuk akal bagi sebagian besar orang yang butuh obat dan metoda penyembuhan yang tepat. Bukan untuk kembali modal.
 </blockquote>''
 
-[[https://user-images.githubusercontent.com/36441664/145699999-593c7431-f1c6-4cc0-812e-54036481eebf.png]]
+[[https://user-images.githubusercontent.com/36441664/146131881-ac1cbd2d-c53d-49a1-913e-b0218cbca3fa.png]]
 
 [[<img src=https://user-images.githubusercontent.com/36441664/146121947-2d359f3a-0b18-46a6-b3f7-e3321688cde7.png>|https://support.google.com/google-ads/answer/2454137]]
 

@@ -1069,7 +1069,7 @@ Formasi ini akan dilanjut dengan formasi komponen lain seperti CD, DVD dan tak k
 
 [[Untouched-Intelligences#scheme|<img src=https://user-images.githubusercontent.com/36441664/130899101-671bc0ca-29c4-405c-8588-303cfc56ebab.png>]]
 
-Pada gambar di atas Anda bisa lihat untuk Tensorflow ini saya alokasikan gradient dengan nilai 7, 16, 30, 32, 36, 50, 52. Fungsi dari nilai ini akan dijelaskan secara detil pada halaman² yang akan Anda jumpai sebelum dan setelah halaman yang sedang Anda simak ini:
+Pada gambar di atas Anda bisa lihat untuk Tensorflow ini saya alokasikan gradient dengan nilai 7, 16, 30, 32, 36, 50, 52. Fungsi dari nilai ini akan dijelaskan secara detil pada halaman² yang bisa Anda jumpai sebelum dan setelah halaman yang sedang Anda simak ini:
 
 * Gradient: 7 - [[Brainware]]
 * Gradient: 16 - [[Algorithm]]
@@ -1079,11 +1079,11 @@ Pada gambar di atas Anda bisa lihat untuk Tensorflow ini saya alokasikan gradien
 * Gradient: 50 - [[Measurentments]]
 * Gradient: 52 - [[Untouched Intelligences]]
 
-Saat booting profile di Drive B: ini kita uji lagi secara menyeluruh via dataset yang kita simpan di Drive A: Jika cocok maka kita sebar lagi mulai dari tiga (3) drive seperti yang dijelaskan di atas.
+Seperti yang sudah dijelaskan di topik ''[[Hardware]]'' uji prosesnya bisa dilakukan dengan komputer dimana saat booting profile di Drive B: ini kita uji lagi secara menyeluruh via dataset yang kita simpan di Drive A: Jika cocok maka kita sebar lagi mulai dari tiga (3) drive.
 
-[[https://user-images.githubusercontent.com/36441664/128033043-7bfc9d38-3a46-4124-bf1c-30a53c6bf086.png]]
+<br>[[https://user-images.githubusercontent.com/36441664/128033043-7bfc9d38-3a46-4124-bf1c-30a53c6bf086.png]]
 
-Proses ''[[penyebaran|https://github.com/chetabahana/portfolio/wiki#basis]]'' ini akan merupakan proses yang paling rumit. Karena kita harus otomatisasi akses ke Google Ads pada posisi yang tepat.
+Sedangkan untuk implementasinya secara online maka proses ''[[penyebaran|https://github.com/chetabahana/portfolio/wiki#basis]]'' ini akan merupakan proses yang paling rumit. Karena kita harus otomatisasi akses ke Google Ads pada posisi yang tepat.
 
 Detilnya akan dituangkan secara terpisah di ''[[Google-Trends-API|https://github.com/MarketLeader/Google-Trends-API/wiki]]''.
 

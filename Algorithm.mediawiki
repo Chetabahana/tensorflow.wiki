@@ -1080,8 +1080,6 @@ Detilnya akan dituangkan secara terpisah di ''[[Google-Trends-API|https://github
 
 *[[Why We May Already Have A Cure for Alzheimer's Disease - Youtube|https://youtu.be/yBhUs_S7YxA]]
 
-[[<img src=https://user-images.githubusercontent.com/36441664/93325813-13169b00-f842-11ea-9657-0b47bdb530a5.jpg>|https://github.com/chetabahana/chetabahana.github.io/wiki#skema]]
-
 ====Branching====
 
 Jadi disini realisasinya kita mulai dari bentuk segi enam (6) dari sarang lebah dimana kita akan buat enam (6) Grup Ads mengikuti karakter angka enam (6):
@@ -1111,6 +1109,8 @@ Berikut kita ulas bagaimana korelasinya.
 
 * [[How many users does Stack Overflow actually have?|https://meta.stackexchange.com/a/281991]]
 * [[YouTube's latest change to 'reduce their impact on creators' sparks online storm|https://www.nzherald.co.nz/entertainment/youtubes-latest-change-to-reduce-their-impact-on-creators-sparks-online-storm/FKXSAPKYFAU6GBJAM4HAQSWOVQ/?outputType=amp]]
+
+[[<img src=https://user-images.githubusercontent.com/36441664/93325813-13169b00-f842-11ea-9657-0b47bdb530a5.jpg>|https://github.com/chetabahana/chetabahana.github.io/wiki#skema]]
 
 ''<blockquote>
 * Dalam dua (2) tahun ini kita canangkan upload seribu (1000) video dan dapatkan seribu (1000) subscriber [[kompeten|https://github.com/chetabahana/tensorflow/wiki/Algorithm#outlook]]. 

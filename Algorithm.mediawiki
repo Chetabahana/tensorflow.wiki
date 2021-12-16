@@ -1082,7 +1082,9 @@ Saat booting profile di Drive B: ini kita uji lagi secara menyeluruh via dataset
 
 [[https://user-images.githubusercontent.com/36441664/128033043-7bfc9d38-3a46-4124-bf1c-30a53c6bf086.png]]
 
-Proses ''[[penyebaran|https://github.com/chetabahana/portfolio/wiki#basis]]'' ini akan merupakan proses yang paling rumit. Karena kita harus otomatisasi akses dari installer ke komputer pada posisi yang tepat saat komputernya booting.
+Proses ''[[penyebaran|https://github.com/chetabahana/portfolio/wiki#basis]]'' ini akan merupakan proses yang paling rumit. Karena kita harus otomatisasi akses ke Google Ads pada posisi yang tepat.
+
+Detilnya akan dituangkan secara terpisah di ''[[Google-Trends-API|https://github.com/MarketLeader/Google-Trends-API/wiki]]''.
 
 ===Delivery===
 

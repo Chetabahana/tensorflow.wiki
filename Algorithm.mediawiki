@@ -1099,7 +1099,7 @@ Jadi disini realisasinya kita mulai dari bentuk segi enam (6) dari sarang lebah 
 
 ; 1 + 2 + 3 = 1 x 2 x 3 = 6
 
-Caranya ini ''[[Intelligence|dikelompokan]]'' mulai dari kasus² yang sejenis dengan kasus yang sudah solve . 
+Caranya ini ''[[Intelligence|dikelompokan]]'' mulai dari kasus² yang sejenis dengan kasus yang sudah solve. Karenanaya kita harus mulai dari mengumpulkan referensi. Kemudian kita bawa mereka satu persatu ke arah (trend) solusi pengobatan.
 
 ```
 Kelompok  | Sifat Objek: Statis              | Sifat Objek: Dinamis        | ∑
@@ -1111,7 +1111,7 @@ Algoritma | Unsolved Hallucination (Bilangan)| Medication (Kerumitan)      | 2
  ∑ items  |             3 items              |            3 items          | 6
 ```
 
-Pengelompokan ini akan saya merupakan kunci dari bentuk '''segi enam (6)''' sarang lebah dimana saya mengambil analogi dari kasus milenial yang terjadi secara geometri. Bentuk pengelompokannya adalah seperti berikut:
+Pengelompokan ini akan saya merupakan kunci dari bentuk '''segi enam (6)''' sarang lebah dimana saya mengambil analogi dari kasus milenial yang saya kelompokan mulai dari kasus geometri. Bentuk pengelompokannya adalah seperti berikut:
 
 ```
 Kelompok  | Sifat Objek: Statis              | Sifat Objek: Dinamis        | ∑

@@ -1152,7 +1152,7 @@ Padahal kestabilan itu sendiri adalah default. Itulah sebabnya solusinya sendiri
 
 Tak heran jika kasusnya berputar² saja disitu gak sampe² ke solusinya itu sendiri. Hal ini jika saya padankan dengan kasus milenial maka jawabannya ada di '''P vs NP Problems'''.
 
-[[https://user-images.githubusercontent.com/36441664/84623744-1b410080-af0a-11ea-978b-e1fd1961985d.jpg]]
+[[<img src=https://user-images.githubusercontent.com/36441664/84623744-1b410080-af0a-11ea-978b-e1fd1961985d.jpg>|https://github.com/chetabahana/chetabahana.github.io/wiki/Application#konsep]]
 
 Yang jadi masalah adalah untuk memecahkan kasus ini maka dia butuh solusi dari enam (6) kasus lainnya. Nah dari apa yang sudah saya uraikan di halaman ini maka yang akan kita coba lakukan langkahnya seperti berikut ini:
 

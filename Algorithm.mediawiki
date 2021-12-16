@@ -1099,7 +1099,7 @@ Jadi disini realisasinya kita mulai dari bentuk segi enam (6) dari sarang lebah 
 
 ; 1 + 2 + 3 = 1 x 2 x 3 = 6
 
-Caranya ini ''[[Intelligence|dikelompokan]]'' mulai dari kasus² sejenis dengan kasus yang sudah solve. Disini kita harus mulai dari mengumpulkan referensi dengan berbagai macam sumber antara lain ''[[BigQuery]]''. Kemudian kita bawa mereka satu persatu ke arah (trend) solusi pengobatan.<br><br>
+Caranya ini ''[[Intelligence|dikelompokan]]'' mulai dari kasus² sejenis dengan kasus yang sudah solve. Disini kita harus mulai dari mengumpulkan referensi dari berbagai macam sumber antara lain ''[[BigQuery|https://glints.com/id/lowongan/google-bigquery-adalah/]]''. Kemudian kita bawa mereka satu persatu ke arah (trend) solusi pengobatan.<br><br>
 
 ```
 Kelompok  | Sifat Objek: Statis              | Sifat Objek: Dinamis        | ∑

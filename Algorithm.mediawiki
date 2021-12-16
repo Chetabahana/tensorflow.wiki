@@ -1108,7 +1108,7 @@ Algoritma | Riemann Hypothesis (Bilangan)    | P vs NP Problem (Kerumitan) | 2
  ∑ items  |             3 items              |            3 items          | 6
 ```
 
-Disini kita atur satu (1) video sebagai ''[[pintu masuk|https://github.com/chetabahana/tensorflow/wiki/Untouched-Intelligences#umum]]'' bagi solusi enam (6) grup tersebut. Dimana sepanjang karakter angka enam (6) terpenuhi oleh yang belum solve maka harusnya di dalam salah satu (1) solusi yang sudah solve ini ada kisi² untuk enam (6) algoritma default lainnya. 
+Disini kita atur satu (1) video sebagai ''[[pintu masuk|https://github.com/chetabahana/tensorflow/wiki/Untouched-Intelligences#umum]]'' bagi solusi enam (6) grup ini. Dimana sepanjang karakter angka enam (6) terpenuhi oleh yang belum solve maka harusnya di dalam salah satu (1) solusi yang sudah solve ini ada kisi² untuk enam (6) algoritma default lainnya. 
 
 [[<img src=https://user-images.githubusercontent.com/36441664/83422567-ecc81d80-a453-11ea-880c-1a9dff069339.jpeg>|https://github.com/chetabahana/chetabahana.github.io/wiki/Collections#Delegasi]]
 

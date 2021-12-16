@@ -827,7 +827,7 @@ Menurut saya ini sudah diluar batas kemampuan tensorflow karena dia hanya menamp
 Sebagai penutup berikut alokasi vektor untuk tensorflow dalam ''[[struktur projek|https://chetabahana.github.io/feed.json]]'' yang ditempatkan pada posisi dimana gradiennya dimulai di angka '''7 ke 16''' dan berujung di angka 52.
 
 
-```json
+```
 ---
 myId: 68
 weight: 2
@@ -840,7 +840,8 @@ tags: [7,16,32,33,36,50,52]
 ---
 ```
 
-Alasan sampai ke gradien ini panjang ceritanya, singkatnya ini merupakan ''[[daur ulang|https://github.com/chetabahana/tensorflow/wiki/Untouched-Intelligences#umum]]'' yang bisa saya asumsikan sebagai pengecualian dari keterbatasan tensorflow tadi. 
+Alasan sampai ke gradien [[Brainware|7]], [[Algorithm|16]], [[Intelligence|32]], [[Programming|33]], [[Commissioning|36]], [[Measurentments|50]], dan [[Untouched Intelligences|52]]
+ini panjang ceritanya, singkatnya ini merupakan ''[[daur ulang|https://github.com/chetabahana/tensorflow/wiki/Untouched-Intelligences#umum]]'' yang bisa saya asumsikan sebagai pengecualian dari keterbatasan tensorflow tadi. 
 
 [[<img src=https://user-images.githubusercontent.com/36441664/130899101-671bc0ca-29c4-405c-8588-303cfc56ebab.png>|https://chetabahana.github.io/feed.json]]
 

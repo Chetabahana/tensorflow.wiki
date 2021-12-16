@@ -1148,7 +1148,7 @@ Itulah sebabnya solusinya sendiri akan sangat rumit, jika saya padankan dengan k
 
 [[https://user-images.githubusercontent.com/36441664/84623744-1b410080-af0a-11ea-978b-e1fd1961985d.jpg]]
 
-Yang jadi masalah adalah untuk memecahkan kasus ini maka dia butuh solusi dari enam (6) kasus lainnya. Nah daei yang sudah saya uraikam di halaman ini maka yang akan kita coba lakukan langkahnya seperti berikut ini:
+Yang jadi masalah adalah untuk memecahkan kasus ini maka dia butuh solusi dari enam (6) kasus lainnya. Nah dari apa yang sudah saya uraikan di halaman ini maka yang akan kita coba lakukan langkahnya seperti berikut ini:
 
 ''<blockquote>
 * Dalam dua (2) tahun ini kita canangkan upload seribu (1000) video dan dapatkan seribu (1000) subscriber [[kompeten|https://github.com/chetabahana/tensorflow/wiki/Algorithm#outlook]]. 

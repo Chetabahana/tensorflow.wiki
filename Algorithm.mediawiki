@@ -1085,7 +1085,8 @@ Seperti yang sudah dijelaskan di topik ''[[Hardware]]'' uji prosesnya bisa dilak
 
 Sedangkan untuk implementasinya secara online maka proses ''[[penyebaran|https://github.com/chetabahana/portfolio/wiki#basis]]'' ini akan merupakan proses yang paling rumit. Karena kita harus otomatisasi akses ke Google Ads pada posisi yang tepat.
 
-Detilnya akan dituangkan secara terpisah di ''[[Google-Trends-API|https://github.com/MarketLeader/Google-Trends-API/wiki]]''.
+Detilnya akan dituangkan secara terpisah di ''[[Google-Trends-API|https://github.com/MarketLeader/Google-Trends-API/wiki]]''.<br>
+Berikut kita ulas secara garis besarnya.
 
 ===Delivery===
 

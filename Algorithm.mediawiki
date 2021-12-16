@@ -1136,7 +1136,20 @@ Berikut kita ulas bagaimana korelasinya.
 * [[How many users does Stack Overflow actually have?|https://meta.stackexchange.com/a/281991]]
 * [[YouTube's latest change to 'reduce their impact on creators' sparks online storm|https://www.nzherald.co.nz/entertainment/youtubes-latest-change-to-reduce-their-impact-on-creators-sparks-online-storm/FKXSAPKYFAU6GBJAM4HAQSWOVQ/?outputType=amp]]
 
+Seperti sudah dijelaskan di halaman muka bahwa Alam Seisinya ininadalah Default. Yang tidak default adalah akal pikiran manusia. Kasus Alzheimer menyebabkan akan pikiran manusia itu menjadi default karena dia dikuasai zat abnormal yg lain dari akal. Ini menyebabkan '''ketidakstabilan'''.
+
 [[<img src=https://user-images.githubusercontent.com/36441664/93325813-13169b00-f842-11ea-9657-0b47bdb530a5.jpg>|https://github.com/chetabahana/chetabahana.github.io/wiki#skema]]
+bahwa :
+
+Jadi kesimpulannya untik supaya kembalinya kestabilan ini adalah:
+
+'''<blockquote>Default dari akal pikiran manusia itu adalah tidak default itu sendiri.</blockquote>'''
+
+Itulah sebabnya solusinya sendiri akan sangat rumit, jika saya padankan dengan kasus milenial maka jawabannya ada di '''P vs NP Problems'''.
+
+[[https://user-images.githubusercontent.com/36441664/84623744-1b410080-af0a-11ea-978b-e1fd1961985d.jpg]]
+
+Yang jadi masalah adalah untuk memecahkan kasus ini maka dia butuh solusi dari enam (6) kasus lainnya. Nah daei yang sudah saya uraikam di halaman ini maka yang akan kita coba lakukan langkahnya seperti berikut ini:
 
 ''<blockquote>
 * Dalam dua (2) tahun ini kita canangkan upload seribu (1000) video dan dapatkan seribu (1000) subscriber [[kompeten|https://github.com/chetabahana/tensorflow/wiki/Algorithm#outlook]]. 

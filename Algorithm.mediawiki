@@ -113,7 +113,8 @@ Itu yang akan saya uraikan bagaimana algoritmanya:
 
 Algoritma yang akan kita jalankan adalah algoritma ''[[terapi lebah|https://id.m.wikipedia.org/wiki/Terapi_lebah]]'' dimana di sarangnya itu dia simpan madu yang didalamnya terkandung obat yang menyembuhkan penyakit.
 
-<br>[[<img src=https://user-images.githubusercontent.com/36441664/93344729-34848080-f85c-11ea-9d40-bca89e281f61.jpg>|https://github.com/chetabahana/chetabahana.github.io/wiki#orientasi]]
+<br>[[https://user-images.githubusercontent.com/36441664/146381545-9af3e17c-b5e9-4941-8c4b-596733b3dd82.gif]]
+
 
 Prosesnya dilakukan dua (2) kali. Pertama medianya adalah Youtube dimana dia mempunyai '''Subscriber''' yang akan kita cari, utamanya mereka² yang kompeten di bidang alzheimer. Jadi ini layaknya seekor lebah yang ''[[menyaring|https://github.com/chetabahana/tensorflow/wiki/Algorithm#pattern]]'' sari² bunga dari sekian banyak bunga yang ada.
 
@@ -1080,7 +1081,7 @@ Detilnya akan dituangkan secara terpisah di ''[[Google-Trends-API|https://github
 
 *[[Why We May Already Have A Cure for Alzheimer's Disease - Youtube|https://youtu.be/yBhUs_S7YxA]]
 
-[[https://user-images.githubusercontent.com/36441664/146381545-9af3e17c-b5e9-4941-8c4b-596733b3dd82.gif]]
+[[<img src=https://user-images.githubusercontent.com/36441664/93344729-34848080-f85c-11ea-9d40-bca89e281f61.jpg>|https://github.com/chetabahana/chetabahana.github.io/wiki#orientasi]]
 
 ====Branching====
 

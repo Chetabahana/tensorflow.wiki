@@ -1099,11 +1099,23 @@ Jadi disini realisasinya kita mulai dari bentuk segi enam (6) dari sarang lebah 
 
 ; 1 + 2 + 3 = 1 x 2 x 3 = 6
 
-Caranya mereka ini dikelompokan mulai dari kasus² yang sejenis dengan kasus yang sudah solve yaitu secara geometri. Bentuk pengelompokannya adalah seperti berikut:
+Caranya mereka ini dikelompokan mulai dari kasus² yang sejenis dengan kasus yang sudah solve yaitu secara geometri. 
 
 ```
 Kelompok  | Sifat Objek: Statis              | Sifat Objek: Dinamis        | ∑
-----------+------------------------------------+------------------------------
+----------+----------------------------------+------------------------------
+Geometri  | Main References (Kurva Elips)    | Residential Care (Topologi) | 2
+Mekanika  | Actual Daily Lives (Partikel)    | Rehabilitation (Turbulensi) | 2
+Algoritma | Unsolved Hallucination (Bilangan)| Medication (Kerumitan)      | 2
+==========+==================================+=============================+==
+ ∑ items  |             3 items              |            3 items          | 6
+```
+
+Bentuk pengelompokannya adalah seperti berikut:
+
+```
+Kelompok  | Sifat Objek: Statis              | Sifat Objek: Dinamis        | ∑
+----------+----------------------------------+------------------------------
 Geometri  | BSD Conjecture (Kurva Elips)     | Hodge Conjecture (Topologi) | 2
 Mekanika  | Yang–Mills & Mass Gap (Partikel) | Navier–Stokes (Turbulensi)  | 2
 Algoritma | Riemann Hypothesis (Bilangan)    | P vs NP Problem (Kerumitan) | 2

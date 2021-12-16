@@ -1069,6 +1069,16 @@ Formasi ini akan dilanjut dengan formasi komponen lain seperti CD, DVD dan tak k
 
 [[Untouched-Intelligences#scheme|<img src=https://user-images.githubusercontent.com/36441664/130899101-671bc0ca-29c4-405c-8588-303cfc56ebab.png>]]
 
+Pada gambar di atas Anda bisa lihat untuk Tensorflow ini saya alokasikan gradient dengan nilai 7, 16, 30, 32, 36, 50, 52. Fungsi dari nilai ini akan dijelaskan secara detil pada halaman² yang akan Anda jumpai sebelum dan setelah halaman yang sedang Anda simak ini:
+
+* Gradient: 7 - [[Brainware]]
+* Gradient: 16 - [[Algorithm]]
+* Gradient: 30 - [[Intelligence]]
+* Gradient: 32 - [[Programming]]
+* Gradient: 36 - [[Commissioning]]
+* Gradient: 50 - [[Measurentments]]
+* Gradient: 52 - [[Untouched Intelligences]]
+
 Saat booting profile di Drive B: ini kita uji lagi secara menyeluruh via dataset yang kita simpan di Drive A: Jika cocok maka kita sebar lagi mulai dari tiga (3) drive seperti yang dijelaskan di atas.
 
 [[https://user-images.githubusercontent.com/36441664/128033043-7bfc9d38-3a46-4124-bf1c-30a53c6bf086.png]]

@@ -1094,6 +1094,7 @@ Detilnya akan dituangkan secara terpisah di ''[[Google-Trends-API|https://github
 
 ====Manuscript====
 
+* [[How many users does Stack Overflow actually have?|https://meta.stackexchange.com/a/281991]]
 * [[YouTube's latest change to 'reduce their impact on creators' sparks online storm|https://www.nzherald.co.nz/entertainment/youtubes-latest-change-to-reduce-their-impact-on-creators-sparks-online-storm/FKXSAPKYFAU6GBJAM4HAQSWOVQ/?outputType=amp]]
 
 ''<blockquote>

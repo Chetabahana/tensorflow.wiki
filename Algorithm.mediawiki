@@ -1112,7 +1112,7 @@ Algoritma | Unsolved Hallucination (Bilangan)| Medication (Kerumitan)      | 2
  ∑ items  |             3 items              |            3 items          | 6
 ```
 
-Pengelompokan ini akan merupakan kunci dari bentuk '''segi enam (6)''' sarang lebah dimana saya mengambil analogi dari kasus milenial yang saya kelompokan mulai dari kasus geometri. Bentuk pengelompokannya adalah seperti berikut:
+Pengelompokan ini akan merupakan kunci dari bentuk '''segi enam (6)''' sarang lebah dimana saya mengambil analogi dari ''[[Tujuh (7) Kasus Milenial|https://github.com/chetabahana/chetabahana.github.io/wiki/Package#formasi]]'' yang saya kelompokan mulai dari kasus geometri. Bentuk pengelompokannya adalah seperti berikut:
 
 ```
 Kelompok  | Sifat Objek: Statis              | Sifat Objek: Dinamis        | ∑

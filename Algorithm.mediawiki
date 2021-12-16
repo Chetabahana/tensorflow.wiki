@@ -1144,9 +1144,9 @@ Kasus Alzheimer menyebabkan akan pikiran manusia itu secara progresif menjadi de
 
 '''''<blockquote>DEFAULT dari akal pikiran manusia itu adalah TIDAK DEFAULT itu sendiri.</blockquote>'''''
 
-Itulah sebabnya solusinya sendiri akan sangat rumit. Seolah kita mesti mencari solusi yang benarnya itu yang DEFAULT atau TIDAK DEFAULT. Atau yang benar itu NOL (0) atau SATU (1). Berputar² saja disitu gak sampe² ke solusinya itu sendiri. 
+Itulah sebabnya solusinya sendiri akan sangat rumit. Seolah kita mesti mencari solusi yang benarnya itu yang DEFAULT atau TIDAK DEFAULT. Atau yang benar itu NOL (0) atau SATU (1). 
 
-Jika saya padankan dengan kasus milenial maka jawabannya ada di '''P vs NP Problems'''.
+Tak heran jika kasusnya berputar² saja disitu gak sampe² ke solusinya itu sendiri. Hal ini jika saya padankan dengan kasus milenial maka jawabannya ada di '''P vs NP Problems'''.
 
 [[https://user-images.githubusercontent.com/36441664/84623744-1b410080-af0a-11ea-978b-e1fd1961985d.jpg]]
 

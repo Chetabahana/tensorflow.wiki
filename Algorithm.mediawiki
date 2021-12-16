@@ -1142,7 +1142,7 @@ Seperti dijelaskan di ''[[halaman akhir|https://github.com/chetabahana/tensorflo
 
 Kasus Alzheimer menyebabkan akan pikiran manusia itu menjadi default karena dia dikuasai zat abnormal yg lain dari akal. Ini menyebabkan '''Ketidakstabilan'''. Jadi kesimpulannya untuk supaya kembalinya kestabilan ini adalah:
 
-'''<blockquote>Default dari akal pikiran manusia itu adalah tidak default itu sendiri.</blockquote>'''
+'''''<blockquote>DEFAULT dari akal pikiran manusia itu adalah TIDAK DEFAULT itu sendiri.</blockquote>'''''
 
 Itulah sebabnya solusinya sendiri akan sangat rumit, jika saya padankan dengan kasus milenial maka jawabannya ada di '''P vs NP Problems'''.
 

@@ -1080,7 +1080,7 @@ Detilnya akan dituangkan secara terpisah di ''[[Google-Trends-API|https://github
 
 *[[Why We May Already Have A Cure for Alzheimer's Disease - Youtube|https://youtu.be/yBhUs_S7YxA]]
 
-[[https://user-images.githubusercontent.com/36441664/93325813-13169b00-f842-11ea-9657-0b47bdb530a5.jpg]]
+[[<ing src=https://user-images.githubusercontent.com/36441664/93325813-13169b00-f842-11ea-9657-0b47bdb530a5.jpg>|https://github.com/chetabahana/chetabahana.github.io/wiki#skema]]
 
 ====Branching====
 

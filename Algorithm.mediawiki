@@ -1092,6 +1092,29 @@ Detilnya akan dituangkan secara terpisah di ''[[Google-Trends-API|https://github
 
 ====Branching====
 
+Jadi disini realisasinya kita mulai dari bentuk segi enam (6) dari sarang lebah dimana kita akan buat enam (6) Grup Ads mengikuti karakter angka enam (6):
+
+; 1 + 2 + 3 = 1 x 2 x 3 = 6
+
+Caranya mereka ini dikelompokan mulai dari kasus² yang sejenis dengan kasus yang sudah solve yaitu secara geometri. Bentuk pengelompokannya adalah seperti berikut:
+
+```
+Kelompok  | Sifat Objek: Statis              | Sifat Objek: Dinamis        | ∑
+----------+------------------------------------+------------------------------
+Geometri  | BSD Conjecture (Kurva Elips)     | Hodge Conjecture (Topologi) | 2
+Mekanika  | Yang–Mills & Mass Gap (Partikel) | Navier–Stokes (Turbulensi)  | 2
+Algoritma | Riemann Hypothesis (Bilangan)    | P vs NP Problem (Kerumitan) | 2
+==========+==================================+=============================+==
+ ∑ items  |             3 items              |            3 items          | 6
+```
+
+Disini kita atur satu (1) video sebagai ''[[pintu masuk|https://github.com/chetabahana/tensorflow/wiki/Untouched-Intelligences#umum]]'' bagi solusi enam (6) grup tersebut. Dimana sepanjang karakter angka enam (6) terpenuhi oleh yang belum solve maka harusnya di dalam salah satu (1) solusi yang sudah solve ini ada kisi² untuk enam (6) algoritma default lainnya. 
+
+[[<img src=https://user-images.githubusercontent.com/36441664/83422567-ecc81d80-a453-11ea-880c-1a9dff069339.jpeg>|https://github.com/chetabahana/chetabahana.github.io/wiki/Collections#Delegasi]]
+
+Filosofi sampai ke formasi ini panjang ceritanya, saya akan ulas di topik terakhir.<br>
+Berikut kita ulas bagaimana korelasinya.
+
 ====Manuscript====
 
 * [[How many users does Stack Overflow actually have?|https://meta.stackexchange.com/a/281991]]

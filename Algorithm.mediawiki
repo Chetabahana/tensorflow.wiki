@@ -1180,7 +1180,7 @@ Dari sini kita akan bagi secara proporsional mengikuti fungsi dari sel² otak da
 
 [[<img src=https://user-images.githubusercontent.com/36441664/123736293-1196fa80-d8cb-11eb-875c-2dc6cbda1d76.jpg>|https://github.com/chetabahana/tensorflow/wiki/Brainware#Pola]]
 
-Jika kepala Anda langsung mumet saya maklum. Itu sebabnya halaman ini perlu dipecah lebih detil lagi. Berikut saya coba jelaskan analoginya seringkas mungkin.
+Jika kepala Anda langsung mumet saya maklum. Itu sebabnya halaman ini perlu dipecah lebih detil lagi. Berikut saya coba jelaskan analogi dari targetnya seringkas mungkin.
 
 ====Manuscript====
 

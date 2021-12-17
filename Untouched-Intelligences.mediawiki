@@ -841,7 +841,7 @@ tags: [7,16,32,33,36,50,52]
 ```
 
 Alasan sampai ke gradien [[Brainware|7]], [[Algorithm|16]], [[Intelligence|32]], [[Programming|33]], [[Commissioning|36]], [[Measurentments|50]], dan [[Untouched Intelligences|52]]
-ini panjang ceritanya, singkatnya ini merupakan polarisasi dari ''angka enampuluh delapan (68)'' yang saya uraikan metodenya di ''[[halaman utama|https://github.com/chetabahana/chetabahana.github.io/wiki#orientasi]]'' dari projek ini. Polarisasinya itu berupa ''[[daur ulang|https://github.com/chetabahana/tensorflow/wiki/Algorithm#manuscript]]'' yang bisa saya tawarkan untyk menjembatani keterbatasan tensorflow tadi. 
+ini panjang ceritanya, singkatnya ini merupakan polarisasi dari ''angka enampuluh delapan (68)'' yang saya uraikan metodenya di ''[[halaman utama|https://github.com/chetabahana/chetabahana.github.io/wiki#orientasi]]'' dari projek ini. Polarisasinya itu berupa ''[[daur ulang|https://github.com/chetabahana/tensorflow/wiki/Algorithm#manuscript]]'' yang bisa saya tawarkan untuk menjembatani keterbatasan tensorflow tadi. 
 
 [[<img src=https://user-images.githubusercontent.com/36441664/130899101-671bc0ca-29c4-405c-8588-303cfc56ebab.png>|https://chetabahana.github.io/feed.json]]
 

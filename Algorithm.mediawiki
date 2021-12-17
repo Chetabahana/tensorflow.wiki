@@ -1128,6 +1128,10 @@ Seperti yang sudah dijelaskan di topik ''[[Hardware]]'' untuk uji prosesnya bisa
 
 <br>[[https://user-images.githubusercontent.com/36441664/128033043-7bfc9d38-3a46-4124-bf1c-30a53c6bf086.png]]
 
+Kesemuanya ini adalah pengejawantahan dari cara lebah membuat dan menyimpan madu kemudian membagikannya saat bunga tak bermekaran.
+
+[[<img src=https://user-images.githubusercontent.com/36441664/93344729-34848080-f85c-11ea-9d40-bca89e281f61.jpg>|https://github.com/chetabahana/chetabahana.github.io/wiki#orientasi]]
+
 Sedangkan untuk implementasinya secara online maka proses ''[[penyebaran|https://github.com/chetabahana/portfolio/wiki#basis]]'' ini merupakan proses yang paling rumit. Karena kita harus otomatisasi akses ke Google Ads pada posisi yang tepat. Detilnya akan dituangkan secara terpisah di ''[[Google-Trends-API|https://github.com/MarketLeader/Google-Trends-API/wiki]]''.
 
 Berikut kita ulas secara garis besarnya.
@@ -1175,10 +1179,6 @@ Formasi ini berlaku sebagai framing sehingga berlangsung secara berulang terus-m
 Dari sini kita akan bagi secara proporsional mengikuti fungsi dari sel² otak dan berapa banyak bagian kerusakan yang terjadi pada setiap bagian itu pada penderita Alzheimer.
 
 [[<img src=https://user-images.githubusercontent.com/36441664/123736293-1196fa80-d8cb-11eb-875c-2dc6cbda1d76.jpg>|https://github.com/chetabahana/tensorflow/wiki/Brainware#Pola]]
-
-Kesemuanya ini adalah pengejawantahan dari cara lebah membuat dan menyimpan madu kemudian membagikannya saat bunga tak bermekaran.
-
-[[<img src=https://user-images.githubusercontent.com/36441664/93344729-34848080-f85c-11ea-9d40-bca89e281f61.jpg>|https://github.com/chetabahana/chetabahana.github.io/wiki#orientasi]]
 
 Jika kepala Anda langsung mumet saya maklum. Itu sebabnya halaman ini perlu dipecah lebih detil lagi. Berikut saya coba jelaskan analoginya seringkas mungkin.
 

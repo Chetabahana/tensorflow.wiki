@@ -72,3 +72,4 @@ Berikut kita ulas bagaimana korelasinya.
 ====Manuscript====
 ==''Referensi''==
 
+* [[Reallocate weight of execution to portfolio|https://github.com/chetabahana/chetabahana.github.io/pull/69]]

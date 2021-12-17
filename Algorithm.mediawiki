@@ -1172,7 +1172,7 @@ Formasi ini berlaku sebagai framing sehingga berlangsung secara berulang terus-m
 
 [[https://user-images.githubusercontent.com/36441664/76159498-b1b79600-6153-11ea-91e4-bc312f9456ac.png]]
 
-Dari sini kita akan bagi secara proporsional memgikuti fungsi dari sel² otak dan berapa banyak bagian kerusakan yang terjadi pada setiap bagian itu pada penderita Alzheimer.
+Dari sini kita akan bagi secara proporsional mengikuti fungsi dari sel² otak dan berapa banyak bagian kerusakan yang terjadi pada setiap bagian itu pada penderita Alzheimer.
 
 [[<img src=https://user-images.githubusercontent.com/36441664/123736293-1196fa80-d8cb-11eb-875c-2dc6cbda1d76.jpg>|https://github.com/chetabahana/tensorflow/wiki/Brainware#Pola]]
 

@@ -1199,7 +1199,7 @@ Namun karena dia ini suatu penyakit maka dia akan menyebabkan '''Ketidakstabilan
 
 '''''<blockquote>DEFAULT dari akal pikiran manusia itu adalah TIDAK DEFAULT itu sendiri.</blockquote>'''''
 
-Padahal kestabilan itu sendiri adalah default. Itulah sebabnya solusinya sendiri akan sangat rumit. Seolah kita mesti mencari solusi yang benarnya itu yang DEFAULT atau TIDAK DEFAULT. Atau yang benar itu ''[[NOL (0) atau SATU (1)|https://github.com/chetabahana/tensorflow/wiki/Algorithm#grounds]]''. 
+Padahal kestabilan itu sendiri adalah default. Itulah sebabnya solusinya sendiri akan sangat rumit. Seolah kita mesti mencari solusi dimana yang benar dari suatu kondisi DEFAULT adalah TIDAK DEFAULT. Sama saja dengan yang benar jika ''[[NOL (0) itu adalah SATU (1)|https://github.com/chetabahana/tensorflow/wiki/Algorithm#grounds]]''. 
 
 [[<img width=100% src=https://user-images.githubusercontent.com/36441664/81905157-8b4c2600-95ee-11ea-802a-e1be67cfdfa1.png>|https://github.com/chetabahana/tensorflow/wiki/Algorithm#grounds]]
 

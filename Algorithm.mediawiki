@@ -1067,8 +1067,6 @@ layer| 1st |       2nd       |                3rd                |∑(2,3)
 
 [[<img src=https://user-images.githubusercontent.com/36441664/90983338-96bccf00-e597-11ea-9f81-9a3847c0be27.jpg>|https://github.com/chetabahana/chetabahana.github.io/wiki#Orientasi]]
 
-[[<img src=https://user-images.githubusercontent.com/36441664/93344729-34848080-f85c-11ea-9d40-bca89e281f61.jpg>|https://github.com/chetabahana/chetabahana.github.io/wiki#orientasi]]
-
 ====Updating====
 
 Jadi disini realisasinya kita mulai dari bentuk segi enam (6) dari sarang lebah dimana kita akan buat enam (6) Grup Ads mengikuti ''[[karakter|https://github.com/chetabahana/chetabahana.github.io/wiki/Program#bagan]]'' angka enam (6):
@@ -1179,6 +1177,8 @@ Dari sini kita akan bagi secara proporsional memgikuti fungsi dari sel² otak da
 [[<img src=https://user-images.githubusercontent.com/36441664/123736293-1196fa80-d8cb-11eb-875c-2dc6cbda1d76.jpg>|https://github.com/chetabahana/tensorflow/wiki/Brainware#Pola]]
 
 Kesemuanya ini adalah pengejawantahan dari cara lebah membuat madu sampai dimana mereka kemudian membuka toples lilin dan membagikan madu yang mereka simpan saat musim dingin.
+
+[[<img src=https://user-images.githubusercontent.com/36441664/93344729-34848080-f85c-11ea-9d40-bca89e281f61.jpg>|https://github.com/chetabahana/chetabahana.github.io/wiki#orientasi]]
 
 Jika kepala Anda langsung mumet saya maklum. Itu sebabnya halaman ini perlu dipecah lebih detil lagi. Berikut saya coba jelaskan analoginya seringkas mungkin.
 

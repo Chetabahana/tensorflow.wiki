@@ -1108,8 +1108,6 @@ Berikut kita ulas bagaimana korelasinya.
 
 ===Delivery===
 
-*[[Why We May Already Have A Cure for Alzheimer's Disease - Youtube|https://youtu.be/yBhUs_S7YxA]]
-
 Konfigurasi ini akan kita jadikan ''[[model|https://machinelearningmastery.com/save-load-keras-deep-learning-models/]]'' yang dapat dioperasikan dengan tensorflow.keras. Model ini bisa menggunakan dua (2) macam format yaitu ''[[format json|https://chetabahana.github.io/feed.json]]'' dan ''[[format yaml|https://chetabahana.github.io/feeds.xml]]''.
 
 <br>[[https://user-images.githubusercontent.com/36441664/127143060-fa394520-af7d-4313-961c-87d30ff2ce93.png]]
@@ -1138,6 +1136,8 @@ Detilnya akan dituangkan secara terpisah di ''[[Google-Trends-API|https://github
 Berikut kita ulas secara garis besarnya.
 
 ====Branching====
+
+*[[Why We May Already Have A Cure for Alzheimer's Disease - Youtube|https://youtu.be/yBhUs_S7YxA]]
 
 Kita awali dengan mengulas korelasi antara 100 ini dengan 2 akun (user dan organisasi) dimana kita akan membahas mulai dari segi jumlah dari keduanya yaitu 102.
 

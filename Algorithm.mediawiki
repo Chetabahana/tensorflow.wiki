@@ -1140,7 +1140,7 @@ Berikut kita ulas secara garis besarnya.
 
 Kita awali dengan mengulas korelasi antara 100 ini dengan 2 akun (user dan organisasi) dimana kita akan membahas mulai dari segi jumlah dari keduanya yaitu 102.
 
-[[Home|<img width=40% src=https://user-images.githubusercontent.com/36441664/100963132-4d95f700-3558-11eb-906f-78feb82a20af.jpg>]]
+<br>[[Home|<img width=40% src=https://user-images.githubusercontent.com/36441664/100963132-4d95f700-3558-11eb-906f-78feb82a20af.jpg>]]
 
 Secara faktor dia memiliki keistimewan perkalian 2 dan 3 dengan 17. Hubungan ketiga angka ini sangat signifikan dimana angka 17 ini adalah mirror dari angka 71.
 

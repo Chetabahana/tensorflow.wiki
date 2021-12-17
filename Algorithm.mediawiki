@@ -1196,7 +1196,7 @@ Karena dia ini suatu penyakit maka dia menyebabkan '''Ketidakstabilan'''.<br>Jad
 
 Padahal kestabilan itu sendiri adalah default. Itulah sebabnya solusinya sendiri akan sangat rumit. Seolah kita mesti mencari solusi yang benarnya itu yang DEFAULT atau TIDAK DEFAULT. Atau yang benar itu NOL (0) atau SATU (1). 
 
-Hal ini jika saya padankan dengan [[kasus milenial|https://github.com/chetabahana/tensorflow/wiki/Algorithm#updating]] maka jawabannya ada di '''P vs NP Problems'''. Jadi dia ini ada di batas antara OTAK dan AKAL. Maka tak heran jika kasusnya berputar² saja disitu gak sampe² ke solusinya itu sendiri.
+Jika saya padankan dengan [[kasus milenial|https://github.com/chetabahana/tensorflow/wiki/Algorithm#updating]] maka jawabannya ada di '''P vs NP Problems'''. Jadi dia ini ada di batas antara OTAK dan AKAL. Maka tak heran jika kasusnya berputar² saja disitu gak sampe² ke solusinya itu sendiri.
 
 [[<img src=https://user-images.githubusercontent.com/36441664/84623744-1b410080-af0a-11ea-978b-e1fd1961985d.jpg>|https://github.com/chetabahana/chetabahana.github.io/wiki/Application#konsep]]
 

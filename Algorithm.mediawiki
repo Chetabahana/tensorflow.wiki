@@ -1220,7 +1220,7 @@ Maka yang jadi masalah untuk memecahkan kasus ini adalah karena dia sendiri butu
 
 Jadi mekanismenya mirip dengan di ''[[StackOverflow|https://stackoverflow.com/users/4058484/chetabahana?tab=profile]]''. Namun kita tidak mungkin cari solusi kasus ini secara detil disitu. Karenanya kita pancing dengan upload video di ''[[Youtube|https://www.youtube.com/channel/UCOsNkZ66SBJcuTBR2dcWeSA]]''.
 
-Implementasi Algoritma ini akan kita bahas lebih detil pada halaman² selanjutnya.<br>
+Implementasi Algoritma ini yang akan kita bahas lebih detil pada halaman² selanjutnya.<br>
 Tak lupa saya haturkan terimakasih atas waktunya.
 
 Sekian.<br>12.05.1443H (57th)

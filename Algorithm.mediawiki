@@ -1130,9 +1130,8 @@ Seperti yang sudah dijelaskan di topik ''[[Hardware]]'' untuk uji prosesnya bisa
 
 <br>[[https://user-images.githubusercontent.com/36441664/128033043-7bfc9d38-3a46-4124-bf1c-30a53c6bf086.png]]
 
-Sedangkan untuk implementasinya secara online maka proses ''[[penyebaran|https://github.com/chetabahana/portfolio/wiki#basis]]'' ini merupakan proses yang paling rumit. Karena kita harus otomatisasi akses ke Google Ads pada posisi yang tepat.
+Sedangkan untuk implementasinya secara online maka proses ''[[penyebaran|https://github.com/chetabahana/portfolio/wiki#basis]]'' ini merupakan proses yang paling rumit. Karena kita harus otomatisasi akses ke Google Ads pada posisi yang tepat. Detilnya akan dituangkan secara terpisah di ''[[Google-Trends-API|https://github.com/MarketLeader/Google-Trends-API/wiki]]''.
 
-Detilnya akan dituangkan secara terpisah di ''[[Google-Trends-API|https://github.com/MarketLeader/Google-Trends-API/wiki]]''.<br>
 Berikut kita ulas secara garis besarnya.
 
 ====Branching====

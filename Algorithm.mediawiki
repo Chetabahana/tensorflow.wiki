@@ -1061,6 +1061,14 @@ Untuk statusnya sendiri kita bisa cek secara ''[[portable]]'' dan iterasinya bis
 
 ====Updating====
 
+[[https://user-images.githubusercontent.com/36441664/90983338-96bccf00-e597-11ea-9f81-9a3847c0be27.jpg]]
+
+[[<img src=https://user-images.githubusercontent.com/36441664/93344729-34848080-f85c-11ea-9d40-bca89e281f61.jpg>|https://github.com/chetabahana/chetabahana.github.io/wiki#orientasi]]
+
+===Delivery===
+
+*[[Why We May Already Have A Cure for Alzheimer's Disease - Youtube|https://youtu.be/yBhUs_S7YxA]]
+
 Konfigurasi ini akan kita jadikan ''[[model|https://machinelearningmastery.com/save-load-keras-deep-learning-models/]]'' yang dapat dioperasikan dengan tensorflow.keras. Model ini bisa menggunakan dua (2) macam format yaitu ''[[format json|https://chetabahana.github.io/feed.json]]'' dan ''[[format yaml|https://chetabahana.github.io/feeds.xml]]''.
 
 [[https://user-images.githubusercontent.com/36441664/127143060-fa394520-af7d-4313-961c-87d30ff2ce93.png]]
@@ -1087,14 +1095,6 @@ Sedangkan untuk implementasinya secara online maka proses ''[[penyebaran|https:/
 
 Detilnya akan dituangkan secara terpisah di ''[[Google-Trends-API|https://github.com/MarketLeader/Google-Trends-API/wiki]]''.<br>
 Berikut kita ulas secara garis besarnya.
-
-===Delivery===
-
-*[[Why We May Already Have A Cure for Alzheimer's Disease - Youtube|https://youtu.be/yBhUs_S7YxA]]
-
-[[https://user-images.githubusercontent.com/36441664/90983338-96bccf00-e597-11ea-9f81-9a3847c0be27.jpg]]
-
-[[<img src=https://user-images.githubusercontent.com/36441664/93344729-34848080-f85c-11ea-9d40-bca89e281f61.jpg>|https://github.com/chetabahana/chetabahana.github.io/wiki#orientasi]]
 
 ====Branching====
 

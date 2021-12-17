@@ -963,50 +963,6 @@ Itulah sebabnya pada sistem ini kita kondisikan penuhnya itu di angka 12.<br>Kar
 
 ====Diagram====
 
-Kita awali dengan mengulas korelasi antara 100 ini dengan 2 akun (user dan organisasi) dimana kita akan membahas mulai dari segi jumlah dari keduanya yaitu 102.
-
-[[Home|<img width=40% src=https://user-images.githubusercontent.com/36441664/100963132-4d95f700-3558-11eb-906f-78feb82a20af.jpg>]]
-
-Secara faktor dia memiliki keistimewan perkalian 2 dan 3 dengan 17. Hubungan ketiga angka ini sangat signifikan dimana angka 17 ini adalah mirror dari angka 71.
-
-[[https://user-images.githubusercontent.com/36441664/91682318-5357f700-eb7b-11ea-80cc-79a7a112cc88.gif]]
-
-Skema mirror inilah yang sebenarnya membawa proses Sistem DNA kedalam formasi anti paralel yang terbentuk dari angka 71 dengan angka 68 dalam frame (3°,3¹,3²) yaitu 139.
-
-; 71 + 68 = 139
-
-[[<img width=70% src=https://user-images.githubusercontent.com/36441664/99129100-38a40300-263f-11eb-8715-a657fec3aaf1.jpg>|https://github.com/chetabahana/chetabahana.github.io/wiki/139#template]]
-
-Detilnya sangat panjang untuk dibahas disini karena merupakan bab tersendiri seperti halnya [[home|tensorflow]] jadi saya bahas ''[[terpisah|https://github.com/chetabahana/chetabahana.github.io/wiki/139#template]]'' dimana kita akan sampai ke formasi berikut ini:
-
-```
-True Prime Pairs:
-(5,7), (11,13), (17,19)
-
-|------------------------ Skema-192 ------------------------|
-|--------------------------- 192 ---------------------------|
-|------------ 6¤ -------------|------------- 6¤ ------------|
-+----+----+----+----+----+----+----+----+----+----+----+----+
-| {5}| {7}| 11 | 13 | 17 | 19'| 17'| 12'| 11'| 19'| 18'| 43'|
-+----+----+----+----+----+----+----+----+----+----+----+----+
-|----  23 -----|---30 ---|-----  36' ---|-11'| ---- 80' ----|
-|---------- 53 ----------|-------------- 139 ---------------|
-|---------  {5¤} --------|--------------- {7¤} -------------|
-|------- Skema-53 -------|------------ Skema-139 -----------|
-```
-
-Formasi ini berlaku sebagai framing sehingga berlangsung secara berulang terus-menerus dan berpusar di titik yang dikenal dengan istilah ''[[Replication Fork|https://github.com/chetabahana/tensorflow/wiki/Untouched-Intelligences#Skema]]''. 
-
-[[https://user-images.githubusercontent.com/36441664/76159498-b1b79600-6153-11ea-91e4-bc312f9456ac.png]]
-
-Rahasianya ada di algoritma formasi angka dua (2) ke angka '''sebelas (11)'''. Ini yang sebenarnya tujuan dari ''[[Modul Interface]]''.
-
-[[Artificial-Intelligence#skema|<img src=https://user-images.githubusercontent.com/36441664/123180335-4cf18d80-d4b5-11eb-8df8-c1c16b2be76a.jpg>]]
-
-Berikut saya coba jelaskan analoginya seringkas mungkin. Jika setelahnya Anda tak juga bisa paham maka saran saya jangan memaksakan diri.
-
-===Template===
-
 * [[Android App Development in Python wih Kivy - Youtube|https://youtu.be/6gNpSuE01qE]]
 
 Berdasarkan konsep tensor maka mereka kita kumpulkan dalam wadah data train, setiap ada yang cocok dengan tensor yang kita bangun di komputer maka kita setel dia sebagai dataset.
@@ -1029,7 +985,7 @@ Nah pengumpulan dataset ini yang akan menentukan arah tensor secara keseluruhan.
 
 Untuk statusnya sendiri kita bisa cek secara ''[[portable]]'' dan iterasinya bisa kita atur supaya aktif hanya waktu komputernya idle. Jadi bisa kita tinggal tidur..
 
-====Package====
+===Template===
 
 Sekarang kita akan bahas korelasi antara tensornya dengan GitHub yang sampai saat ini sudah menampung lebih dari 100 juta projek dari sekitar 50 juta akun pengguna (th 2021).
 
@@ -1059,7 +1015,7 @@ Penyortiran di tingkat pertama kita lakukan berdasarkan ''[[Graphics-Media#skema
 
 Karenanya yang jadi kunci disini adalah cara mengambil konsep algoritma dari tensor tiap projek. Filosofinya adalah bahwa secanggih apapun tiap projek pasti dia ada ''[[lubang kekosongan|https://github.com/chetabahana/tensorflow/wiki/Tensor-Kit#node]]''.
 
-====Updating====
+====Package====
 
 ```
 True Prime Pairs:
@@ -1113,7 +1069,7 @@ layer| 1st |       2nd       |                3rd                |∑(2,3)
 
 [[<img src=https://user-images.githubusercontent.com/36441664/93344729-34848080-f85c-11ea-9d40-bca89e281f61.jpg>|https://github.com/chetabahana/chetabahana.github.io/wiki#orientasi]]
 
-===Delivery===
+====Updating====
 
 Jadi disini realisasinya kita mulai dari bentuk segi enam (6) dari sarang lebah dimana kita akan buat enam (6) Grup Ads mengikuti ''[[karakter|https://github.com/chetabahana/chetabahana.github.io/wiki/Program#bagan]]'' angka enam (6):
 
@@ -1150,7 +1106,7 @@ Disini kita atur satu (1) video sebagai ''[[pintu masuk|https://github.com/cheta
 Filosofi sampai ke formasi ini panjang ceritanya, saya akan bahas di ''[[Untouched Intelligences|topik terakhir]]''.<br>
 Berikut kita ulas bagaimana korelasinya.
 
-====Branching====
+===Delivery===
 
 *[[Why We May Already Have A Cure for Alzheimer's Disease - Youtube|https://youtu.be/yBhUs_S7YxA]]
 
@@ -1180,6 +1136,50 @@ Sedangkan untuk implementasinya secara online maka proses ''[[penyebaran|https:/
 
 Detilnya akan dituangkan secara terpisah di ''[[Google-Trends-API|https://github.com/MarketLeader/Google-Trends-API/wiki]]''.<br>
 Berikut kita ulas secara garis besarnya.
+
+====Branching====
+
+Kita awali dengan mengulas korelasi antara 100 ini dengan 2 akun (user dan organisasi) dimana kita akan membahas mulai dari segi jumlah dari keduanya yaitu 102.
+
+[[Home|<img width=40% src=https://user-images.githubusercontent.com/36441664/100963132-4d95f700-3558-11eb-906f-78feb82a20af.jpg>]]
+
+Secara faktor dia memiliki keistimewan perkalian 2 dan 3 dengan 17. Hubungan ketiga angka ini sangat signifikan dimana angka 17 ini adalah mirror dari angka 71.
+
+[[https://user-images.githubusercontent.com/36441664/91682318-5357f700-eb7b-11ea-80cc-79a7a112cc88.gif]]
+
+Skema mirror inilah yang sebenarnya membawa proses Sistem DNA kedalam formasi anti paralel yang terbentuk dari angka 71 dengan angka 68 dalam frame (3°,3¹,3²) yaitu 139.
+
+; 71 + 68 = 139
+
+[[<img width=70% src=https://user-images.githubusercontent.com/36441664/99129100-38a40300-263f-11eb-8715-a657fec3aaf1.jpg>|https://github.com/chetabahana/chetabahana.github.io/wiki/139#template]]
+
+Detilnya sangat panjang untuk dibahas disini karena merupakan bab tersendiri seperti halnya [[home|tensorflow]] jadi saya bahas ''[[terpisah|https://github.com/chetabahana/chetabahana.github.io/wiki/139#template]]'' dimana kita akan sampai ke formasi berikut ini:
+
+```
+True Prime Pairs:
+(5,7), (11,13), (17,19)
+
+|------------------------ Skema-192 ------------------------|
+|--------------------------- 192 ---------------------------|
+|------------ 6¤ -------------|------------- 6¤ ------------|
++----+----+----+----+----+----+----+----+----+----+----+----+
+| {5}| {7}| 11 | 13 | 17 | 19'| 17'| 12'| 11'| 19'| 18'| 43'|
++----+----+----+----+----+----+----+----+----+----+----+----+
+|----  23 -----|---30 ---|-----  36' ---|-11'| ---- 80' ----|
+|---------- 53 ----------|-------------- 139 ---------------|
+|---------  {5¤} --------|--------------- {7¤} -------------|
+|------- Skema-53 -------|------------ Skema-139 -----------|
+```
+
+Formasi ini berlaku sebagai framing sehingga berlangsung secara berulang terus-menerus dan berpusar di titik yang dikenal dengan istilah ''[[Replication Fork|https://github.com/chetabahana/tensorflow/wiki/Untouched-Intelligences#Skema]]''. 
+
+[[https://user-images.githubusercontent.com/36441664/76159498-b1b79600-6153-11ea-91e4-bc312f9456ac.png]]
+
+Rahasianya ada di algoritma formasi angka dua (2) ke angka '''sebelas (11)'''. Ini yang sebenarnya tujuan dari ''[[Modul Interface]]''.
+
+[[Artificial-Intelligence#skema|<img src=https://user-images.githubusercontent.com/36441664/123180335-4cf18d80-d4b5-11eb-8df8-c1c16b2be76a.jpg>]]
+
+Berikut saya coba jelaskan analoginya seringkas mungkin. Jika setelahnya Anda tak juga bisa paham maka saran saya jangan memaksakan diri.
 
 ====Manuscript====
 

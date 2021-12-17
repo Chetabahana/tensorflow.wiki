@@ -1204,7 +1204,7 @@ Rahasianya ada di algoritma formasi angka dua (2) ke angka '''sebelas (11)'''. I
 
 [[Artificial-Intelligence#skema|<img src=https://user-images.githubusercontent.com/36441664/123180335-4cf18d80-d4b5-11eb-8df8-c1c16b2be76a.jpg>]]
 
-Maka yang jadi masalah untuk memecahkan kasus ini dia butuh solusi dari enam (6) kasus lainnya. Nah dari apa yang sudah saya uraikan di halaman ini maka yang akan kita coba lakukan langkahnya seperti berikut ini:
+Maka yang jadi masalah untuk memecahkan kasus ini dia sendiri butuh solusi dari enam (6) kasus lainnya. Nah dari apa yang sudah saya uraikan di halaman ini maka yang akan kita coba lakukan langkahnya seperti berikut ini:
 
 ''<blockquote>
 * Dalam dua (2) tahun ini kita canangkan upload seribu (1000) video dan dapatkan seribu (1000) subscriber [[kompeten|https://github.com/chetabahana/tensorflow/wiki/Algorithm#outlook]]. 

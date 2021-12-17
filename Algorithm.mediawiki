@@ -1175,10 +1175,6 @@ Formasi ini berlaku sebagai framing sehingga berlangsung secara berulang terus-m
 
 [[https://user-images.githubusercontent.com/36441664/76159498-b1b79600-6153-11ea-91e4-bc312f9456ac.png]]
 
-Rahasianya ada di algoritma formasi angka dua (2) ke angka '''sebelas (11)'''. Ini yang sebenarnya tujuan dari ''[[Modul Interface]]''.
-
-[[Artificial-Intelligence#skema|<img src=https://user-images.githubusercontent.com/36441664/123180335-4cf18d80-d4b5-11eb-8df8-c1c16b2be76a.jpg>]]
-
 Berikut saya coba jelaskan analoginya seringkas mungkin. Jika setelahnya Anda tak juga bisa paham maka saran saya jangan memaksakan diri.
 
 ====Manuscript====
@@ -1200,11 +1196,15 @@ Karena dia ini suatu penyakit maka dia menyebabkan '''Ketidakstabilan'''.<br>Jad
 
 Padahal kestabilan itu sendiri adalah default. Itulah sebabnya solusinya sendiri akan sangat rumit. Seolah kita mesti mencari solusi yang benarnya itu yang DEFAULT atau TIDAK DEFAULT. Atau yang benar itu NOL (0) atau SATU (1). 
 
-Jadi dia ini ada di batas antara OTAK dan AKAL. Maka tak heran jika kasusnya berputar² saja disitu gak sampe² ke solusinya itu sendiri. Hal ini jika saya padankan dengan [[kasus milenial|https://github.com/chetabahana/tensorflow/wiki/Algorithm#updating]] maka jawabannya ada di '''P vs NP Problems'''.
+Hal ini jika saya padankan dengan [[kasus milenial|https://github.com/chetabahana/tensorflow/wiki/Algorithm#updating]] maka jawabannya ada di '''P vs NP Problems'''. Jadi dia ini ada di batas antara OTAK dan AKAL. Maka tak heran jika kasusnya berputar² saja disitu gak sampe² ke solusinya itu sendiri.
 
 [[<img src=https://user-images.githubusercontent.com/36441664/84623744-1b410080-af0a-11ea-978b-e1fd1961985d.jpg>|https://github.com/chetabahana/chetabahana.github.io/wiki/Application#konsep]]
 
-Yang jadi masalah adalah untuk memecahkan kasus ini maka dia butuh solusi dari enam (6) kasus lainnya. Nah dari apa yang sudah saya uraikan di halaman ini maka yang akan kita coba lakukan langkahnya seperti berikut ini:
+Rahasianya ada di algoritma formasi angka dua (2) ke angka '''sebelas (11)'''. Ini yang sebenarnya tujuan dari ''[[Modul Interface]]''. Dimana angka 11 ini adalah start awal enam (6) kasus yang belum solve.
+
+[[Artificial-Intelligence#skema|<img src=https://user-images.githubusercontent.com/36441664/123180335-4cf18d80-d4b5-11eb-8df8-c1c16b2be76a.jpg>]]
+
+Maka yang jadi masalah untuk memecahkan kasus ini dia butuh solusi dari enam (6) kasus lainnya. Nah dari apa yang sudah saya uraikan di halaman ini maka yang akan kita coba lakukan langkahnya seperti berikut ini:
 
 ''<blockquote>
 * Dalam dua (2) tahun ini kita canangkan upload seribu (1000) video dan dapatkan seribu (1000) subscriber [[kompeten|https://github.com/chetabahana/tensorflow/wiki/Algorithm#outlook]]. 

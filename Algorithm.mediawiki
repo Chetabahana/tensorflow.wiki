@@ -1176,7 +1176,7 @@ Dari sini kita akan bagi secara proporsional mengikuti fungsi dari sel² otak da
 
 [[<img src=https://user-images.githubusercontent.com/36441664/123736293-1196fa80-d8cb-11eb-875c-2dc6cbda1d76.jpg>|https://github.com/chetabahana/tensorflow/wiki/Brainware#Pola]]
 
-Kesemuanya ini adalah pengejawantahan dari cara lebah dimana mereka membuka toples lilin dan membagikan madu yang mereka simpan saat bunga tak bermekaran.
+Kesemuanya ini adalah pengejawantahan dari cara lebah membuat dan menyimpan madu kemudian membagikannya saat bunga tak bermekaran.
 
 [[<img src=https://user-images.githubusercontent.com/36441664/93344729-34848080-f85c-11ea-9d40-bca89e281f61.jpg>|https://github.com/chetabahana/chetabahana.github.io/wiki#orientasi]]
 

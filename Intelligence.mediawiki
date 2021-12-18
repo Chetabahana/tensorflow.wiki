@@ -46,6 +46,8 @@ Berikut kita ulas bagaimana korelasinya.
 ====Frame====
 ===Form===
 
+[[https://user-images.githubusercontent.com/36441664/146626540-ecf4f805-0d94-4599-bd0b-97989f2269d6.png]]
+
 <blockquote>''
 * The bulk of your brain’s energy consumption is put toward sustaining your alertness, monitoring your environment for important information, and managing other “intrinsic” activities. In terms of its energy demands, '''an individual thought is cheap, but the machinery that makes it cheap is very expensive,''' he adds.
 * McNay agrees that our brains don’t expend a whole lot more energy during tough tasks than during simple ones. A person doing '''cognitively challenging work for eight hours would burn about 100 more calories''' than a person watching TV or daydreaming for the same amount of time, he estimates. “If you were doing something really demanding that uses multiple senses—something like learning to play an instrument—that might get as high as 200 [calories],” he says. “But we’re talking eight hours of learning a new instrument.” ([[Time|https://time.com/5400025/does-thinking-burn-calories/]])

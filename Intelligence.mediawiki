@@ -70,6 +70,9 @@ Berikut kita ulas bagaimana korelasinya.
 ====Outline====
 
 ==Konsep==
+
+[[https://user-images.githubusercontent.com/36441664/145560944-955029a3-4426-4838-81c6-eccf6ebd9ac1.jpg]]
+
 ===Logics===
 ====Umum====
 ====Khusus====

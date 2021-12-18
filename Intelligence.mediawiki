@@ -88,6 +88,9 @@ Berikut kita ulas bagaimana korelasinya.
 ====Package====
 ====Updating====
 ===Delivery===
+
+[[https://user-images.githubusercontent.com/36441664/146626524-d1294ade-ca05-4c15-9f76-0a99392ce803.jpg]]
+
 ====Branching====
 
 ====Manuscript====

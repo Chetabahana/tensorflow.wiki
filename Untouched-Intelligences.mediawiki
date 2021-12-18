@@ -1285,7 +1285,7 @@ Korelasi ini adalah berdasarkan asumsi bahwa pola dari materi menjadi Unit DNA a
 
 Dari format ''[[(2,3) ke (19,30)|https://github.com/chetabahana/tensorflow/wiki/Untouched-Intelligences#branching]]'' kita akan sampai ke susunan berikut. Perhatikan bahwa 19 menjadi 20 ke 30 berujung '''[[50 ke 68|https://github.com/chetabahana/tensorflow/wiki/Untouched-Intelligences#system]]''' dimana selisihnya yang 18 berulang jadi 19 ke 20 lagi. Skema ini dibuat berdasarkan ''Teori 12'' terdiri dari sepasang angka 6 yang dihubungkan oleh 7 unit terdiri 2 dan 5.
 
-```json
+```js
 True Prime Pairs:
 (5,7), (11,13), (17,19)
 
@@ -1358,14 +1358,14 @@ True Prime Vektors ζ(s):
      |                +-----+-----+                                           |
      | 618 ‹- 21,22:14|   8 |  40 |  48 (40,41) ‹----------------------      17¨
      |  |             +-----+-----+-----+-----+-----+                  |      |
-     |  | 594 ‹- 23:15|   8 |  40 |  70 |  60 | 100 | 278 (42) «--     |{6'®} |
+     |  | 594 ‹- 23:15|   8 |  40 |  70 |  60 | 100 | 278 (42) «--     |{6®}  |
      |  |  |          +-----+-----+-----+-----+-----+             |    |     ---
       --|--|-»24,27:16|   8 |  40 |  48 (43,44,45,46) ------------|----       |
         |  |          +-----+-----+                               |           |
          --|---› 28:17| 100 | {100} (50) ------------------------»           19¨
 168        |          +-----+                                                 |
 |         102 -› 29:18| 50  | 50({68}) ---------> Δ                           |
-----------------------+-----+
+----------------------+-----+                                                ---
 ```
 
 Dengan modal uraian² ini cara yang akan ditempuh adalah via ''[[integrasi matriks|https://mixomicsteam.github.io/Bookdown/intro.html]]'' dari tensorflow yang ''[[ditempatkan|https://github.com/chetabahana/tensorflow/wiki/Untouched-Intelligences#outline]]'' pada posisi ujung ke titik balik ''[[100 vs 50|https://github.com/chetabahana/tensorflow/wiki/Untouched-Intelligences#template]]'' ke ''[[format (2,3)|https://github.com/chetabahana/tensorflow/wiki/Untouched-Intelligences#frame]]'' yaitu di '''''[[id: 68|https://github.com/chetabahana/tensorflow/wiki/Untouched-Intelligences#scheme]]'''''.

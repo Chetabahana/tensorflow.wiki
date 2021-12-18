@@ -51,6 +51,8 @@ Jadi kesimpulannya supaya video laku itu gambar sampulnya harus bikin minat meno
 
 [[<img width=400 src=https://user-images.githubusercontent.com/36441664/143731628-4b995db7-f407-4949-bf30-ca8a4229d969.png>|https://studio.youtube.com/channel/UCOsNkZ66SBJcuTBR2dcWeSA/videos/upload]]
 
+[[https://user-images.githubusercontent.com/36441664/146630336-b5f3abf2-e839-4257-be8c-50ba63200a2a.png]]
+
 ===Form===
 
 * [[Deep Neural Networks for YouTube Recommendations|https://github.com/chetabahana/chetabahana.github.io/files/7611086/45530.pdf]]

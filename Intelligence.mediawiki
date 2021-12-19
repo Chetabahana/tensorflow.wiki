@@ -1,3 +1,5 @@
+Pada sesi ini kita akan bahas topik inisiasi dari ''[[Algorithm]]'' yaitu tentang pendataan. Disini kita akan ulas bagaimana cara kita menyetel peran tensorflow sebagai Dinas Intelligence di youtube.
+
 ==Skema==
 
 [[<img src=https://user-images.githubusercontent.com/36441664/128071924-9f004563-21e6-43d2-be7a-26cf975ca90e.png>|https://www.tensorflow.org/guide/keras/masking_and_padding]]

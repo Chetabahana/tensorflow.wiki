@@ -1,4 +1,4 @@
-Pada sesi ini kita akan bahas topik inisiasi dari ''[[Algorithm]]'' yaitu tentang pendataan. Disini kita akan ulas bagaimana cara kita menyetel peran tensorflow sebagai Dinas Intelligence di youtube.
+Pada sesi ini kita akan bahas topik inisiasi dari ''[[Algorithm]]'' yaitu tentang pendataan. Disini kita akan ulas bagaimana cara menyetel peran tensorflow sebagai Dinas Intelligence di youtube.
 
 ==Skema==
 

@@ -82,6 +82,11 @@ Berikut kita ulas bagaimana korelasinya.
 ====Filosofi====
 ====Analogi====
 ===Pattern===
+
+```
+π(1000) = 168
+```
+
 ====Outlook====
 ====Scheme====
 
@@ -95,10 +100,6 @@ Berikut kita ulas bagaimana korelasinya.
 ===Delivery===
 
 [[https://user-images.githubusercontent.com/36441664/146626524-d1294ade-ca05-4c15-9f76-0a99392ce803.jpg]]
-
-```
-π(1000) = 168
-```
 
 ====Branching====
 ```php

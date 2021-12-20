@@ -169,6 +169,62 @@ layer| 1st |      2nd        |                3rd                |
      |--------- 42¤ ---------|
 ```
 
+Angka '''30 dan 36''' akan nampak korelasinya dengan angka '''18'''. Kita sudah tahu bahwa titik sentral adalah '''6, 12 dan 18'''. Perhatikan pada angka 12 angkanya adalah (48,60,66,84).
+
+Antara '''48 dan 84''' ini merupakan pasangan mirror dimana mereka terhubung via angka 36 sebagai bagian dari skema '''3,6,9''' disini terjadi skema '''in-out''' via angka '''60 ke 66'''.
+
+[[<img src=https://user-images.githubusercontent.com/36441664/79077925-0213ac00-7d2f-11ea-8de8-926dad33caf0.png width=600>|https://github.com/chetabahana/chetabahana.github.io/wiki#Finalisasi]]
+
+Seperti halnya 26 dan 27 disini kita dapat masukkan '''50 dan 51''' yang juga sejajar dengan angka 13. Perhatikan pada angka 50 ada pasangan mirror '''68 dan 86''' dengan selisih tepat '''22'''.
+
+Komposisi antara 50, 51, 60, 61 ini akan membentuk bidang persegi dimana 61 merupakan bilangan prima ke-18 sehingga mereka ini akan memegang peran vital dalam Skema-12.
+
+; (114 - 18) / 12 = 96 / 12 = 8
+
+```
+True Prime Pairs:
+(5,7), (11,13), (17,19)
+
+layer| 1st |      2nd        |                3rd                |
+-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+   ---
+     |     |  7  | 19  | 38  |     |     |     |     |     |     |    |  
+     +  1  +-----+-----+-----+-----+-----+-----+-----+-----+-----+    5¨
+     |     |  8  | 20  | 39  |     |     |     |     |     |     |    |
+  1  +-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+   --- } {12¨}
+     |     |  9  | 21  | 40  |     |     |     |     |     |     |    |
+     +  2  +-----+-----+-----+-----+-----+-----+-----+-----+-----+    7¨
+     |     | 10  | 22  | 41  |     |     |     |     |     |     |    |
+-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+   ---
+     |     | 11  | 23  | 42  |     |     |     |     |     |     |    |
+     +  3  +-----+-----+-----+-----+-----+-----+-----+-----+-----+   11¨
+     |     | 12  | 24  | 25  |     |     |     |     |     |     |    |
+  2  +-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+   --- 
+     |     | 13  | 26  | 27  |{50} |{51} |     |     |     |     |    |
+     +  4  +-----+-----+-----+-----+-----+-----+-----+-----+-----+   13¨
+     |     | 14  | 28  | 29  | 52  | 53  |     |     |     |     |    |
+-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+   ---
+     |     | 15  | 30  | 31  | 54  | 55  |     |     |     |     |    |
+     +  5  +-----+-----+-----+-----+-----+-----+-----+-----+-----+   17¨
+     |     | 16  | 32  | 33  | 56  | 57  |     |     |     |     |    |
+  3  +-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+   --- } {36¨}
+     |     | 17  | 34  | 35  | 58  | 59  |     |     |     |     |    |
+     +  6  +-----+-----+-----+-----+-----+-----+-----+-----+-----+   19¨
+     |     | 18  | 36  | 37  |{60} |{61} |     | 90  |     |     |    |
+-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+   ---  
+     |  6¤ | 12¤ | 12¤ | 12¤ | 12¤ | 12¤ | 12¤ | 12¤ | 12¤ | 12¤
+     |--- 18¤ ---|
+     |------ 30¤ ------|
+           |--------- 48¤ ---------|
+                 |--------- 48¤ ---------|--------- 48¤ ---------|
+                 |--------------------- 96¤ ---------------------|
+```
+
+Sebenarnya dengan teori ''prime hexagon'' ini kita bisa tentukan komposisi angka² lain diluar siklus '''18''' namun tentunya kita akan berkutat dengan rumus². Sejauh mungkin ini dihindari.
+
+Hal yang menjadi prinsip pada projek ini adalah bahwasanya sistem alam itu tidak bekerja berdasarkan rumus, melainkan skema. Karena skema inilah maka rumus² itu muncul.
+
+Karenanya untuk angka yang belum terpetakan maka kita akan cari skema lain lagi.
+
 ====Umum====
 ====Khusus====
 ===System===

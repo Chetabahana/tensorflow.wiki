@@ -155,6 +155,10 @@ Permutations:
 
 [[https://user-images.githubusercontent.com/36441664/146626524-d1294ade-ca05-4c15-9f76-0a99392ce803.jpg]]
 
+```
+π(1000) = 168
+```
+
 ====Branching====
 
 ====Manuscript====

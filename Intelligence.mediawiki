@@ -76,6 +76,99 @@ Berikut kita ulas bagaimana korelasinya.
 [[https://user-images.githubusercontent.com/36441664/145560944-955029a3-4426-4838-81c6-eccf6ebd9ac1.jpg]]
 
 ===Logics===
+
+[[Interface#Integrasi|Algoritma]] pemetaan ''[[7|tujuh (7)]]'' vs ''[[5|lima (5)]]'' di atas dapat diilustrasikan sesuai ''Prime Hexagon'' dengan ''[[3|tiga (3)]]'' pasang putaran anti paralel pada ''[[6|enam (6)]]'' bilangan dimulai angka ''[[0|nol (0)]]'':
+
+[[<img src=https://user-images.githubusercontent.com/36441664/83331773-59abae00-a2c2-11ea-94e5-ae9035e4f2ff.jpg width=300>|https://github.com/chetabahana/chetabahana.github.io/wiki#Model]]
+
+Bilangan mengisi segi enam dengan cara memutar sampai bilangan prima terpenuhi, kemudian melompat ke segi enam minor berikutnya dan mulai berputar lagi dari angka '''''50 ke 10'''''.
+
+[[6#Skema|<img src=https://user-images.githubusercontent.com/36441664/79077930-0fc93180-7d2f-11ea-9044-0ecec0576a1b.jpg width=300>]]
+
+Polarisasi ini terjadi secara dengan siklus '''18''' seperti pada gambar dibawah ini. Anda bisa telusuri detilnya dengan kata kunci ''[[Prime Hexagon|https://www.google.com/search?q=prime+hexagon&tbm=isch]]'' atau  ''[[Minor Hexagon|https://www.google.com/search?q=minor+hexagon&tbm=isch]]''..
+
+[[<img src=https://user-images.githubusercontent.com/36441664/81180635-81ff0000-8fd5-11ea-8f70-ac2ea2ffd843.png width=400>|https://www.google.com/search?q=number+hexagon+chart&tbm=isch]]
+
+Berikut ini adalah hasil polarisasi yang diakukan sampai batas angka 64. Perhatikan ada enam (6) angka dala tiga (3) pasang yang berdiri sendiri yaitu (26,27), (32,33) dan (50,51).
+
+[[<img src=https://user-images.githubusercontent.com/36441664/74550123-6dd1d680-4f83-11ea-8810-3b8f4f50a9c0.png width=500>|https://www.google.com/search?q=number+hexagon+chart&tbm=isch]]
+
+Dengan siklus 18 ini kita bisa tentukan angka '''26 dan 27''' ada sejajar dengan angka ketujuh dari kolom dua yaitu '''13''', sedangkan '''32 dan 33''' sejajar dengan '''16'''.
+
+```
+True Prime Pairs:
+(5,7), (11,13), (17,19)
+
+layer| 1st |      2nd        |                3rd                |
+-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+   ---
+     |     |  7  | 19  | 38  |     |     |     |     |     |     |    |  
+     +  1  +-----+-----+-----+-----+-----+-----+-----+-----+-----+    5¨
+     |     |  8  |     |     |     |     |     |     |     |     |    |
+  1  +-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+   --- } {12¨}
+     |     |  9  |     |     |     |     |     |     |     |     |    |
+     +  2  +-----+-----+-----+-----+-----+-----+-----+-----+-----+    7¨
+     |     | 10  |     |     |     |     |     |     |     |     |    |
+-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+   ---
+     |     | 11  | 23  |     |     |     |     |     |     |     |    |
+     +  3  +-----+-----+-----+-----+-----+-----+-----+-----+-----+   11¨
+     |     | 12  |     |     |     |     |     |     |     |     |    |
+  2  +-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+   --- 
+     |     | 13  |{26} |{27} |     |     |     |     |     |     |    |
+     +  4  +-----+-----+-----+-----+-----+-----+-----+-----+-----+   13¨
+     |     | 14  |     |     |     |     |     |     |     |     |    |
+-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+   ---
+     |     | 15  | 30  |     |     |     |     |     |     |     |    |
+     +  5  +-----+-----+-----+-----+-----+-----+-----+-----+-----+   17¨
+     |     | 16  |{32} |{33} |     |     |     |     |     |     |    |
+  3  +-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+   --- } {36¨}
+     |     | 17  |     |     |     |     |     |     |     |     |    |
+     +  6  +-----+-----+-----+-----+-----+-----+-----+-----+-----+   19¨
+     |     | 18  |  36 |     | 60  |     |     | 90  |     |     |    |
+-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+   ---  
+     |  6¤ | 12¤ | 12¤ | 12¤ | 12¤ | 12¤ | 12¤ | 12¤ | 12¤ | 12¤
+     |--- 18¤ ---|
+     |------ 30¤ ------|
+     |--------- 42¤ ---------|
+```
+
+Dengan semua penempatan ini kita dapat menentukan angka lainnya disesuaikan urutan bilangan dan ujungnya cocok dengan angka yang sudah ada seperti berikut ini:
+
+```
+True Prime Pairs:
+(5,7), (11,13), (17,19)
+
+layer| 1st |      2nd        |                3rd                |
+-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+   ---
+     |     |  7  | 19  |{38} |     |     |     |     |     |     |    |  
+     +  1  +-----+-----+-----+-----+-----+-----+-----+-----+-----+    5¨
+     |     |  8  |{20} | 39  |     |     |     |     |     |     |    |
+  1  +-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+   --- } {12¨}
+     |     |  9  | 21  | 40  |     |     |     |     |     |     |    |
+     +  2  +-----+-----+-----+-----+-----+-----+-----+-----+-----+    7¨
+     |     | 10  | 22  | 41  |     |     |     |     |     |     |    |
+-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+   ---
+     |     | 11  | 23  |{42} |     |     |     |     |     |     |    |
+     +  3  +-----+-----+-----+-----+-----+-----+-----+-----+-----+   11¨
+     |     | 12  | 24  |{25} |     |     |     |     |     |     |    |
+  2  +-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+   --- 
+     |     | 13  | 26  | 27  |     |     |     |     |     |     |    |
+     +  4  +-----+-----+-----+-----+-----+-----+-----+-----+-----+   13¨
+     |     | 14  | 28  | 29  |     |     |     |     |     |     |    |
+-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+   ---
+     |     | 15  | 30  | 31  |     |     |     |     |     |     |    |
+     +  5  +-----+-----+-----+-----+-----+-----+-----+-----+-----+   17¨
+     |     | 16  | 32  | 33  |     |     |     |     |     |     |    |
+  3  +-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+   --- } {36¨}
+     |     | 17  | 34  | 35  |     |     |     |     |     |     |    |
+     +  6  +-----+-----+-----+-----+-----+-----+-----+-----+-----+   19¨
+     |     | 18  | 36  |{37} | 60  |     |     | 90  |     |     |    |
+-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+   ---  
+     |  6¤ | 12¤ | 12¤ | 12¤ | 12¤ | 12¤ | 12¤ | 12¤ | 12¤ | 12¤
+     |--- 18¤ ---|
+     |------ 30¤ ------|
+     |--------- 42¤ ---------|
+```
+
 ====Umum====
 ====Khusus====
 ===System===

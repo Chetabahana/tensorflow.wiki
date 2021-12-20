@@ -85,6 +85,22 @@ Berikut kita ulas bagaimana korelasinya.
 ====Outlook====
 ====Scheme====
 
+==Realisasi==
+===Korelasi===
+====Grounds====
+====Diagram====
+===Template===
+====Package====
+====Updating====
+===Delivery===
+
+[[https://user-images.githubusercontent.com/36441664/146626524-d1294ade-ca05-4c15-9f76-0a99392ce803.jpg]]
+
+```
+π(1000) = 168
+```
+
+====Branching====
 ```php
 $True Prime Pairs:
 (5,7), (11,13), (17,19)
@@ -143,23 +159,6 @@ Permutations:
 168 = 102 + 66 = 2x3x((8+9)+(2+9)) = π(Φ(289+329)) = π(Φ((8+9)²+(1+2)&29))
 168 + 618 = 168 + 329 + 289 = (7x24) + (7x47) + (8+9)² = (7x71) + (17x17)
 ```
-
-==Realisasi==
-===Korelasi===
-====Grounds====
-====Diagram====
-===Template===
-====Package====
-====Updating====
-===Delivery===
-
-[[https://user-images.githubusercontent.com/36441664/146626524-d1294ade-ca05-4c15-9f76-0a99392ce803.jpg]]
-
-```
-π(1000) = 168
-```
-
-====Branching====
 
 ====Manuscript====
 ==''Referensi''==

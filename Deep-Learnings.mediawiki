@@ -1,7 +1,7 @@
 ==Skema==
 
 * [[How to Save and Load Your Keras Deep Learning Model|https://machinelearningmastery.com/save-load-keras-deep-learning-models/]]
-* [[Keras Preprocessing: Utilities for working with image data, text data, and sequence data.|https://github.com/keras-team/keras-preprocessing]]
+* [[Alzheimer Diagnosis with Deep Learning: Model Implementation|https://towardsdatascience.com/alzheimer-diagnosis-with-deep-learning-model-implementation-5a0fd31f148f]]
 
 ===Pola===
 
@@ -10,7 +10,6 @@
 
 ====Basis====
 
-* [[Alzheimer Diagnosis with Deep Learning: Model Implementation|https://towardsdatascience.com/alzheimer-diagnosis-with-deep-learning-model-implementation-5a0fd31f148f]]
 
 ====Frame====
 ===Form===
@@ -44,3 +43,4 @@
 ====Manuscript====
 ==''Referensi''==
 
+* [[Keras Preprocessing: Utilities for working with image data, text data, and sequence data.|https://github.com/keras-team/keras-preprocessing]]

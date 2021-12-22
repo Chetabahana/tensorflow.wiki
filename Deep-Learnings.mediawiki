@@ -6,6 +6,7 @@
 ===Pola===
 
 [[Deep Learning in Alzheimer's Disease|https://www.frontiersin.org/articles/10.3389/fnagi.2019.00220/full]]
+[[Alzheimer's Detection Using Deep Learning|https://www.researchgate.net/publication/340822461_Alzheimer's_Diseases_Detection_by_Using_Deep_Learning_Algorithms_A_Mini-Review]]
 
 ====Basis====
 ====Frame====

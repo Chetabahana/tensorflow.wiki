@@ -1161,6 +1161,8 @@ Karenanya yang jadi kunci disini adalah cara mengambil konsep algoritma dari ten
 
 ====Package====
 
+[[<img src=https://user-images.githubusercontent.com/36441664/90983338-96bccf00-e597-11ea-9f81-9a3847c0be27.jpg>|https://github.com/chetabahana/chetabahana.github.io/wiki#Orientasi]]
+
 ```
 True Prime Pairs:
 (5,7), (11,13), (17,19)
@@ -1209,7 +1211,7 @@ layer| 1st |       2nd       |                3rd                |∑(2,3)
 
 ```
 
-[[<img src=https://user-images.githubusercontent.com/36441664/90983338-96bccf00-e597-11ea-9f81-9a3847c0be27.jpg>|https://github.com/chetabahana/chetabahana.github.io/wiki#Orientasi]]
+[[https://user-images.githubusercontent.com/36441664/105645302-53abb280-5ecd-11eb-9f2d-5bb6417ffff4.png]]
 
 ====Updating====
 

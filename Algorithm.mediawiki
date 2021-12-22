@@ -1222,36 +1222,6 @@ Berikut kita ulas bagaimana korelasinya.
 
 ====Updating====
 
-* [[Bees Algorithm|https://en.m.wikipedia.org/wiki/Bees_algorithm]]
-
-Konfigurasi ini akan kita jadikan ''[[model|https://machinelearningmastery.com/save-load-keras-deep-learning-models/]]'' yang dapat dioperasikan dengan tensorflow.keras. Model ini bisa menggunakan dua (2) macam format yaitu ''[[format json|https://chetabahana.github.io/feed.json]]'' dan ''[[format yaml|https://chetabahana.github.io/feeds.xml]]''.
-
-<br>[[https://user-images.githubusercontent.com/36441664/127143060-fa394520-af7d-4313-961c-87d30ff2ce93.png]]
-
-Formasi ini akan dilanjut dengan formasi komponen lain seperti CD, DVD dan tak ketinggalan USB sehingga semua terwakili. Di salah satu ujung titik balik ke floppy kita ''[[Untouched-Intelligences#manuscript|alokasikan]]'' tensorflow.
-
-[[Untouched-Intelligences#scheme|<img src=https://user-images.githubusercontent.com/36441664/130899101-671bc0ca-29c4-405c-8588-303cfc56ebab.png>]]
-
-Pada gambar di atas Anda bisa lihat untuk Tensorflow ini saya alokasikan gradient dengan nilai 7, 16, 32, 33, 36, 50, 52. Fungsi dari nilai ini akan dijelaskan secara detil pada halaman² yang bisa Anda jumpai sebelum dan setelah halaman yang sedang Anda simak ini:
-
-* Gradient: 7 - [[Brainware]]
-* Gradient: 16 - [[Algorithm]]
-* Gradient: 32 - [[Intelligence]]
-* Gradient: 33 - [[Programming]]
-* Gradient: 36 - [[Commissioning]]
-* Gradient: 50 - [[Measurentments]]
-* Gradient: 52 - [[Untouched Intelligences]]
-
-Seperti yang sudah dijelaskan di topik ''[[Hardware]]'' untuk uji prosesnya bisa dilakukan dengan komputer dimana saat booting profile di Drive B:kita uji lagi secara menyeluruh via dataset yang kita simpan di Drive A: Jika cocok maka kita sebar lagi mulai dari tiga (3) drive.
-
-<br>[[https://user-images.githubusercontent.com/36441664/128033043-7bfc9d38-3a46-4124-bf1c-30a53c6bf086.png]]
-
-Sedangkan untuk implementasinya secara online maka proses ''[[penyebaran|https://github.com/chetabahana/portfolio/wiki#basis]]'' ini merupakan proses yang paling rumit. Karena kita harus otomatisasi akses ke Google Ads pada posisi yang tepat. Detilnya akan dituangkan secara terpisah di ''[[Google-Trends-API|https://github.com/MarketLeader/Google-Trends-API/wiki]]''.
-
-Berikut kita ulas secara garis besarnya.
-
-===Delivery===
-
 Sekarang kita akan bahas korelasi antara tensornya dengan GitHub yang sampai saat ini sudah menampung lebih dari 100 juta projek dari sekitar 50 juta akun pengguna (th 2021).
 
 [[<img width=400 src=https://user-images.githubusercontent.com/36441664/88867844-d1517700-d238-11ea-8cc0-68b0480c500c.jpg>|https://en.m.wikipedia.org/wiki/GitHub]]
@@ -1279,6 +1249,36 @@ Penyortiran di tingkat pertama kita lakukan berdasarkan ''[[Graphics-Media#skema
 [[<img src=https://user-images.githubusercontent.com/36441664/128027921-deab0e15-c3c9-4b87-b997-b0c8831f6b68.png>|https://www.tensorflow.org/guide/ragged_tensor]]
 
 Karenanya yang jadi kunci disini adalah cara mengambil konsep algoritma dari tensor tiap projek. Filosofinya adalah bahwa secanggih apapun tiap projek pasti dia ada ''[[lubang kekosongan|https://github.com/chetabahana/tensorflow/wiki/Tensor-Kit#node]]''.
+
+===Delivery===
+
+* [[Bees Algorithm|https://en.m.wikipedia.org/wiki/Bees_algorithm]]
+
+Konfigurasi ini akan kita jadikan ''[[model|https://machinelearningmastery.com/save-load-keras-deep-learning-models/]]'' yang dapat dioperasikan dengan tensorflow.keras. Model ini bisa menggunakan dua (2) macam format yaitu ''[[format json|https://chetabahana.github.io/feed.json]]'' dan ''[[format yaml|https://chetabahana.github.io/feeds.xml]]''.
+
+<br>[[https://user-images.githubusercontent.com/36441664/127143060-fa394520-af7d-4313-961c-87d30ff2ce93.png]]
+
+Formasi ini akan dilanjut dengan formasi komponen lain seperti CD, DVD dan tak ketinggalan USB sehingga semua terwakili. Di salah satu ujung titik balik ke floppy kita ''[[Untouched-Intelligences#manuscript|alokasikan]]'' tensorflow.
+
+[[Untouched-Intelligences#scheme|<img src=https://user-images.githubusercontent.com/36441664/130899101-671bc0ca-29c4-405c-8588-303cfc56ebab.png>]]
+
+Pada gambar di atas Anda bisa lihat untuk Tensorflow ini saya alokasikan gradient dengan nilai 7, 16, 32, 33, 36, 50, 52. Fungsi dari nilai ini akan dijelaskan secara detil pada halaman² yang bisa Anda jumpai sebelum dan setelah halaman yang sedang Anda simak ini:
+
+* Gradient: 7 - [[Brainware]]
+* Gradient: 16 - [[Algorithm]]
+* Gradient: 32 - [[Intelligence]]
+* Gradient: 33 - [[Programming]]
+* Gradient: 36 - [[Commissioning]]
+* Gradient: 50 - [[Measurentments]]
+* Gradient: 52 - [[Untouched Intelligences]]
+
+Seperti yang sudah dijelaskan di topik ''[[Hardware]]'' untuk uji prosesnya bisa dilakukan dengan komputer dimana saat booting profile di Drive B:kita uji lagi secara menyeluruh via dataset yang kita simpan di Drive A: Jika cocok maka kita sebar lagi mulai dari tiga (3) drive.
+
+<br>[[https://user-images.githubusercontent.com/36441664/128033043-7bfc9d38-3a46-4124-bf1c-30a53c6bf086.png]]
+
+Sedangkan untuk implementasinya secara online maka proses ''[[penyebaran|https://github.com/chetabahana/portfolio/wiki#basis]]'' ini merupakan proses yang paling rumit. Karena kita harus otomatisasi akses ke Google Ads pada posisi yang tepat. Detilnya akan dituangkan secara terpisah di ''[[Google-Trends-API|https://github.com/MarketLeader/Google-Trends-API/wiki]]''.
+
+Berikut kita ulas secara garis besarnya.
 
 ====Branching====
 

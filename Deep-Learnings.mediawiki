@@ -1,15 +1,15 @@
 ==Skema==
 
-* [[How to Save and Load Your Keras Deep Learning Model|https://machinelearningmastery.com/save-load-keras-deep-learning-models/]]
-* [[Alzheimer Diagnosis with Deep Learning: Model Implementation|https://towardsdatascience.com/alzheimer-diagnosis-with-deep-learning-model-implementation-5a0fd31f148f]]
-
-===Pola===
 
 * [[Deep Learning in Alzheimer's Disease|https://www.frontiersin.org/articles/10.3389/fnagi.2019.00220/full]]
 * [[Alzheimer's Detection Using Deep Learning|https://www.researchgate.net/publication/340822461_Alzheimer's_Diseases_Detection_by_Using_Deep_Learning_Algorithms_A_Mini-Review]]
 
-====Basis====
+===Pola===
 
+* [[How to Save and Load Your Keras Deep Learning Model|https://machinelearningmastery.com/save-load-keras-deep-learning-models/]]
+* [[Alzheimer Diagnosis with Deep Learning: Model Implementation|https://towardsdatascience.com/alzheimer-diagnosis-with-deep-learning-model-implementation-5a0fd31f148f]]
+
+====Basis====
 
 ====Frame====
 ===Form===

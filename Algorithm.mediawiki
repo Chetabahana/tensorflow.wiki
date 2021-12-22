@@ -1131,36 +1131,6 @@ Untuk statusnya sendiri kita bisa cek secara ''[[portable]]'' dan iterasinya bis
 
 ===Template===
 
-Sekarang kita akan bahas korelasi antara tensornya dengan GitHub yang sampai saat ini sudah menampung lebih dari 100 juta projek dari sekitar 50 juta akun pengguna (th 2021).
-
-[[<img width=400 src=https://user-images.githubusercontent.com/36441664/88867844-d1517700-d238-11ea-8cc0-68b0480c500c.jpg>|https://en.m.wikipedia.org/wiki/GitHub]]
-
-Dari jumlah ini kita akan pilih tepat ''[[100 projek|https://github.com/chetabahana/tensorflow/wiki/Tensor-Kit#korelasi]]'' untuk kita alokasikan seperti tensorflow. Dengan demikian tingkat penyortirannya adalah sekitar satu per sejuta (1/1000000).
-
-[[<img src=https://user-images.githubusercontent.com/36441664/128030733-1b940632-8b07-4ab8-bad0-656fb6e7521f.png>|https://www.tensorflow.org/guide/advanced_autodiff]]
-
-Disini kita akan melakukannya dalam dua tingkat sehingga per tingkatnya adalah satu per seribu (1/1000) atau '''akar kuardrat''' dari satu per sejuta. Itu sebabnya kita perlu ''[[Emulator 1000|https://github.com/chetabahana/tensorflow/wiki/Tensor-Kit#System]]''.
-
-<blockquote>
-In numerical analysis, Newton's method, also known as the Newton–Raphson method, named after Isaac Newton and Joseph Raphson, is '''a root-finding algorithm''' which produces successively better approximations to the roots (or zeroes) of a real-valued function. ''[[Wikipedia|https://id.wikipedia.org/wiki/Metode_Newton]]''
-</blockquote>
-
-Caranya via karakter dan tensor algoritmanya. Tingkat pertama kita harus ratakan dulu sumbu mereka kedalam matriks. Kemudian di tingkat kedua meratakan gradiennya ''[[menjadi vektor|https://github.com/chetabahana/tensorflow/wiki/Tensor-Kit#filosofi]]'':
-
-[[<img width=500 src=https://user-images.githubusercontent.com/36441664/128025898-187ba576-795f-4578-af71-ff02a8b682b1.png>|https://id.wikipedia.org/wiki/Metode_Newton]]
-
-Teknik pendekatan akar ini tersedia di tensorflow yaitu via ''[[Metode Newton|https://id.wikipedia.org/wiki/Metode_Newton]]''. Detilnya bisa Anda simak pada halaman panduan tensorflow berikut (klik gambarnya):
-
-[[<img src=https://user-images.githubusercontent.com/36441664/128624639-b5d8c73f-79af-4433-8b7b-28a35e331d21.png>|https://www.tensorflow.org/guide/advanced_autodiff#example_hessian]]
-
-Penyortiran di tingkat pertama kita lakukan berdasarkan ''[[Graphics-Media#skema|klasifikasi objek]]'' sedangkan pada tingkat kedua pada masing² projeknya. Jadi yang kita akan sorot itu karakternya dulu baru objeknya.
-
-[[<img src=https://user-images.githubusercontent.com/36441664/128027921-deab0e15-c3c9-4b87-b997-b0c8831f6b68.png>|https://www.tensorflow.org/guide/ragged_tensor]]
-
-Karenanya yang jadi kunci disini adalah cara mengambil konsep algoritma dari tensor tiap projek. Filosofinya adalah bahwa secanggih apapun tiap projek pasti dia ada ''[[lubang kekosongan|https://github.com/chetabahana/tensorflow/wiki/Tensor-Kit#node]]''.
-
-====Package====
-
 [[<img src=https://user-images.githubusercontent.com/36441664/90983338-96bccf00-e597-11ea-9f81-9a3847c0be27.jpg>|https://github.com/chetabahana/chetabahana.github.io/wiki#Orientasi]]
 
 ```
@@ -1213,7 +1183,7 @@ layer| 1st |       2nd       |                3rd                |∑(2,3)
 
 [[<img src=https://user-images.githubusercontent.com/36441664/93344729-34848080-f85c-11ea-9d40-bca89e281f61.jpg>|https://github.com/chetabahana/chetabahana.github.io/wiki#orientasi]]
 
-====Updating====
+====Package====
 
 Jadi disini realisasinya kita mulai dari bentuk segi enam (6) dari sarang lebah dimana kita akan buat enam (6) Grup Ads mengikuti ''[[karakter|https://github.com/chetabahana/chetabahana.github.io/wiki/Program#bagan]]'' angka enam (6):
 
@@ -1250,7 +1220,7 @@ Disini kita atur satu (1) video sebagai ''[[pintu masuk|https://github.com/cheta
 Filosofi sampai ke formasi ini panjang ceritanya, saya akan bahas di ''[[Untouched Intelligences|topik terakhir]]''.<br>
 Berikut kita ulas bagaimana korelasinya.
 
-===Delivery===
+====Updating====
 
 * [[Bees Algorithm|https://en.m.wikipedia.org/wiki/Bees_algorithm]]
 
@@ -1279,6 +1249,36 @@ Seperti yang sudah dijelaskan di topik ''[[Hardware]]'' untuk uji prosesnya bisa
 Sedangkan untuk implementasinya secara online maka proses ''[[penyebaran|https://github.com/chetabahana/portfolio/wiki#basis]]'' ini merupakan proses yang paling rumit. Karena kita harus otomatisasi akses ke Google Ads pada posisi yang tepat. Detilnya akan dituangkan secara terpisah di ''[[Google-Trends-API|https://github.com/MarketLeader/Google-Trends-API/wiki]]''.
 
 Berikut kita ulas secara garis besarnya.
+
+===Delivery===
+
+Sekarang kita akan bahas korelasi antara tensornya dengan GitHub yang sampai saat ini sudah menampung lebih dari 100 juta projek dari sekitar 50 juta akun pengguna (th 2021).
+
+[[<img width=400 src=https://user-images.githubusercontent.com/36441664/88867844-d1517700-d238-11ea-8cc0-68b0480c500c.jpg>|https://en.m.wikipedia.org/wiki/GitHub]]
+
+Dari jumlah ini kita akan pilih tepat ''[[100 projek|https://github.com/chetabahana/tensorflow/wiki/Tensor-Kit#korelasi]]'' untuk kita alokasikan seperti tensorflow. Dengan demikian tingkat penyortirannya adalah sekitar satu per sejuta (1/1000000).
+
+[[<img src=https://user-images.githubusercontent.com/36441664/128030733-1b940632-8b07-4ab8-bad0-656fb6e7521f.png>|https://www.tensorflow.org/guide/advanced_autodiff]]
+
+Disini kita akan melakukannya dalam dua tingkat sehingga per tingkatnya adalah satu per seribu (1/1000) atau '''akar kuardrat''' dari satu per sejuta. Itu sebabnya kita perlu ''[[Emulator 1000|https://github.com/chetabahana/tensorflow/wiki/Tensor-Kit#System]]''.
+
+<blockquote>
+In numerical analysis, Newton's method, also known as the Newton–Raphson method, named after Isaac Newton and Joseph Raphson, is '''a root-finding algorithm''' which produces successively better approximations to the roots (or zeroes) of a real-valued function. ''[[Wikipedia|https://id.wikipedia.org/wiki/Metode_Newton]]''
+</blockquote>
+
+Caranya via karakter dan tensor algoritmanya. Tingkat pertama kita harus ratakan dulu sumbu mereka kedalam matriks. Kemudian di tingkat kedua meratakan gradiennya ''[[menjadi vektor|https://github.com/chetabahana/tensorflow/wiki/Tensor-Kit#filosofi]]'':
+
+[[<img width=500 src=https://user-images.githubusercontent.com/36441664/128025898-187ba576-795f-4578-af71-ff02a8b682b1.png>|https://id.wikipedia.org/wiki/Metode_Newton]]
+
+Teknik pendekatan akar ini tersedia di tensorflow yaitu via ''[[Metode Newton|https://id.wikipedia.org/wiki/Metode_Newton]]''. Detilnya bisa Anda simak pada halaman panduan tensorflow berikut (klik gambarnya):
+
+[[<img src=https://user-images.githubusercontent.com/36441664/128624639-b5d8c73f-79af-4433-8b7b-28a35e331d21.png>|https://www.tensorflow.org/guide/advanced_autodiff#example_hessian]]
+
+Penyortiran di tingkat pertama kita lakukan berdasarkan ''[[Graphics-Media#skema|klasifikasi objek]]'' sedangkan pada tingkat kedua pada masing² projeknya. Jadi yang kita akan sorot itu karakternya dulu baru objeknya.
+
+[[<img src=https://user-images.githubusercontent.com/36441664/128027921-deab0e15-c3c9-4b87-b997-b0c8831f6b68.png>|https://www.tensorflow.org/guide/ragged_tensor]]
+
+Karenanya yang jadi kunci disini adalah cara mengambil konsep algoritma dari tensor tiap projek. Filosofinya adalah bahwa secanggih apapun tiap projek pasti dia ada ''[[lubang kekosongan|https://github.com/chetabahana/tensorflow/wiki/Tensor-Kit#node]]''.
 
 ====Branching====
 

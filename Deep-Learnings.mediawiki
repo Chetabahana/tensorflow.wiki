@@ -4,6 +4,9 @@
 * [[Keras Preprocessing: Utilities for working with image data, text data, and sequence data.|https://github.com/keras-team/keras-preprocessing]]
 
 ===Pola===
+
+[[Deep Learning in Alzheimer's Disease|https://www.frontiersin.org/articles/10.3389/fnagi.2019.00220/full]]
+
 ====Basis====
 ====Frame====
 ===Form===

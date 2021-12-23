@@ -4,6 +4,38 @@ Pada sesi ini kita akan bahas topik inisiasi dari ''[[Algorithm]]'' yaitu tentan
 
 [[<img src=https://user-images.githubusercontent.com/36441664/128071924-9f004563-21e6-43d2-be7a-26cf975ca90e.png>|https://www.tensorflow.org/guide/keras/masking_and_padding]]
 
+```
+This playslist is courtesy of our Alzheimer's Channel titled Alzheimer Mom with a main purpose to find out the Alzheimer's Cure.
+
+In line with that the playlists collection are identified based on the method from studying the paper collections of Alzheimer's Deep Learning.
+
+DEEP LEARNING
+
+Within this period we are going to make analyzing videos that reflecting to deep learning on actual daily lives of our Mom who has life expectancy remain only two (2) years because of this Alzheimer's.
+
+So within this two (2) years we are going to publish a bunch of videos that wil be maintained within a total of exactly a thousand (1000) of videos by frequently removing and replacing the ones that useless.
+
+Base on this learning we  came to a deep study on other method which applying bees algorithms.
+
+BEES ALGORITHMS
+
+Bees algorithm that we use is based on their nature of hexagon shape which leads to a method called Prime Hexagon which is studying the prime numbers on the hexagon shape:
+
+π(1000) = 168
+
+So out of the 1000 videos you may find them collected or grouped within a total of 168 playlists where the function of each of them is correlated to our project map:
+
+https://chetabahana.github.io/feed.json
+
+ALZHEIMER'S SOLUTION
+
+We will collect whatever the solution we got from 2 numbers out of 168 which are 16 and 68.
+
+The 16 will represent bees algorithm and the 68 will represent deep learning. We gonna use solution with Tensorflow and Keras.
+
+Out of this two identified numbers than the output is expected to come out on a playlist identified as 69.
+```
+
 ===Pola===
 
 Jadi disini realisasinya kita mulai dari bentuk segi enam (6) dari sarang lebah dimana kita akan buat enam (6) Grup Ads mengikuti ''[[karakter|https://github.com/chetabahana/chetabahana.github.io/wiki/Program#bagan]]'' angka enam (6):

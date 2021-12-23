@@ -211,8 +211,8 @@ alzheimer's treatment,
 alzheimer's solution,
 alzheimer's therapy,
 alzheimer's project,
-alzheimer's playlist,
 alzheimer's research,
+alzheimer's playlists,
 alzheimer's medication,
 the alzheimer's solution,
 the end of alzheimer's,
@@ -221,7 +221,9 @@ cc_load_policy=1,
 yt:cc=on
 ```
 
-[[<img src=https://user-images.githubusercontent.com/36441664/147181570-3ab4e50c-c846-4dfd-beea-0ab4221acc86.png>|https://displaypurposes.com/hashtags/hashtag/alzheimers]]
+[[https://user-images.githubusercontent.com/36441664/147182592-c0903ba6-f6e0-4080-887f-85935b56bc41.png]]
+
+[[<img src=https://user-images.githubusercontent.com/36441664/147182585-69c34646-fc42-416a-a642-98602ea61566.png>|https://displaypurposes.com/hashtags/hashtag/alzheimers]]
 
 [[https://user-images.githubusercontent.com/36441664/144759463-10b5d8af-fd9b-4969-9ea6-7b282023baaf.png]]
 

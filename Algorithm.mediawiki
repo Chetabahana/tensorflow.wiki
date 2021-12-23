@@ -225,8 +225,6 @@ yt:cc=on
 
 [[<img src=https://user-images.githubusercontent.com/36441664/147182585-69c34646-fc42-416a-a642-98602ea61566.png>|https://displaypurposes.com/hashtags/hashtag/alzheimers]]
 
-[[https://user-images.githubusercontent.com/36441664/144759463-10b5d8af-fd9b-4969-9ea6-7b282023baaf.png]]
-
 ====Khusus====
 
 * [[About video ad metrics and reporting|https://support.google.com/google-ads/answer/2375431?hl=en]]
@@ -771,6 +769,8 @@ zahaymer disease
 Bisa Anda lihat bahwa sebagian besar keyword ini bukan berasal dari pemikiran orang awam melainkan bahasa para pakar yang mengerti betul di bidangnya.
 
 [[https://user-images.githubusercontent.com/36441664/144966931-d5ffc286-6603-434f-a776-21f7baab1084.png]]
+
+[[https://user-images.githubusercontent.com/36441664/144759463-10b5d8af-fd9b-4969-9ea6-7b282023baaf.png]]
 
 Setelah dijalankan juga ternyata hanya sedikit, terlihat bahwa antra impression dan klik ini ada gap sehingga kita perlu ganti gambar iklan dengan yang lebih mencolok.
 

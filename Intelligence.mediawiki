@@ -9,21 +9,21 @@ This playslist is courtesy of our Alzheimer's Channel titled Alzheimer Mom with 
 
 In line with that the playlists collection are identified based on the method from studying the paper collections of Alzheimer's Deep Learning.
 
+Base on this learning we  came to another deep study which applying Bees Algorithms.
+
 DEEP LEARNING
 
-Within this period we are going to make analyzing videos that reflecting to deep learning on actual daily lives of our Mom who has life expectancy remain only two (2) years because of this Alzheimer's.
+The deep learning will be made based on Actual Daily Lives of our Mom whose life expectancy is remain only two (2) years because of Alzheimer's.
 
-So within this two (2) years we are going to publish a bunch of videos that wil be maintained within a total of exactly a thousand (1000) of videos by frequently removing and replacing the ones that useless.
-
-Base on this learning we  came to a deep study on other method which applying bees algorithms.
+So within that time we are going to publish a bunch of videos and maintain them within a total of exactly a thousand (1000) by periodically removing and replacing the ones that useless.
 
 BEES ALGORITHMS
 
-Bees algorithm that we use is based on their nature of hexagon shape which leads to a method called Prime Hexagon which is studying the prime numbers on the hexagon shape:
+Bees algorithm that we use is based on their nature of hexagon shape. This leads to a method called Prime Hexagon which is studying prime numbers:
 
 π(1000) = 168
 
-So out of the 1000 videos you may find them collected or grouped within a total of 168 playlists where the function of each of them is correlated to our project map:
+So out of the 1000 you may find them are identified within a total of 168 playlists where the function of each of them is in correlation to our project maps:
 
 https://chetabahana.github.io/feed.json
 
@@ -31,9 +31,11 @@ ALZHEIMER'S SOLUTION
 
 We will collect whatever the solution we got from 2 numbers out of 168 which are 16 and 68.
 
-The 16 will represent bees algorithm and the 68 will represent deep learning. We gonna use solution with Tensorflow and Keras.
+The 16 will represent bees algorithm and the 68 will represent deep learning. Here we gonna use solution with Tensorflow and Keras.
 
-Out of this two identified numbers than the output is expected to come out on a playlist identified as 69.
+https://github.com/chetabahana/tensorflow/wiki/
+
+Out of the three identified numbers then the output is expected to come out on a playlist identified as 69.
 ```
 
 ===Pola===

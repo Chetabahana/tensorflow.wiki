@@ -791,7 +791,7 @@ Sampai disini kita sudah setel komputer guna mendapatkan algoritma replikasi. Pr
 
 [[https://user-images.githubusercontent.com/36441664/72426022-85b70e80-37bb-11ea-806c-7d1730658ead.gif]]
 
-Kesimpulannya algoritma Sistem DNA itu tidak berdiri sendiri. Awal mula kejadian terciptanya tiap diri manusia ini adalah bagian dari skema besar berbagai algoritma default pada alam semesta.
+Kesimpulannya algoritma Sistem DNA itu tidak berdiri sendiri. Awal mula kejadian terciptanya tiap diri manusia ini adalah bagian dari [[skema besar|https://github.com/chetabahana/tensorflow/wiki/Untouched-Intelligences#logics]] berbagai algoritma default pada alam semesta.
 
 [[https://user-images.githubusercontent.com/36441664/82686190-a4547700-9c7f-11ea-9def-e939fe13a4c7.jpg]]
 

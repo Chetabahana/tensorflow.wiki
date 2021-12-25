@@ -122,6 +122,10 @@ Pada projek ini dgunakan interface di ''[[Side Bar|https://docs.github.com/en/co
 
 [[<img src=https://user-images.githubusercontent.com/36441664/90973443-4e2bf400-e54c-11ea-9f8b-de0981890297.png>|https://github.com/chetabahana/chetabahana.github.io/wiki/Program#bagan]]
 
+Jika Anda mobile tapi ingin lihat penampilannya seperti di atas maka Anda tinggal ubah saja ke dekstop maka dia akan ada di kanan atas seperti tampak pada gambar berikut ini:
+
+[[https://user-images.githubusercontent.com/36441664/147377775-1ab9ba63-8c60-406e-aa56-58c7be722d93.png]]
+
 Interface pada sistem yang akan kita bahas ini mengadopsi sistem mapping dari dua (2) macam akun di GitHub yaitu akun '''user''' dan '''organisasi'''.
 
 [[https://user-images.githubusercontent.com/36441664/127580784-fe20d28b-faf2-4928-b0ca-19591778a76a.png]]

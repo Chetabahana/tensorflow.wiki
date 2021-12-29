@@ -667,7 +667,7 @@ Tensor 12 dari drive A: dan B: ini kita ''keras-kan'' lalu dalam kondisi boot [[
 
 Dari angka dua (2) floppy dan tiga (3) hardisk ini kita buat matriksnya sehingga mewakili kondisi default. Konfigurasinya sudah diuraikan di [[halaman muka|https://github.com/chetabahana/chetabahana.github.io/wiki#Realisasi]] dari projek yang berujung seperti ini:
 
-```json
+```
 True Prime Pairs:
 (5,7), (11,13), (17,19)
 

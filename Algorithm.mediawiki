@@ -142,6 +142,8 @@ Itu yang akan saya uraikan bagaimana algoritmanya:
 
 ====Theory====
 
+[[https://user-images.githubusercontent.com/36441664/147864062-85a85b26-1d20-4997-9c7b-e81dc31b0437.png]]
+
 ====Outline====
 
 * [[Reach a broad audience and build awareness with Video|https://support.google.com/google-ads/answer/7041738]]

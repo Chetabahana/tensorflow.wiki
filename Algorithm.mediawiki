@@ -142,6 +142,8 @@ Itu yang akan saya uraikan bagaimana algoritmanya:
 
 ====Theory====
 
+[[https://user-images.githubusercontent.com/36441664/147865110-52995540-1454-430c-9678-f025519fa384.png]]
+
 [[https://user-images.githubusercontent.com/36441664/147864062-85a85b26-1d20-4997-9c7b-e81dc31b0437.png]]
 
 ====Outline====

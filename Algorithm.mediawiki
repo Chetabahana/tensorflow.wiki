@@ -68,6 +68,10 @@ Penyakit ini adalah jenis penyakit yang menyebabkan penurunan kemampuan otak ant
 
 [[<img src=https://upload.wikimedia.org/wikipedia/commons/thumb/f/fb/Alois_Alzheimer_002.jpg/483px-Alois_Alzheimer_002.jpg>|https://en.m.wikipedia.org/wiki/Alois_Alzheimer]]
 
+[[<img src=https://user-images.githubusercontent.com/36441664/148141494-1ca47b27-3287-4f78-8415-48012c07f35c.png>|https://youtu.be/hGtCxRy0OSc?t=51m02s]]
+
+====Shape====
+
 Teorinya nanti dimasukkan ke tensorflow, setiap dapat subscriber kita buat ide penyembuhan via upload video. Jadi target totalnya akan ada 1000 video, itu dimasukan sebagai data train.
 
 [[<img src=https://user-images.githubusercontent.com/36441664/143665585-7cba73b9-a70e-4fc1-9319-00450b661b03.png>|https://github.com/chetabahana/chetabahana.github.io/files/7611086/45530.pdf]]
@@ -78,7 +82,6 @@ Kemudian mereka diputar sehingga muncul epoch. Setiap muncul berarti bisa jadi d
 
 Untuk sensornya kita ambil pakai ''[[Youtube API|https://en.m.wikipedia.org/wiki/YouTube_API]]'' dengan data dari video, misal: ''"Mamah Dapat Kemajuan"'', atau ''"Mamah Alami Kemunduran"'' dst. like dari subsciber nya itu yg kemudian diukur, kalo banyak like berarti idenya masuk akal dan juga sebaliknya.
 
-====Shape====
 ====Profile====
 
 * [[What is Alzheimer's Disease - Youtube|https://youtu.be/yJXTXN4xrI8]]

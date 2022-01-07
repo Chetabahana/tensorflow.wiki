@@ -145,9 +145,11 @@ Itu yang akan saya uraikan bagaimana algoritmanya:
 
 ====Theory====
 
-[[https://user-images.githubusercontent.com/36441664/147865110-52995540-1454-430c-9678-f025519fa384.png]]
+[[https://user-images.githubusercontent.com/36441664/148536352-797cccdc-4f0e-4b36-bbe1-20b7a134c1ef.png]]
 
-[[https://user-images.githubusercontent.com/36441664/147864062-85a85b26-1d20-4997-9c7b-e81dc31b0437.png]]
+Kata² ini saya pikirkan terus tiap hari. Saking kerasnya mikir sampe sempet demam. Akhirnya setelah dua (2) mingguan ketemu maksudnya '''nol (0) atau satu (1)''' itu apa:
+
+[[https://user-images.githubusercontent.com/36441664/148536376-5fcb4752-16a8-4ade-91e3-363d5ae8f187.png]]
 
 ====Outline====
 

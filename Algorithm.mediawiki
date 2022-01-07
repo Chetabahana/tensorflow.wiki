@@ -201,6 +201,7 @@ Untuk algoritma dari kompetensi subcriber akan dituangkan dalam tema ''[[konsep|
 * [[About campaign goals in Google Ads|https://support.google.com/google-ads/answer/7450050?hl=en&ref_topic=6346221#zippy=%2Cgoals-for-display-campaigns%2Cgoals-for-video-campaigns]]
 
 ```
+aging,
 alzheimer,
 alzheimers,
 alzheimer's,

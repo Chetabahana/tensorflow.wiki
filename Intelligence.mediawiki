@@ -111,6 +111,8 @@ Berikut kita ulas bagaimana korelasinya.
 
 [[https://user-images.githubusercontent.com/36441664/145560944-955029a3-4426-4838-81c6-eccf6ebd9ac1.jpg]]
 
+[[<img src=https://user-images.githubusercontent.com/36441664/151058137-8aeb1c19-915a-46c2-8f5f-78db1b5f28db.gif>|https://support.google.com/google-ads/answer/10537509?hl=en#zippy=%2Cvideo]]
+
 ===Logics===
 
 [[Interface#Integrasi|Algoritma]] pemetaan ''[[7|tujuh (7)]]'' vs ''[[5|lima (5)]]'' di atas dapat diilustrasikan sesuai ''Prime Hexagon'' dengan ''[[3|tiga (3)]]'' pasang putaran anti paralel pada ''[[6|enam (6)]]'' bilangan dimulai angka ''[[0|nol (0)]]'':

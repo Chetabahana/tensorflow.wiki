@@ -110,6 +110,7 @@ Berikut kita ulas bagaimana korelasinya.
 ==Konsep==
 
 * [[Use optimized targeting|https://support.google.com/google-ads/answer/10538014]]
+* [[Google Ads script: bid modifiers|https://searchengineland.com/google-ads-script-how-to-automatically-apply-bid-modifiers-316017]]
 
 [[https://user-images.githubusercontent.com/36441664/145560944-955029a3-4426-4838-81c6-eccf6ebd9ac1.jpg]]
 

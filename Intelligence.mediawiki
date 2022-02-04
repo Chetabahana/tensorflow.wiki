@@ -284,6 +284,9 @@ Karenanya untuk angka yang belum terpetakan maka kita akan cari skema lain lagi.
 ====Scheme====
 
 ==Realisasi==
+
+* [[Setup Google Ads Data Hub|https://developers.google.com/ads-data-hub/guides/intro]]
+
 ===Korelasi===
 ====Grounds====
 ====Diagram====

@@ -285,6 +285,7 @@ Karenanya untuk angka yang belum terpetakan maka kita akan cari skema lain lagi.
 
 ==Realisasi==
 
+* [[Update Video Details|https://developers.google.com/google-ads/scripts/docs/examples/youtube#update-videos-details]]
 * [[Setup Google Ads Data Hub|https://developers.google.com/ads-data-hub/guides/intro]]
 
 ===Korelasi===

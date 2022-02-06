@@ -288,6 +288,8 @@ Karenanya untuk angka yang belum terpetakan maka kita akan cari skema lain lagi.
 * [[Update Video Details|https://developers.google.com/google-ads/scripts/docs/examples/youtube#update-videos-details]]
 * [[Setup Google Ads Data Hub|https://developers.google.com/ads-data-hub/guides/intro]]
 
+[[https://user-images.githubusercontent.com/36441664/152680859-8f247232-9d8a-494f-8961-1c50778baac7.gif]]
+
 ===Korelasi===
 ====Grounds====
 ====Diagram====

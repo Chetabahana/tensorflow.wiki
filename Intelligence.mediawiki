@@ -116,10 +116,16 @@ Berikut kita ulas bagaimana korelasinya.
 
 [[<img src=https://user-images.githubusercontent.com/36441664/151058137-8aeb1c19-915a-46c2-8f5f-78db1b5f28db.gif>|https://support.google.com/google-ads/answer/10537509?hl=en#zippy=%2Cvideo]]
 
-[[https://user-images.githubusercontent.com/36441664/152723081-1a53e664-d1ce-40f7-9831-d78ecf00fca8.png]]
-
 ===Logics===
 
+====Umum====
+[[https://user-images.githubusercontent.com/36441664/152723878-a7716f72-8ba9-4d46-ab94-434421b47f37.png]]
+
+[[https://user-images.githubusercontent.com/36441664/152723081-1a53e664-d1ce-40f7-9831-d78ecf00fca8.png]]
+
+====Khusus====
+
+===System===
 * [[AdsApp.​VideoCampaignTargeting|https://developers.google.com/google-ads/scripts/docs/reference/adsapp/adsapp_videocampaigntargeting?hl=en]]
 * [[Get a campaign's device bid modifiers|https://developers.google.com/google-ads/scripts-beta/docs/examples/campaigns#get-a-campaigns-device-bid-modifiers]]
 
@@ -271,9 +277,6 @@ Hal yang menjadi prinsip pada projek ini adalah bahwasanya sistem alam itu tidak
 
 Karenanya untuk angka yang belum terpetakan maka kita akan cari skema lain lagi.
 
-====Umum====
-====Khusus====
-===System===
 ====Filosofi====
 ====Analogi====
 ===Pattern===

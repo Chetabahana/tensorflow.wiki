@@ -116,6 +116,8 @@ Berikut kita ulas bagaimana korelasinya.
 
 [[<img src=https://user-images.githubusercontent.com/36441664/151058137-8aeb1c19-915a-46c2-8f5f-78db1b5f28db.gif>|https://support.google.com/google-ads/answer/10537509?hl=en#zippy=%2Cvideo]]
 
+[[https://user-images.githubusercontent.com/36441664/152723081-1a53e664-d1ce-40f7-9831-d78ecf00fca8.png]]
+
 ===Logics===
 
 * [[AdsApp.​VideoCampaignTargeting|https://developers.google.com/google-ads/scripts/docs/reference/adsapp/adsapp_videocampaigntargeting?hl=en]]

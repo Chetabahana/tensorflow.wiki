@@ -119,7 +119,7 @@ Berikut kita ulas bagaimana korelasinya.
 ===Logics===
 
 ====Umum====
-
+[[<img src=https://user-images.githubusercontent.com/36441664/151797856-6f04d92d-8887-4cc4-9566-7edf383d3e66.png>|https://www.youtube.com/watch?v=VSCkrvtVt3Y&force_ad_encrypted=AOuNsfgnbqFzgOp3Ztpmo9yMCpLlNFylEKj8Wnw3wAr6sni65ppESR21cNAfuhCz24kMKuF41LT0dJIGvzCjKrRi3mq8ksupSNVvXXRXve0eu9RDj-9boC1PCBMFUUxJwXHUA1Yuhw60yFplbcizy17RaM1KJ06nMCSG5c1e2_9HOuWrvfcUN6BB_AmJMuH-zEUP3UlvGYj_kl51T_tw658oMxpqIMxOTE6oeMIgidB7HbqKvI3K2qsYgAz87HuGmTAcWH3hy4soTlkfOGChxPvVltz66jGbsXNmTJ5VxrWcbbmtJH5xgUSqJvH2FDWWCNXpydL210vYOYMfH9YjoDb3tUoIkyr7bPegtXBo0AWvTf74c-jOjCg=]]
 [[https://user-images.githubusercontent.com/36441664/152724553-eb32846f-937d-4db9-84d0-1ba34d6595d1.png]]
 [[https://user-images.githubusercontent.com/36441664/152723878-a7716f72-8ba9-4d46-ab94-434421b47f37.png]]
 [[https://user-images.githubusercontent.com/36441664/152723081-1a53e664-d1ce-40f7-9831-d78ecf00fca8.png]]

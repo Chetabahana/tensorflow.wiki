@@ -131,6 +131,8 @@ Berikut kita ulas bagaimana korelasinya.
 
 ====Khusus====
 
+* [[About Performance Planner|https://support.google.com/google-ads/answer/9230124#requirements]]
+
 ===System===
 
 * [[AdsApp.​VideoCampaignTargeting|https://developers.google.com/google-ads/scripts/docs/reference/adsapp/adsapp_videocampaigntargeting?hl=en]]

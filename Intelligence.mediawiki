@@ -143,6 +143,15 @@ Berikut kita ulas bagaimana korelasinya.
 
 ===System===
 
+
+====Filosofi====
+====Analogi====
+===Pattern===
+
+```
+π(1000) = 168
+```
+
 * [[AdsApp.​VideoCampaignTargeting|https://developers.google.com/google-ads/scripts/docs/reference/adsapp/adsapp_videocampaigntargeting?hl=en]]
 * [[Get a campaign's device bid modifiers|https://developers.google.com/google-ads/scripts-beta/docs/examples/campaigns#get-a-campaigns-device-bid-modifiers]]
 
@@ -293,14 +302,6 @@ Sebenarnya dengan teori ''prime hexagon'' ini kita bisa tentukan komposisi angka
 Hal yang menjadi prinsip pada projek ini adalah bahwasanya sistem alam itu tidak bekerja berdasarkan rumus, melainkan skema. Karena skema inilah maka rumus² itu muncul.
 
 Karenanya untuk angka yang belum terpetakan maka kita akan cari skema lain lagi.
-
-====Filosofi====
-====Analogi====
-===Pattern===
-
-```
-π(1000) = 168
-```
 
 ====Outlook====
 ====Scheme====

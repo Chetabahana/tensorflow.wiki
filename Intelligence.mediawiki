@@ -135,7 +135,7 @@ Berikut kita ulas bagaimana korelasinya.
 * [[About Performance Planner|https://support.google.com/google-ads/answer/9230124#requirements]]
 
 [[https://user-images.githubusercontent.com/36441664/153736458-e573402f-06ab-4d1b-80bb-27cae2091260.png]]
-[[https://user-images.githubusercontent.com/36441664/153736744-83b901c3-d8cd-4931-b281-1ba4c685ae3a.png]]
+[[https://user-images.githubusercontent.com/36441664/153736683-eacb3f86-3502-44bf-b76b-d3cfa1ccb6c6.png]]
 [[https://user-images.githubusercontent.com/36441664/153736744-83b901c3-d8cd-4931-b281-1ba4c685ae3a.png]]
 [[https://user-images.githubusercontent.com/36441664/153736134-8449121a-8ecb-41e5-833f-2f294618fa71.png]]
 [[https://user-images.githubusercontent.com/36441664/153736086-82c260a8-972b-450b-962d-3aa966773c26.png]]

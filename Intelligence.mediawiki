@@ -151,6 +151,7 @@ Berikut kita ulas bagaimana korelasinya.
 
 * [[Bulk uploads & edits|https://support.google.com/google-ads/answer/10702932?hl=en]]
 
+[[<img src=https://user-images.githubusercontent.com/36441664/154167829-1b67cb01-b14d-4d8b-aaeb-e832d10000bb.png>|https://ads.google.com/aw/conversions/uploads/schedules]]
 [[https://user-images.githubusercontent.com/36441664/154167048-d78be213-612a-4476-b853-6c4cbc39d8ef.png]]
 
 ====Analogi====

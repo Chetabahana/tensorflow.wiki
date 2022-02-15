@@ -148,6 +148,11 @@ Berikut kita ulas bagaimana korelasinya.
 [[https://user-images.githubusercontent.com/36441664/154162232-6f825282-8059-4c49-8c27-85e6c1a378f0.png]]
 
 ====Filosofi====
+
+* [[Bulk uploads & edits|https://support.google.com/google-ads/answer/10702932?hl=en]]
+
+[[https://user-images.githubusercontent.com/36441664/154167048-d78be213-612a-4476-b853-6c4cbc39d8ef.png]]
+
 ====Analogi====
 ===Pattern===
 

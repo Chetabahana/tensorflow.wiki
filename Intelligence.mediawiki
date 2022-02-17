@@ -146,7 +146,7 @@ Berikut kita ulas bagaimana korelasinya.
 * [[About Performance Planner|https://support.google.com/google-ads/answer/9230124#requirements]]
 
 [[https://user-images.githubusercontent.com/36441664/154162232-6f825282-8059-4c49-8c27-85e6c1a378f0.png]]
-
+[[https://user-images.githubusercontent.com/36441664/154449232-e806bab7-8127-4f47-8078-b17bcfa46c5b.png]]
 ====Filosofi====
 
 * [[Bulk uploads & edits|https://support.google.com/google-ads/answer/10702932?hl=en]]

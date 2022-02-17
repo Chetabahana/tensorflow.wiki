@@ -140,6 +140,7 @@ Berikut kita ulas bagaimana korelasinya.
 [[https://user-images.githubusercontent.com/36441664/153736134-8449121a-8ecb-41e5-833f-2f294618fa71.png]]
 [[https://user-images.githubusercontent.com/36441664/153736086-82c260a8-972b-450b-962d-3aa966773c26.png]]
 [[https://user-images.githubusercontent.com/36441664/153801981-90ae68f8-0662-4d21-9612-f2b13868611f.png]]
+[[https://user-images.githubusercontent.com/36441664/154449232-e806bab7-8127-4f47-8078-b17bcfa46c5b.png]]
 
 ===System===
 
@@ -147,6 +148,7 @@ Berikut kita ulas bagaimana korelasinya.
 
 [[https://user-images.githubusercontent.com/36441664/154162232-6f825282-8059-4c49-8c27-85e6c1a378f0.png]]
 [[https://user-images.githubusercontent.com/36441664/154449232-e806bab7-8127-4f47-8078-b17bcfa46c5b.png]]
+
 ====Filosofi====
 
 * [[Bulk uploads & edits|https://support.google.com/google-ads/answer/10702932?hl=en]]

@@ -157,7 +157,15 @@ Berikut kita ulas bagaimana korelasinya.
 [[https://user-images.githubusercontent.com/36441664/154167048-d78be213-612a-4476-b853-6c4cbc39d8ef.png]]
 
 ====Analogi====
+
+[[https://user-images.githubusercontent.com/36441664/154783163-615973ae-c378-4eeb-a84b-4faa39305c79.png]]
+
 ===Pattern===
+
+====Outlook====
+====Scheme====
+
+==Realisasi==
 
 ```
 π(1000) = 168
@@ -314,18 +322,13 @@ Hal yang menjadi prinsip pada projek ini adalah bahwasanya sistem alam itu tidak
 
 Karenanya untuk angka yang belum terpetakan maka kita akan cari skema lain lagi.
 
-====Outlook====
-====Scheme====
-
-==Realisasi==
-
+===Korelasi===
+====Grounds====
 * [[Update Video Details|https://developers.google.com/google-ads/scripts/docs/examples/youtube#update-videos-details]]
 * [[Setup Google Ads Data Hub|https://developers.google.com/ads-data-hub/guides/intro]]
 
 [[<img src=https://user-images.githubusercontent.com/36441664/152680859-8f247232-9d8a-494f-8961-1c50778baac7.gif>|https://support.google.com/google-ads/answer/10467236?ctx=tltp]]
 
-===Korelasi===
-====Grounds====
 ====Diagram====
 ===Template===
 ====Package====

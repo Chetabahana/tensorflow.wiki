@@ -265,6 +265,56 @@ what is alzheimer's
 ===Pattern===
 
 ====Outlook====
+
+[[https://user-images.githubusercontent.com/36441664/76159498-b1b79600-6153-11ea-91e4-bc312f9456ac.png]]
+[[https://user-images.githubusercontent.com/36441664/97624272-73137a80-1a59-11eb-8784-8f131e488847.jpg]]
+
+Untuk validasinya maka kita perlu mengambil suatu konstanta. Berikut dengan π yang digunakan di atas maka dari sekian banyak konstanta ada [[3|tiga (3)]] yang sering diambil yaitu (π,e,Φ):
+
+[[<img src=https://user-images.githubusercontent.com/36441664/72682696-8248bd80-3b02-11ea-935f-d016e46da4fc.png width=500>|https://www.primesdemystified.com/#factorization]]
+
+Hubungan antara ketiganya belum dapat ditemukan, sejauh ini Euler dapat menghubungkan antara ''[[e dan π|https://id.m.wikipedia.org/wiki/Identitas_Euler]]'' memakai bilangan imajiner. 
+
+'''''e<sup>iπ</sup> = 1'''''
+
+Masing² konstanta ini digambarkan dalam bentuk lingkaran yang memuat angka yang umum diperlukan padahal sebenarnya mempunyai deret yang panjang.
+
+Jumlah digit masing² bisa mencapai trilyunan jumlahnya. Untuk ''Angka Euler'' Anda bisa lihat dia diawali dengan angka ''[[2|dua (2)]]'' sama dengan sistem kita ini.
+
+[[5#khusus|<img src=https://user-images.githubusercontent.com/36441664/73480257-261c4e00-43cc-11ea-8c80-b2cd7b8d98b0.png width=600>]]
+
+Disini Anda dapat mengambil angka 157 sebagai bilangan prima ke-37 via ''[[10|sepuluh (10)]]'' angka tak berulang mulai bilangan ''[[Programming#pola|ke-1729]]'' sebagai kunci dari ''True Prime Pairs''.
+
+```json
+Euleur's Numbers:
+10 digit unrepeated 
+from 1729th = 0719425863
+
+3rd digit = 1
+7th digit = 5
+157 = 37th prime
+```
+
+Jika dengan cara ini kita sudah dapatkan angka 10 maka dapat dipastikan bahwasanya formasi dari 114 repository seluruhnya siap pada posisinya.
+
+; 165 - 156 = 9
+
+[[<img src=https://user-images.githubusercontent.com/36441664/71985808-de3b5880-325d-11ea-9604-de20e3846293.png>|https://github.com/chetabahana/flowchart/wiki/0#Skema]]
+
+Jika konfigurasi Anda tepat dilakukan maka berdasarkan karakter angka tiap proses sebesar atau sekecil apapun mereka akan akan ada di lingkup '''29''' dimana padanya ada '''10''' bilangan² prima.
+
+[[43#Skema|<img src=https://user-images.githubusercontent.com/36441664/76146565-6f944300-60c6-11ea-829d-16f98dc94163.png>]]
+
+Maka tahap berikutnya kita alokasikan 10 bilangan prima secara urut dari '''2 ke 29''' ke titik output dengan polarisasi bilateral dari '''mirror 98 ke 89''' yaitu di angka ''[[43#Pola|empatpuluh tiga (43)]]''. 
+
+[[<img src=https://user-images.githubusercontent.com/36441664/103147412-5492dc80-4787-11eb-8277-4fa39ce28c90.png>|https://github.com/chetabahana/flowchart/wiki]]
+
+Pada projek ini Diagram Flowchart akan berlaku sebagai interface awal dari ''[[Pola Object|https://github.com/chetabahana/flowchart/wiki/0#Skema]]'' disusul diagram² lainnya hingga berujung '''156 ke 165''' kembali ke angka 66 via akar digital (1+65).
+
+[[9#Skema|<img src=https://user-images.githubusercontent.com/36441664/103135840-eb12bf80-46ed-11eb-9d43-db551b00d6e7.png>]]
+
+Kesimpulan akhirnya semua ini adalah proses dari rangkap angka '''6 ke 66'''.
+
 ====Scheme====
 
 ==Realisasi==

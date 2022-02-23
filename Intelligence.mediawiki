@@ -326,6 +326,8 @@ Kesimpulan akhirnya semua ini adalah proses dari rangkap angka '''6 ke 66'''.
 
 ====Scheme====
 
+[[https://user-images.githubusercontent.com/36441664/155277321-569fd653-15ca-41bb-ab28-cca40fdfa8d2.png]]
+
 ==Realisasi==
 
 ```

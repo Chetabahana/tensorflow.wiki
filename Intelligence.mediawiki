@@ -346,10 +346,6 @@ Google Analytics linking going away: The ability to link your channel to Google 
 
 ===Korelasi===
 
-```
-π(1000) = 168
-```
-
 * [[AdsApp.​VideoCampaignTargeting|https://developers.google.com/google-ads/scripts/docs/reference/adsapp/adsapp_videocampaigntargeting?hl=en]]
 * [[Get a campaign's device bid modifiers|https://developers.google.com/google-ads/scripts-beta/docs/examples/campaigns#get-a-campaigns-device-bid-modifiers]]
 
@@ -578,6 +574,11 @@ Permutations:
 
 ====Branching====
 ====Manuscript====
+
+```
+π(1000) = 168
+```
+
 
 ==''Referensi''==
 

@@ -358,9 +358,9 @@ Google Analytics linking going away: The ability to link your channel to Google 
 [[https://user-images.githubusercontent.com/36441664/155831068-85fa945c-7ee7-4407-8172-a2170e06a21c.png]]
 [[https://user-images.githubusercontent.com/36441664/155831149-dc0b1aa8-f1e0-46b7-aabf-7e1cc9f2d907.png]]
 [[https://user-images.githubusercontent.com/36441664/155830104-f9224f84-4ed8-4d0f-b417-da39c748ae80.png]]
-[[https://user-images.githubusercontent.com/36441664/155830090-87ff1e83-f21e-4eb4-9762-c84b3d534b84.png]]
 
 [[https://user-images.githubusercontent.com/36441664/155831536-1635e12e-d276-4f13-ae35-5263be42e79f.png]]
+[[https://user-images.githubusercontent.com/36441664/155830090-87ff1e83-f21e-4eb4-9762-c84b3d534b84.png]]
 [[https://user-images.githubusercontent.com/36441664/155827718-751d7828-fca4-4c2d-a2de-c7854bf63713.png]]
 
 ====Diagram====

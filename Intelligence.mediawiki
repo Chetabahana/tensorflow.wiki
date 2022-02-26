@@ -338,13 +338,18 @@ Google Analytics linking going away: The ability to link your channel to Google 
 ==Realisasi==
 
 [[https://user-images.githubusercontent.com/36441664/146626524-d1294ade-ca05-4c15-9f76-0a99392ce803.jpg]]
-[[https://user-images.githubusercontent.com/36441664/155829753-44583862-c777-417f-8d6c-51b5080c010c.png]]
-[[https://user-images.githubusercontent.com/36441664/155829562-ab23f519-a070-4132-82c4-11a12d4582fe.png]]
-[[https://user-images.githubusercontent.com/36441664/155828971-c8ef1687-1f9e-476a-b87b-77c40eb16785.png]]
+[[https://user-images.githubusercontent.com/36441664/154829406-3eb2fa4d-52ad-4d5f-a6d6-c3bd0947a561.jpg]]
 [[https://user-images.githubusercontent.com/36441664/155827344-e40180df-8a8c-42f3-9314-88692962fa87.png]]
 [[https://user-images.githubusercontent.com/36441664/155827718-751d7828-fca4-4c2d-a2de-c7854bf63713.png]]
 
 ===Korelasi===
+
+[[https://user-images.githubusercontent.com/36441664/154829408-230983fc-9011-4066-9649-551cbb8787bd.jpg]]
+[[https://user-images.githubusercontent.com/36441664/155829753-44583862-c777-417f-8d6c-51b5080c010c.png]]
+[[https://user-images.githubusercontent.com/36441664/155829562-ab23f519-a070-4132-82c4-11a12d4582fe.png]]
+[[https://user-images.githubusercontent.com/36441664/155828971-c8ef1687-1f9e-476a-b87b-77c40eb16785.png]]
+
+====Grounds====
 
 * [[AdsApp.​VideoCampaignTargeting|https://developers.google.com/google-ads/scripts/docs/reference/adsapp/adsapp_videocampaigntargeting?hl=en]]
 * [[Get a campaign's device bid modifiers|https://developers.google.com/google-ads/scripts-beta/docs/examples/campaigns#get-a-campaigns-device-bid-modifiers]]
@@ -497,15 +502,14 @@ Hal yang menjadi prinsip pada projek ini adalah bahwasanya sistem alam itu tidak
 
 Karenanya untuk angka yang belum terpetakan maka kita akan cari skema lain lagi.
 
-====Grounds====
+====Diagram====
+
 
 [[https://user-images.githubusercontent.com/36441664/155827568-f41d3b84-7d86-4a96-9634-17cdb33ba459.png]]
 [[https://user-images.githubusercontent.com/36441664/155828036-037deaa6-6d77-4926-8213-fd52316a1d35.png]]
 [[https://user-images.githubusercontent.com/36441664/155828040-f782ce47-0d55-48e2-af53-64641fe93f3c.png]]
 [[https://user-images.githubusercontent.com/36441664/155828392-16ac8d41-c2a3-4ea0-bf8d-aa1b4c5e09dc.png]]
 [[https://user-images.githubusercontent.com/36441664/155828175-d5dd0706-3d6e-4d4b-8f47-63e10211eaa0.png]]
-
-====Diagram====
 
 ===Template===
 

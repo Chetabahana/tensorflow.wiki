@@ -499,6 +499,7 @@ Karenanya untuk angka yang belum terpetakan maka kita akan cari skema lain lagi.
 [[https://user-images.githubusercontent.com/36441664/155827568-f41d3b84-7d86-4a96-9634-17cdb33ba459.png]]
 [[https://user-images.githubusercontent.com/36441664/155828036-037deaa6-6d77-4926-8213-fd52316a1d35.png]]
 [[https://user-images.githubusercontent.com/36441664/155828040-f782ce47-0d55-48e2-af53-64641fe93f3c.png]]
+[[https://user-images.githubusercontent.com/36441664/155828392-16ac8d41-c2a3-4ea0-bf8d-aa1b4c5e09dc.png]]
 [[https://user-images.githubusercontent.com/36441664/155828175-d5dd0706-3d6e-4d4b-8f47-63e10211eaa0.png]]
 
 ====Diagram====

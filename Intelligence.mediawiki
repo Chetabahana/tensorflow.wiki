@@ -538,6 +538,9 @@ Karenanya untuk angka yang belum terpetakan maka kita akan cari skema lain lagi.
 
 ====Updating====
 
+* [[About conversion tracking|https://support.google.com/google-ads/answer/1722022?hl=en]]
+* [[Different ways to track conversions|https://support.google.com/google-ads/answer/1722054?hl=en]]
+
 [[https://user-images.githubusercontent.com/36441664/155832559-8e2c418f-6fd3-4af1-9dd5-ddbfdd790c8d.png]]
 
 ===Delivery===

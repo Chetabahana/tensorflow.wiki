@@ -557,6 +557,10 @@ Karenanya untuk angka yang belum terpetakan maka kita akan cari skema lain lagi.
 ====Branching====
 ====Manuscript====
 
+Disini Anda bisa lihat bahwa kita hanya akan mengeluarkan biaya sesuai kemajuan dari Google Ads. Jika dia pelan maka kita juga investnya pelan saja.
+
+[[https://user-images.githubusercontent.com/36441664/156463108-7d04ae5a-09b4-4075-bdba-d9b08128f785.png]]
+
 
 ```php
 $True Prime Pairs:
@@ -620,10 +624,6 @@ Permutations:
 Bobot tiap bagian kita masukan sebagai biaya total iklan tanpa kawatir habis termakan. Karena pakai Rupiah maka tinggal dikali seribu seperti berikut ini.
 
 [[https://user-images.githubusercontent.com/36441664/156322781-f603bdff-a8f3-45dc-8c31-d1a0d8f415a7.png]]
-
-Disini Anda bisa lihat bahwa kita hanya akan mengeluarkan biaya sesuai kemajuan dari Google Ads. Jika dia pelan maka kita juga investnya pelan saja.
-
-[[https://user-images.githubusercontent.com/36441664/156322770-48852191-ae48-4d3c-bfc0-91580e791a77.png]]
 
 Nah jika suatu ketika kita sudah dapat kembali modal dari Youtube maka kita naikkan profitnya pelan² via pemrograman. Untuk itu kita bahas di bagian ''[[programming|selanjutnya]]''.
 

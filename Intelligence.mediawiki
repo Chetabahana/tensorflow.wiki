@@ -625,7 +625,7 @@ Disini Anda bisa lihat bahwa kita hanya akan mengeluarkan biaya hanya sesuai kem
 
 [[https://user-images.githubusercontent.com/36441664/156322770-48852191-ae48-4d3c-bfc0-91580e791a77.png]]
 
-Nah jika suatu ketika kita sudah dapat kembali modal dari Youtube maka kita bisa naikkan profitnya pelan² via pemrograman. Untuk itu kita akan bahas di bagian ''[[programming|selanjutnya]]''.
+Nah jika suatu ketika kita sudah dapat kembali modal dari Youtube maka kita bisa naikkan profitnya pelan² via pemrograman. Untuk itu kita bahas di bagian ''[[programming|selanjutnya]]''.
 
 ==''Referensi''==
 

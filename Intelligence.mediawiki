@@ -561,7 +561,7 @@ Disini Anda bisa lihat bahwa kita hanya akan mengeluarkan biaya sesuai kemajuan 
 
 [[https://user-images.githubusercontent.com/36441664/156463108-7d04ae5a-09b4-4075-bdba-d9b08128f785.png]]
 
-Angka 168 ini adalah jumlah bilangan prima di dalam angka seribu. Kebetulan saat halaman ini saya buat rate valuta rupiah ke dolar tepat ada dalam kisaran 150x100 atau 15000.
+Angka 168 ini adalah jumlah bilangan prima di dalam angka seribu. Kebetulan saat halaman ini saya buat rate valuta Rupiah ke Dolar tepat ada dalam kisaran 150x100 atau 15000.
 
 ```php
 $True Prime Pairs:
@@ -624,9 +624,9 @@ Permutations:
 
 Jadi pakai Rupiah maka tinggal dikali seribu seperti berikut ini. Karenanya bobot tiap bagian bisa kita masukan sebagai biaya total iklan tanpa kawatir habis percuma. 
 
-[[https://user-images.githubusercontent.com/36441664/156322781-f603bdff-a8f3-45dc-8c31-d1a0d8f415a7.png]]
+[[<img src=https://user-images.githubusercontent.com/36441664/156322781-f603bdff-a8f3-45dc-8c31-d1a0d8f415a7.png>|https://ads.google.com/aw/campaigns]]
 
-Nah jika suatu ketika kita sudah dapat aliran uang kembali dari Youtube maka pelan² kita twist jadi profit via pemrograman. Untuk itu kita bahas di bagian ''[[programming|selanjutnya]]''.
+Nah jika suatu ketika kita sudah dapat aliran uang kembali dari Youtube maka pelan² kita twist jadi profit. Ini bisa diatur via ''[[programming]]''.
 
 ==''Referensi''==
 

@@ -618,7 +618,12 @@ Permutations:
 ```
 
 [[https://user-images.githubusercontent.com/36441664/156322781-f603bdff-a8f3-45dc-8c31-d1a0d8f415a7.png]]
+
+Disini Anda bisa lihat bahwa kita hanya akan mengeluarkan biaya hanya sesuai kemajuan dari Google Ads. Jika dia pelan maka kita juga investnya pelan saja.
+
 [[https://user-images.githubusercontent.com/36441664/156322770-48852191-ae48-4d3c-bfc0-91580e791a77.png]]
+
+Nah jika suatu ketika kita sudah dapat kembali modal maka kita bisa naikkan pelan² via pemrograman. Untuk itu kita akan bahas di bagian ''[[programming|selanjutnya]]''.
 
 ==''Referensi''==
 

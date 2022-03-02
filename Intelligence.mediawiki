@@ -621,9 +621,10 @@ Permutations:
 168 = 102 + 66 = 2x3x((8+9)+(2+9)) = π(Φ(289+329)) = π(Φ((8+9)²+(1+2)&29))
 168 + 618 = 168 + 329 + 289 = (7x24) + (7x47) + (8+9)² = (7x71) + (17x17)
 ```
-Karenanya bobot tiap bagian bisa kita masukan sebagai biaya total iklan tanpa kawatir habis percuma. Karena pakai Rupiah maka tinggal dikali seribu seperti berikut ini.
 
-[[https://user-images.githubusercontent.com/36441664/156322781-f603bdff-a8f3-45dc-8c31-d1a0d8f415a7.png]]
+Jadi pakai Rupiah maka tinggal dikali seribu seperti berikut ini. Karenanya bobot tiap bagian bisa kita masukan sebagai biaya total iklan tanpa kawatir habis percuma. 
+
+<br>[[https://user-images.githubusercontent.com/36441664/156322781-f603bdff-a8f3-45dc-8c31-d1a0d8f415a7.png]]
 
 Nah jika suatu ketika kita sudah dapat kembali modal dari Youtube maka kita naikkan profitnya pelan² via pemrograman. Untuk itu kita bahas di bagian ''[[programming|selanjutnya]]''.
 

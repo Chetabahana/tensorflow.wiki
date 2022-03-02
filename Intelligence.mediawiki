@@ -561,7 +561,7 @@ Disini Anda bisa lihat bahwa kita hanya akan mengeluarkan biaya sesuai kemajuan 
 
 [[https://user-images.githubusercontent.com/36441664/156463108-7d04ae5a-09b4-4075-bdba-d9b08128f785.png]]
 
-Angka 168 ini adalah jumlah bilangan prima di dalam angka seribu. Kebetulan saat halaman ini saya buat rate valuta rupiah ke dolar tepat ada dalam angka 15000.
+Angka 168 ini adalah jumlah bilangan prima di dalam angka seribu. Kebetulan saat halaman ini saya buat rate valuta rupiah ke dolar tepat ada dalam kisaran 150x100 atau 15000.
 
 ```php
 $True Prime Pairs:

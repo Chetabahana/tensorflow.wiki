@@ -554,6 +554,10 @@ Karenanya untuk angka yang belum terpetakan maka kita akan cari skema lain lagi.
 ===Delivery===
 
 
+====Branching====
+====Manuscript====
+
+
 ```php
 $True Prime Pairs:
 (5,7), (11,13), (17,19)
@@ -613,13 +617,8 @@ Permutations:
 168 + 618 = 168 + 329 + 289 = (7x24) + (7x47) + (8+9)² = (7x71) + (17x17)
 ```
 
-====Branching====
-====Manuscript====
-
-```
-π(1000) = 168
-```
-
+[[https://user-images.githubusercontent.com/36441664/156322781-f603bdff-a8f3-45dc-8c31-d1a0d8f415a7.png]]
+[[https://user-images.githubusercontent.com/36441664/156322770-48852191-ae48-4d3c-bfc0-91580e791a77.png]]
 
 ==''Referensi''==
 

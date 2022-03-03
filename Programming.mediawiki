@@ -18,6 +18,9 @@ Backup encountered a problem while backing up file C:\Users\DevToolsUser\Contact
 Backup encountered a problem while backing up file C:\Users\DevToolsUser\Searches. Error:(STATUS_WAIT_2 (0x80070002))
 ```
 
+[[https://user-images.githubusercontent.com/36441664/156578170-f1f6e3b0-522a-4b44-b8a8-8c9fd33e0636.png]]
+[[https://user-images.githubusercontent.com/36441664/156578184-be7d5cd2-ff15-4a13-99e9-2752e17691cd.png]]
+
 ====Basis====
 
 * [[Symlinks in Windows 10!|https://blogs.windows.com/windowsdeveloper/2016/12/02/symlinks-windows-10/]]

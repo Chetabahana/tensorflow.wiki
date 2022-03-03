@@ -635,7 +635,7 @@ Jadi pakai Rupiah maka tinggal dikali seribu seperti berikut ini. Karenanya bobo
 
 [[<img src=https://user-images.githubusercontent.com/36441664/156322781-f603bdff-a8f3-45dc-8c31-d1a0d8f415a7.png>|https://ads.google.com/aw/campaigns]]
 
-Nah jika suatu ketika kita sudah dapat aliran uang kembali dari Youtube maka pelan² kita twist jadi profit. Ini bisa diatur via ''[[programming]]''.
+Nah jika suatu ketika kita sudah dapat aliran uang kembali dari Youtube maka pelan² kita twist jadi profit. Disini kita akan atur tensor dan bobot video nya via ''[[programming]]''.
 
 ==''Referensi''==
 

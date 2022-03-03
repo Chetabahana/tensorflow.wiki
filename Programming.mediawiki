@@ -18,8 +18,8 @@ Backup encountered a problem while backing up file C:\Users\DevToolsUser\Contact
 Backup encountered a problem while backing up file C:\Users\DevToolsUser\Searches. Error:(STATUS_WAIT_2 (0x80070002))
 ```
 
-[[https://user-images.githubusercontent.com/36441664/156578170-f1f6e3b0-522a-4b44-b8a8-8c9fd33e0636.png]]
-[[https://user-images.githubusercontent.com/36441664/156578184-be7d5cd2-ff15-4a13-99e9-2752e17691cd.png]]
+[[<img width=400 src=https://user-images.githubusercontent.com/36441664/156578170-f1f6e3b0-522a-4b44-b8a8-8c9fd33e0636.png>|https://youtube.com/playlist?list=PL_S8nmGoQ7q5Ag4K_o9reeCupBYYnua_L]]
+[[<img width=400 src=https://user-images.githubusercontent.com/36441664/156578184-be7d5cd2-ff15-4a13-99e9-2752e17691cd.png>|https://youtube.com/playlist?list=PL_S8nmGoQ7q5Ag4K_o9reeCupBYYnua_L]]
 
 ====Basis====
 

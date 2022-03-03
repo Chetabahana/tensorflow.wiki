@@ -1,5 +1,6 @@
 
 ==Skema==
+
 * [[Writing your own callbacks|https://www.minitool.com/news/0x80780166.html]]
 
 [[https://user-images.githubusercontent.com/36441664/128072531-92644795-ff3f-43c6-a32c-0cb7e80306af.png]]
@@ -15,14 +16,21 @@ Backup Error Log
 Backup encountered a problem while backing up file C:\Users\DevToolsUser\AppData\LocalLow. Error:(STATUS_WAIT_2 (0x80070002))
 Backup encountered a problem while backing up file C:\Users\DevToolsUser\Contacts. Error:(STATUS_WAIT_2 (0x80070002))
 Backup encountered a problem while backing up file C:\Users\DevToolsUser\Searches. Error:(STATUS_WAIT_2 (0x80070002))
-
-
 ```
 
 ====Basis====
+
 * [[Symlinks in Windows 10!|https://blogs.windows.com/windowsdeveloper/2016/12/02/symlinks-windows-10/]]
 * [[Enable your device for development|https://docs.microsoft.com/en-us/windows/apps/get-started/enable-your-device-for-development]]
+
 ====Frame====
+
+```
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3677197599836940" crossorigin="anonymous"></script>
+```
+
+[[<img src=https://user-images.githubusercontent.com/36441664/156562827-d11ce540-43de-4e1b-8427-d87d1a3d057c.png>|https://www.google.com/adsense/]]
+
 ===Form===
 ====Shape====
 ====Profile====

@@ -31,15 +31,16 @@ Backup encountered a problem while backing up file C:\Users\DevToolsUser\Searche
 * [[Terlengkap! Cara Mudah Membuat Website dengan Google Sites|https://www.niagahoster.co.id/blog/cara-membuat-google-sites/]]
 
 ```
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3677197599836940" crossorigin="anonymous"></script>
 <!-- Global site tag (gtag.js) - Google Ads: 815593044 -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=AW-815593044"></script>
 <script>
   window.dataLayer = window.dataLayer || [];
   function gtag(){dataLayer.push(arguments);}
   gtag('js', new Date());
+
   gtag('config', 'AW-815593044');
 </script>
-<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3677197599836940" crossorigin="anonymous"></script>
 ```
 
 [[<img src=https://user-images.githubusercontent.com/36441664/156562827-d11ce540-43de-4e1b-8427-d87d1a3d057c.png>|https://www.google.com/adsense/]]

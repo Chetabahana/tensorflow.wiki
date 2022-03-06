@@ -29,6 +29,7 @@ Backup encountered a problem while backing up file C:\Users\DevToolsUser\Searche
 ====Frame====
 
 * [[Terlengkap! Cara Mudah Membuat Website dengan Google Sites|https://www.niagahoster.co.id/blog/cara-membuat-google-sites/]]
+* [[Google Analytics 4 - Menyiapkan Analytics untuk situs dan/atau aplikasi|https://support.google.com/analytics/answer/9304153?hl=id&utm_id=ad#web&zippy=%2Cmenambahkan-tag-situs-global-langsung-ke-halaman-web%2Cmenambahkan-tag-menggunakan-google-tag-manager]]
 
 ```
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3677197599836940" crossorigin="anonymous"></script>

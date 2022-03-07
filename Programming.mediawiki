@@ -29,6 +29,7 @@ Hal yang paling prinsip adalah bagaimana menyusun mereka kedalam sistem algoritm
 ====Frame====
 
 * [[Use a feed to target Dynamic Search Ads|https://support.google.com/google-ads/answer/7166527?hl=en]]
+* [[Google Analytics 4 - Menyiapkan Analytics untuk situs dan/atau aplikasi|https://support.google.com/analytics/answer/9304153?hl=id&utm_id=ad#web&zippy=%2Cmenambahkan-tag-situs-global-langsung-ke-halaman-web%2Cmenambahkan-tag-menggunakan-google-tag-manager]]
 
 [[https://user-images.githubusercontent.com/36441664/156988273-805e724a-f7ad-41f6-acf8-9e985a2fc26f.png]]
 [[https://user-images.githubusercontent.com/36441664/156988233-cedaedfa-f742-4024-bbf5-d97426a7011a.png]]
@@ -42,7 +43,6 @@ Hal yang paling prinsip adalah bagaimana menyusun mereka kedalam sistem algoritm
 
 ====Basis====
 
-* [[Google Analytics 4 - Menyiapkan Analytics untuk situs dan/atau aplikasi|https://support.google.com/analytics/answer/9304153?hl=id&utm_id=ad#web&zippy=%2Cmenambahkan-tag-situs-global-langsung-ke-halaman-web%2Cmenambahkan-tag-menggunakan-google-tag-manager]]
 
 ===Form===
 

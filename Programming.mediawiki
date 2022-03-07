@@ -20,17 +20,6 @@
 
 Hal yang paling prinsip adalah bagaimana menyusun mereka kedalam sistem algoritma di Youtube. Nah solusinya saya dapat dari Google Ads. Perhatikan skrin berikut:
 
-```
-<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3677197599836940" crossorigin="anonymous"></script>
-<!-- Global site tag (gtag.js) - Google Ads: 815593044 --> <script async src="https://www.googletagmanager.com/gtag/js?id=AW-815593044"></script> <script> window.dataLayer = window.dataLayer || []; function gtag(){dataLayer.push(arguments);} gtag('js', new Date()); gtag('config', 'AW-815593044'); </script>
-```
-
-[[<img src=https://user-images.githubusercontent.com/36441664/156562827-d11ce540-43de-4e1b-8427-d87d1a3d057c.png>|https://www.google.com/adsense/]]
-
-====Basis====
-
-* [[Google Analytics 4 - Menyiapkan Analytics untuk situs dan/atau aplikasi|https://support.google.com/analytics/answer/9304153?hl=id&utm_id=ad#web&zippy=%2Cmenambahkan-tag-situs-global-langsung-ke-halaman-web%2Cmenambahkan-tag-menggunakan-google-tag-manager]]
-
 [[https://user-images.githubusercontent.com/36441664/156968553-0c2535a3-7ac5-4b03-9dd4-7d7fe6a6a94d.png]]
 [[https://user-images.githubusercontent.com/36441664/156968610-8cd151f2-55a6-4977-9629-d541c6c00934.png]]
 [[https://user-images.githubusercontent.com/36441664/156968637-1b2007b2-11a4-49df-ad11-e65eb5b84f2d.png]]
@@ -43,6 +32,17 @@ Hal yang paling prinsip adalah bagaimana menyusun mereka kedalam sistem algoritm
 
 [[https://user-images.githubusercontent.com/36441664/156988273-805e724a-f7ad-41f6-acf8-9e985a2fc26f.png]]
 [[https://user-images.githubusercontent.com/36441664/156988233-cedaedfa-f742-4024-bbf5-d97426a7011a.png]]
+
+```
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3677197599836940" crossorigin="anonymous"></script>
+<!-- Global site tag (gtag.js) - Google Ads: 815593044 --> <script async src="https://www.googletagmanager.com/gtag/js?id=AW-815593044"></script> <script> window.dataLayer = window.dataLayer || []; function gtag(){dataLayer.push(arguments);} gtag('js', new Date()); gtag('config', 'AW-815593044'); </script>
+```
+
+[[<img src=https://user-images.githubusercontent.com/36441664/156562827-d11ce540-43de-4e1b-8427-d87d1a3d057c.png>|https://www.google.com/adsense/]]
+
+====Basis====
+
+* [[Google Analytics 4 - Menyiapkan Analytics untuk situs dan/atau aplikasi|https://support.google.com/analytics/answer/9304153?hl=id&utm_id=ad#web&zippy=%2Cmenambahkan-tag-situs-global-langsung-ke-halaman-web%2Cmenambahkan-tag-menggunakan-google-tag-manager]]
 
 ===Form===
 

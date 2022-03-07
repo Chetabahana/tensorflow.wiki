@@ -27,8 +27,11 @@ Backup encountered a problem while backing up file C:\Users\DevToolsUser\Searche
 
 ====Basis====
 
-* [[Symlinks in Windows 10!|https://blogs.windows.com/windowsdeveloper/2016/12/02/symlinks-windows-10/]]
-* [[Enable your device for development|https://docs.microsoft.com/en-us/windows/apps/get-started/enable-your-device-for-development]]
+* [[Matematika dan Bilangan Prima|https://666aphenk.wordpress.com/2012/11/20/bag-3-matematika-dan-bilangan-prima/amp/|]]
+
+[[<img width=400 src=https://user-images.githubusercontent.com/36441664/156963705-ca0a9cb9-deea-4420-bc2b-4d25a0d613e0.png>|https://github.com/chetabahana/chetabahana.github.io/wiki/%23]]
+
+Hal yang paling prinsip adalah bagaimana menyusun mereka kedalam sistem algoritma di Youtube. Nah solusinya saya dapat dari Google Ads. Perhatikan skrin berikut:
 
 ====Frame====
 
@@ -42,12 +45,6 @@ Backup encountered a problem while backing up file C:\Users\DevToolsUser\Searche
 
 ===Form===
 
-* [[Matematika dan Bilangan Prima|https://666aphenk.wordpress.com/2012/11/20/bag-3-matematika-dan-bilangan-prima/amp/|]]
-
-[[<img width=400 src=https://user-images.githubusercontent.com/36441664/156963705-ca0a9cb9-deea-4420-bc2b-4d25a0d613e0.png>|https://github.com/chetabahana/chetabahana.github.io/wiki/%23]]
-
-Hal yang paling prinsip adalah bagaimana menyusun mereka kedalam sistem algoritma di Youtube. Nah solusinya saya dapat dari Google Ads. Perhatikan skrin berikut:
-
 ====Shape====
 ====Profile====
 ===Node===
@@ -55,6 +52,10 @@ Hal yang paling prinsip adalah bagaimana menyusun mereka kedalam sistem algoritm
 ====Outline====
 
 ==Konsep==
+
+* [[Symlinks in Windows 10!|https://blogs.windows.com/windowsdeveloper/2016/12/02/symlinks-windows-10/]]
+* [[Enable your device for development|https://docs.microsoft.com/en-us/windows/apps/get-started/enable-your-device-for-development]]
+
 ===Logics===
 ====Umum====
 ====Khusus====

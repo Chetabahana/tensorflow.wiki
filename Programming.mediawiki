@@ -26,6 +26,8 @@ Backup encountered a problem while backing up file C:\Users\DevToolsUser\Searche
 * [[Symlinks in Windows 10!|https://blogs.windows.com/windowsdeveloper/2016/12/02/symlinks-windows-10/]]
 * [[Enable your device for development|https://docs.microsoft.com/en-us/windows/apps/get-started/enable-your-device-for-development]]
 
+[[https://user-images.githubusercontent.com/36441664/156322781-f603bdff-a8f3-45dc-8c31-d1a0d8f415a7.png]]
+
 ====Frame====
 
 * [[Terlengkap! Cara Mudah Membuat Website dengan Google Sites|https://www.niagahoster.co.id/blog/cara-membuat-google-sites/]]

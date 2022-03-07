@@ -558,7 +558,11 @@ Karenanya untuk angka yang belum terpetakan maka kita akan cari skema lain lagi.
 
 [[https://user-images.githubusercontent.com/36441664/156484859-101aef4d-c9e9-4c7c-b73e-414a04650435.png]]
 
-Dengan setelan seperti ini maka Google Ads akan minta waktu lima (5) hari untuk pelajari strategi kita. Bahkan untuk Discovery bisa tujuh (7) hari.
+Dengan setelan seperti ini maka Google Ads akan minta waktu lima (5) hari untuk pelajari strategi kita. 
+
+[[https://user-images.githubusercontent.com/36441664/156971853-4af25b82-009e-40eb-add8-14dcd67380bf.png]]
+
+Bahkan untuk Discovery bisa tujuh (7) hari.
 
 [[https://user-images.githubusercontent.com/36441664/156971190-4c072458-889b-4a06-91bf-872a42015949.png]]
 

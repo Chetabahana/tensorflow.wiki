@@ -5,6 +5,7 @@
 
 [[https://user-images.githubusercontent.com/36441664/128072531-92644795-ff3f-43c6-a32c-0cb7e80306af.png]]
 [[https://user-images.githubusercontent.com/36441664/124468233-0eb47200-ddc3-11eb-8309-8e4857adcc51.png]]
+[[https://user-images.githubusercontent.com/36441664/156322781-f603bdff-a8f3-45dc-8c31-d1a0d8f415a7.png]]
 
 ===Pola===
 
@@ -25,8 +26,6 @@ Backup encountered a problem while backing up file C:\Users\DevToolsUser\Searche
 
 * [[Symlinks in Windows 10!|https://blogs.windows.com/windowsdeveloper/2016/12/02/symlinks-windows-10/]]
 * [[Enable your device for development|https://docs.microsoft.com/en-us/windows/apps/get-started/enable-your-device-for-development]]
-
-[[https://user-images.githubusercontent.com/36441664/156322781-f603bdff-a8f3-45dc-8c31-d1a0d8f415a7.png]]
 
 ====Frame====
 

@@ -25,8 +25,6 @@ Hal yang paling prinsip adalah bagaimana menyusun mereka kedalam sistem algoritm
 
 [[https://user-images.githubusercontent.com/36441664/156968553-0c2535a3-7ac5-4b03-9dd4-7d7fe6a6a94d.png]]
 [[https://user-images.githubusercontent.com/36441664/156968610-8cd151f2-55a6-4977-9629-d541c6c00934.png]]
-[[https://user-images.githubusercontent.com/36441664/156968637-1b2007b2-11a4-49df-ad11-e65eb5b84f2d.png]]
-[[https://user-images.githubusercontent.com/36441664/156988159-d7eccd33-6648-4936-bb9e-f2af86510662.png]]
 [[https://user-images.githubusercontent.com/36441664/156989084-c3de1288-ae49-4b5f-a891-2028f24f6981.png]]
 
 ====Frame====
@@ -47,6 +45,8 @@ Hal yang paling prinsip adalah bagaimana menyusun mereka kedalam sistem algoritm
 ====Basis====
 
 [[https://user-images.githubusercontent.com/36441664/157311623-03399a87-6120-4ae4-83f3-0a56dc7ba068.png]]
+[[https://user-images.githubusercontent.com/36441664/156968637-1b2007b2-11a4-49df-ad11-e65eb5b84f2d.png]]
+[[https://user-images.githubusercontent.com/36441664/156988159-d7eccd33-6648-4936-bb9e-f2af86510662.png]]
 
 ===Form===
 

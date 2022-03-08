@@ -1391,7 +1391,7 @@ Berpijak pada filosofi ''[[lubang kosong|https://github.com/chetabahana/tensorfl
 
 Nah perihal ini jika menjadi tema bahasan tentu detilnya jauh lebih rumit lagi. Karena jika memang bisa dijalankan di sistem komputer kita tidak tahu bakal seperti apa dan kapan bisa berhentinya.
 
-Semua masalah yang menjadi teka-teki ini saya coba kumpulkan dalam 114 kasus. Anda bisa explore mereka di situs utama kami yaitu ''[[https://www.eq19.com]]''
+Semua masalah yang menjadi teka-teki ini saya coba kumpulkan dalam ''114 kasus''. Anda bisa explore mereka di situs utama kami yaitu ''[[https://www.eq19.com]]''
 
 Tak lupa saya haturkan terimakasih atas waktunya.
 

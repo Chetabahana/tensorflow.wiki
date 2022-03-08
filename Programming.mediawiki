@@ -46,7 +46,12 @@ Hal yang paling prinsip adalah bagaimana menyusun mereka kedalam sistem algoritm
 
 [[https://user-images.githubusercontent.com/36441664/157311623-03399a87-6120-4ae4-83f3-0a56dc7ba068.png]]
 [[https://user-images.githubusercontent.com/36441664/156968637-1b2007b2-11a4-49df-ad11-e65eb5b84f2d.png]]
+
+Maka disinilah titik mula pertemuan antara halaman² web di Google Platform dan semua program yang disusun di projek² di GitHub.
+
 [[https://user-images.githubusercontent.com/36441664/156988159-d7eccd33-6648-4936-bb9e-f2af86510662.png]]
+
+Di GitHub itu kita susun algoritma solusi Alzheimer nya.
 
 ===Form===
 

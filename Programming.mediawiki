@@ -44,6 +44,8 @@ Hal yang paling prinsip adalah bagaimana menyusun mereka kedalam sistem algoritm
 
 ====Basis====
 
+* [[Compare new Sites & classic Sites|https://support.google.com/a/answer/7176163]]
+
 [[https://user-images.githubusercontent.com/36441664/157311623-03399a87-6120-4ae4-83f3-0a56dc7ba068.png]]
 [[https://user-images.githubusercontent.com/36441664/156968637-1b2007b2-11a4-49df-ad11-e65eb5b84f2d.png]]
 

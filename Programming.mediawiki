@@ -70,6 +70,9 @@ Saat booting profile di Drive B: ini kita uji lagi secara menyeluruh via dataset
 Proses ''[[penyebaran|https://github.com/chetabahana/portfolio/wiki#basis]]'' ini akan merupakan proses yang paling rumit. Karena kita harus otomatisasi akses dari installer ke komputer pada posisi yang tepat saat komputernya booting.
 
 ====Shape====
+
+* [[Google Tag Manager Tutorial - Youtube|https://youtu.be/WUkzkhi5z_4]]
+
 ====Profile====
 ===Node===
 ====Theory====

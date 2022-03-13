@@ -773,9 +773,9 @@ Proses angka sepuluh (10) terhadap lima (5) terbagi dua (2) dialokasikan dari an
 
 Disini sistem terkoreksi ke angka dua (2) yang berada di tingkat yang lebih tinggi. Detilnya saya bahas ''[[terpisah|https://github.com/chetabahana/chetabahana.github.io/wiki/18#korelasi]]'' dimana kita akan sampai ke fungsi signifikan dari  angka 29 yang memunculkan angka 57 terbangun dari '''5 dan 7''' sehingga kita kembali ke jumlahnya yaitu angka duabelas (12). 
 
-[[https://user-images.githubusercontent.com/36441664/105645302-53abb280-5ecd-11eb-9f2d-5bb6417ffff4.png]]
+[[<img src=https://user-images.githubusercontent.com/36441664/105903095-0e64bd80-6052-11eb-83ed-10190be497c5.png>|https://github.com/chetabahana/chetabahana.github.io/wiki/58#delivery]]
 
-Dengan 12 klmponen ini maka kedua Drive A: dan B: bisa kembali melakukan proses berulang di kedua akun secara terus menerus ''[[via 10 titik|https://github.com/chetabahana/tensorflow/wiki/Modul-Interface#manuscript]]'' ini.
+Dengan 12 komponen ini maka kedua Drive A: dan B: bisa kembali melakukan proses berulang di kedua akun secara terus menerus ''[[via 10 titik|https://github.com/chetabahana/tensorflow/wiki/Modul-Interface#manuscript]]'' ini.
 
 [[Emulator#grounds|<img src=https://user-images.githubusercontent.com/36441664/125420096-043cb1cd-899c-4f0b-9be8-d2d224f651ad.png>]]
 

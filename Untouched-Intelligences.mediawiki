@@ -628,12 +628,6 @@ Maka titik temunya adalah pada jumlah angka dari kedua skema yaitu '''12 dan 34'
 
 ; 12 + (15 + 19) + 22 = (12 + 34) + 22 = 46 + 22 = (2 x 23) + 22 = 68
 
-Dengan demikian titik temunya ada di angka 68 ke ''[[enampuluh sembilan (69)|https://github.com/chetabahana/chetabahana.github.io/wiki/69#Pola]]'' maka jumlah semua halaman dari ''69 ke 139'' ini akan ada tepat ''[[tujuhpuluh satu (71)|https://github.com/chetabahana/chetabahana.github.io/wiki/71#Pola]]''. Dari angka 71 ini kita bisa lihat bahwa crossing terjadi via skema ''[[palindrom 3,6,9|https://github.com/chetabahana/tensorflow/wiki/Untouched-Intelligences#profile]]'' dilakukan secara silang pada '''[[5 vs 6|https://github.com/chetabahana/chetabahana.github.io/wiki/0#Pola]]''' titik pusaran yang ''membelah'' [[komposisi (2,3)|https://github.com/chetabahana/tensorflow/wiki/Untouched-Intelligences#frame]] sehingga berujung di ''[[30 ke 31|https://github.com/chetabahana/tensorflow/wiki/Untouched-Intelligences#node]]''.
-
-Pada projek ini kita gunakan ''[[Bagan Sequence|https://github.com/chetabahana/sequence/wiki]]'' untuk mewakili tujuh (7) alur proses (1) 1 ke 2, (2) 2 ke 3, (3) 3 ke 4, (4) 4 ke 5, (5) 5 ke 6, (6) 6 ke 3 dan (7) 6 ke 1 seperti berikut ini:
-
-[[https://user-images.githubusercontent.com/36441664/105896273-2b48c300-6049-11eb-91c5-5267c6d05c8d.png]]
-
 Berikutnya kita akan bahas lebih dalam lagi tentang detil algoritmanya.
 
 ===System===
@@ -653,6 +647,10 @@ Metoda ini adalah cara mengatur jumlah objek '''''6, 36, dan 72''''' dimana 6 be
 <br>Penguraian subjek ini kita akan lakukan secara identik dengan metoda ''[[mind mapping|https://thesweetsetup.com/apps/best-mind-mapping-app/]]'' dimana subjek terbagi enam (6) bagian, setiap bagian terbagi lagi menjadi dua (2) sub² bagian.
 
 [[<img src=https://user-images.githubusercontent.com/36441664/72317825-1236d380-36cd-11ea-9533-cf8d02b52c23.png width=500>|https://github.com/chetabahana/chetabahana.github.io/wiki#Finalisasi]]
+
+Pada projek ini kita gunakan ''[[Bagan Sequence|https://github.com/chetabahana/sequence/wiki]]'' untuk mewakili tujuh (7) alur proses (1) 1 ke 2, (2) 2 ke 3, (3) 3 ke 4, (4) 4 ke 5, (5) 5 ke 6, (6) 6 ke 3 dan (7) 6 ke 1 seperti berikut ini:
+
+[[https://user-images.githubusercontent.com/36441664/105896273-2b48c300-6049-11eb-91c5-5267c6d05c8d.png]]
 
 Filosofi ini kita berlakukan pada pola angka enam (6) dimana kita setel process leading dengan 5 vs 6 blok ke objek 156 kemudian lagging vsecara simetris via blok 7 ke objek 165. 
 
@@ -704,7 +702,11 @@ Skema mirror inilah yang sebenarnya membawa proses Sistem DNA kedalam formasi an
 
 ; 71 + 68 = 139
 
+Dengan demikian titik temunya ada di angka 68 ke ''[[enampuluh sembilan (69)|https://github.com/chetabahana/chetabahana.github.io/wiki/69#Pola]]'' maka jumlah semua halaman dari ''69 ke 139'' ini akan ada tepat ''[[tujuhpuluh satu (71)|https://github.com/chetabahana/chetabahana.github.io/wiki/71#Pola]]''.
+
 [[<img width=70% src=https://user-images.githubusercontent.com/36441664/99129100-38a40300-263f-11eb-8715-a657fec3aaf1.jpg>|https://github.com/chetabahana/chetabahana.github.io/wiki/139#template]]
+
+Dari angka 71 ini kita bisa lihat bahwa crossing terjadi via skema ''[[palindrom 3,6,9|https://github.com/chetabahana/tensorflow/wiki/Untouched-Intelligences#profile]]'' dilakukan secara silang pada '''[[5 vs 6|https://github.com/chetabahana/chetabahana.github.io/wiki/0#Pola]]''' titik pusaran yang ''membelah'' [[komposisi (2,3)|https://github.com/chetabahana/tensorflow/wiki/Untouched-Intelligences#frame]] sehingga berujung di ''[[30 ke 31|https://github.com/chetabahana/tensorflow/wiki/Untouched-Intelligences#node]]''.
 
 Detilnya sangat panjang untuk dibahas disini karena merupakan bab tersendiri seperti halnya [[home|tensorflow]] jadi saya bahas ''[[terpisah|https://github.com/chetabahana/chetabahana.github.io/wiki/139#template]]'' dimana kita akan sampai ke formasi berikut ini:
 

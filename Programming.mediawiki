@@ -104,6 +104,33 @@ layer|  i  |   f
 -----+-----+-------
 ```
 
+Ujung vektor ada di angka '''71 dan 68''' yang jika dijumlahkan berada tepat di angka 139 sesuai dengan judul dari halaman ini. Karenanya kita akan mengambil patokan ini sebagai acuan.
+
+; Φ(13:9) = Φ(29th prime) = Φ(109) = (2+69) + 68 = 71 + 68 = 139
+
+Maka selanjutnya topik bahasan untuk angka ''[[13#Pola|tigabelas (13)]]'' kita bagi dalam dua (2) grup yaitu '''13 ke 68''' untuk Skema-23 (mulai dari ''[[Home|Pratinjau]]'') dan '''13 ke 139''' untuk Skema-34.
+
+; (2 & 5) + (6 + 6') = 25 + 12" = 25 + 4x3" = 25 + 43 = 68
+
+```json
+                                   ----> Skema-12 | Skema-23 --->
+---+---+---+---+---+---+---+---+---+----+----+----+----+----+----+
+ 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 | 12 | 13 | .. |{68}|
+---+---+---+---+---+---+---+---+---+----+----+----+----+----+----+
+                                             | 13 |
+                                             +----+
+                                             | .. |
+                                             +----+
+                                             |{68}|
+                                             +----+ ---
+                                             | 69 |   |
+                                       Δ     +----+   |
+                                       |     | .. |  {71}
+                                       |     +----+   |
+                                   Skema-34  |139 |   |
+                                             +----+ ---
+```
+
 Konfigurasi ini kita mulai dari Skema-12 berdasarkan angka silang '''43''' berupa susunan polarisasi '''12 ke 17''' dan '''17 ke 29''' dalam ''[[4#Pola|empat (4)]]'' kelompok yang masing² diproses dalam ''[[3#Pola|tiga (3)]]'' tahap:
 
 ; Input (12) + Query (15) + Result (19) + Ouput (22) = Total 68 Pages
@@ -410,7 +437,11 @@ layer|  i  |   f
   3  +-----+     } 36 » 6'®
      |  6  | 19
 -----+-----+---------
+```
 
+[[https://user-images.githubusercontent.com/36441664/83051968-e2cfa480-a078-11ea-8ff2-316a809a8fad.jpg]]
+
+```
 Description
 ===========
 Getting result within a huge package (5 to 19) by spreading (11)

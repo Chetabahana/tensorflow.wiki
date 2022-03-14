@@ -86,7 +86,42 @@ Proses ''[[penyebaran|https://github.com/chetabahana/portfolio/wiki#basis]]'' in
 
 ===Logics===
 
+Pada gambar di atas Anda bisa lihat untuk Tensorflow ini saya alokasikan gradient dengan nilai 7, 16, 32, 33, 36, 50, 52. 
+
+* Gradient: 7 - [[Brainware]]
+* Gradient: 16 - [[Algorithm]]
+* Gradient: 32 - [[Intelligence]]
+* Gradient: 33 - [[Programming]]
+* Gradient: 36 - [[Commissioning]]
+* Gradient: 50 - [[Measurentments]]
+* Gradient: 52 - [[Untouched Intelligences]]
+
+Fungsi dari nilai ini akan dijelaskan secara detil pada halaman² yang bisa Anda jumpai sebelum dan setelah halaman yang sedang Anda simak ini:
+
 ```
+id: 36
+
+---+-----+-----
+ 1 | 1   |{12}
+---+-----+-----
+ 2 | 13  | 32
+---+-----+-----
+ 3 | 33  |{50}
+---+-----+-----
+ 4 | 51  |{68}
+---+-----+-----
+ 5 | 69  | 70
+---+-----+-----
+ 6 |{71} | 83
+---+-----+-----
+
+Permutation:
+36 = 1 + 2 + 3 + 4 + 5 + 6 + 7 + 8
+8th lonely prime = 83
+83 = 71 + 12
+71 = d(8)
+12 = d(3)
+
  i  |  Φ  |   #   |  1  |  2  |  3  |  4  |  5  |  6  |  7  |  8  |  ∑° |  ∑
 ----+-----+-------+-----+-----+-----+-----+-----+-----+-----+-----+-----+------
 140 |  3  | 1:1:0 |  1  |  2  | {3} |  -  |  -  |  -  |  -  |  -  | 102 |
@@ -110,6 +145,10 @@ Proses ''[[penyebaran|https://github.com/chetabahana/portfolio/wiki#basis]]'' in
 149 | {6} |*1:4:9 |  43 |  44 |  45 |  46 |  47 | {48}|  -  |  -  | 289 |
 ====+=====+=======+=====+=====+=====+=====+=====+=====+=====+=====+=====+======
 ```
+
+[[https://user-images.githubusercontent.com/36441664/103138547-5799b880-4706-11eb-8820-f51cbd57d367.png]]
+
+[[https://user-images.githubusercontent.com/36441664/105903095-0e64bd80-6052-11eb-83ed-10190be497c5.png]]
 
 ====Umum====
 ====Khusus====

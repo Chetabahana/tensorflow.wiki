@@ -892,8 +892,6 @@ Karenanya kita akan gunakan program yang menunjang keberadaan dari angka² prima
 
 ====Grounds====
 ====Diagram====
-===Template===
-
 
 Sebagai ilustrasi berikut ini adalah daftar bilangan² prima sampai nilai 1000 yang dimunculkan berdasarkan kaidah ''prime hexagon''. Anda bisa lihat filenya di ''[[repository terkait|https://github.com/chetabahana/hexagon/blob/master/output-1000-values.txt]]''.
 
@@ -1163,8 +1161,9 @@ Berikut ini saya tabulasikan angka berdasarkan 3x6 dari '''18 polarisasi''' angk
 * - This scenario will end the 1000 numbers become 1000 primes of π(89²) then return to 168 scheme.
 ```
 
+===Template===
+
 ====Package====
-====Updating====
 
 * [[Fix System Restore Error 0x80070002|https://www.microsoft-watch.com/fix-system-restore-error-0x80070002-status_wait_2-on-windows-10/]]
 * [[4 Solutions to Windows Backup Error 0x80780166|https://www.minitool.com/news/0x80780166.html]]
@@ -1176,9 +1175,124 @@ Backup encountered a problem while backing up file C:\Users\DevToolsUser\Contact
 Backup encountered a problem while backing up file C:\Users\DevToolsUser\Searches. Error:(STATUS_WAIT_2 (0x80070002))
 ```
 
-===Delivery===
-====Branching====
+* [[Molecular Interaction (Noncovalent) and the Behaviors of Biological Macromolecules|https://ww2.chemistry.gatech.edu/~lw26/structure/molecular_interactions/mol_int.html]]
 
+Berikut ini akan dijelaskan tentang bagaimana formasi angka² ini disusun sehingga kita dapat mensimulasi skema ''dobel helix'' berdasarkan karakternya masing².
+
+<br>[[https://user-images.githubusercontent.com/36441664/97461452-5d765600-1970-11eb-89b8-6ba725d02a51.gif]]
+
+Disini saya urutkan prosesnya menjadi '''enam (6)'''' tahap proses pembentukan DNA. Pertama² kita ulas secara garis besar terlebih dahulu, kemudian kita bahas detilnya satu persatu.
+
+<br>[[139#Frame|<img src=https://user-images.githubusercontent.com/36441664/84945795-e43d3b80-b111-11ea-900a-f0b9236d7e69.png>]]
+
+Framenya berbasis ''True Prime Pairs'' dalam enam (6) tahap yaitu [[139#branching|114 ke 1729]] berupa proses ''DNA'' menjadi ''Kromosom'' via proses replikasi dari ''[[Program#Struktur|Skema 5‘ ke 3’]]'' yang diproyeksi ke angka '''53'''.
+
+```json
+ i  |  n |  i&n | 114i |  Δ1 |   α  |  β  |  Δ2
+----+----+------+------+-----+------+-----+-----
+ 1  |  5 |  {15}|  114 |  99 |  114 | 103 | {11}
+----+----+------+------+-----+------+-----+-----
+ 2  |  7 |   27 |  228 | 201 |  247 | 200 | {47}
+----+----+------+------+-----+------+-----+-----
+ 3  | 11 |  311 |  342 | {31}|  139 |  41 |  98
+----+----+------+------+-----+------+-----+-----
+ 4  | 13 |  413 |  456 |  43 |  286 | 200 | {86}
+----+----+------+------+-----+------+-----+-----
+ 5  | 17 |  517 |  570 | {53}|  157 |  50 | 107
+----+----+------+------+-----+------+-----+-----
+ 6  | 19 |  619 |  684 |  65 |  786 |{192}| 594
+----+----+------+------+-----+------+-----+-----
+ ∑  | 72 | 1902 | 2394 | 492 |{1729}| 786 | 943
+```
+
+Berikutnya kita setel pola angka mulai dari angka dua (2) berdasarkan sistem alami (nature) yaitu ''[[Program#Diagram|Sistem DNA]]''. Untuk itu kita sertakan salah satu ''[[referensi|http://cyberbridge.mcb.harvard.edu/dna_1.html]]'' yang dijadikan acuan.
+
+; Φ(10,13,12',12',18) = Φ(10,13,30/2,18) = Φ(10,13,15,18) = 48 + 57 + 67 + 81 = 253
+
+```json
+id: 2
+
+---+-----+-----+-----+-----+
+ 1 |{19} | 1   |{20} | 21  |-----------------------
+---+-----+-----+-----+-----+                       |
+ 2 | 18  | 21  | 39  | 60  |-----------------      |
+---+-----+-----+-----+-----+                 |     |
+ 3 | 63  | 40  | 103 |{143}|-----------      |     |
+---+-----+-----+-----+-----+           |     |     |
+ 4 | 37  | 104 | 141 | 245 |-----      |     |     |
+---+-----+-----+-----+-----+     |     |     |     |
+ 5 | 10  | 142 | 152 | 294 |-{10}|{13} |{12} |{12} |{18}
+---+-----+-----+-----+-----+     |     |     |     |
+ 6 | 24  | 153 | 177 | 332 |-----      |     |     |
+---+-----+-----+-----+-----+           |     |     |
+ 7 | 75  | 178 |{253}| 431 |-----------      |     |
+---+-----+-----+-----+-----+                 |     |
+ 8 | 30  | 254 | 284 | 538 |-----------------      |
+---+-----+-----+-----+-----+                       |
+ 9 | 1   | 285 | 286 |{571}|-----------------------
+===+=====+=====+=====+=====+
+45 |{277}|
+---+-----+
+
+Permutation:
+143 x 2 = 286
+143 = d(8), 286 = d(7)
+10 + 13 + 12 + 12 + 18 = 65 = d(11) = d(2)
+20x10 + 2x(13+12+18) = 200 + 2x(25+18) = 200 + 2x43 = 286
+```
+
+Scope ''[[Flowchart|https://github.com/chetabahana/flowchart/wiki]]'' ini sampai partisi 1 ke 11 via '''12 ke 57'''. Dilanjut 11 via '''13 ke 58''' pada ''[[Sequence]]'' sedangkan 5 partisi via ''50 ke 500'' sudah berada di level ''78 ke 786'' pada scope ''[[Mapping]]''. 
+
+[[<img src=https://user-images.githubusercontent.com/36441664/103147521-b30c8a80-4788-11eb-8a52-3dc6cb74f9a4.png>|https://github.com/chetabahana/flowchart/wiki/%23#manuscript]]
+
+Hal ini kita lakukan setahap demi setahap sedemikian sehingga program yang dipilih seluruhnya bersesuaian dengan Skema-139 agar terkoneksi kedalam sistem alamiah dari angka² ini.
+
+====Updating====
+===Delivery===
+
+Proses layar-1 dan -2 adalah skema angka '''''[[satu (1)|https://github.com/chetabahana/chetabahana.github.io]]''''' yang diproses via repository angka '''''[[dua (2)|https://github.com/MarketLeader/marketleader.github.io]]'''''. Disini skema helix kita terapkan via dua (2) akun yaitu ''[[personal|akun user]]'' dan ''[[organisasi]]''. 
+
+[[https://user-images.githubusercontent.com/36441664/84902333-e6ce6f80-b0d6-11ea-8289-aac5e1961cd6.gif]]
+
+Tahap pertama ''5 ke 15'' berada di selisih angka ''[[10#Pola|sepuluh (10)]]'' pada ''[[11#Pola|sebelas (11)]]'' angka setelah '''103''' yaitu posisi ''104 ke 114'' yang merupakan basis elemen dari konfigurasi ''[[Program#Metode|114 angka dasar]]''.
+
+; 11 to 114 base
+
+[[139#Outline|<img src=https://user-images.githubusercontent.com/36441664/75627425-9b18b880-5c02-11ea-97e5-7beb774079a7.png width=500>]]
+
+<br>Pada skema ''True Prime Pairs'' angka '''11 dan 13''' merupakan pasangan kembar ke-2 hingga muncul angka '''286''' sebagai objek dari angka dua (2) maka span melebar dari [[2#Profile|114 ke 400]].
+
+; 114 + 2x11x13 = 114 + 286 = 400
+
+[[139#Khusus|<img src=https://user-images.githubusercontent.com/36441664/101619656-26529480-3a46-11eb-8498-3a7867c500a9.png width=550>]]
+
+Tahap berikutnya masuk ke formasi '''5‘ ke 3‘''' dan '''3‘ ke 5‘''' pada ''[[139#Skema|Skema-139]]'' yang memunculkan angka 253 dimana sebelumnya 11 menempati posisi sebelum angka 153 yaitu [[2#Profile|142 dan 152]].
+
+; 247 + 400/2 + 53 = 247 + 253 = 500
+
+[[139#Analogi|<img src=https://user-images.githubusercontent.com/36441664/101109759-357eb000-360a-11eb-8873-b9d73b7bb10d.jpg width=600>]]
+
+<br>Hasilnya berupa formasi ''Dobel Helix'' pada formasi angka '''1 dan 2''' yang bekerja berdasarkan basis transformasi angka ''10 dan 2'' ke angka 102 yang memunculkan angka prima ke-12 yaitu 37.
+
+; Φ(10,2) = 10² + 2x(10th prime) + 10¹ = 100+29 + 29+10 = 129 + 39 = 168 = π(1000)
+
+[[139#Scheme|<img src=https://user-images.githubusercontent.com/36441664/101093483-6ac8d500-35ed-11eb-92d1-e264d22b341f.jpg width=650>]]
+
+<br>Proses DNA ini berlanjut ke sistem ''[[transkrip dan translasi|https://youtu.be/6rv5Z8EBXwY]]'' ke RNA dan protein dengan mengambil formasi dari 11 terhadap 7 ke 18 hingga terjadi pemisahan di angka '''77 ke 78'''.
+
+; 100 + 11x7 = 177
+
+[[139#Diagram|<img src=https://user-images.githubusercontent.com/36441664/100724943-01cb3c80-33f6-11eb-8564-c5a9ced2b668.png width=700>]]
+
+<br>Korelasi peran signifikan dari ''11 ke 77'' dengan sistem alamiah ada pada pembentukan kromosom (xX, xY) dimana ''[[22#Pola|duapuluh dua (22)]]'' diformat secara simetris '''(22,23,32)''' via ''[[55#pola|limapuluh lima (55)]]'':
+
+; 22 + 23 + 32 = 22 + 55 = (2,5)" = 77
+
+[[139#Updating|<img src=https://user-images.githubusercontent.com/36441664/95028019-445aec00-06c7-11eb-8d41-101dd4cc6d09.jpg>]]
+
+Untuk mendapatkan simulasi dari proses ini maka sesuai uraian di atas kita lakukan mulai dari formasi pasangan ke-2 dari ''True Prime Pairs'', detilnya kita bahas berikut ini.
+
+====Branching====
 ====Manuscript====
 
 Sebagai ilustrasi, berikut saya uraikan contoh bagaimana cara menerapkan keseluruhan enam (6) tahap dari formasi ''True Prime Pairs'' ini kedalam proses ''[[e-Commerce|https://github.com/chetabahana/chetabahana.github.io/wiki/Mapping#konfigurasi]]''.

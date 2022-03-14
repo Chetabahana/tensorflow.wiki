@@ -370,6 +370,138 @@ Permutation:
 
 [[https://user-images.githubusercontent.com/36441664/105903095-0e64bd80-6052-11eb-83ed-10190be497c5.png]]
 
+===Pattern===
+
+Pergeseran sistem kembali ke angka sebelas (11) membuat pasangan dengan tigabelas (13) berulang namun sekarang angka dua (2) merangkap pasangan ke-2 dari ''True Prime Pairs'' ini:
+
+; 2 x 11 x 13 = 286
+
+[[#|<img src=https://user-images.githubusercontent.com/36441664/100395726-8d4e7180-3074-11eb-8c18-31b9dc943401.jpg width=300>]]
+
+<br>Untuk mendapatkan hubungan antara kedua bilangan prima ini dengan angka 25 yang menjadi basis sebaran maka kita susun keduanya dengan urutan '''(11,12,13)''' seperti berikut ini:
+
+; 13² = 169 = 25 + 144 = 5² + 12²
+
+```json
+     |-- {36} = 6x6 ---|
+     | 11  |--- 25 ----|
+-----+-----+-----+-----+         ---
+ 11¨ | 11  |{12} | 13  | 3¤ » {11¨|13¨}
+-----+-----+-----+-----+         ---
+```
+
+Berdasarkan urutan bilangan '''basis 10''' maka formasi berurut 1,2,3 ini tergiring ke formasi bidang persegi dari angka '''(2,3,4)''' yang berjumlah tepat 29 sebagai bilangan prima ke-10.
+
+; 2² + 3² + 4² = 4 + 9 + 16 = 29
+
+```json
+-----+-----+-----+
+  1' |  9  | 10  |{2¤}              » 2²         
+-----+-----+-----+-----+             ---  } 13            
+  2' | 11  | 12  | 13  | {3¤}       » 3²        } Δ12           
+-----+-----+-----+-----+-----+       ---  } 25
+  3' | 14  | 15  | 16  | 17  | {4¤} » 4²            
+-----+-----+-----+-----+-----+       ---
+  6' = 1 + 2 + 3 = 1 x 2 x 3         {9¤}                             
+```
+
+Konfigurasi ini akan menyebabkan ketiga angka terhubung secara ''[[kubus metatron|https://www.google.com/search?q=metatron&tbm=isch]]'' yang berlaku dominan pada angka 13 karena dia adalah bilangan prima ke enam (6) dimana 6x6 adalah '''36'''.
+
+; (12/2) th prime = 13
+
+[[<img src=https://user-images.githubusercontent.com/36441664/74094157-4e642500-4b0f-11ea-89b4-eb8cd7d90411.png width=350>|https://www.google.com/search?q=metatron&tbm=isch]]
+
+<br>Bentuk ini terdiri dari satu lingkaran terpusat dikelilingi oleh 12 lingkaran terbagi rata menjadi 6 lingkaran dalam dan 6 lingkaran luar sehingga akhirnya membentuk formasi '''(6,12,18)'''.
+
+; 6 + 12 + 18 = 36 = 6 x 6
+
+```json
+            2 x 6
+              Δ
+-----+-----+-----+-----+         ---
+ 11¨ | 11  |{12} | 13  | 3¤     {11¨}
+-----+-----+-----+-----+         ---
+                    Δ
+                6th prime
+```
+
+Ketiga angka 6, 12 dan 18 ini semuanya adalah angka² sentral secara berurut 1,2,3. Disini angka 29 ''[[Skema#Implementasi|berkorelasi]]'' dengan '''''[[36#Manuscript|30 ke 36]]''''' membentuk proses 69 objek ke formasi (1,2,3):
+
+;  Φ(6,12,18) = Φ(3,6,9) = Φ(1,2,3) = 123 = object (11)
+
+[[<img src=https://user-images.githubusercontent.com/36441664/72779611-19229080-3c4f-11ea-81e8-33dbd08a578b.jpg width=400>|https://www.primesdemystified.com/#primingthesquares]]
+
+<br>Berikutnya polar (6,12,18) akan memainkan peranan membagi susunan angka (9,10) menjadi 2 grup yaitu blok '''(1,4), (5,8)''' dan '''(18,20), (21,29)''' yang seluruhnya juga tepat akan berjumlah 29.
+
+; 2x10 + 9 = 20 + 9 = 29
+
+```json
+-----+-----+-----+-----+-----+
+  1' |  1  | {2} |  3  |  4  | 4¤
+     +-----+-----+-----+-----+
+  2' |  5  |  6  |  7  |  8  | 4¤
+     +-----+-----+-----+-----+
+  3' |  9  |{10} |  2¤ (M dan F)
+     +-----+-----+-----+      
+  4' | 11  | 12  | 13  | 3¤  <----------- d(11) = d(17+12)= d(29)
+     +-----+-----+-----+-----+                                        
+  5' | 14  | 15  | 16  | 17  | 4¤    
+     +-----+-----+-----+-----+
+  6' | 18  | 19  |{20} | 3¤
+-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+
+  ∑  | 21  | 22  | 23  | 24  |{25} | 26  | 27  | 28  | 29  | 9¤
+-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+
+     |----------------------- {9'} ------------------------|
+```
+
+Faktor prima dari 9 adalah '''3x3''' sehingga pindah ke bidang persegi dimana proses sebelumnya menjadi satu (1) unit sehingga membawa angka '''18 ke 19''' yang merupakan ''[[program#pattern|angka batas]]''. 
+
+Proses yang sama kembali berulang membawa mereka ke '''3x3x3''' yaitu 27 berupa bidang kubus dan terus berulang dengan skema yang sama sehingga berujung di ''[[Home#Prinsip|Skema in-out]]''.
+
+[[Home#Model|<img src=https://user-images.githubusercontent.com/36441664/74129262-b8fd8980-4c11-11ea-9e99-ae0a26bf187a.png>]]
+
+Proses ini menimbulkan formasi tiga (3) kali enam (6) secara berurut '''(6,12,18)''' dimana pada titik 18 dibawa ke akar digitalnya yaitu sembilan (9), proses ini dikenal dengan istilah '''''[[Home#Model|3 6 9]]'''''.
+
+Berikutnya kita akan bahas lebih lanjut filosofi (6,12,18) ini.
+
+====Outlook====
+
+Fungsi 6, 12 dan 18 sebagai angka² sentral ini ditunjukan pada bentuk dibawah ini (lihat yang berwarna merah) . Anda bisa telusuri dengan kata kunci ''[[Lambda Tetractys|https://www.google.com/search?q=lambda+tetractys&tbm=isch]]''.
+
+; Φ(1,2,3) = Φ(6,12,18) = Φ(13,37,61)
+
+[[<img src=https://user-images.githubusercontent.com/36441664/93509593-21e87500-f94a-11ea-8a30-4dc8cc4ad2f8.gif width=250>|https://www.google.com/search?q=lambda+tetractys&tbm=isch]]
+
+<br>Maka berdasarkan hubungan titik² sentral ini sifat sentral prima ke-6 atau angka 13 akan berlaku ke bilangan prima ke-12 dan -18 yaitu '''37 dan 61'''.
+
+Jumlah noktah dari Skema-12 adalah jumlah noktah 53 dari Skema-23 dan 139 dari Skema-34 yaitu 192. Angka ini merupakan basis replikasi dari 92 objek dari angka [[139#Theory|duapuluh tiga (23)]].
+
+Angka 92 ini sekaligus merepresentasikan pemisahan kromosom dengan faktor 50 yaitu ''[[Program#Internal|seratus (100)]]'' ke angka 92 berlanjut ke 46 dan berujung di 23 via [[13#Package|kelipatan 1/2]].
+
+; XX + XY = 92 = 46 + 46 = (23,23) + (23,23)
+
+[[Mapping#Instance|<img src=https://user-images.githubusercontent.com/36441664/84945728-cff93e80-b111-11ea-81f7-9cea70c8e6c7.jpg width=500>]]
+
+<br>Penentuan angka 90 ini juga dapat dilakukan dengan basis noktah dari tetraktis dimana maka jumlah seluruh noktah berikut dengan hexagon yaitu '''48''' akan mengisi kotak sampai layar-3.
+
+; 2 + 3 + 4 + 9 + 12 + 18 = 48
+
+[[<img src=https://user-images.githubusercontent.com/36441664/93509585-201eb180-f94a-11ea-9247-174ca1130d6c.gif width=700>|https://github.com/chetabahana/chetabahana.github.io/wiki#Finalisasi]]
+
+<br>Karena posisi angka 36 ini ada di ujung kolom 2 maka maka noktah yang 48 ini akan mengisi 48/12 atau '''4 kolom''' setelah angka 36 dimana ujung angkanya bisa dipastikan adalah '''90'''.
+
+; 6 + 36 + 48 = 90
+
+Semua ini terjadi dengan adanya transformasi titik sentral '''13 ke 49''' pada pusaran '''37 dan 61''' yang memiliki selisih sama yaitu ''[[12#Pola|duabelas (12)]]'' via basis 2x6 (lihat simbol M dan F pada tabulasi).
+
+; 37 + 12 = 61 - 12 = 49 = 7 x 7 = d(13)
+
+[[Home#Finalisasi|<img src=https://user-images.githubusercontent.com/36441664/74591945-2b75cb80-504f-11ea-85dd-14d0a803ee6b.png>]]
+
+<br>Pada proses transformasi dari ''13 ke 49'' ini angka 29 akan ''[[Skema#Implementasi|berkorelasi]]'' dengan 12 x id: '''''[[48#Pola|37 ke 48]]''''' dimana polanya terbagi dalam dua (2) bagian yaitu untuk angka ''37 ke 49'' dan ''49 ke 61''.
+
+====Scheme====
+
 Skema '''[[Skema#Desain|dobel helix]]''' tampil di '''enam (6)''' x [[Mapping#Penelusuran|:twisted_rightwards_arrows:]] via repository angka ''[[2#Pola|dua (2)]]'' berupa ''[[286 objek|https://github.com/MarketLeader/marketleader.github.io]]'' prima kembar '''''2x11x13''''' pola '''[[25]]''' ke [[26|2x13]] vs [[11]] via '''[[4]]''' x id: ''[[29#Skema|26 sd 29]]'' dan proses via '''[[110]]''' x id: ''30 ke 139'':
 
 ; ∑(objek) = ∑(blok) x 110/11 + ∑(sel) x 26/13 = 20x10 + (18+25) x 2 = 200+86 = 286
@@ -390,9 +522,7 @@ Secara ''[[Home#Prinsip|prinsip]]'', kita akan sampai ''[[Mapping#Penelusuran|se
 
 <br>Disini kita akan telusuri formasi yang terkait.
 
-===Pattern===
-====Outlook====
-====Scheme====
+
 
 ==Realisasi==
 ===Korelasi===

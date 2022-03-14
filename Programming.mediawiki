@@ -1186,6 +1186,10 @@ Komposisi ini merepresentasikan polarisasi dari tiap² bilangan prima. Hal ini y
 
 [[6#Skema|<img src=https://user-images.githubusercontent.com/36441664/99192317-d6651280-27a4-11eb-8ca0-9c9759c3492e.jpg width=400>]]
 
+Berikut ini adalah hasil polarisasi yang diakukan sampai batas angka 64. Perhatikan ada enam (6) angka dala tiga (3) pasang yang berdiri sendiri yaitu (26,27), (32,33) dan (50,51).
+
+[[<img src=https://user-images.githubusercontent.com/36441664/74550123-6dd1d680-4f83-11ea-8810-3b8f4f50a9c0.png width=500>|https://www.google.com/search?q=number+hexagon+chart&tbm=isch]]
+
 Angka '''30 dan 36''' akan nampak korelasinya dengan angka '''18'''. Kita sudah tahu bahwa titik sentral adalah '''6, 12 dan 18'''. Perhatikan pada angka 12 angkanya adalah (48,60,66,84).
 
 ```json

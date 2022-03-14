@@ -9,7 +9,7 @@
 [[https://user-images.githubusercontent.com/36441664/156322781-f603bdff-a8f3-45dc-8c31-d1a0d8f415a7.png]]
 
 ===Pola===
-====Frame====
+====Basis====
 
 * [[Matematika dan Bilangan Prima|https://666aphenk.wordpress.com/2012/11/20/bag-3-matematika-dan-bilangan-prima/amp/|]]
 * [[Cara Mudah Membuat Website dengan Google Sites|https://www.niagahoster.co.id/blog/cara-membuat-google-sites/]]
@@ -28,7 +28,7 @@ Hal yang paling prinsip adalah bagaimana menyusun mereka kedalam sistem algoritm
 [[https://user-images.githubusercontent.com/36441664/156968610-8cd151f2-55a6-4977-9629-d541c6c00934.png]]
 [[https://user-images.githubusercontent.com/36441664/156989084-c3de1288-ae49-4b5f-a891-2028f24f6981.png]]
 
-====Basis====
+====Frame====
 ===Form===
 
 * [[Use a feed to target Dynamic Search Ads|https://support.google.com/google-ads/answer/7166527?hl=en]]
@@ -148,8 +148,6 @@ Kekurangan komposisi di dua (2) angka ini ditutup oleh formasi ''dobel helix'' y
 Skema inilah yang saya maksud dengan '''[[Home#Metode|111+3]]''' yang diproses via prima kembar ''11 dan 13'' dimana output di angka ''17 dan 29'' merupakan formasi dasar dari projek ini yaitu '''''Formasi-1729'''''.
 
 ===Logics===
-====Umum====
-
 Itu sebabnya kita lebih memilih skema² yang dibuat berdasarkan kondisi yang terjadi secara alamiah bukan diatur (by design) contoh seperti ''[[Publishing#Identifikasi|chart astrologi]]'' yang sudah kita bahas.
 
 [[Publishing#Identifikasi|<img src=https://user-images.githubusercontent.com/36441664/90983338-96bccf00-e597-11ea-9f81-9a3847c0be27.jpg width=700>]]
@@ -224,8 +222,7 @@ layer| 1st |   2nd (Route)   |           3rd (Channel)           |∑(2,3)
 
 Dengan demikian yang menjadi fokus mensimulasi skema dengan cara mengatur ''[[Skema#Implementasi|komposisi objek]]'' dari situ kita gunakan sifat²nya sehingga otomatis akhirnya tak perlu rumus² lagi.
 
-====Khusus====
-===System===
+====Umum====
 
 Perhatikan bahwa pada ''True Prime Pairs'' berlaku simetris atas bawah di angka 36. Jadi seolah dia ini berlaku seperti jantungnya bilangan² prima. Berikut pola dari angka ini:
 
@@ -302,7 +299,8 @@ Perhatikan bahwa angka 36 merupakan jembatan dari sistem '''29 ke 43'''. Kedua a
 
 Berikut akan akan saya uraikan secara garis besar bagaimana skema dari angka 36 ini dilakukan.
 
-====Filosofi====
+====Khusus====
+
 Pada gambar di atas Anda bisa lihat untuk Tensorflow ini saya alokasikan gradient dengan nilai 7, 16, 32, 33, 36, 50, 52. 
 
 * Gradient: 7 - [[Brainware]]
@@ -391,6 +389,194 @@ Daftar Isi
         67: Capturing (83-102)      |
        {68}:Directions (103-110) ---¤->(111-113)->Φ(11,13)
 ```
+
+Dengan itu Skema-12 disini adalah gabungan ''1 dan 11'' ke '''111''' sebagai jumlah objek sedemikian sehingga angka 12 menjadi orbit bulan di planet ke '''1+1+1''' atau '''ketiga (3)''' yaitu bumi. 
+
+[[https://user-images.githubusercontent.com/36441664/85060684-db12a400-b1cf-11ea-8f37-6b9b3bcab2f2.gif]]
+
+Maka disini terjadi korelasi angka 92 sebagai mirror dari 29 yang memiliki ''[[69#Pola|69 objek]]'' dimana selisih dengan 13 yaitu 56 memiliki ''[[56#pola|96 objek]]'' sehingga dengan 43 objek maka totalnya 139.
+
+Dari skema ini kita dapatkan transformasi '''[[139#Theory|2 dan 6]]''' dari Skema-12 ke Skema-34 yaitu angka '''12 ke 139''' seperti yang angkanya ditunjukan pada sisi kiri ke kanan dari bangun ''tetraktis''.
+
+; 139 = 34th prime =(2x17)th prime
+
+```json
+-----+-----+-----+-----+-----+
+ 19¨ |  1  | {2} |  3  |  4  | 4¤
+     +-----+-----+-----+-----+
+ 17¨ |  5  | {6} |  7  |  8  | 4¤
+     +-----+-----+-----+-----+
+ 12¨ |  9  | 10  |  2¤ (M dan F)
+     +-----+-----+-----+      
+ 11¨ | 11  |{12} | 13  | 3¤  <----------- d(11) = d(17+12)= d(29)
+     +-----+-----+-----+-----+                                        
+ 19¨ | 14  | 15  | 16  | 17  | 4¤    
+     +-----+-----+-----+-----+
+ 18¨ | 18  | 19  | 20  | 3¤
+-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+
+ 43¨ | 21  | 22  | 23  | 24  | 25  | 26  | 27  | 28  | 29  | 9¤
+-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+
+{139}|------------------------ 9' -------------------------|
+```
+
+Dengan adanya formasi ini Anda bisa lihat bahwa formasi 43 akan dibawa ke formasi 35 hasilnya secara keseluruhan adalah transformasi 5' dan 3' di blok 11 ke formasi 3' dan 5' di blok 43.
+
+; Φ((13,12),(12,18)) = Φ(13,((19,18),(18,43)) = Φ(13,37,61) = Φ(6,12,18)th prime
+
+```json
+-----+-----+-----+-----+-----+                                               ---
+ 19¨ |  3¨ |  4¨ |  6¨ |  6¨ | 4¤                                             |
+-----+-----+-----+-----+-----+                                                |
+ 17¨ | {5¨}| {3¨}|  2¨ |  7¨ | 4¤                                             |
+     +-----+-----+-----+-----+                                                |
+{12¨}|  6¨ |  6¨ |  2¤ (M dan F)                                              |
+     +-----+-----+-----+                                                     17¤
+ 11¨ |  3¨ | {3¨}| {5¨}| 3¤                                                   |
+-----+-----+-----+-----+-----+                                                |
+ 19¨ |  4¨ |  4¨ |  5¨ |  6¨ | 4¤                                             |
+     +-----+-----+-----+-----+                                               ---
+{18¨}|  5¨ |  5¨ |  8¨ | 3¤                                                   |
+     +-----+-----+-----+-----+-----+-----+-----+-----+-----+                 12¤
+ 43¨ | {3¨}| {5¨}|  5¨ | {5¨}| {3¨}|  7¨ | {5¨}| {3¨}|  7¨ | 9¤ (C1 dan C2)   |
+-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+                 ---
+139¨ |-----  13¨  -----|------ 15¨ ------|------ 15¨ ------|
+     |  1     2     3  |  4     5     6  |  7     8     9  |
+                    Δ                 Δ                 Δ       
+```
+
+Proses ini identik dengan DNA dimana untai terdepan disintesis ke arah gerakan garpu replikasi sedangkan untaian tertinggal disintesis mundur dalam potongan kecil dan akhirnya bergabung.
+
+''<blockquote>'''Synthesis of leading and lagging strands of DNA''': The leading strand is synthesized continuously in the direction of replication fork movement. The lagging strand is synthesized in small pieces (Okazaki fragments) backward from the overall direction of replication. The Okazaki fragments are then joined by the action of DNA ligase.</blockquote>''
+
+; 71 + 68 = 139
+
+[[11#Skema|<img src=https://user-images.githubusercontent.com/36441664/97624272-73137a80-1a59-11eb-8784-8f131e488847.jpg>]]
+
+Filosofi ini kita berlakukan pada pola angka enam (6) dimana kita setel process leading dengan 5 vs 6 blok ke objek 156 kemudian lagging vsecara simetris via blok 7 ke objek 165. 
+
+===System===
+
+
+Namun karakter simetris ini pada prosesnya dilakukan bukan pada angka 57 melainkan '''157''' yang memiliki bangun polaritas simetris yang identik dengan format ''True Prime Pairs''
+
+; (10/2)<sup>π</sup> = 157
+
+[[<img src=https://user-images.githubusercontent.com/36441664/100279614-74bd5900-2f99-11eb-827e-7cc9382a94ce.jpg width=300>|https://en.wikipedia.org/wiki/157_(number)]]
+
+<br>Bangun simetris pada angka ini terjadi secara natural atas karakter dari dua (2) angka prima lain yaitu '''151 dan 167''' yang ada dalam span yang simetris tepat di angka 100 terhadap angka 157.
+
+; 151 + 163 = 314 = 100 x π
+
+[[#|<img src=https://user-images.githubusercontent.com/36441664/100333516-42494580-3005-11eb-95a2-e7360e60b60f.jpg width=500>]]
+
+Karakter ini tercatat di wikipedia sebagai salah satu keistimewaan yang dimiliki angka 157, untuk lengkapnya berikut ini daftar ''[[keistimewaan angka 157|https://en.wikipedia.org/wiki/157_(number)]]'':
+
+''<blockquote>
+* the 37th prime number. The next prime is 163 and the previous prime is 151, with which 157 forms a prime triplet.
+* a balanced prime, because the arithmetic mean of those primes yields 157.
+* an emirp. a Chen prime.
+* the largest known prime p which {p^p+1}{p+1} is also prime. (see OEIS: A056826).
+* the least irregular prime with index 2.
+* a palindromic number in bases 7 (3137) and 12 (11112).
+* a repunit in base 12, so it is a unique prime in the same base.
+* In base 10, 1572 is 24649, and 1582 is 24964, which uses the same digits. Numbers having this property are listed in OEIS: A072841. The previous entry is 13, and the next entry after 157 is 913.
+* Simak untuk [[keistimewaan² lainnya|https://primes.utm.edu/curios/page.php/157.html]].
+</blockquote>''
+
+Angka 157 ini merupakan media sehingga sistem mencapai skema '''in-out''' ke angka 17. Pada tabulasi berikut Anda bisa simak bagaima proses transfer '''57 ke 157''' dilakukan via angka 100.
+
+; ½ x (90 + 110) + 57 = 100 + 57 = 157
+
+```json
+layer| 1st |       2nd       |                3rd                |∑(2,3)
+-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+------     ---
+     |     |  7  |{19} | 38  | 62  | 63  | 64  | 93  | 94  | 95  | 139        |
+  i  +  1  +-----+-----+-----+-----+-----+-----+-----+-----+-----+------      5¨
+     |     |  8  | 20  |{39} | 65  | 66  | 68  | 96  | 97  | 98  |            |
+-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+------     ---
+     |     |  9  | 21  | 40  |{43} | 67  | 69  | 99  | 100 | 101 | 286        |
+     +  2  +-----+-----+-----+-----+-----+-----+-----+-----+-----+------      7¨
+     |     | 10  | 22  | 41  | 44  |{45} | 70  | 102 | 103 | 104 |            |
+  q  +-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+------     ---
+     |     | 11  | 23  | 42  | 46  | 47  |{71} | 105 | 106 | 107 | 114        |
+     +  3  +-----+-----+-----+-----+-----+-----+-----+-----+-----+------     11¨
+     |     |{12} | 24  | 25  | 48  | 49  | 72  |{108}| 109 |{110}|            |
+-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+------     ---
+     |     | 13  |{26} | 27  | 50  | 51  | 73  | 74  |{111}| 112 | 247        |
+     +  4  +-----+-----+-----+-----+-----+-----+-----+-----+-----+------     13¨
+     |     | 14  | 28  |{29} | 52  | 53  | 75  |{76} | 113 |{114}|            |
+  r  +-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+------     ---
+     |     | 15  | 30  | 31  |{54} | 55  |{77} | 78  | 79  | 80  |{157}       |
+     +  5  +-----+-----+-----+-----+-----+-----+-----+-----+-----+------     17¨
+     |     | 16  | 32  | 33  | 56  |{57} | 81  | 82  | 83  | 84  |            |
+-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+------     ---
+     |     | 17  | 34  | 35  |{58} | 59  |{85} | 86  | 87  | 88  | 786        |
+  o  +  6  +-----+-----+-----+-----+-----+-----+-----+-----+-----+------     19¨
+     |     | 18  | 36  |{37} | 60  | 61  | 89  |{90} | 91  | 92  |            |
+-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+------     ---
+  ∑  |  21 | 150 |     |     |     |     |     |     |     |     | 1729
+
+     |--------------------------------------------------- 16¨ ---|
+     |--------------------------------------- 15¨ ---|
+     |--------------------------- 14¨ ---|
+     |--------------- 13¨ ---|
+     |--- 12¨ ---|
+```
+
+Dengan demikian ''57 ke 157'' ini simetris ke 114 via perkalian angka '''9 dan 11''' dengan akar 100 atau ''[[10#Pola|sepuluh (10)]]'' sekaligus sebagai jumlah '''2 dan 8''' dari 28 maupun bilangan '''prima ke-10''' yaitu 29.
+
+[[Program#Eksternal|<img src=https://user-images.githubusercontent.com/36441664/76159498-b1b79600-6153-11ea-91e4-bc312f9456ac.png>]]
+
+Pada tahap ini kita bisa lakukan proses eksternal via 157 terhadap pasangan helix 5 ke 10 berupa proses replikasi, transcript, translasi, duplikasi dll dengan berbagai diagram dan tools.
+
+====Filosofi====
+
+
+Untuk validasinya maka kita perlu mengambil suatu konstanta. Berikut dengan π yang digunakan di atas maka dari sekian banyak konstanta ada [[3|tiga (3)]] yang sering diambil yaitu (π,e,Φ):
+
+[[<img src=https://user-images.githubusercontent.com/36441664/72682696-8248bd80-3b02-11ea-935f-d016e46da4fc.png width=500>|https://www.primesdemystified.com/#factorization]]
+
+Hubungan antara ketiganya belum dapat ditemukan, sejauh ini Euler dapat menghubungkan antara ''[[e dan π|https://id.m.wikipedia.org/wiki/Identitas_Euler]]'' memakai bilangan imajiner. 
+
+'''''e<sup>iπ</sup> = 1'''''
+
+Masing² konstanta ini digambarkan dalam bentuk lingkaran yang memuat angka yang umum diperlukan padahal sebenarnya mempunyai deret yang panjang.
+
+Jumlah digit masing² bisa mencapai trilyunan jumlahnya. Untuk ''Angka Euler'' Anda bisa lihat dia diawali dengan angka ''[[2|dua (2)]]'' sama dengan sistem kita ini.
+
+[[5#khusus|<img src=https://user-images.githubusercontent.com/36441664/73480257-261c4e00-43cc-11ea-8c80-b2cd7b8d98b0.png width=600>]]
+
+Disini Anda dapat mengambil angka 157 sebagai bilangan prima ke-37 via ''[[10|sepuluh (10)]]'' angka tak berulang mulai bilangan ''[[Programming#pola|ke-1729]]'' sebagai kunci dari ''True Prime Pairs''.
+
+```json
+Euleur's Numbers:
+10 digit unrepeated 
+from 1729th = 0719425863
+
+3rd digit = 1
+7th digit = 5
+157 = 37th prime
+```
+
+Jika dengan cara ini kita sudah dapatkan angka 10 maka dapat dipastikan bahwasanya formasi dari 114 repository seluruhnya siap pada posisinya.
+
+; 165 - 156 = 9
+
+[[<img src=https://user-images.githubusercontent.com/36441664/71985808-de3b5880-325d-11ea-9604-de20e3846293.png>|https://github.com/chetabahana/flowchart/wiki/0#Skema]]
+
+Jika konfigurasi Anda tepat dilakukan maka berdasarkan karakter angka tiap proses sebesar atau sekecil apapun mereka akan akan ada di lingkup '''29''' dimana padanya ada '''10''' bilangan² prima.
+
+[[43#Skema|<img src=https://user-images.githubusercontent.com/36441664/76146565-6f944300-60c6-11ea-829d-16f98dc94163.png>]]
+
+Maka tahap berikutnya kita alokasikan 10 bilangan prima secara urut dari '''2 ke 29''' ke titik output dengan polarisasi bilateral dari '''mirror 98 ke 89''' yaitu di angka ''[[43#Pola|empatpuluh tiga (43)]]''. 
+
+[[<img src=https://user-images.githubusercontent.com/36441664/103147412-5492dc80-4787-11eb-8277-4fa39ce28c90.png>|https://github.com/chetabahana/flowchart/wiki]]
+
+Pada projek ini Diagram Flowchart akan berlaku sebagai interface awal dari ''[[Pola Object|https://github.com/chetabahana/flowchart/wiki/0#Skema]]'' disusul diagram² lainnya hingga berujung '''156 ke 165''' kembali ke angka 66 via akar digital (1+65).
+
+[[9#Skema|<img src=https://user-images.githubusercontent.com/36441664/103135840-eb12bf80-46ed-11eb-9d43-db551b00d6e7.png>]]
+
+Kesimpulan akhirnya semua ini adalah proses dari rangkap angka '''6 ke 66'''.
 
 ====Analogi====
 

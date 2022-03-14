@@ -631,6 +631,8 @@ Permutation:
 
 [[https://user-images.githubusercontent.com/36441664/103138547-5799b880-4706-11eb-8820-f51cbd57d367.png]]
 
+Diagram ini merupakan perangkat yang dapat digunakan untuk menterjemahkan angka² kedalam bentuk dan warna. Padanya kita alokasikan 157 ke ''1+57'' atau '''''[[id: 58|https://github.com/chetabahana/sequence/wiki]]''''' sebagai kelanjutan ''id: 57''.
+
 [[https://user-images.githubusercontent.com/36441664/105903095-0e64bd80-6052-11eb-83ed-10190be497c5.png]]
 
 ===Pattern===
@@ -1317,7 +1319,17 @@ layer|  i  |   f
 -----+-----+---------
 ```
 
+Ujung formasi 786 ini berada di angka ''[[50#pola|limapuluh (50)]]'' yang pada level berikutnya akan melakukan ''[[Program#internal|proses regenerasi]]'' ke 102 via angka ''[[100#pola|seratus (100)]]'' atas korelasinya dengan angka ''[[2#pola|dua (2)]]''.
+
+; b(102) - b(100) = 10614 - 9828 = 786 = b(50)
+
+[[Program#internal|<img src=https://user-images.githubusercontent.com/36441664/81296848-b8538280-909c-11ea-98ec-a75475f0ad52.png>]]
+
 [[https://user-images.githubusercontent.com/36441664/83051968-e2cfa480-a078-11ea-8ff2-316a809a8fad.jpg]]
+
+Skema ini sesuai dengan formasi sistem yang memiliki jumlah kolom ''[[8#pola|delapan (8)]]'' dan baris ''[[6#pola|enam (6)]]'' dimana jika diterapkan pada ''[[pola kerja|https://github.com/MarketLeader/marketleader.github.io/wiki/Pola-Kerja]]'' dengan mengadopsi karakter dari angka ''[[2#pola|dua (2)]]'' maka hasilnya akan terbentuk formasi 286 via mirror [[102#diagram|47 ke 73]] yang akhirnya berujung di ''786''.
+
+; 102 + 1 + 36 + 247 + 114 + 286 + 157 = 786
 
 ```
 Description
@@ -1367,8 +1379,6 @@ Disini [[139#Package|Skema-139]] ada di urutan ke-3. Titik temu dengan [[139#Bra
 Jika implementasi '''id: 57''' dari flowchart kita melakukan transcript simbol kedalam angka² maka di '''157''' ini berlaku kebalikannya yaitu translasi angka yang ada pada text ke bentuk simbol.
 
 [[<img src=https://user-images.githubusercontent.com/36441664/100724931-fe37b580-33f5-11eb-9569-87292bb2c90a.png>|https://github.com/chetabahana/sequence/wiki]]
-
-Diagram ini merupakan perangkat yang dapat digunakan untuk menterjemahkan angka² kedalam bentuk dan warna. Padanya kita alokasikan 157 ke ''1+57'' atau '''''[[id: 58|https://github.com/chetabahana/sequence/wiki]]''''' sebagai kelanjutan ''id: 57''.
 
 Dengan tahapan² ini maka Skema-139 akan terkoneksi via '''157 dan 247''' ke 1729 dari sinilah kita dapat kembangkan sistem integrasi ''e-Commerce'' baik secara internal maupun eksternal.
 

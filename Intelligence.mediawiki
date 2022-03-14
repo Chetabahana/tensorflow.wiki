@@ -556,6 +556,10 @@ Karenanya untuk angka yang belum terpetakan maka kita akan cari skema lain lagi.
 
 ====Branching====
 
+Statusnya bisa kita cek juga pada aplikasi mobile.
+
+[[https://user-images.githubusercontent.com/36441664/158109239-08f1e636-9fbc-48db-920b-f31030a3ef6a.png]]
+
 Dengan setelan seperti ini maka Google Ads akan minta waktu lima (5) hari untuk pelajari strategi kita. 
 
 [[https://user-images.githubusercontent.com/36441664/156484859-101aef4d-c9e9-4c7c-b73e-414a04650435.png]]

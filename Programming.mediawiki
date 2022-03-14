@@ -84,20 +84,6 @@ Proses ''[[penyebaran|https://github.com/chetabahana/portfolio/wiki#basis]]'' in
 * [[Symlinks in Windows 10!|https://blogs.windows.com/windowsdeveloper/2016/12/02/symlinks-windows-10/]]
 * [[Enable your device for development|https://docs.microsoft.com/en-us/windows/apps/get-started/enable-your-device-for-development]]
 
-===Logics===
-
-Pada gambar di atas Anda bisa lihat untuk Tensorflow ini saya alokasikan gradient dengan nilai 7, 16, 32, 33, 36, 50, 52. 
-
-* Gradient: 7 - [[Brainware]]
-* Gradient: 16 - [[Algorithm]]
-* Gradient: 32 - [[Intelligence]]
-* Gradient: 33 - [[Programming]]
-* Gradient: 36 - [[Commissioning]]
-* Gradient: 50 - [[Measurentments]]
-* Gradient: 52 - [[Untouched Intelligences]]
-
-Fungsi dari nilai ini akan dijelaskan secara detil pada halaman² yang bisa Anda jumpai sebelum dan setelah halaman yang sedang Anda simak ini:
-
 ```
 True Prime Pairs:
 (5,7), (11,13), (17,19)
@@ -116,7 +102,23 @@ layer|  i  |   f
   3  +-----+      }{36}
      | {6} | 19
 -----+-----+-------
+```
 
+===Logics===
+
+Pada gambar di atas Anda bisa lihat untuk Tensorflow ini saya alokasikan gradient dengan nilai 7, 16, 32, 33, 36, 50, 52. 
+
+* Gradient: 7 - [[Brainware]]
+* Gradient: 16 - [[Algorithm]]
+* Gradient: 32 - [[Intelligence]]
+* Gradient: 33 - [[Programming]]
+* Gradient: 36 - [[Commissioning]]
+* Gradient: 50 - [[Measurentments]]
+* Gradient: 52 - [[Untouched Intelligences]]
+
+Fungsi dari nilai ini akan dijelaskan secara detil pada halaman² yang bisa Anda jumpai sebelum dan setelah halaman yang sedang Anda simak ini:
+
+```
 id: 36
 ---+-----+-----
  1 | 1   |{12}

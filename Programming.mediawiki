@@ -687,8 +687,6 @@ Kesimpulan akhirnya semua ini adalah proses dari rangkap angka '''6 ke 66'''.
 
 ====Analogi====
 
-[[https://user-images.githubusercontent.com/36441664/91654837-66fd5200-ead6-11ea-885f-26660998c1ac.png]]
-
 ```
 id: 36
 ---+-----+-----
@@ -742,6 +740,7 @@ Permutation:
 Diagram ini merupakan perangkat yang dapat digunakan untuk menterjemahkan angka² kedalam bentuk dan warna. Padanya kita alokasikan 157 ke ''1+57'' atau '''''[[id: 58|https://github.com/chetabahana/sequence/wiki]]''''' sebagai kelanjutan ''id: 57''.
 
 [[https://user-images.githubusercontent.com/36441664/105903095-0e64bd80-6052-11eb-83ed-10190be497c5.png]]
+[[https://user-images.githubusercontent.com/36441664/107083678-9607b480-6828-11eb-9cdf-cfdfc4f6face.png]]
 [[https://user-images.githubusercontent.com/36441664/110807586-c58d5f00-82b5-11eb-81e2-dbde7d628b37.png]]
 
 ===Pattern===
@@ -875,6 +874,8 @@ Semua ini terjadi dengan adanya transformasi titik sentral '''13 ke 49''' pada p
 <br>Pada proses transformasi dari ''13 ke 49'' ini angka 29 akan ''[[Skema#Implementasi|berkorelasi]]'' dengan 12 x id: '''''[[48#Pola|37 ke 48]]''''' dimana polanya terbagi dalam dua (2) bagian yaitu untuk angka ''37 ke 49'' dan ''49 ke 61''.
 
 ====Scheme====
+
+[[https://user-images.githubusercontent.com/36441664/91654837-66fd5200-ead6-11ea-885f-26660998c1ac.png]]
 
 Skema '''[[Skema#Desain|dobel helix]]''' tampil di '''enam (6)''' x [[Mapping#Penelusuran|:twisted_rightwards_arrows:]] via repository angka ''[[2#Pola|dua (2)]]'' berupa ''[[286 objek|https://github.com/MarketLeader/marketleader.github.io]]'' prima kembar '''''2x11x13''''' pola '''[[25]]''' ke [[26|2x13]] vs [[11]] via '''[[4]]''' x id: ''[[29#Skema|26 sd 29]]'' dan proses via '''[[110]]''' x id: ''30 ke 139'':
 

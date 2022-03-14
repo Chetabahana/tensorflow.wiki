@@ -341,6 +341,26 @@ Permutation:
 
 [[https://user-images.githubusercontent.com/36441664/105903095-0e64bd80-6052-11eb-83ed-10190be497c5.png]]
 
+Skema '''[[Skema#Desain|dobel helix]]''' tampil di '''enam (6)''' x [[Mapping#Penelusuran|:twisted_rightwards_arrows:]] via repository angka ''[[2#Pola|dua (2)]]'' berupa ''[[286 objek|https://github.com/MarketLeader/marketleader.github.io]]'' prima kembar '''''2x11x13''''' pola '''[[25]]''' ke [[26|2x13]] vs [[11]] via '''[[4]]''' x id: ''[[29#Skema|26 sd 29]]'' dan proses via '''[[110]]''' x id: ''30 ke 139'':
+
+; ∑(objek) = ∑(blok) x 110/11 + ∑(sel) x 26/13 = 20x10 + (18+25) x 2 = 200+86 = 286
+
+* Blok '''1''' sd 7 (29 sel) ''[[format blok 8|https://github.com/chetabahana/chetabahana.github.io/releases/tag/v1.0.0-alpha]]'' yaitu sel 30 sd 36 ('''7 sel''') via 7 x id: [[36#Manuscript|30 sd 36]],
+* Blok 9 sd 10 (total 2 blok) yaitu sel ''37'' sd 48 (total '''12 sel''') via 12 x id: [[48#Manuscript|37 sd 48]],
+* Blok ''11 sd 13'' (total 3 blok) yaitu sel 49 sd 59 (total '''11 sel''') via 11 x id: [[59#Manuscript|49 sd 59]],
+* Blok 14 sd 17 (total 4 blok) yaitu sel ''60'' sd 78 (total '''19 sel''') via 19 x id: [[78#Manuscript|60 sd 78]],
+* Blok 18 sd '''20''' (total 3 blok) yaitu sel 79 sd 96 (total '''18 sel''') via 18 x id: [[96#Manuscript|79 sd 96]],
+* Blok 21 sd 24 (total 4 blok) yaitu sel '''97''' sd 114 (total '''18 sel''') via 18 x id: [[114#Manuscript|97 sd 114]],
+* Blok 25 sd 29 (total 5 blok) yaitu sel 115 sd '''139''' (total '''25 sel''') via 25 x id: [[139#Manuscript|115 sd 139]].
+
+Secara ''[[Home#Prinsip|prinsip]]'', kita akan sampai ''[[Mapping#Penelusuran|seluruhnya]]'' ke konfigurasi angka² berupa pola '''''[[66#pola|66]]''''' via 6 x 16 = '''''[[96#Pola|96]]''''' yang terbagi dalam 7 x 2 = '''''[[14#pola|14]]''''' tahapan proses dari '''''[[5#pola|5]]''''' objek ke π(619) = '''''[[114|https://github.com/chetabahana/wpt/wiki/%23#manuscript]]''''' berikut ini:
+
+; 6 x 19 = 6 x (1 & 9) = 6 x (1 & (4,5)) = π(6 & (14+5)) = π(6 & 19) = π(619) = 114
+
+[[1#Shape|<img src=https://user-images.githubusercontent.com/8466209/90985852-ca542500-e5a8-11ea-9027-9bfdcbe37966.jpg>]]
+
+<br>Disini kita akan telusuri formasi yang terkait.
+
 ===Pattern===
 ====Outlook====
 ====Scheme====

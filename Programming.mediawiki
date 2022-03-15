@@ -1217,7 +1217,7 @@ Antara '''48 dan 84''' ini merupakan pasangan mirror dimana mereka terhubung via
 
 [[<img src=https://user-images.githubusercontent.com/36441664/79077925-0213ac00-7d2f-11ea-8de8-926dad33caf0.png width=600>|https://github.com/chetabahana/chetabahana.github.io/wiki#Finalisasi]]
 
-Berikut ini saya tabulasikan angka berdasarkan 3x6 dari '''18 polarisasi''' angka [[dua (2)|https://github.com/chetabahana/core/wiki/%23#Skema]] ke '''19 putaran''' sehingga berujung 6x19 di angka '''114'''. Angka² yang keluar lingkup 18 saya tandai warna merah.
+Berikut ini saya ''[[tabulasikan|https://github.com/chetabahana/chetabahana.github.io/releases]]'' angka berdasarkan 3x6 dari '''18 polarisasi''' angka [[dua (2)|https://github.com/chetabahana/core/wiki/%23#Skema]] ke '''19 putaran''' sehingga berujung 6x19 di angka '''114'''. Angka² yang keluar lingkup 18 saya tandai warna merah.
 
 ```
 *  Tabulate Prime Hexagon in 18 vs 19.

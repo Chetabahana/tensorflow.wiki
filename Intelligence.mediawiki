@@ -575,7 +575,7 @@ Nah kita bisa lakukan hal lain dan biarkan dia tenang belajar.
 
 Saat iklan akan dijalankan maka pastikan Anda sudah mengatur berapa.lama iklan dijalankan sesuai dengan budget harian. Disini kita atur dengan automatic rule.
 
-[[https://user-images.githubusercontent.com/36441664/156544449-430f361c-3383-406d-88f4-178eaf49e9eb.png]]
+<br>[[https://user-images.githubusercontent.com/36441664/156544449-430f361c-3383-406d-88f4-178eaf49e9eb.png]]
 
 Disini Anda bisa lihat bahwa kita hanya akan mengeluarkan biaya sesuai kemajuan Google Ads terhadap setelan. Jika dia pelan atau gak jalan berarti setingan dan video² di Youtube nya gak jalan maka kita juga investnya pelan saja.
 

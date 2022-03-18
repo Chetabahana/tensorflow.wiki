@@ -106,11 +106,11 @@ id: 2
 
 Sekarang bandingkan pola di atas dengan distribusi angka² prima di bawah ini. Detilnya ada pada halaman ''[[Package]]''. Lihat dari kiri ke kanan, sepuluh (10) muncul setelah '''19 dan 20'''.
 
-[[<img width=600 src=https://user-images.githubusercontent.com/36441664/156963705-ca0a9cb9-deea-4420-bc2b-4d25a0d613e0.png>|https://github.com/chetabahana/chetabahana.github.io/wiki/%23]]
+[[Branching|<img width=700 src=https://user-images.githubusercontent.com/36441664/84902281-d28a7280-b0d6-11ea-9277-26f50780c129.png>]]
 
 ; 20 x 10 = 200 = 16 x 6 + (10² + 14 - 10) = 96 + 114 - 10 = 96 + 104
 
-[[Branching|<img width=700 src=https://user-images.githubusercontent.com/36441664/84902281-d28a7280-b0d6-11ea-9277-26f50780c129.png>]]
+[[<img width=600 src=https://user-images.githubusercontent.com/36441664/156963705-ca0a9cb9-deea-4420-bc2b-4d25a0d613e0.png>|https://github.com/chetabahana/chetabahana.github.io/wiki/%23]]
 
 Bahkan pada ''Sistem-DNA'' pun polanya sama. Tiap pasang helix yang jumlahnya luar biasa banyak di tubuh kita ini mengambil selisih di angka sepuluh (10).
 

@@ -1,3 +1,4 @@
+Pada sesi ini kita akan bahas topik setting dari ''[[Algorithm]]'' yaitu tentang penyetelan. Disini kita akan ulas bagaimana cara mengaktipkan peran tensorflow sebagai Intelligence di youtube.
 
 ==Skema==
 

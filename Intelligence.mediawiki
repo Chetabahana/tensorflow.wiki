@@ -650,7 +650,7 @@ Karenanya simpan uang kecil tak masalah disini. Modal bukan penentu. Jadi kuncin
 
 [[https://user-images.githubusercontent.com/36441664/155832559-8e2c418f-6fd3-4af1-9dd5-ddbfdd790c8d.png]]
 
-Nah jika suatu ketika kita sudah dapat aliran uang kembali dari Youtube maka pelan² kita twist jadi profit. Disini kita akan atur tensor dan bobot video nya via ''[[programming]]''.
+Nah jika suatu ketika kita sudah ketemu aliran algoritma dari Youtube maka pelan² kita twist jadi profit. Disini kita akan atur tensor dan bobot video nya via ''[[programming]]''.
 
 ==''Referensi''==
 

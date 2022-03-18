@@ -106,6 +106,8 @@ id: 2
 
 Sekarang bandingkan pola di atas dengan distribusi angka² prima di bawah ini. Detilnya ada pada halaman ''[[Package]]''. Lihat dari kiri ke kanan, sepuluh (10) muncul setelah '''19 dan 20'''.
 
+[[<img width=600 src=https://user-images.githubusercontent.com/36441664/156963705-ca0a9cb9-deea-4420-bc2b-4d25a0d613e0.png>|https://github.com/chetabahana/chetabahana.github.io/wiki/%23]]
+
 ; 20 x 10 = 200 = 16 x 6 + (10² + 14 - 10) = 96 + 114 - 10 = 96 + 104
 
 [[Branching|<img width=700 src=https://user-images.githubusercontent.com/36441664/84902281-d28a7280-b0d6-11ea-9277-26f50780c129.png>]]
@@ -127,8 +129,7 @@ Pertanyaan logisnya tentu bagaimana semua ini bisa dijelaskan. Seperti sudah diu
 
 [[https://user-images.githubusercontent.com/36441664/157022863-98dfe05b-c80d-4beb-a380-c594212c6c2b.png]]
 
-[[<img width=600 src=https://user-images.githubusercontent.com/36441664/156963705-ca0a9cb9-deea-4420-bc2b-4d25a0d613e0.png>|https://github.com/chetabahana/chetabahana.github.io/wiki/%23]]
-
+[[https://user-images.githubusercontent.com/36441664/159070962-1e00f5d3-6fa1-4067-8573-3b9a83a6c774.png]]
 Hal yang paling prinsip adalah bagaimana menyusun mereka kedalam sistem algoritma di Youtube. Nah solusinya saya dapat dari Google Ads. Perhatikan skrin berikut:
 
 [[https://user-images.githubusercontent.com/36441664/156968553-0c2535a3-7ac5-4b03-9dd4-7d7fe6a6a94d.png]]
@@ -141,6 +142,7 @@ Hal yang paling prinsip adalah bagaimana menyusun mereka kedalam sistem algoritm
 * [[Use a feed to target Dynamic Search Ads|https://support.google.com/google-ads/answer/7166527?hl=en]]
 * [[Google Analytics 4 - Menyiapkan Analytics untuk situs dan/atau aplikasi|https://support.google.com/analytics/answer/9304153?hl=id&utm_id=ad#web&zippy=%2Cmenambahkan-tag-situs-global-langsung-ke-halaman-web%2Cmenambahkan-tag-menggunakan-google-tag-manager]]
 
+[[https://user-images.githubusercontent.com/36441664/156988159-d7eccd33-6648-4936-bb9e-f2af86510662.png]]
 [[https://user-images.githubusercontent.com/36441664/156988273-805e724a-f7ad-41f6-acf8-9e985a2fc26f.png]]
 [[https://user-images.githubusercontent.com/36441664/156988233-cedaedfa-f742-4024-bbf5-d97426a7011a.png]]
 
@@ -157,11 +159,11 @@ Hal yang paling prinsip adalah bagaimana menyusun mereka kedalam sistem algoritm
 * [[Compare new Sites & classic Sites|https://support.google.com/a/answer/7176163]]
 
 [[https://user-images.githubusercontent.com/36441664/157311623-03399a87-6120-4ae4-83f3-0a56dc7ba068.png]]
-[[https://user-images.githubusercontent.com/36441664/156968637-1b2007b2-11a4-49df-ad11-e65eb5b84f2d.png]]
 
 Maka disinilah titik mula pertemuan antara halaman² web di Google Platform dan semua program yang disusun di projek² di GitHub.
 
-[[https://user-images.githubusercontent.com/36441664/156988159-d7eccd33-6648-4936-bb9e-f2af86510662.png]]
+[[https://user-images.githubusercontent.com/36441664/156968637-1b2007b2-11a4-49df-ad11-e65eb5b84f2d.png]]
+
 
 Di GitHub itu kita susun algoritma solusi Alzheimer nya.
 

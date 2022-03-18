@@ -546,14 +546,8 @@ Karenanya untuk angka yang belum terpetakan maka kita akan cari skema lain lagi.
 
 ====Updating====
 
-* [[About conversion tracking|https://support.google.com/google-ads/answer/1722022?hl=en]]
-* [[Different ways to track conversions|https://support.google.com/google-ads/answer/1722054?hl=en]]
-
-[[https://user-images.githubusercontent.com/36441664/155832559-8e2c418f-6fd3-4af1-9dd5-ddbfdd790c8d.png]]
 
 ===Delivery===
-
-
 ====Branching====
 
 Dengan setelan seperti ini maka Google Ads akan minta waktu lima (5) hari untuk pelajari strategi kita. 
@@ -575,6 +569,9 @@ Statusnya bisa kita cek juga pada aplikasi mobile.
 Nah kita bisa lakukan hal lain dan biarkan dia tenang belajar.
 
 ====Manuscript====
+
+* [[About conversion tracking|https://support.google.com/google-ads/answer/1722022?hl=en]]
+* [[Different ways to track conversions|https://support.google.com/google-ads/answer/1722054?hl=en]]
 
 Saat iklan akan dijalankan maka pastikan Anda sudah mengatur berapa.lama iklan dijalankan sesuai dengan budget harian. Disini kita atur dengan automatic rule.
 
@@ -648,6 +645,8 @@ Jadi pakai Rupiah maka tinggal dikali seribu seperti berikut ini. Karenanya bobo
 [[<img src=https://user-images.githubusercontent.com/36441664/156322781-f603bdff-a8f3-45dc-8c31-d1a0d8f415a7.png>|https://ads.google.com/aw/campaigns]]
 
 Disini Anda bisa lihat bahwa kita hanya akan mengeluarkan biaya sesuai kemajuan Google Ads terhadap setelan. Jika dia pelan atau gak jalan berarti setingan dan video² di Youtube nya gak jalan maka kita juga investnya pelan saja.
+
+[[https://user-images.githubusercontent.com/36441664/155832559-8e2c418f-6fd3-4af1-9dd5-ddbfdd790c8d.png]]
 
 Karenanya simpan uang kecil tak masalah disini. Modal bukan penentu. Jadi kuncinya adalah '''algoritmanya''' persis seperti halnya penyakit alzheimer. Yang masalah bukan obatnya tapi sekali lagi: algoritma dari penyembuhannya.
 

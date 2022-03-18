@@ -1498,9 +1498,11 @@ Jika implementasi '''id: 57''' dari flowchart kita melakukan transcript simbol k
 
 Dengan tahapan² ini maka Skema-139 akan terkoneksi via '''157 dan 247''' ke 1729 dari sinilah kita dapat kembangkan sistem integrasi ''e-Commerce'' baik secara internal maupun eksternal.
 
-[[6#Manuscript|<img src=https://user-images.githubusercontent.com/36441664/83422567-ecc81d80-a453-11ea-880c-1a9dff069339.jpeg>]]
+[[https://user-images.githubusercontent.com/36441664/86481184-b72b9280-bd79-11ea-899b-51db929fc3d2.png]]
 
 Sampai disini saya kira secara garis besar Anda sudah dapat gambaran bagimana projek ini bisa dikembangkan sehingga dapat diaplikasikan terhadap tujuan yang kita inginkan.
+
+[[6#Manuscript|<img src=https://user-images.githubusercontent.com/36441664/83422567-ecc81d80-a453-11ea-880c-1a9dff069339.jpeg>]]
 
 Tentunya uraian² ini masih berupa pengantar dari sistematik program keseluruhan. Jika Anda berminat masuk ke lebih detil dapat Anda simak uraian di halaman ''[[Mapping|https://github.com/chetabahana/chetabahana.github.io/wiki/Mapping#penelusuran]]''.
 

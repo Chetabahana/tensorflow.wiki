@@ -1502,7 +1502,7 @@ Dengan tahapan² ini maka Skema-139 akan terkoneksi via '''157 dan 247''' ke 172
 
 Sampai disini saya kira secara garis besar Anda sudah dapat gambaran bagimana projek ini bisa dikembangkan sehingga dapat diaplikasikan terhadap tujuan yang kita inginkan.
 
-Tentunya uraian² ini masih berupa pengantar dari sistematik program keseluruhan. Jika Anda berminat masuk ke lebih detil dapat Anda simak uraian di halaman ''[[Mapping]]''.
+Tentunya uraian² ini masih berupa pengantar dari sistematik program keseluruhan. Jika Anda berminat masuk ke lebih detil dapat Anda simak uraian di halaman ''[[Mapping|https://github.com/chetabahana/chetabahana.github.io/wiki/Mapping#penelusuran]]''.
 
 Sekian.<br>04.08.1443H
 

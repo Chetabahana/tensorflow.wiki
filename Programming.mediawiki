@@ -1006,7 +1006,7 @@ Karenanya kita akan gunakan program yang menunjang keberadaan dari angka² prima
 ====Grounds====
 ====Diagram====
 
-Sebagai ilustrasi berikut ini adalah daftar bilangan² prima sampai nilai 1000 yang dimunculkan berdasarkan kaidah ''prime hexagon''. Anda bisa lihat filenya di ''[[repository terkait|https://github.com/chetabahana/hexagon/blob/master/output-1000-values.txt]]''.
+Sebagai ilustrasi berikut ini adalah daftar bilangan² prima sampai nilai 1000 yang muncul berdasarkan kaidah ''[[prime hexagon|https://github.com/chetabahana/chetabahana.github.io/blob/Chetabahana/_includes/data/roots.rb]]''. Anda bisa lihat filenya di ''[[repository terkait|https://github.com/chetabahana/hexagon/blob/master/output-1000-values.txt]]''.
 
 ; 619 = 114th prime
 

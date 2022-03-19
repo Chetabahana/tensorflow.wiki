@@ -104,6 +104,8 @@ id: 2
 ---+-----+
 ```
 
+[[<img src=https://user-images.githubusercontent.com/36441664/87958552-dea18f80-cadb-11ea-9499-6c2ee580a5ca.png>|https://github.com/chetabahana/chetabahana.github.io/wiki/139#Pola]]
+
 Sekarang bandingkan pola di atas dengan distribusi angka² prima di bawah ini. Detilnya ada pada halaman ''[[Package]]''. Lihat dari kiri ke kanan, sepuluh (10) muncul setelah '''19 dan 20'''.
 
 [[Branching|<img width=700 src=https://user-images.githubusercontent.com/36441664/84902281-d28a7280-b0d6-11ea-9277-26f50780c129.png>]]

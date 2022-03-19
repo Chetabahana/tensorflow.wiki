@@ -139,6 +139,9 @@ Hal yang paling prinsip adalah bagaimana menyusun mereka kedalam sistem algoritm
 [[https://user-images.githubusercontent.com/36441664/156989084-c3de1288-ae49-4b5f-a891-2028f24f6981.png]]
 
 ====Frame====
+
+* [[How to calculate the ideal maximum CPC for AdWords|https://www.hallaminternet.com/how-calculate-ideal-maximum-cpc-adwords/]]
+
 ===Form===
 
 * [[Use a feed to target Dynamic Search Ads|https://support.google.com/google-ads/answer/7166527?hl=en]]

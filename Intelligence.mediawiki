@@ -646,6 +646,10 @@ Jadi pakai Rupiah maka tinggal dikali seribu seperti berikut ini. Karenanya bobo
 
 [[<img src=https://user-images.githubusercontent.com/36441664/156322781-f603bdff-a8f3-45dc-8c31-d1a0d8f415a7.png>|https://ads.google.com/aw/campaigns]]
 
+Jika kita tak lakukan setelan maka budget akan habis tersedot percuma karena jumlah visit sedikit dan tak berarti. Contohnya untuk budget harian ini tak sampai 10 klik didapat.
+
+[[https://user-images.githubusercontent.com/36441664/160557449-dbcf285a-5fd1-4152-82fe-ee33f5abc667.png]]
+
 Karenanya simpan uang kecil tak masalah disini. Modal bukan penentu. Jadi kuncinya adalah '''intelegensinya''' persis seperti halnya penyakit alzheimer. Yang masalah bukan obatnya tapi sekali lagi: '''algoritma dari penyembuhannya'''.
 
 [[https://user-images.githubusercontent.com/36441664/155832559-8e2c418f-6fd3-4af1-9dd5-ddbfdd790c8d.png]]

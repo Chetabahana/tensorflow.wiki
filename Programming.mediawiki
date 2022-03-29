@@ -141,7 +141,7 @@ Hal yang paling prinsip adalah bagaimana menyusun mereka kedalam sistem algoritm
 
 ====Frame====
 
-* [[How to calculate the ideal maximum CPC for AdWords|https://www.hallaminternet.com/how-calculate-ideal-maximum-cpc-adwords/]]
+* [[How do I download the source code of a google app engine project?|https://stackoverflow.com/questions/2497338/how-do-i-download-the-source-code-of-a-google-app-engine-project]]
 
 ===Form===
 

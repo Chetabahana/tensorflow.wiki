@@ -550,6 +550,8 @@ Karenanya untuk angka yang belum terpetakan maka kita akan cari skema lain lagi.
 ===Delivery===
 ====Branching====
 
+* [[How to calculate the ideal maximum CPC for AdWords|https://www.hallaminternet.com/how-calculate-ideal-maximum-cpc-adwords/]]
+
 Dengan setelan seperti ini maka Google Ads akan minta waktu lima (5) hari untuk pelajari strategi kita. 
 
 [[https://user-images.githubusercontent.com/36441664/156484859-101aef4d-c9e9-4c7c-b73e-414a04650435.png]]

@@ -163,6 +163,7 @@ Hal yang paling prinsip adalah bagaimana menyusun mereka kedalam sistem algoritm
 ====Profile====
 
 * [[Compare new Sites & classic Sites|https://support.google.com/a/answer/7176163]]
+* [[What can you do with Firebase Hosting?|https://firebase.google.com/docs/hosting/]]
 
 [[https://user-images.githubusercontent.com/36441664/157311623-03399a87-6120-4ae4-83f3-0a56dc7ba068.png]]
 
